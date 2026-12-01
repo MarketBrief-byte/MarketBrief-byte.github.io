@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01 16:26",
+ "generated_at": "2026-12-01 19:47",
  "weekday": "화",
  "site": {
   "title": "오늘의 경제 한 장",
@@ -81,13 +81,13 @@
    "keywords": [],
    "ok": true,
    "attempts": [],
-   "price": 1325.9,
+   "price": 1326.48,
    "prev_close": 1342.65,
-   "change": -16.75,
-   "change_pct": -1.25,
+   "change": -16.17,
+   "change_pct": -1.2,
    "currency": "KRW",
    "source": "yahoo",
-   "asof_epoch": 1796109970,
+   "asof_epoch": 1796122044,
    "asof_date": null
   },
   {
@@ -113,13 +113,13 @@
    "keywords": [],
    "ok": true,
    "attempts": [],
-   "price": 84.04,
+   "price": 83.79,
    "prev_close": 83.68,
-   "change": 0.36,
-   "change_pct": 0.43,
+   "change": 0.11,
+   "change_pct": 0.13,
    "currency": "USD",
    "source": "yahoo",
-   "asof_epoch": 1796109379,
+   "asof_epoch": 1796121456,
    "asof_date": null
   },
   {
@@ -129,13 +129,13 @@
    "keywords": [],
    "ok": true,
    "attempts": [],
-   "price": 3670.4,
+   "price": 3678.6,
    "prev_close": 3535.8,
-   "change": 134.6,
-   "change_pct": 3.81,
+   "change": 142.8,
+   "change_pct": 4.04,
    "currency": "USD",
    "source": "yahoo",
-   "asof_epoch": 1796109378,
+   "asof_epoch": 1796121457,
    "asof_date": null
   }
  ],
@@ -267,6 +267,20 @@
    "asof_date": null,
    "news": [
     {
+     "id": "b4253bec73",
+     "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+     "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+     "source": "NYT Business",
+     "published_kst": "12/01 19:04"
+    },
+    {
+     "id": "280ddbd911",
+     "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+     "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "published_kst": "12/01 16:59"
+    },
+    {
      "id": "1e1be0b6fe",
      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
@@ -355,6 +369,335 @@
   }
  ],
  "news": [
+  {
+   "id": "c41db6b572",
+   "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+   "source": "CNBC Economy",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/01 19:36",
+   "published_iso": "2026-12-01T19:36:04+09:00",
+   "sort_key": 1796121364.0,
+   "excerpt": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+   "matched": []
+  },
+  {
+   "id": "b4253bec73",
+   "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+   "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/01 19:04",
+   "published_iso": "2026-12-01T19:04:04+09:00",
+   "sort_key": 1796119444.0,
+   "excerpt": "The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an examination by The New York Times.",
+   "matched": [
+    "NVDA"
+   ]
+  },
+  {
+   "id": "ec8848ec06",
+   "title": "Binance Executive Tied to Drug Traffickers",
+   "url": "https://www.nytimes.com/video/business/100000011292549/binance-executive-tied-to-drug-traffickers.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/01 19:02",
+   "published_iso": "2026-12-01T19:02:30+09:00",
+   "sort_key": 1796119350.0,
+   "excerpt": "Binance kept an executive on staff for two months after an internal report raised concerns about his account’s links to illicit networks. Our investigative reporter Michael Forsythe describes his investigation with our crypto reporter David Yaffe-Bellany.",
+   "matched": []
+  },
+  {
+   "id": "a0014f11aa",
+   "title": "탑텐은 강남, 마르디는 명동…K패션 오프라인 전쟁 불붙는다 [장서우의 하입:hype]",
+   "url": "https://www.hankyung.com/article/202612012070i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/01 19:00",
+   "published_iso": "2026-12-01T19:00:01+09:00",
+   "sort_key": 1796119201.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "a3b27530f1",
+   "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+   "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/01 18:43",
+   "published_iso": "2026-12-01T18:43:07+09:00",
+   "sort_key": 1796118187.0,
+   "excerpt": "The Treasury has warned government departments against offering more than they can afford next year.",
+   "matched": []
+  },
+  {
+   "id": "fe778a319d",
+   "title": "올해 국민연금 지급 예산 1조2천500억원 증액…55조7천600억원",
+   "url": "https://www.yna.co.kr/view/AKR20261201177900530",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/01 18:22",
+   "published_iso": "2026-12-01T18:22:04+09:00",
+   "sort_key": 1796116924.0,
+   "excerpt": "(서울=연합뉴스) 고유선 기자 = 국민연금이 노령연금 등 연금 급여의 차질 없는 지급을 위해 올해 급여 지급 예산을 1조2천540억원 증액했다.",
+   "matched": []
+  },
+  {
+   "id": "8c19859256",
+   "title": "박형민 \"25년간 음성인식 연구…'피지컬 AI의 귀' 만들겠다\"",
+   "url": "https://www.hankyung.com/article/2026120127691",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/01 18:19",
+   "published_iso": "2026-12-01T18:19:56+09:00",
+   "sort_key": 1796116796.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "5ba3caf21c",
+   "title": "\"아이 원하면 태국 여성을…\" 창업자 막말에 주가 '날벼락'",
+   "url": "https://www.hankyung.com/article/2026120126397",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/01 18:18",
+   "published_iso": "2026-12-01T18:18:43+09:00",
+   "sort_key": 1796116723.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "2a1df30e5e",
+   "title": "삼성, 임직원과 함께 연말 이웃사랑 나눔",
+   "url": "https://www.hankyung.com/article/2026120127681",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/01 18:18",
+   "published_iso": "2026-12-01T18:18:26+09:00",
+   "sort_key": 1796116706.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "cecfacc62a",
+   "title": "Router Glitch Caused Nationwide Ground Stop, F.A.A. Contractor Says",
+   "url": "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/01 18:14",
+   "published_iso": "2026-12-01T18:14:54+09:00",
+   "sort_key": 1796116494.0,
+   "excerpt": "L3Harris Technologies, which maintains the U.S. air traffic communication system, said an incompatibility between two types of routers overwhelmed the network on Nov. 13.",
+   "matched": []
+  },
+  {
+   "id": "1a73dc032c",
+   "title": "GM 한국사업장, 11월 4만3881대 판매…6개월 연속 증가",
+   "url": "https://www.hankyung.com/article/202612012542g",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/01 18:13",
+   "published_iso": "2026-12-01T18:13:53+09:00",
+   "sort_key": 1796116433.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "59069a260e",
+   "title": "[단독] 에스비비테크, LG화학 손잡고…무게 3분의 1 '초경량 감속기' 개발",
+   "url": "https://www.hankyung.com/article/2026120126491",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/01 18:12",
+   "published_iso": "2026-12-01T18:12:06+09:00",
+   "sort_key": 1796116326.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "3d7c710ff1",
+   "title": "민간재해예방기관 '안전혁신 어워즈'…우수기관 6곳 시상",
+   "url": "https://www.yna.co.kr/view/AKR20261201176500530",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/01 18:08",
+   "published_iso": "2026-12-01T18:08:09+09:00",
+   "sort_key": 1796116089.0,
+   "excerpt": "(서울=연합뉴스) 옥성구 기자 = 고용노동부와 한국산업안전보건공단은 1일 &apos;민간재해예방기관 안전혁신 어워즈&apos;를 열고 우수기관 6곳을 선정해 시상...",
+   "matched": []
+  },
+  {
+   "id": "0aa16b246a",
+   "title": "66~75세 노인 빈곤율 사상 첫 20%대로 하락",
+   "url": "https://www.hankyung.com/article/2026120127231",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/01 18:02",
+   "published_iso": "2026-12-01T18:02:54+09:00",
+   "sort_key": 1796115774.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "be7c945b84",
+   "title": "삼성重, 美 텍사스서 '바다 위 AI센터' 띄운다",
+   "url": "https://www.hankyung.com/article/2026120126431",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/01 18:01",
+   "published_iso": "2026-12-01T18:01:04+09:00",
+   "sort_key": 1796115664.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "f1a7dc7efb",
+   "title": "전주시, 내년 노인일자리 1만3천800여명 모집…8일부터 신청",
+   "url": "https://www.yna.co.kr/view/AKR20261201172400055",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/01 18:00",
+   "published_iso": "2026-12-01T18:00:10+09:00",
+   "sort_key": 1796115610.0,
+   "excerpt": "(전주=연합뉴스) 홍인철 기자 = 전북 전주시는 노인들의 건강한 노후생활과 소득 보충을 위해 위해 &apos;2027년 노인일자리 및 사회활동 지원사업&apos;...",
+   "matched": []
+  },
+  {
+   "id": "743fc227b5",
+   "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+   "url": "https://www.yna.co.kr/view/AKR20261201167000011",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/01 18:00",
+   "published_iso": "2026-12-01T18:00:00+09:00",
+   "sort_key": 1796115600.0,
+   "excerpt": "■ 北김정은, 베이징 도착…&apos;첫 中 국빈방문&apos; 일정 돌입",
+   "matched": []
+  },
+  {
+   "id": "bdb9d98c63",
+   "title": "씨메스로보틱스, 100억원 제3자배정 유상증자",
+   "url": "https://www.yna.co.kr/view/AKR20261201175600008",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/01 17:55",
+   "published_iso": "2026-12-01T17:55:36+09:00",
+   "sort_key": 1796115336.0,
+   "excerpt": "(서울=연합뉴스) 코스닥 상장사 씨메스로보틱스[475400]는 운영자금 등 약 100억원을 조달하고자 제3자배정 유상증자를 결정했다고 1일 공시...",
+   "matched": []
+  },
+  {
+   "id": "9a368d456f",
+   "title": "건축비만 3조2천억원…포항에 대규모 AI 데이터센터 추진",
+   "url": "https://www.yna.co.kr/view/AKR20261201171800053",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/01 17:40",
+   "published_iso": "2026-12-01T17:40:55+09:00",
+   "sort_key": 1796114455.0,
+   "excerpt": "(포항=연합뉴스) 김현태 기자 = 경북 포항시는 1일 시청에서 네오AI클라우드, 포레스트자산운용, 우리은행 등 8개 기업과 260MW 규모의 A...",
+   "matched": []
+  },
+  {
+   "id": "65398b04f5",
+   "title": "\"강원 주력산업 성장, 청년 유입·일자리 창출로 이어져야\"",
+   "url": "https://www.yna.co.kr/view/AKR20261201172500062",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/01 17:40",
+   "published_iso": "2026-12-01T17:40:46+09:00",
+   "sort_key": 1796114446.0,
+   "excerpt": "(춘천=연합뉴스) 이상학 기자 = 강원지역 경제의 지속 가능한 성장을 위해서는 주력산업 육성뿐 아니라 산업 성장의 성과를 양질의 일자리 창출과 ...",
+   "matched": []
+  },
+  {
+   "id": "0cc2de195d",
+   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/01 17:40",
+   "published_iso": "2026-12-01T17:40:34+09:00",
+   "sort_key": 1796114434.0,
+   "excerpt": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+   "matched": []
+  },
+  {
+   "id": "f4d022284b",
+   "title": "'벤처천억기업' 1천31곳 역대 최다…총매출 280조·고용 37만명(종합)",
+   "url": "https://www.yna.co.kr/view/AKR20261201141051030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/01 17:38",
+   "published_iso": "2026-12-01T17:38:38+09:00",
+   "sort_key": 1796114318.0,
+   "excerpt": "(서울=연합뉴스) 이상서 기자 = 연간 매출액 1천억원이 넘는 &apos;벤처천억기업&apos; 1천개 시대를 자축하는 &apos;2026 벤처주간&apos; 개막식이 1일 JW ...",
+   "matched": []
+  },
+  {
+   "id": "ef792c179c",
+   "title": "South Korea exports more than double in November as chip shipments surge 265%",
+   "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+   "source": "CNBC Economy",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/01 17:27",
+   "published_iso": "2026-12-01T17:27:32+09:00",
+   "sort_key": 1796113652.0,
+   "excerpt": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
+   "matched": []
+  },
+  {
+   "id": "d8e2534042",
+   "title": "Piero Cipollone: Interview with The Banker",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+   "source": "유럽중앙은행(ECB)",
+   "group": "중앙은행·국제기구",
+   "lang": "en",
+   "published_kst": "12/01 17:00",
+   "published_iso": "2026-12-01T17:00:00+09:00",
+   "sort_key": 1796112000.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "280ddbd911",
+   "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+   "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/01 16:59",
+   "published_iso": "2026-12-01T16:59:30+09:00",
+   "sort_key": 1796111970.0,
+   "excerpt": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+   "matched": [
+    "NVDA"
+   ]
+  },
   {
    "id": "0ded5926e6",
    "title": "Thames Water's lenders submit last ditch rescue plan",
@@ -1550,6 +1893,114 @@
  "news_groups": {
   "해외 경제언론": [
    {
+    "id": "c41db6b572",
+    "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+    "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+    "source": "CNBC Economy",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/01 19:36",
+    "published_iso": "2026-12-01T19:36:04+09:00",
+    "sort_key": 1796121364.0,
+    "excerpt": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+    "matched": []
+   },
+   {
+    "id": "b4253bec73",
+    "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+    "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/01 19:04",
+    "published_iso": "2026-12-01T19:04:04+09:00",
+    "sort_key": 1796119444.0,
+    "excerpt": "The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an examination by The New York Times.",
+    "matched": [
+     "NVDA"
+    ]
+   },
+   {
+    "id": "ec8848ec06",
+    "title": "Binance Executive Tied to Drug Traffickers",
+    "url": "https://www.nytimes.com/video/business/100000011292549/binance-executive-tied-to-drug-traffickers.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/01 19:02",
+    "published_iso": "2026-12-01T19:02:30+09:00",
+    "sort_key": 1796119350.0,
+    "excerpt": "Binance kept an executive on staff for two months after an internal report raised concerns about his account’s links to illicit networks. Our investigative reporter Michael Forsythe describes his investigation with our crypto reporter David Yaffe-Bellany.",
+    "matched": []
+   },
+   {
+    "id": "a3b27530f1",
+    "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+    "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/01 18:43",
+    "published_iso": "2026-12-01T18:43:07+09:00",
+    "sort_key": 1796118187.0,
+    "excerpt": "The Treasury has warned government departments against offering more than they can afford next year.",
+    "matched": []
+   },
+   {
+    "id": "cecfacc62a",
+    "title": "Router Glitch Caused Nationwide Ground Stop, F.A.A. Contractor Says",
+    "url": "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/01 18:14",
+    "published_iso": "2026-12-01T18:14:54+09:00",
+    "sort_key": 1796116494.0,
+    "excerpt": "L3Harris Technologies, which maintains the U.S. air traffic communication system, said an incompatibility between two types of routers overwhelmed the network on Nov. 13.",
+    "matched": []
+   },
+   {
+    "id": "0cc2de195d",
+    "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+    "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/01 17:40",
+    "published_iso": "2026-12-01T17:40:34+09:00",
+    "sort_key": 1796114434.0,
+    "excerpt": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+    "matched": []
+   },
+   {
+    "id": "ef792c179c",
+    "title": "South Korea exports more than double in November as chip shipments surge 265%",
+    "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+    "source": "CNBC Economy",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/01 17:27",
+    "published_iso": "2026-12-01T17:27:32+09:00",
+    "sort_key": 1796113652.0,
+    "excerpt": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
+    "matched": []
+   },
+   {
+    "id": "280ddbd911",
+    "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+    "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/01 16:59",
+    "published_iso": "2026-12-01T16:59:30+09:00",
+    "sort_key": 1796111970.0,
+    "excerpt": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+    "matched": [
+     "NVDA"
+    ]
+   },
+   {
     "id": "0ded5926e6",
     "title": "Thames Water's lenders submit last ditch rescue plan",
     "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
@@ -1560,7 +2011,12 @@
     "published_iso": "2026-12-01T16:24:33+09:00",
     "sort_key": 1796109873.0,
     "excerpt": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "템스워터 채권단, 170억 파운드 빚 40% 탕감 마지막 구조안 제출",
+     "impact": "영국 인프라 부채 구조조정",
+     "affected": "영국 채권"
+    }
    },
    {
     "id": "bd70efd7b5",
@@ -1573,7 +2029,12 @@
     "published_iso": "2026-12-01T16:19:57+09:00",
     "sort_key": 1796109597.0,
     "excerpt": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "영국 우체국 호라이즌 사건 용의자 15명 수사",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "2b22162732",
@@ -1586,7 +2047,12 @@
     "published_iso": "2026-12-01T14:07:54+09:00",
     "sort_key": 1796101674.0,
     "excerpt": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "중국, 해외투자 규제 강화 — 기업들 해외 진출 신중",
+     "impact": "중국 자본 유출 억제",
+     "affected": "중국 기업"
+    }
    },
    {
     "id": "ff1a5d9251",
@@ -1599,7 +2065,15 @@
     "published_iso": "2026-12-01T11:56:04+09:00",
     "sort_key": 1796093764.0,
     "excerpt": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "중국, 고성능 휴머노이드 로봇과 핵심 기술 수출 통제",
+     "impact": "로봇 공급망 분리 — 미중 기술 갈등 확대",
+     "affected": "로봇, 부품",
+     "important": true,
+     "important_tag": "정책·무역",
+     "why_important": "중국이 고성능 휴머노이드 로봇과 핵심 기술의 수출을 통제 — 미중 기술 갈등이 로봇 분야로 확대"
+    }
    },
    {
     "id": "598c5ab359",
@@ -1612,7 +2086,15 @@
     "published_iso": "2026-12-01T10:55:03+09:00",
     "sort_key": 1796090103.0,
     "excerpt": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "미국, 중국 사업 위험 경고 — 이례적 조치",
+     "impact": "미중 기업 활동 위축",
+     "affected": "중국 진출 기업",
+     "important": true,
+     "important_tag": "정책·무역",
+     "why_important": "미국 정부가 중국 사업 위험을 이례적으로 경고 — 정상 간 친분 과시와 달리 기업 활동 위축 신호"
+    }
    },
    {
     "id": "1e1be0b6fe",
@@ -1627,7 +2109,12 @@
     "excerpt": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
     "matched": [
      "NVDA"
-    ]
+    ],
+    "analysis": {
+     "summary": "엔비디아가 시총 수조 달러 AI 거인이 된 과정 (그래프)",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "60462c94df",
@@ -1640,7 +2127,12 @@
     "published_iso": "2026-12-01T08:25:30+09:00",
     "sort_key": 1796081130.0,
     "excerpt": "If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "백악관 측근, 감시기관 수장 맡을 수도",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "62ba81bb37",
@@ -1902,6 +2394,214 @@
   ],
   "국내 경제언론": [
    {
+    "id": "a0014f11aa",
+    "title": "탑텐은 강남, 마르디는 명동…K패션 오프라인 전쟁 불붙는다 [장서우의 하입:hype]",
+    "url": "https://www.hankyung.com/article/202612012070i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/01 19:00",
+    "published_iso": "2026-12-01T19:00:01+09:00",
+    "sort_key": 1796119201.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "fe778a319d",
+    "title": "올해 국민연금 지급 예산 1조2천500억원 증액…55조7천600억원",
+    "url": "https://www.yna.co.kr/view/AKR20261201177900530",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/01 18:22",
+    "published_iso": "2026-12-01T18:22:04+09:00",
+    "sort_key": 1796116924.0,
+    "excerpt": "(서울=연합뉴스) 고유선 기자 = 국민연금이 노령연금 등 연금 급여의 차질 없는 지급을 위해 올해 급여 지급 예산을 1조2천540억원 증액했다.",
+    "matched": []
+   },
+   {
+    "id": "8c19859256",
+    "title": "박형민 \"25년간 음성인식 연구…'피지컬 AI의 귀' 만들겠다\"",
+    "url": "https://www.hankyung.com/article/2026120127691",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/01 18:19",
+    "published_iso": "2026-12-01T18:19:56+09:00",
+    "sort_key": 1796116796.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "5ba3caf21c",
+    "title": "\"아이 원하면 태국 여성을…\" 창업자 막말에 주가 '날벼락'",
+    "url": "https://www.hankyung.com/article/2026120126397",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/01 18:18",
+    "published_iso": "2026-12-01T18:18:43+09:00",
+    "sort_key": 1796116723.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "2a1df30e5e",
+    "title": "삼성, 임직원과 함께 연말 이웃사랑 나눔",
+    "url": "https://www.hankyung.com/article/2026120127681",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/01 18:18",
+    "published_iso": "2026-12-01T18:18:26+09:00",
+    "sort_key": 1796116706.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "1a73dc032c",
+    "title": "GM 한국사업장, 11월 4만3881대 판매…6개월 연속 증가",
+    "url": "https://www.hankyung.com/article/202612012542g",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/01 18:13",
+    "published_iso": "2026-12-01T18:13:53+09:00",
+    "sort_key": 1796116433.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "59069a260e",
+    "title": "[단독] 에스비비테크, LG화학 손잡고…무게 3분의 1 '초경량 감속기' 개발",
+    "url": "https://www.hankyung.com/article/2026120126491",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/01 18:12",
+    "published_iso": "2026-12-01T18:12:06+09:00",
+    "sort_key": 1796116326.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "3d7c710ff1",
+    "title": "민간재해예방기관 '안전혁신 어워즈'…우수기관 6곳 시상",
+    "url": "https://www.yna.co.kr/view/AKR20261201176500530",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/01 18:08",
+    "published_iso": "2026-12-01T18:08:09+09:00",
+    "sort_key": 1796116089.0,
+    "excerpt": "(서울=연합뉴스) 옥성구 기자 = 고용노동부와 한국산업안전보건공단은 1일 &apos;민간재해예방기관 안전혁신 어워즈&apos;를 열고 우수기관 6곳을 선정해 시상...",
+    "matched": []
+   },
+   {
+    "id": "0aa16b246a",
+    "title": "66~75세 노인 빈곤율 사상 첫 20%대로 하락",
+    "url": "https://www.hankyung.com/article/2026120127231",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/01 18:02",
+    "published_iso": "2026-12-01T18:02:54+09:00",
+    "sort_key": 1796115774.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "be7c945b84",
+    "title": "삼성重, 美 텍사스서 '바다 위 AI센터' 띄운다",
+    "url": "https://www.hankyung.com/article/2026120126431",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/01 18:01",
+    "published_iso": "2026-12-01T18:01:04+09:00",
+    "sort_key": 1796115664.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "f1a7dc7efb",
+    "title": "전주시, 내년 노인일자리 1만3천800여명 모집…8일부터 신청",
+    "url": "https://www.yna.co.kr/view/AKR20261201172400055",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/01 18:00",
+    "published_iso": "2026-12-01T18:00:10+09:00",
+    "sort_key": 1796115610.0,
+    "excerpt": "(전주=연합뉴스) 홍인철 기자 = 전북 전주시는 노인들의 건강한 노후생활과 소득 보충을 위해 위해 &apos;2027년 노인일자리 및 사회활동 지원사업&apos;...",
+    "matched": []
+   },
+   {
+    "id": "743fc227b5",
+    "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+    "url": "https://www.yna.co.kr/view/AKR20261201167000011",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/01 18:00",
+    "published_iso": "2026-12-01T18:00:00+09:00",
+    "sort_key": 1796115600.0,
+    "excerpt": "■ 北김정은, 베이징 도착…&apos;첫 中 국빈방문&apos; 일정 돌입",
+    "matched": []
+   },
+   {
+    "id": "bdb9d98c63",
+    "title": "씨메스로보틱스, 100억원 제3자배정 유상증자",
+    "url": "https://www.yna.co.kr/view/AKR20261201175600008",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/01 17:55",
+    "published_iso": "2026-12-01T17:55:36+09:00",
+    "sort_key": 1796115336.0,
+    "excerpt": "(서울=연합뉴스) 코스닥 상장사 씨메스로보틱스[475400]는 운영자금 등 약 100억원을 조달하고자 제3자배정 유상증자를 결정했다고 1일 공시...",
+    "matched": []
+   },
+   {
+    "id": "9a368d456f",
+    "title": "건축비만 3조2천억원…포항에 대규모 AI 데이터센터 추진",
+    "url": "https://www.yna.co.kr/view/AKR20261201171800053",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/01 17:40",
+    "published_iso": "2026-12-01T17:40:55+09:00",
+    "sort_key": 1796114455.0,
+    "excerpt": "(포항=연합뉴스) 김현태 기자 = 경북 포항시는 1일 시청에서 네오AI클라우드, 포레스트자산운용, 우리은행 등 8개 기업과 260MW 규모의 A...",
+    "matched": []
+   },
+   {
+    "id": "65398b04f5",
+    "title": "\"강원 주력산업 성장, 청년 유입·일자리 창출로 이어져야\"",
+    "url": "https://www.yna.co.kr/view/AKR20261201172500062",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/01 17:40",
+    "published_iso": "2026-12-01T17:40:46+09:00",
+    "sort_key": 1796114446.0,
+    "excerpt": "(춘천=연합뉴스) 이상학 기자 = 강원지역 경제의 지속 가능한 성장을 위해서는 주력산업 육성뿐 아니라 산업 성장의 성과를 양질의 일자리 창출과 ...",
+    "matched": []
+   },
+   {
+    "id": "f4d022284b",
+    "title": "'벤처천억기업' 1천31곳 역대 최다…총매출 280조·고용 37만명(종합)",
+    "url": "https://www.yna.co.kr/view/AKR20261201141051030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/01 17:38",
+    "published_iso": "2026-12-01T17:38:38+09:00",
+    "sort_key": 1796114318.0,
+    "excerpt": "(서울=연합뉴스) 이상서 기자 = 연간 매출액 1천억원이 넘는 &apos;벤처천억기업&apos; 1천개 시대를 자축하는 &apos;2026 벤처주간&apos; 개막식이 1일 JW ...",
+    "matched": []
+   },
+   {
     "id": "89c07fc84d",
     "title": "서대문구, 노인일자리 참여자 모집…\"경험과 전문성 살린다\"",
     "url": "https://www.yna.co.kr/view/AKR20261201153300004",
@@ -1912,7 +2612,12 @@
     "published_iso": "2026-12-01T16:16:38+09:00",
     "sort_key": 1796109398.0,
     "excerpt": "(서울=연합뉴스) 정준영 기자 = 서울 서대문구(구청장 박운기)는 오는 18일까지 &apos;2027년도 노인일자리 및 사회활동 지원사업&apos; 참여자 약 5...",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "서대문구 노인일자리 참여자 모집",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "b641db1546",
@@ -1925,7 +2630,12 @@
     "published_iso": "2026-12-01T16:12:35+09:00",
     "sort_key": 1796109155.0,
     "excerpt": "(서울=연합뉴스) 정회인 기자 = 유진투자증권[001200]이 국내 30위권 증권사인 다올투자증권[030210]을 인수한다.",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "유진투자증권, 다올투자증권 3천억 원에 인수",
+     "impact": "중소형 증권사 재편",
+     "affected": "증권주"
+    }
    },
    {
     "id": "a87d7f24d4",
@@ -1938,7 +2648,12 @@
     "published_iso": "2026-12-01T16:04:45+09:00",
     "sort_key": 1796108685.0,
     "excerpt": "(서울=연합뉴스) 코스피 상장사 유진투자증권[001200]은 금융지주업 업체 우리금융지주의 주식 296만8천628주를 약 933억원에 추가 취득...",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "유진투자증권, 우리금융지주 주식 933억 원어치 추가 취득",
+     "impact": "시장 영향은 제한적",
+     "affected": "우리금융"
+    }
    },
    {
     "id": "b8558b588d",
@@ -1951,7 +2666,12 @@
     "published_iso": "2026-12-01T16:02:38+09:00",
     "sort_key": 1796108558.0,
     "excerpt": "(서울=연합뉴스) 곽윤아 기자 = 1일 코스피가 1.2% 올라 4거래일 연속 상승했다.",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "외국인 순매수 지속에 코스피 1.2% 올라 4거래일째 상승",
+     "impact": "증시 회복 흐름",
+     "affected": "코스피"
+    }
    },
    {
     "id": "2094c765f9",
@@ -1964,7 +2684,12 @@
     "published_iso": "2026-12-01T16:00:01+09:00",
     "sort_key": 1796108401.0,
     "excerpt": "(서울=연합뉴스) 이상서 기자 = 연간 매출액 1천억원이 넘는 &apos;벤처천억기업&apos; 1천개 시대를 자축하는 &apos;2026 벤처주간&apos; 개막식이 1일 JW ...",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "매출 1천억 원 넘는 벤처기업 1천 개 시대",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "6b4e6df7a4",
@@ -1977,7 +2702,12 @@
     "published_iso": "2026-12-01T16:00:00+09:00",
     "sort_key": 1796108400.0,
     "excerpt": "(서울=연합뉴스) 강수련 기자 = 금융위원회가 국민성장펀드를 중심으로 인공지능(AI) 산업과 관련 인프라에 매년 10조원 이상의 자금을 지원하기...",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "금융위, AI 산업에 매년 10조 원 이상 지원 — 금융권 망분리 완화",
+     "impact": "AI 산업 자금 지원 확대",
+     "affected": "AI, 금융"
+    }
    },
    {
     "id": "2bcecc9edc",
@@ -1990,7 +2720,12 @@
     "published_iso": "2026-12-01T15:56:30+09:00",
     "sort_key": 1796108190.0,
     "excerpt": "(서울=연합뉴스) 채새롬 기자 = Sh수협은행장 선임이 다섯 차례 회의에도 불발되면서 내년으로 미뤄지게 됐다.",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "수협은행장 선임 불발 — 내년으로",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "7d1978a875",
@@ -2003,7 +2738,12 @@
     "published_iso": "2026-12-01T15:55:07+09:00",
     "sort_key": 1796108107.0,
     "excerpt": "(서울=연합뉴스) 박예나 기자 = 쿠팡풀필먼트서비스(CFS)는 이달 전국 각지에서 총 11차례 채용 페스타를 진행한다고 1일 밝혔다.",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "쿠팡 물류 자회사 전국 순회 채용",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "721efc8871",
@@ -2016,7 +2756,12 @@
     "published_iso": "2026-12-01T15:54:33+09:00",
     "sort_key": 1796108073.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "만기 저축보험을 연금으로 받는 방법",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "902514280c",
@@ -2029,7 +2774,12 @@
     "published_iso": "2026-12-01T15:54:24+09:00",
     "sort_key": 1796108064.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "2030 운전자 자동차보험료 낮추는 법",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "058746c884",
@@ -2042,7 +2792,12 @@
     "published_iso": "2026-12-01T15:54:17+09:00",
     "sort_key": 1796108057.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "저축은행 4%대 예금 다시 늘어",
+     "impact": "예금 금리 상승",
+     "affected": "저축은행"
+    }
    },
    {
     "id": "676db119a9",
@@ -2055,7 +2810,12 @@
     "published_iso": "2026-12-01T15:54:11+09:00",
     "sort_key": 1796108051.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "신분증 도용 주의",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "8d187221f6",
@@ -2068,7 +2828,12 @@
     "published_iso": "2026-12-01T15:54:05+09:00",
     "sort_key": 1796108045.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "놀이형 적금 인기",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "23b1f7ed12",
@@ -2081,7 +2846,12 @@
     "published_iso": "2026-12-01T15:53:57+09:00",
     "sort_key": 1796108037.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "실적 조건 없는 해외 결제 할인 카드",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "4a9ed3286b",
@@ -2094,7 +2864,12 @@
     "published_iso": "2026-12-01T15:53:49+09:00",
     "sort_key": 1796108029.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "고금리·강달러에 금값 연중 최저",
+     "impact": "금 약세 지속",
+     "affected": "금"
+    }
    },
    {
     "id": "01a94c9554",
@@ -2107,7 +2882,12 @@
     "published_iso": "2026-12-01T15:53:23+09:00",
     "sort_key": 1796108003.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "비트코인 8천만 원대 갇혀 — 금리 인상 우려에 자금 이탈",
+     "impact": "가상자산 약세",
+     "affected": "비트코인"
+    }
    },
    {
     "id": "bf40c8e06c",
@@ -2550,40 +3330,20 @@
     }
    }
   ],
-  "국내 정책당국": [
+  "중앙은행·국제기구": [
    {
-    "id": "3887041f94",
-    "title": "한일 양자간 통화스왑 연장 계약 체결",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080102",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/01 09:00",
-    "published_iso": "2026-12-01T09:00:00+09:00",
-    "sort_key": 1796083200.0,
+    "id": "d8e2534042",
+    "title": "Piero Cipollone: Interview with The Banker",
+    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+    "source": "유럽중앙은행(ECB)",
+    "group": "중앙은행·국제기구",
+    "lang": "en",
+    "published_kst": "12/01 17:00",
+    "published_iso": "2026-12-01T17:00:00+09:00",
+    "sort_key": 1796112000.0,
     "excerpt": "",
     "matched": []
    },
-   {
-    "id": "93ccf79eec",
-    "title": "2026 세제개편안 재경위 전체회의 통과",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080101",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/01 02:59",
-    "published_iso": "2026-12-01T02:59:00+09:00",
-    "sort_key": 1796061540.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "2026 세제개편안 재경위 통과",
-     "impact": "세제 변화 확정 단계",
-     "affected": "부동산, 전기차"
-    }
-   }
-  ],
-  "중앙은행·국제기구": [
    {
     "id": "cab1d3303d",
     "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
@@ -2620,6 +3380,44 @@
      "affected": "유로화"
     }
    }
+  ],
+  "국내 정책당국": [
+   {
+    "id": "3887041f94",
+    "title": "한일 양자간 통화스왑 연장 계약 체결",
+    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080102",
+    "source": "재정경제부 보도자료",
+    "group": "국내 정책당국",
+    "lang": "ko",
+    "published_kst": "12/01 09:00",
+    "published_iso": "2026-12-01T09:00:00+09:00",
+    "sort_key": 1796083200.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "한일 통화스와프 연장 계약 체결",
+     "impact": "외환시장 안전판 유지",
+     "affected": "원/달러 환율"
+    }
+   },
+   {
+    "id": "93ccf79eec",
+    "title": "2026 세제개편안 재경위 전체회의 통과",
+    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080101",
+    "source": "재정경제부 보도자료",
+    "group": "국내 정책당국",
+    "lang": "ko",
+    "published_kst": "12/01 02:59",
+    "published_iso": "2026-12-01T02:59:00+09:00",
+    "sort_key": 1796061540.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "2026 세제개편안 재경위 통과",
+     "impact": "세제 변화 확정 단계",
+     "affected": "부동산, 전기차"
+    }
+   }
   ]
  },
  "counts": {
@@ -2627,8 +3425,8 @@
   "indices_total": 8,
   "stocks_ok": 9,
   "stocks_total": 9,
-  "news": 65,
-  "news_new": 24
+  "news": 90,
+  "news_new": 25
  },
  "errors": [
   {
