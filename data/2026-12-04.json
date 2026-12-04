@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04 16:25",
+ "generated_at": "2026-12-04 20:01",
  "weekday": "금",
  "site": {
   "title": "오늘의 경제 한 장",
@@ -81,13 +81,13 @@
    "keywords": [],
    "ok": true,
    "attempts": [],
-   "price": 1323.98,
+   "price": 1322.68,
    "prev_close": 1331.47,
-   "change": -7.49,
-   "change_pct": -0.56,
+   "change": -8.79,
+   "change_pct": -0.66,
    "currency": "KRW",
    "source": "yahoo",
-   "asof_epoch": 1796369155,
+   "asof_epoch": 1796382058,
    "asof_date": null
   },
   {
@@ -113,13 +113,13 @@
    "keywords": [],
    "ok": true,
    "attempts": [],
-   "price": 83.96,
+   "price": 82.68,
    "prev_close": 82.4,
-   "change": 1.56,
-   "change_pct": 1.89,
+   "change": 0.28,
+   "change_pct": 0.34,
    "currency": "USD",
    "source": "yahoo",
-   "asof_epoch": 1796368553,
+   "asof_epoch": 1796381465,
    "asof_date": null
   },
   {
@@ -129,13 +129,13 @@
    "keywords": [],
    "ok": true,
    "attempts": [],
-   "price": 3664.1,
+   "price": 3668.7,
    "prev_close": 3665.8,
-   "change": -1.7,
-   "change_pct": -0.05,
+   "change": 2.9,
+   "change_pct": 0.08,
    "currency": "USD",
    "source": "yahoo",
-   "asof_epoch": 1796368556,
+   "asof_epoch": 1796381463,
    "asof_date": null
   }
  ],
@@ -361,6 +361,318 @@
   }
  ],
  "news": [
+  {
+   "id": "5accbae22d",
+   "title": "OECD \"올해 명목성장률 23.6%\"…45년만에 최고",
+   "url": "https://www.hankyung.com/article/2026120406081",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/04 19:53",
+   "published_iso": "2026-12-04T19:53:20+09:00",
+   "sort_key": 1796381600.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "ad6237f7a1",
+   "title": "심상치 않은 비트코인…개당 7000만원도 붕괴됐다",
+   "url": "https://www.hankyung.com/article/2026120407807",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/04 19:53",
+   "published_iso": "2026-12-04T19:53:03+09:00",
+   "sort_key": 1796381583.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "d30471c9f1",
+   "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+   "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/04 19:51",
+   "published_iso": "2026-12-04T19:51:22+09:00",
+   "sort_key": 1796381482.0,
+   "excerpt": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+   "matched": []
+  },
+  {
+   "id": "9920a7b41e",
+   "title": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation",
+   "url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/04 19:44",
+   "published_iso": "2026-12-04T19:44:59+09:00",
+   "sort_key": 1796381099.0,
+   "excerpt": "The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.",
+   "matched": []
+  },
+  {
+   "id": "189809d8e0",
+   "title": "Here’s the latest.",
+   "url": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-latest",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/04 19:43",
+   "published_iso": "2026-12-04T19:43:56+09:00",
+   "sort_key": 1796381036.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "a682879d5b",
+   "title": "'즉시연금' 분쟁 마무리…생보사 370억 보상·300억 기금조성",
+   "url": "https://www.yna.co.kr/view/AKR20261204169200002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/04 19:41",
+   "published_iso": "2026-12-04T19:41:03+09:00",
+   "sort_key": 1796380863.0,
+   "excerpt": "(서울=연합뉴스) 강수련 기자 = 생명보험사의 &apos;즉시연금보험&apos; 분쟁이 소비자에게 370억원을 자율적으로 돌려주고, 상생기금 300억원을 조성하는...",
+   "matched": []
+  },
+  {
+   "id": "29caf0d02a",
+   "title": "F&F \"센트로이드서 테일러메이드 주식양도 통지…우선매수 검토\"",
+   "url": "https://www.yna.co.kr/view/AKR20261204168700030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/04 19:40",
+   "published_iso": "2026-12-04T19:40:10+09:00",
+   "sort_key": 1796380810.0,
+   "excerpt": "(서울=연합뉴스) 이상서 기자 = 패션기업 F&amp;amp;F[383220]는 글로벌 골프용품 브랜드 테일러메이드를 보유한 사모펀드 센트로이드인베스트...",
+   "matched": []
+  },
+  {
+   "id": "b7b3413c9a",
+   "title": "쿠팡이츠, 한집배달비 할인 종료…지역별 890∼1천490원 적용",
+   "url": "https://www.yna.co.kr/view/AKR20261204165300030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/04 19:39",
+   "published_iso": "2026-12-04T19:39:36+09:00",
+   "sort_key": 1796380776.0,
+   "excerpt": "(서울=연합뉴스) 김세린 기자 = 쿠팡이츠가 한집배달비 할인 프로모션을 종료하고 배달 환경에 따라 요금을 달리 책정하는 탄력형 배달비를 적용한다...",
+   "matched": []
+  },
+  {
+   "id": "b1d0591f59",
+   "title": "OECD, 韓성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+   "url": "https://www.hankyung.com/article/2026120407437",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/04 19:12",
+   "published_iso": "2026-12-04T19:12:36+09:00",
+   "sort_key": 1796379156.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "399d2b4bec",
+   "title": "Are Tech Stocks a Bargain or Are They Heading for Trouble?",
+   "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/04 19:02",
+   "published_iso": "2026-12-04T19:02:48+09:00",
+   "sort_key": 1796378568.0,
+   "excerpt": "The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.",
+   "matched": []
+  },
+  {
+   "id": "4dea2566f7",
+   "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+   "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/04 19:02",
+   "published_iso": "2026-12-04T19:02:06+09:00",
+   "sort_key": 1796378526.0,
+   "excerpt": "Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.",
+   "matched": []
+  },
+  {
+   "id": "f9cf235beb",
+   "title": "How to Get Your Ski Gear to the Mountain",
+   "url": "https://www.nytimes.com/2026/12/04/travel/how-to-transport-ski-gear.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/04 19:01",
+   "published_iso": "2026-12-04T19:01:01+09:00",
+   "sort_key": 1796378461.0,
+   "excerpt": "Tips on transporting your equipment, whether you’re traveling by car or plane, or using a shipping service.",
+   "matched": []
+  },
+  {
+   "id": "c9a5842a84",
+   "title": "‘Tokenized’ Stocks, a Dream of the Crypto Industry, Have Landed on Wall St.",
+   "url": "https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/04 19:00",
+   "published_iso": "2026-12-04T19:00:49+09:00",
+   "sort_key": 1796378449.0,
+   "excerpt": "A handful of firms, including one led by former New York governor Andrew Cuomo, have recently begun trading “tokens” or digitally cloned versions of shares of U.S. stocks.",
+   "matched": []
+  },
+  {
+   "id": "ad2fdec8bb",
+   "title": "Don’t Count Out ‘Bloomies’",
+   "url": "https://www.nytimes.com/2026/12/04/style/dont-count-out-bloomies.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/04 19:00",
+   "published_iso": "2026-12-04T19:00:28+09:00",
+   "sort_key": 1796378428.0,
+   "excerpt": "Barneys is dead. Saks, Neiman Marcus and Bergdorf Goodman are not long out of bankruptcy. But Bloomingdale’s is ready for the moment.",
+   "matched": []
+  },
+  {
+   "id": "beadb9106e",
+   "title": "OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+   "url": "https://www.yna.co.kr/view/AKR20261204130700002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/04 19:00",
+   "published_iso": "2026-12-04T19:00:01+09:00",
+   "sort_key": 1796378401.0,
+   "excerpt": "(세종=연합뉴스) 김수현 이대희 기자 = 경제협력개발기구(OECD)가 반도체 호황과 내수 회복에 힘입어 올해 한국 경제 성장률이 3.8%, 내년...",
+   "matched": []
+  },
+  {
+   "id": "50ba643272",
+   "title": "코카콜라음료, 3년 연속 희망퇴직 실시…전 직군 대상",
+   "url": "https://www.yna.co.kr/view/AKR20261204159800030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/04 18:32",
+   "published_iso": "2026-12-04T18:32:48+09:00",
+   "sort_key": 1796376768.0,
+   "excerpt": "(서울=연합뉴스) 한주홍 기자 = 코카콜라음료가 3년 연속 희망퇴직을 실시한다.",
+   "matched": []
+  },
+  {
+   "id": "17190ccab0",
+   "title": "서울전자통신, 151억원 제3자 배정 유상증자",
+   "url": "https://www.yna.co.kr/view/AKR20261204161200008",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/04 18:19",
+   "published_iso": "2026-12-04T18:19:10+09:00",
+   "sort_key": 1796375950.0,
+   "excerpt": "(서울=연합뉴스) 코스닥 상장사 서울전자통신[027040]은 운영자금 등 약 151억원을 조달하고자 제3자배정 유상증자를 결정했다고 4일 공시했...",
+   "matched": []
+  },
+  {
+   "id": "4bd2915ede",
+   "title": "이러다 매출 '3조' 찍겠네…환경미화원서 '인생 역전' 누구?",
+   "url": "https://www.hankyung.com/article/2026120406161",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/04 17:59",
+   "published_iso": "2026-12-04T17:59:30+09:00",
+   "sort_key": 1796374770.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "508f2a77cc",
+   "title": "진에어·에어부산, 어린이 환자 위문행사",
+   "url": "https://www.hankyung.com/article/2026120406171",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/04 17:58",
+   "published_iso": "2026-12-04T17:58:41+09:00",
+   "sort_key": 1796374721.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "568d530bca",
+   "title": "[포토] 농업·농촌 스토리텔링 콘텐츠 공모전 시상식",
+   "url": "https://www.hankyung.com/article/2026120406191",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/04 17:58",
+   "published_iso": "2026-12-04T17:58:05+09:00",
+   "sort_key": 1796374685.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "40b9736c3a",
+   "title": "인천·경기·강원 '평화지대 상생발전' 협약…동서고속도로 박차(종합)",
+   "url": "https://www.yna.co.kr/view/AKR20261204035451065",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/04 17:50",
+   "published_iso": "2026-12-04T17:50:31+09:00",
+   "sort_key": 1796374231.0,
+   "excerpt": "(인천·춘천=연합뉴스) 신민재 이재현 기자 = 북한과 접경한 인천시, 경기도, 강원도가 상대적으로 낙후한 접경지역의 발전과 규제 개선에 공동 대...",
+   "matched": []
+  },
+  {
+   "id": "bb3497d09c",
+   "title": "[속보] 산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+   "url": "https://www.hankyung.com/article/2026120406487",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/04 17:44",
+   "published_iso": "2026-12-04T17:44:37+09:00",
+   "sort_key": 1796373877.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "de338e6794",
+   "title": "1억弗에서 1조弗까지 62년…삼전닉스 '수출 금자탑' 세웠다",
+   "url": "https://www.hankyung.com/article/2026120406071",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/04 17:42",
+   "published_iso": "2026-12-04T17:42:40+09:00",
+   "sort_key": 1796373760.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "056bd101c5",
+   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "source": "유럽중앙은행(ECB)",
+   "group": "중앙은행·국제기구",
+   "lang": "en",
+   "published_kst": "12/04 17:15",
+   "published_iso": "2026-12-04T17:15:00+09:00",
+   "sort_key": 1796372100.0,
+   "excerpt": "",
+   "matched": []
+  },
   {
    "id": "6bf4453861",
    "title": "중기연, 일본종합연구소와 업무협약…양국 현안 공동 연구",
@@ -816,6 +1128,19 @@
     "impact": "시장 영향은 제한적",
     "affected": "해당 없음"
    }
+  },
+  {
+   "id": "f646c3f4df",
+   "title": "[보도참고] 경제협력개발기구, 12월 경제전망 발표",
+   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080151",
+   "source": "재정경제부 보도자료",
+   "group": "국내 정책당국",
+   "lang": "ko",
+   "published_kst": "12/04 09:00",
+   "published_iso": "2026-12-04T09:00:00+09:00",
+   "sort_key": 1796342400.0,
+   "excerpt": "",
+   "matched": []
   },
   {
    "id": "97f706db85",
@@ -1555,6 +1880,201 @@
  "news_groups": {
   "국내 경제언론": [
    {
+    "id": "5accbae22d",
+    "title": "OECD \"올해 명목성장률 23.6%\"…45년만에 최고",
+    "url": "https://www.hankyung.com/article/2026120406081",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/04 19:53",
+    "published_iso": "2026-12-04T19:53:20+09:00",
+    "sort_key": 1796381600.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "ad6237f7a1",
+    "title": "심상치 않은 비트코인…개당 7000만원도 붕괴됐다",
+    "url": "https://www.hankyung.com/article/2026120407807",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/04 19:53",
+    "published_iso": "2026-12-04T19:53:03+09:00",
+    "sort_key": 1796381583.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "a682879d5b",
+    "title": "'즉시연금' 분쟁 마무리…생보사 370억 보상·300억 기금조성",
+    "url": "https://www.yna.co.kr/view/AKR20261204169200002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/04 19:41",
+    "published_iso": "2026-12-04T19:41:03+09:00",
+    "sort_key": 1796380863.0,
+    "excerpt": "(서울=연합뉴스) 강수련 기자 = 생명보험사의 &apos;즉시연금보험&apos; 분쟁이 소비자에게 370억원을 자율적으로 돌려주고, 상생기금 300억원을 조성하는...",
+    "matched": []
+   },
+   {
+    "id": "29caf0d02a",
+    "title": "F&F \"센트로이드서 테일러메이드 주식양도 통지…우선매수 검토\"",
+    "url": "https://www.yna.co.kr/view/AKR20261204168700030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/04 19:40",
+    "published_iso": "2026-12-04T19:40:10+09:00",
+    "sort_key": 1796380810.0,
+    "excerpt": "(서울=연합뉴스) 이상서 기자 = 패션기업 F&amp;amp;F[383220]는 글로벌 골프용품 브랜드 테일러메이드를 보유한 사모펀드 센트로이드인베스트...",
+    "matched": []
+   },
+   {
+    "id": "b7b3413c9a",
+    "title": "쿠팡이츠, 한집배달비 할인 종료…지역별 890∼1천490원 적용",
+    "url": "https://www.yna.co.kr/view/AKR20261204165300030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/04 19:39",
+    "published_iso": "2026-12-04T19:39:36+09:00",
+    "sort_key": 1796380776.0,
+    "excerpt": "(서울=연합뉴스) 김세린 기자 = 쿠팡이츠가 한집배달비 할인 프로모션을 종료하고 배달 환경에 따라 요금을 달리 책정하는 탄력형 배달비를 적용한다...",
+    "matched": []
+   },
+   {
+    "id": "b1d0591f59",
+    "title": "OECD, 韓성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+    "url": "https://www.hankyung.com/article/2026120407437",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/04 19:12",
+    "published_iso": "2026-12-04T19:12:36+09:00",
+    "sort_key": 1796379156.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "beadb9106e",
+    "title": "OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
+    "url": "https://www.yna.co.kr/view/AKR20261204130700002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/04 19:00",
+    "published_iso": "2026-12-04T19:00:01+09:00",
+    "sort_key": 1796378401.0,
+    "excerpt": "(세종=연합뉴스) 김수현 이대희 기자 = 경제협력개발기구(OECD)가 반도체 호황과 내수 회복에 힘입어 올해 한국 경제 성장률이 3.8%, 내년...",
+    "matched": []
+   },
+   {
+    "id": "50ba643272",
+    "title": "코카콜라음료, 3년 연속 희망퇴직 실시…전 직군 대상",
+    "url": "https://www.yna.co.kr/view/AKR20261204159800030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/04 18:32",
+    "published_iso": "2026-12-04T18:32:48+09:00",
+    "sort_key": 1796376768.0,
+    "excerpt": "(서울=연합뉴스) 한주홍 기자 = 코카콜라음료가 3년 연속 희망퇴직을 실시한다.",
+    "matched": []
+   },
+   {
+    "id": "17190ccab0",
+    "title": "서울전자통신, 151억원 제3자 배정 유상증자",
+    "url": "https://www.yna.co.kr/view/AKR20261204161200008",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/04 18:19",
+    "published_iso": "2026-12-04T18:19:10+09:00",
+    "sort_key": 1796375950.0,
+    "excerpt": "(서울=연합뉴스) 코스닥 상장사 서울전자통신[027040]은 운영자금 등 약 151억원을 조달하고자 제3자배정 유상증자를 결정했다고 4일 공시했...",
+    "matched": []
+   },
+   {
+    "id": "4bd2915ede",
+    "title": "이러다 매출 '3조' 찍겠네…환경미화원서 '인생 역전' 누구?",
+    "url": "https://www.hankyung.com/article/2026120406161",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/04 17:59",
+    "published_iso": "2026-12-04T17:59:30+09:00",
+    "sort_key": 1796374770.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "508f2a77cc",
+    "title": "진에어·에어부산, 어린이 환자 위문행사",
+    "url": "https://www.hankyung.com/article/2026120406171",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/04 17:58",
+    "published_iso": "2026-12-04T17:58:41+09:00",
+    "sort_key": 1796374721.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "568d530bca",
+    "title": "[포토] 농업·농촌 스토리텔링 콘텐츠 공모전 시상식",
+    "url": "https://www.hankyung.com/article/2026120406191",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/04 17:58",
+    "published_iso": "2026-12-04T17:58:05+09:00",
+    "sort_key": 1796374685.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "40b9736c3a",
+    "title": "인천·경기·강원 '평화지대 상생발전' 협약…동서고속도로 박차(종합)",
+    "url": "https://www.yna.co.kr/view/AKR20261204035451065",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/04 17:50",
+    "published_iso": "2026-12-04T17:50:31+09:00",
+    "sort_key": 1796374231.0,
+    "excerpt": "(인천·춘천=연합뉴스) 신민재 이재현 기자 = 북한과 접경한 인천시, 경기도, 강원도가 상대적으로 낙후한 접경지역의 발전과 규제 개선에 공동 대...",
+    "matched": []
+   },
+   {
+    "id": "bb3497d09c",
+    "title": "[속보] 산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+    "url": "https://www.hankyung.com/article/2026120406487",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/04 17:44",
+    "published_iso": "2026-12-04T17:44:37+09:00",
+    "sort_key": 1796373877.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "de338e6794",
+    "title": "1억弗에서 1조弗까지 62년…삼전닉스 '수출 금자탑' 세웠다",
+    "url": "https://www.hankyung.com/article/2026120406071",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/04 17:42",
+    "published_iso": "2026-12-04T17:42:40+09:00",
+    "sort_key": 1796373760.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
     "id": "6bf4453861",
     "title": "중기연, 일본종합연구소와 업무협약…양국 현안 공동 연구",
     "url": "https://www.yna.co.kr/view/AKR20261204133900030",
@@ -1565,7 +2085,12 @@
     "published_iso": "2026-12-04T16:16:06+09:00",
     "sort_key": 1796368566.0,
     "excerpt": "(서울=연합뉴스) 이상서 기자 = 중소벤처기업연구원은 4일 일본 도쿄에서 일본 SMBC 그룹 계열의 일본종합연구소와 포괄적 협력에 관한 업무협약...",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "중기연, 일본종합연구소와 공동연구 협약",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "55b3e0c296",
@@ -1578,7 +2103,12 @@
     "published_iso": "2026-12-04T16:15:20+09:00",
     "sort_key": 1796368520.0,
     "excerpt": "(서울=연합뉴스) 이도흔 기자 = 한국씨티은행은 한국의 구조적인 경상수지 흑자에 힘입어 원화 강세가 이어지면서 향후 6∼12개월 내 원/달러 환...",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "씨티 '원/달러 환율 1,270원까지 하락할 것'",
+     "impact": "원화 강세 전망",
+     "affected": "원/달러 환율, 수출기업"
+    }
    },
    {
     "id": "e4dfef5bba",
@@ -1591,7 +2121,12 @@
     "published_iso": "2026-12-04T16:12:13+09:00",
     "sort_key": 1796368333.0,
     "excerpt": "(서울=연합뉴스) 곽윤아 기자 = 한국거래소는 4일 하나, DB, NH아문디, 키움투자, 신한자산운용의 상장지수펀드(ETF) 5종목을 오는 8일...",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "AI반도체 밸류체인 등 ETF 5종 신규 상장",
+     "impact": "시장 영향은 제한적",
+     "affected": "ETF"
+    }
    },
    {
     "id": "13329d8eb8",
@@ -1604,7 +2139,12 @@
     "published_iso": "2026-12-04T16:11:53+09:00",
     "sort_key": 1796368313.0,
     "excerpt": "(원주=연합뉴스) 임보연 기자 = 강원 원주시의회는 4일 지역업체 참여 확대 특별위원회 첫 회의를 열고 위원장에 홍기상 의원, 부위원장에 안경호...",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "원주시의회 지역업체 참여 특위",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "3b7cb79315",
@@ -1617,7 +2157,12 @@
     "published_iso": "2026-12-04T16:10:29+09:00",
     "sort_key": 1796368229.0,
     "excerpt": "(서울=연합뉴스) 한주홍 기자 = CJ그룹이 CJ제일제당[097950] 라이프스타일 식품사업부문 대표에 박린 전 식품한국 총괄을, 핵심소재사업부...",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "CJ 2027년 임원인사 — 37명 승진",
+     "impact": "시장 영향은 제한적",
+     "affected": "CJ"
+    }
    },
    {
     "id": "185fa69e5b",
@@ -1630,7 +2175,12 @@
     "published_iso": "2026-12-04T16:08:55+09:00",
     "sort_key": 1796368135.0,
     "excerpt": "(서울=연합뉴스) 채새롬 기자 = 하나금융그룹은 4일 개최된 그룹임원후보추천위원회에서 하나생명 대표이사 사장 후보로 남궁원 현 사장을 연임 추천...",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "하나생명·하나저축은행 대표 연임",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "ac501a12e2",
@@ -1643,7 +2193,15 @@
     "published_iso": "2026-12-04T16:08:35+09:00",
     "sort_key": 1796368115.0,
     "excerpt": "(서울=연합뉴스) 채새롬 기자 = 4일 원/달러 환율이 장 중 한때 1,314원대까지 떨어지며 전날에 이어 2년 2개월 만의 최저치를 경신했다....",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "원/달러 환율 장중 1,314원 — 2년 2개월 만에 최저",
+     "impact": "원화 강세 — 수입물가 안정, 수출 채산성 부담",
+     "affected": "원/달러 환율, 수출기업",
+     "important": true,
+     "important_tag": "거시경제",
+     "why_important": "원/달러 환율이 장중 1,314원까지 내려 2년 2개월 만에 최저 — 경상흑자 바탕의 원화 강세가 이어지는 중"
+    }
    },
    {
     "id": "3c7bef5f30",
@@ -1656,7 +2214,15 @@
     "published_iso": "2026-12-04T15:55:55+09:00",
     "sort_key": 1796367355.0,
     "excerpt": "(서울=연합뉴스) 황철환 기자 = 삼성전자[005930]와 SK하이닉스[000660]가 4일 장중 하락전환해 전장보다 6% 넘게 내린 채 정규장...",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "삼성전자·SK하이닉스, 장중 4~7% 오르다 6% 급락 — 7일 상승 마감",
+     "impact": "반도체주 변동성 확대",
+     "affected": "삼성전자, SK하이닉스",
+     "important": true,
+     "important_tag": "산업·실적",
+     "why_important": "삼성전자·SK하이닉스가 장중 크게 오르다 6% 넘게 급락해 7일 연속 상승이 끊김 — 반도체주 변동성 다시 확대"
+    }
    },
    {
     "id": "7769af36e8",
@@ -1669,7 +2235,12 @@
     "published_iso": "2026-12-04T15:22:49+09:00",
     "sort_key": 1796365369.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "CJ 신임 경영리더 절반 이상이 1980년대생",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "9e0f128183",
@@ -1682,7 +2253,12 @@
     "published_iso": "2026-12-04T15:04:21+09:00",
     "sort_key": 1796364261.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "삼성·하이닉스 뒤쫓는 중국 반도체의 질주",
+     "impact": "메모리 경쟁 심화",
+     "affected": "반도체"
+    }
    },
    {
     "id": "e7685d64a6",
@@ -1695,7 +2271,12 @@
     "published_iso": "2026-12-04T14:55:41+09:00",
     "sort_key": 1796363741.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "대한항공, 미국 잡지 선정 '올해의 항공사'",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "72704dbf82",
@@ -1708,7 +2289,12 @@
     "published_iso": "2026-12-04T14:54:21+09:00",
     "sort_key": 1796363661.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "'리폼 분쟁' 판결 또 뒤집혀 — 루이비통 승소 (단독)",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "3180c7ad3a",
@@ -1721,7 +2307,12 @@
     "published_iso": "2026-12-04T14:20:29+09:00",
     "sort_key": 1796361629.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "뤼튼 IPO 주관사단에 모건스탠리 합류",
+     "impact": "시장 영향은 제한적",
+     "affected": "공모주"
+    }
    },
    {
     "id": "6d9209076f",
@@ -1734,7 +2325,12 @@
     "published_iso": "2026-12-04T14:16:55+09:00",
     "sort_key": 1796361415.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "'그냥 마운자로 맞을래요' — 다이어트 업계 직격탄",
+     "impact": "비만치료제 확산에 관련 업계 타격",
+     "affected": "다이어트·헬스 업계"
+    }
    },
    {
     "id": "505468fd50",
@@ -1747,7 +2343,12 @@
     "published_iso": "2026-12-04T14:10:52+09:00",
     "sort_key": 1796361052.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "삼성과 손잡은 곳 수출 6배",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "2f7d3603c8",
@@ -1760,7 +2361,12 @@
     "published_iso": "2026-12-04T13:28:40+09:00",
     "sort_key": 1796358520.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "농업보험, 식량안보의 핵심으로 (칼럼)",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "c9699245d6",
@@ -2131,6 +2737,110 @@
   ],
   "해외 경제언론": [
    {
+    "id": "d30471c9f1",
+    "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+    "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/04 19:51",
+    "published_iso": "2026-12-04T19:51:22+09:00",
+    "sort_key": 1796381482.0,
+    "excerpt": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+    "matched": []
+   },
+   {
+    "id": "9920a7b41e",
+    "title": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation",
+    "url": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/04 19:44",
+    "published_iso": "2026-12-04T19:44:59+09:00",
+    "sort_key": 1796381099.0,
+    "excerpt": "The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.",
+    "matched": []
+   },
+   {
+    "id": "189809d8e0",
+    "title": "Here’s the latest.",
+    "url": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-latest",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/04 19:43",
+    "published_iso": "2026-12-04T19:43:56+09:00",
+    "sort_key": 1796381036.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "399d2b4bec",
+    "title": "Are Tech Stocks a Bargain or Are They Heading for Trouble?",
+    "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/04 19:02",
+    "published_iso": "2026-12-04T19:02:48+09:00",
+    "sort_key": 1796378568.0,
+    "excerpt": "The allure of “growth” companies like Nvidia has dimmed while Steady Eddy “value” stocks like Procter & Gamble have been gaining, our columnist says.",
+    "matched": []
+   },
+   {
+    "id": "4dea2566f7",
+    "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+    "url": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/04 19:02",
+    "published_iso": "2026-12-04T19:02:06+09:00",
+    "sort_key": 1796378526.0,
+    "excerpt": "Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.",
+    "matched": []
+   },
+   {
+    "id": "f9cf235beb",
+    "title": "How to Get Your Ski Gear to the Mountain",
+    "url": "https://www.nytimes.com/2026/12/04/travel/how-to-transport-ski-gear.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/04 19:01",
+    "published_iso": "2026-12-04T19:01:01+09:00",
+    "sort_key": 1796378461.0,
+    "excerpt": "Tips on transporting your equipment, whether you’re traveling by car or plane, or using a shipping service.",
+    "matched": []
+   },
+   {
+    "id": "c9a5842a84",
+    "title": "‘Tokenized’ Stocks, a Dream of the Crypto Industry, Have Landed on Wall St.",
+    "url": "https://www.nytimes.com/2026/12/04/business/tokenized-stock-trading-wall-street.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/04 19:00",
+    "published_iso": "2026-12-04T19:00:49+09:00",
+    "sort_key": 1796378449.0,
+    "excerpt": "A handful of firms, including one led by former New York governor Andrew Cuomo, have recently begun trading “tokens” or digitally cloned versions of shares of U.S. stocks.",
+    "matched": []
+   },
+   {
+    "id": "ad2fdec8bb",
+    "title": "Don’t Count Out ‘Bloomies’",
+    "url": "https://www.nytimes.com/2026/12/04/style/dont-count-out-bloomies.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/04 19:00",
+    "published_iso": "2026-12-04T19:00:28+09:00",
+    "sort_key": 1796378428.0,
+    "excerpt": "Barneys is dead. Saks, Neiman Marcus and Bergdorf Goodman are not long out of bankruptcy. But Bloomingdale’s is ready for the moment.",
+    "matched": []
+   },
+   {
     "id": "6ec2d313e6",
     "title": "Who are the winners and losers from the Scottish Budget?",
     "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
@@ -2141,7 +2851,12 @@
     "published_iso": "2026-12-04T15:26:00+09:00",
     "sort_key": 1796365560.0,
     "excerpt": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "스코틀랜드 예산 승자·패자",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "1378d28890",
@@ -2154,7 +2869,12 @@
     "published_iso": "2026-12-04T15:03:37+09:00",
     "sort_key": 1796364217.0,
     "excerpt": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "인도 중앙은행, 물가 6%에 예상보다 큰 0.5%p 금리 인상",
+     "impact": "신흥국 긴축 확산",
+     "affected": "인도 증시, 루피"
+    }
    },
    {
     "id": "436042d156",
@@ -2167,7 +2887,12 @@
     "published_iso": "2026-12-04T14:45:05+09:00",
     "sort_key": 1796363105.0,
     "excerpt": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "AI 암호 해독 우려에 비트코인 2년 만에 최저",
+     "impact": "가상자산 약세 지속",
+     "affected": "비트코인"
+    }
    },
    {
     "id": "76d66f53d6",
@@ -2180,7 +2905,12 @@
     "published_iso": "2026-12-04T14:17:33+09:00",
     "sort_key": 1796361453.0,
     "excerpt": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "중국 대형 골프장 대거 폐쇄 — 최대 규모 단속",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "79520cdcc4",
@@ -2193,7 +2923,12 @@
     "published_iso": "2026-12-04T10:51:56+09:00",
     "sort_key": 1796349116.0,
     "excerpt": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "세계 억만장자 수 사상 최대 — 재산 합계 약 20조 달러",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "4cb0092f5b",
@@ -2206,7 +2941,12 @@
     "published_iso": "2026-12-04T09:14:54+09:00",
     "sort_key": 1796343294.0,
     "excerpt": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "SNS 댓글이 사람마다 다르게 보이는 이유",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "0902b4178b",
@@ -2219,7 +2959,12 @@
     "published_iso": "2026-12-04T09:09:49+09:00",
     "sort_key": 1796342989.0,
     "excerpt": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "시크릿 산타 선물 고르는 법",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "97f706db85",
@@ -2590,6 +3335,21 @@
     }
    }
   ],
+  "중앙은행·국제기구": [
+   {
+    "id": "056bd101c5",
+    "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+    "source": "유럽중앙은행(ECB)",
+    "group": "중앙은행·국제기구",
+    "lang": "en",
+    "published_kst": "12/04 17:15",
+    "published_iso": "2026-12-04T17:15:00+09:00",
+    "sort_key": 1796372100.0,
+    "excerpt": "",
+    "matched": []
+   }
+  ],
   "국내 정책당국": [
    {
     "id": "a1dae41780",
@@ -2602,12 +3362,35 @@
     "published_iso": "2026-12-04T09:00:00+09:00",
     "sort_key": 1796342400.0,
     "excerpt": "",
-    "matched": []
+    "matched": [],
+    "analysis": {
+     "summary": "2026 대한민국 경제교육대상 시상",
+     "impact": "시장 영향 없음",
+     "affected": "해당 없음"
+    }
    },
    {
     "id": "a11a33227c",
     "title": "2027 재정경제부 소관 예산 39.0조원 확정",
     "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080143",
+    "source": "재정경제부 보도자료",
+    "group": "국내 정책당국",
+    "lang": "ko",
+    "published_kst": "12/04 09:00",
+    "published_iso": "2026-12-04T09:00:00+09:00",
+    "sort_key": 1796342400.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "2027 재정경제부 소관 예산 39조 원 확정",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "f646c3f4df",
+    "title": "[보도참고] 경제협력개발기구, 12월 경제전망 발표",
+    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080151",
     "source": "재정경제부 보도자료",
     "group": "국내 정책당국",
     "lang": "ko",
@@ -2624,7 +3407,7 @@
   "indices_total": 8,
   "stocks_ok": 9,
   "stocks_total": 9,
-  "news": 65,
+  "news": 90,
   "news_new": 25
  },
  "errors": [
