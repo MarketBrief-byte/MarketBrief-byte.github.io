@@ -387,7 +387,12 @@
    "published_iso": "2026-12-05T07:00:09+09:00",
    "sort_key": 1796421609.0,
    "excerpt": "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 &apos;우분투 칼럼&apos;을 게재합니다. 우분투 칼럼에는 인류...",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "나이지리아 가스관, 사하라냐 대서양이냐 (칼럼)",
+    "impact": "시장 영향은 제한적",
+    "affected": "천연가스"
+   }
   },
   {
    "id": "43f0a49121",
@@ -400,7 +405,12 @@
    "published_iso": "2026-12-05T07:00:08+09:00",
    "sort_key": 1796421608.0,
    "excerpt": "▲ 하이트진로[000080]는 일품진로 두꺼비 캐릭터 &apos;블랙껍&apos;을 패키지에 담은 겨울 시즌 한정판 &apos;일품진로 겨울 에디션&apos;을 선보였다.",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "하이트진로 일품진로 겨울판·파리바게뜨 신제품",
+    "impact": "시장 영향 없음",
+    "affected": "해당 없음"
+   }
   },
   {
    "id": "5c685d9e53",
@@ -413,7 +423,12 @@
    "published_iso": "2026-12-05T06:30:00+09:00",
    "sort_key": 1796419800.0,
    "excerpt": "",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "연준, 퍼스트뱅콥 신청 승인",
+    "impact": "시장 영향은 제한적",
+    "affected": "미국 은행"
+   }
   },
   {
    "id": "dfe69008c7",
@@ -428,7 +443,15 @@
    "excerpt": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
    "matched": [
     "NVDA"
-   ]
+   ],
+   "analysis": {
+    "summary": "AI 우려 지속에 엔비디아 급락·미국 증시 하락",
+    "impact": "기술주 약세",
+    "affected": "엔비디아, 미국 증시",
+    "important": true,
+    "important_tag": "거시경제",
+    "why_important": "AI 우려가 이어지며 엔비디아 급락·미국 증시 하락 — 청문회·오픈AI 충격이 겹친 기술주 약세"
+   }
   },
   {
    "id": "cbe6a091e3",
@@ -443,7 +466,12 @@
    "excerpt": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
    "matched": [
     "NVDA"
-   ]
+   ],
+   "analysis": {
+    "summary": "트럼프, 의회 청문회 다음 날 젠슨 황 옹호 — '칩은 가장 강력한 무기'",
+    "impact": "젠슨 황 청문회 관련 같은 흐름",
+    "affected": "엔비디아"
+   }
   },
   {
    "id": "1ad823bdc9",
@@ -456,7 +484,12 @@
    "published_iso": "2026-12-05T06:06:19+09:00",
    "sort_key": 1796418379.0,
    "excerpt": "(워싱턴=연합뉴스) 이유미 특파원 = 도널드 트럼프 미국 대통령은 4일(현지시간) 미 연방준비제도(Fed·연준)의 내주 기준금리 결정을 앞두고 ...",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "트럼프, 연준 결정 앞두고 '금리 낮춰야 — 사고방식 잘못돼'",
+    "impact": "연준 독립성 논란 지속",
+    "affected": "미국 금리"
+   }
   },
   {
    "id": "d606ba462c",
@@ -469,7 +502,12 @@
    "published_iso": "2026-12-05T06:05:12+09:00",
    "sort_key": 1796418312.0,
    "excerpt": "The markets were dragged down by Nvidia and other technology companies, with investors also jarred by weaker-than-expected labor market data.",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "기술주 우려에 미국 증시 하락",
+    "impact": "앞 기사와 같은 내용",
+    "affected": "미국 증시"
+   }
   },
   {
    "id": "ef1161f735",
@@ -482,7 +520,12 @@
    "published_iso": "2026-12-05T06:00:15+09:00",
    "sort_key": 1796418015.0,
    "excerpt": "",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "'국민 첫 차' 가격표에 깜짝",
+    "impact": "시장 영향 없음",
+    "affected": "해당 없음"
+   }
   },
   {
    "id": "20e9364a11",
@@ -495,7 +538,12 @@
    "published_iso": "2026-12-05T06:00:09+09:00",
    "sort_key": 1796418009.0,
    "excerpt": "",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "800대 1 뚫고 치폴레 점장 된 비결",
+    "impact": "시장 영향 없음",
+    "affected": "해당 없음"
+   }
   },
   {
    "id": "a6369ff141",
@@ -508,7 +556,12 @@
    "published_iso": "2026-12-05T06:00:01+09:00",
    "sort_key": 1796418001.0,
    "excerpt": "(세종=연합뉴스) 오진송 기자 = 다음 주에는 전국에서 9천666가구가 공급된다.",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "다음 주 전국 9,666가구 분양",
+    "impact": "시장 영향 없음",
+    "affected": "해당 없음"
+   }
   },
   {
    "id": "c712d308b9",
@@ -521,7 +574,12 @@
    "published_iso": "2026-12-05T06:00:00+09:00",
    "sort_key": 1796418000.0,
    "excerpt": "(서울=연합뉴스) 김민지 기자 = 전국 주유소 기름값이 29주 연속 하락했다. 서울 휘발유 평균 가격은 3주 연속 1천800원대를 기록했다.",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "주유소 기름값 29주째 하락",
+    "impact": "물가 부담 완화",
+    "affected": "정유"
+   }
   },
   {
    "id": "61e5bf4ffa",
@@ -534,7 +592,12 @@
    "published_iso": "2026-12-05T05:51:29+09:00",
    "sort_key": 1796417489.0,
    "excerpt": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "영국, 광부 연금 12억 파운드 이관 확정",
+    "impact": "시장 영향 없음",
+    "affected": "해당 없음"
+   }
   },
   {
    "id": "f3f9d5218a",
@@ -549,7 +612,12 @@
    "excerpt": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
    "matched": [
     "NVDA"
-   ]
+   ],
+   "analysis": {
+    "summary": "청문회 뒤 젠슨 황 재퇴진 가능성 커져",
+    "impact": "엔비디아 경영 불확실성",
+    "affected": "엔비디아"
+   }
   },
   {
    "id": "8c746cf20c",
@@ -562,7 +630,12 @@
    "published_iso": "2026-12-05T04:54:50+09:00",
    "sort_key": 1796414090.0,
    "excerpt": "",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "정치쇼 된 젠슨 황 청문회, 고용 감소에 대한 연준 자세",
+    "impact": "젠슨 황 청문회 관련 같은 흐름",
+    "affected": "엔비디아"
+   }
   },
   {
    "id": "7442b3124e",
@@ -575,7 +648,12 @@
    "published_iso": "2026-12-05T04:29:18+09:00",
    "sort_key": 1796412558.0,
    "excerpt": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "영국 연금·양육비 사이트 사이버 공격 뒤 복구",
+    "impact": "시장 영향 없음",
+    "affected": "해당 없음"
+   }
   },
   {
    "id": "6287d617f3",
@@ -588,7 +666,12 @@
    "published_iso": "2026-12-05T03:17:50+09:00",
    "sort_key": 1796408270.0,
    "excerpt": "The World Economic Forum said Ms. Lagarde, the soon-to-be-former president of the European Central Bank, has been offered the top job, and will likely begin in March.",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "라가르드, 다보스포럼 수장 맡아",
+    "impact": "시장 영향은 제한적",
+    "affected": "유로화"
+   }
   },
   {
    "id": "f86731e2cf",
@@ -603,7 +686,12 @@
    "excerpt": "",
    "matched": [
     "NVDA"
-   ]
+   ],
+   "analysis": {
+    "summary": "엔비디아 스파이 스캔들 중심 앨리스 황은 누구",
+    "impact": "젠슨 황 청문회 관련 같은 흐름",
+    "affected": "엔비디아"
+   }
   },
   {
    "id": "5bc8b624e0",
@@ -616,7 +704,12 @@
    "published_iso": "2026-12-05T02:26:04+09:00",
    "sort_key": 1796405164.0,
    "excerpt": "The actions represent an unusual level of interference in an agency that is supposed to be nonpolitical and driven by science.",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "트럼프·케네디, FDA 과학자 판단 뒤집어",
+    "impact": "의약품 규제 불확실성",
+    "affected": "제약"
+   }
   },
   {
    "id": "77ea15d332",
@@ -629,7 +722,12 @@
    "published_iso": "2026-12-05T02:03:59+09:00",
    "sort_key": 1796403839.0,
    "excerpt": "",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "미국 11월 고용 예상 밖 급랭 — 금리 인상 압력 누그러지나",
+    "impact": "앞 기사와 같은 내용",
+    "affected": "미국 금리"
+   }
   },
   {
    "id": "edbf200da4",
@@ -642,7 +740,12 @@
    "published_iso": "2026-12-05T01:58:00+09:00",
    "sort_key": 1796403480.0,
    "excerpt": "",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "솔리다임, 450억 달러 뉴욕 낸드 공장 계획 철회",
+    "impact": "앞 기사와 같은 내용",
+    "affected": "SK하이닉스"
+   }
   },
   {
    "id": "2894f5b641",
@@ -657,7 +760,12 @@
    "excerpt": "",
    "matched": [
     "NVDA"
-   ]
+   ],
+   "analysis": {
+    "summary": "실리콘밸리 스파이 문제는 엔비디아만이 아니다",
+    "impact": "기술 보안 우려",
+    "affected": "빅테크"
+   }
   },
   {
    "id": "eb6f9251e4",
@@ -670,7 +778,12 @@
    "published_iso": "2026-12-05T01:30:35+09:00",
    "sort_key": 1796401835.0,
    "excerpt": "",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "오픈AI·젠슨 황 충격에 AI 매도세 확산",
+    "impact": "AI주 약세",
+    "affected": "AI 관련주"
+   }
   },
   {
    "id": "b1dbc236e7",
@@ -683,7 +796,12 @@
    "published_iso": "2026-12-05T00:43:37+09:00",
    "sort_key": 1796399017.0,
    "excerpt": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "미국 11월 일자리 6천 개 감소 '충격' — 연준 판단 흐려져",
+    "impact": "앞 기사와 같은 내용",
+    "affected": "미국 금리"
+   }
   },
   {
    "id": "e3233facdf",
@@ -696,7 +814,12 @@
    "published_iso": "2026-12-05T00:13:09+09:00",
    "sort_key": 1796397189.0,
    "excerpt": "Changes in the trajectory of the U.S. population are affecting the shape of the work force.",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "일자리는 줄고 실업률도 떨어진다 — 인구 변화 영향",
+    "impact": "고용지표 해석 복잡해짐",
+    "affected": "미국 경제"
+   }
   },
   {
    "id": "cbaac858a5",
@@ -709,7 +832,12 @@
    "published_iso": "2026-12-05T00:08:50+09:00",
    "sort_key": 1796396930.0,
    "excerpt": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened.",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "젠슨 황 공개 심문",
+    "impact": "젠슨 황 청문회 관련 같은 흐름",
+    "affected": "엔비디아"
+   }
   },
   {
    "id": "30e89647b2",
@@ -722,7 +850,15 @@
    "published_iso": "2026-12-04T23:59:42+09:00",
    "sort_key": 1796396382.0,
    "excerpt": "Economists had expected the economy to add 90,000 in the month.",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "미국 11월 일자리 6천 개 깜짝 감소 — 9만 개 증가 예상 빗나가",
+    "impact": "고용 둔화 — 연준 인상 판단 흔들림",
+    "affected": "미국 금리, 달러, 미국 증시",
+    "important": true,
+    "important_tag": "거시경제",
+    "why_important": "미국 11월 일자리가 9만 개 증가 예상과 달리 6천 개 감소 — 다음 주 연준 금리 결정 앞두고 고용 둔화 신호"
+   }
   },
   {
    "id": "f6501af341",
@@ -735,7 +871,12 @@
    "published_iso": "2026-12-04T23:42:19+09:00",
    "sort_key": 1796395339.0,
    "excerpt": "",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "SK하이닉스 60조 원 미국 공장 왜 철회했나 — ADR 5%대 하락",
+    "impact": "앞 기사와 같은 내용",
+    "affected": "SK하이닉스"
+   }
   },
   {
    "id": "21dc56a290",
@@ -748,7 +889,12 @@
    "published_iso": "2026-12-04T23:00:04+09:00",
    "sort_key": 1796392804.0,
    "excerpt": "You could reward yourself. But then make sure you have enough in cash to cover home repairs. Or consider paying down credit card debt.",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "주택대출 마지막 상환 뒤 할 일",
+    "impact": "시장 영향 없음",
+    "affected": "해당 없음"
+   }
   },
   {
    "id": "10196f4d53",
@@ -761,7 +907,12 @@
    "published_iso": "2026-12-04T22:57:27+09:00",
    "sort_key": 1796392647.0,
    "excerpt": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "OECD, 세계 성장 전망 올렸지만 'AI 매도세가 성장 막을 수도' 경고",
+    "impact": "세계 경기 완충력 약화",
+    "affected": "세계 증시"
+   }
   },
   {
    "id": "a052f13c3f",
@@ -774,7 +925,12 @@
    "published_iso": "2026-12-04T22:55:06+09:00",
    "sort_key": 1796392506.0,
    "excerpt": "The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "고용 부진에도 연준은 물가에 초점 — 두 번째 인상 예상",
+    "impact": "금리 인상 지속 전망",
+    "affected": "미국 금리"
+   }
   },
   {
    "id": "ec6156ace4",
@@ -789,7 +945,15 @@
    "excerpt": "",
    "matched": [
     "000660.KS"
-   ]
+   ],
+   "analysis": {
+    "summary": "SK하이닉스, 미국 450억 달러 낸드 공장 계획 철회 (속보)",
+    "impact": "대형 투자 철회 — 메모리 업황·미국 투자 전략 변화",
+    "affected": "SK하이닉스, 반도체 장비",
+    "important": true,
+    "important_tag": "산업·실적",
+    "why_important": "SK하이닉스가 450억 달러(약 60조 원) 규모 미국 낸드 공장 계획을 철회 — 대형 반도체 투자 방향 전환"
+   }
   },
   {
    "id": "b43160d56f",
@@ -802,7 +966,12 @@
    "published_iso": "2026-12-04T22:26:00+09:00",
    "sort_key": 1796390760.0,
    "excerpt": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "월가, 이번 일요일부터 24시간 주식 거래 시작",
+    "impact": "거래 시간 확대",
+    "affected": "미국 증시"
+   }
   },
   {
    "id": "107afbc3ab",
@@ -815,7 +984,12 @@
    "published_iso": "2026-12-04T22:00:00+09:00",
    "sort_key": 1796389200.0,
    "excerpt": "",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "ECB 레인 이사 'EU 경제 거버넌스 향후 10년'",
+    "impact": "시장 영향은 제한적",
+    "affected": "유로화"
+   }
   },
   {
    "id": "5707ebe510",
@@ -828,7 +1002,12 @@
    "published_iso": "2026-12-04T21:55:00+09:00",
    "sort_key": 1796388900.0,
    "excerpt": "Lawmakers may haul Nvidia’s chief executive back for more questions about what he and the company knew about its chips being smuggled into China.",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "의회, 젠슨 황 추가 소환 가능성",
+    "impact": "젠슨 황 청문회 관련 같은 흐름",
+    "affected": "엔비디아"
+   }
   },
   {
    "id": "1fed623b8b",
@@ -841,7 +1020,12 @@
    "published_iso": "2026-12-04T21:00:01+09:00",
    "sort_key": 1796385601.0,
    "excerpt": "",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "하룻밤 묵고 단골 된 호텔 욕실 비밀",
+    "impact": "시장 영향 없음",
+    "affected": "해당 없음"
+   }
   },
   {
    "id": "8945358aba",
@@ -854,7 +1038,12 @@
    "published_iso": "2026-12-04T20:00:03+09:00",
    "sort_key": 1796382003.0,
    "excerpt": "",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "'중국이 제일 무섭다' — K반도체 경고등",
+    "impact": "중국 반도체 추격",
+    "affected": "삼성전자, SK하이닉스"
+   }
   },
   {
    "id": "a1fbd65d39",
@@ -867,7 +1056,12 @@
    "published_iso": "2026-12-04T19:56:35+09:00",
    "sort_key": 1796381795.0,
    "excerpt": "",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "키옥시아 18조 원 자사주 매입 — 미국 상장 속도",
+    "impact": "메모리 경쟁사 주주환원",
+    "affected": "키옥시아"
+   }
   },
   {
    "id": "ae188a766c",
@@ -880,7 +1074,12 @@
    "published_iso": "2026-12-04T18:00:01+09:00",
    "sort_key": 1796374801.0,
    "excerpt": "■ &apos;평양 무인기&apos; 尹 2심서 징역 23년…&quot;계엄 위해 北도발 유도&quot;",
-   "matched": []
+   "matched": [],
+   "analysis": {
+    "summary": "연합뉴스 18시 헤드라인",
+    "impact": "시장 영향 없음",
+    "affected": "해당 없음"
+   }
   }
  ],
  "news_groups": {
