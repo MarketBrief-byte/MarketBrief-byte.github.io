@@ -1,1141 +1,1488 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06 07:26",
-  "weekday": "일",
-  "site": {
-    "title": "오늘의 경제 한 장",
-    "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
-    "author": "asqwkl3215",
-    "timezone_label": "KST",
-    "base_url": "https://marketbrief-byte.github.io"
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06 12:11",
+ "weekday": "일",
+ "site": {
+  "title": "오늘의 경제 한 장",
+  "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
+  "author": "asqwkl3215",
+  "timezone_label": "KST",
+  "base_url": "https://marketbrief-byte.github.io"
+ },
+ "indices": [
+  {
+   "name": "코스피",
+   "symbol": "^KS11",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 5241.55,
+   "prev_close": 4915.68,
+   "change": 325.87,
+   "change_pct": 6.63,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796382340,
+   "asof_date": null
   },
-  "indices": [
-    {
-      "name": "코스피",
-      "symbol": "^KS11",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 5241.55,
-      "prev_close": 4915.68,
-      "change": 325.87,
-      "change_pct": 6.63,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1796382340,
-      "asof_date": null
-    },
-    {
-      "name": "코스닥",
-      "symbol": "^KQ11",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 711.39,
-      "prev_close": 708.99,
-      "change": 2.4,
-      "change_pct": 0.34,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1796382340,
-      "asof_date": null
-    },
-    {
-      "name": "S&P 500",
-      "symbol": "^GSPC",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 7297.07,
-      "prev_close": 7297.49,
-      "change": -0.42,
-      "change_pct": -0.01,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1796420725,
-      "asof_date": null
-    },
-    {
-      "name": "나스닥",
-      "symbol": "^IXIC",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 24186.78,
-      "prev_close": 24129.5,
-      "change": 57.28,
-      "change_pct": 0.24,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1796422559,
-      "asof_date": null
-    },
-    {
-      "name": "원/달러",
-      "symbol": "KRW=X",
-      "unit": "원",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 1322.7,
-      "prev_close": 1331.47,
-      "change": -8.77,
-      "change_pct": -0.66,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1796441430,
-      "asof_date": null
-    },
-    {
-      "name": "미 10년 국채",
-      "symbol": "^TNX",
-      "unit": "%",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 5.022,
-      "prev_close": 4.923,
-      "change": 0.099,
-      "change_pct": 2.01,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1796414394,
-      "asof_date": null
-    },
-    {
-      "name": "WTI 유가",
-      "symbol": "CL=F",
-      "unit": "$",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 83.15,
-      "prev_close": 82.4,
-      "change": 0.75,
-      "change_pct": 0.91,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1796421598,
-      "asof_date": null
-    },
-    {
-      "name": "금",
-      "symbol": "GC=F",
-      "unit": "$",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 3783.3,
-      "prev_close": 3665.8,
-      "change": 117.5,
-      "change_pct": 3.21,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1796421598,
-      "asof_date": null
-    }
-  ],
-  "watchlist": [
-    {
-      "name": "삼성전자",
-      "symbol": "005930.KS",
-      "unit": "",
-      "keywords": [
-        "삼성전자",
-        "Samsung Electronics",
-        "삼성 반도체"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 188800.0,
-      "prev_close": 179100.0,
-      "change": 9700.0,
-      "change_pct": 5.42,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1796365803,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "SK하이닉스",
-      "symbol": "000660.KS",
-      "unit": "",
-      "keywords": [
-        "SK하이닉스",
-        "SK Hynix",
-        "하이닉스",
-        "HBM"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 1253000.0,
-      "prev_close": 1110000.0,
-      "change": 143000.0,
-      "change_pct": 12.88,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1796365810,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "현대차",
-      "symbol": "005380.KS",
-      "unit": "",
-      "keywords": [
-        "현대차",
-        "현대자동차",
-        "Hyundai Motor"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 269500.0,
-      "prev_close": 269000.0,
-      "change": 500.0,
-      "change_pct": 0.19,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1796365810,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "LG에너지솔루션",
-      "symbol": "373220.KS",
-      "unit": "",
-      "keywords": [
-        "LG에너지솔루션",
-        "LG Energy Solution",
-        "이차전지",
-        "배터리"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 310500.0,
-      "prev_close": 316500.0,
-      "change": -6000.0,
-      "change_pct": -1.9,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1796365805,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "NAVER",
-      "symbol": "035420.KS",
-      "unit": "",
-      "keywords": [
-        "네이버",
-        "NAVER"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 162200.0,
-      "prev_close": 163400.0,
-      "change": -1200.0,
-      "change_pct": -0.73,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1796365817,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "엔비디아",
-      "symbol": "NVDA",
-      "unit": "",
-      "keywords": [
-        "엔비디아",
-        "Nvidia",
-        "NVDA"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 138.81,
-      "prev_close": 150.49,
-      "change": -11.68,
-      "change_pct": -7.76,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1796418001,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "애플",
-      "symbol": "AAPL",
-      "unit": "",
-      "keywords": [
-        "애플",
-        "Apple",
-        "AAPL"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 345.87,
-      "prev_close": 358.54,
-      "change": -12.67,
-      "change_pct": -3.53,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1796418001,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "테슬라",
-      "symbol": "TSLA",
-      "unit": "",
-      "keywords": [
-        "테슬라",
-        "Tesla",
-        "TSLA"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 410.65,
-      "prev_close": 400.0,
-      "change": 10.65,
-      "change_pct": 2.66,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1796418001,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "마이크로소프트",
-      "symbol": "MSFT",
-      "unit": "",
-      "keywords": [
-        "마이크로소프트",
-        "Microsoft",
-        "MSFT"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 450.0,
-      "prev_close": 492.85,
-      "change": -42.85,
-      "change_pct": -8.69,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1796418001,
-      "asof_date": null,
-      "news": []
-    }
-  ],
-  "news": [
-    {
-      "id": "351e73f11b",
-      "title": "'마약 밀반입 차단'…대구세관, 여행자 검사 체계 강화",
-      "url": "https://www.yna.co.kr/view/AKR20261204098900053",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/06 07:00",
-      "published_iso": "2026-12-06T07:00:13+09:00",
-      "sort_key": 1796508013.0,
-      "excerpt": "(대구=연합뉴스) 김용민 기자 = 대구본부세관은 대구공항을 통한 마약류 밀반입을 선제적으로 차단하기 위해 여행자 검사체계를 대폭 강화한다고 6일...",
-      "matched": [],
-      "analysis": {
-        "summary": "대구세관이 공항 여행자 마약 검사를 강화한다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "e3d533bf90",
-      "title": "스카프리오 인파·외국인 발길 남대문시장…젠트리피케이션 오나",
-      "url": "https://www.yna.co.kr/view/AKR20261205044700004",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/06 07:00",
-      "published_iso": "2026-12-06T07:00:03+09:00",
-      "sort_key": 1796508003.0,
-      "excerpt": "(서울=연합뉴스) 양수연 기자 = &quot;약국이 들어와야 한다고 그냥 무조건 나가라는 식이에요. 10년 넘게 장사했는데 억울하죠. 코로나 때도 버텼는...",
-      "matched": [],
-      "analysis": {
-        "summary": "외국인 관광객이 늘어난 남대문시장에서 임대료 상승으로 기존 상인이 밀려나는 현상이 나타난다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "149136e80e",
-      "title": "\"반차 쓰고 오픈런\"…두바이초콜릿 잇는 '머랭롤'에 유통가 총력",
-      "url": "https://www.yna.co.kr/view/AKR20261205031800030",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/06 07:00",
-      "published_iso": "2026-12-06T07:00:01+09:00",
-      "sort_key": 1796508001.0,
-      "excerpt": "(서울=연합뉴스) 김수연 기자 = 지난 4일 오후 1시 50분께 신세계백화점 강남점 지하 1층 &apos;스위트파크.&apos;",
-      "matched": [],
-      "analysis": {
-        "summary": "두바이초콜릿에 이어 '머랭롤'이 유행하며 백화점·유통업체가 판매 경쟁을 벌인다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "백화점·디저트 유통"
-      }
-    },
-    {
-      "id": "841f872411",
-      "title": "초저가 매장도 '선택과 집중'…단독 앱은 닫고 오프라인은 늘려",
-      "url": "https://www.yna.co.kr/view/AKR20261204172500030",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/06 06:57",
-      "published_iso": "2026-12-06T06:57:00+09:00",
-      "sort_key": 1796507820.0,
-      "excerpt": "(서울=연합뉴스) 조민정 기자 = 고물가 장기화로 가격 경쟁력이 소비의 핵심 기준으로 자리 잡으면서 유통업계의 초저가·재고 할인 사업도 성패가 ...",
-      "matched": [],
-      "analysis": {
-        "summary": "고물가 속 초저가·재고 할인 매장이 앱은 닫고 오프라인 매장은 늘리는 쪽으로 전략을 바꾸고 있다.",
-        "impact": "저가 소매 수요가 견조하다는 신호. 국내 기사지만 미국 할인 소매업과 같은 흐름.",
-        "affected": "국내 할인 유통, 미국 재고 할인 소매(OLLI 등 참고)"
-      }
-    },
-    {
-      "id": "f4547b0b6f",
-      "title": "국회 금융입법 본격화…해킹 과징금·ESG·디지털자산법 주목",
-      "url": "https://www.yna.co.kr/view/AKR20261205052700002",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/06 06:55",
-      "published_iso": "2026-12-06T06:55:00+09:00",
-      "sort_key": 1796507700.0,
-      "excerpt": "(서울=연합뉴스) 강수련 기자 = 국회가 내년도 예산안을 법정시한 내에 처리하면서 해킹 사고에 대한 금융사 책임 강화와 ESG(환경·사회·지배구...",
-      "matched": [],
-      "analysis": {
-        "summary": "국회가 금융사 해킹 과징금 강화, ESG 공시, 디지털자산법 등 금융 입법을 본격 논의한다.",
-        "impact": "입법이 확정되면 금융사 비용과 가상자산 업계 규율이 달라질 수 있다. 아직 논의 단계.",
-        "affected": "은행·증권, 가상자산 거래소"
-      }
-    },
-    {
-      "id": "c41827c240",
-      "title": "내년 조선업계 수주 17%↓ 전망…발주량 줄고 중국과 경쟁 심화",
-      "url": "https://www.yna.co.kr/view/AKR20261204142200003",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/06 06:47",
-      "published_iso": "2026-12-06T06:47:00+09:00",
-      "sort_key": 1796507220.0,
-      "excerpt": "(서울=연합뉴스) 임성호 기자 = 국내 조선업계의 내년 선박 수주 규모가 세계적인 발주 감소 흐름과 중국 업체와의 경쟁이 심화하는 영향으로 올해...",
-      "matched": [],
-      "analysis": {
-        "summary": "국내 조선업계의 내년 수주가 세계 발주 감소와 중국과의 경쟁으로 올해보다 17% 줄 것으로 전망됐다.",
-        "impact": "수주 감소 전망은 조선주 주가에 부담. 다만 이미 쌓인 수주 잔고로 실적은 당분간 유지될 수 있다.",
-        "affected": "HD한국조선해양·한화오션·삼성중공업 등 조선주",
-        "important": true,
-        "important_tag": "산업·실적",
-        "why_important": "내년 조선 수주 17% 감소 전망으로 또 다른 국내 주도 업종인 조선의 성장 둔화 신호"
-      }
-    },
-    {
-      "id": "57b349263a",
-      "title": "금융당국, 입출금 적은 코인업체에 '100% 콜드월렛' 권고",
-      "url": "https://www.yna.co.kr/view/AKR20261205049000002",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/06 06:45",
-      "published_iso": "2026-12-06T06:45:01+09:00",
-      "sort_key": 1796507101.0,
-      "excerpt": "(서울=연합뉴스) 유동현 기자 = 가상자산 거래소에서 해킹 사고가 잇따르자 금융당국이 입·출금 거래가 적은 가상자산사업자에게 이용자 자산의 10...",
-      "matched": [],
-      "analysis": {
-        "summary": "금융당국이 입출금이 적은 가상자산 사업자에게 이용자 자산 100%를 콜드월렛에 보관하라고 권고했다.",
-        "impact": "거래소 보안 비용이 늘 수 있으나 시장 영향은 제한적.",
-        "affected": "가상자산 거래소"
-      }
-    },
-    {
-      "id": "ca2d7dd437",
-      "title": "잘나가던 K방산 '고비'…수주 급감·시총 약 100조원 감소",
-      "url": "https://www.yna.co.kr/view/AKR20261205034600003",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/06 06:35",
-      "published_iso": "2026-12-06T06:35:00+09:00",
-      "sort_key": 1796506500.0,
-      "excerpt": "(서울=연합뉴스) 김윤구 기자 = 글로벌 군비 증강과 전쟁 특수에 힘입어 고속 성장해온 K-방산이 고비를 맞았다.",
-      "matched": [],
-      "analysis": {
-        "summary": "K방산이 수주 급감으로 시가총액이 약 100조 원 줄며 고비를 맞았다.",
-        "impact": "방산주의 고성장 기대가 꺾이고 있다는 신호. 코스피 주도주 하나가 약해지는 셈.",
-        "affected": "한화에어로스페이스·현대로템·LIG넥스원 등 방산주, 코스피",
-        "important": true,
-        "important_tag": "산업·실적",
-        "why_important": "코스피 주도주였던 방산이 수주 급감으로 시총 약 100조 원이 줄어 국내 증시 흐름에 영향"
-      }
-    },
-    {
-      "id": "88059fc184",
-      "title": "주식 접고 싶을 때 읽어라…흔들리는 계좌 지켜낼 생존법",
-      "url": "https://www.hankyung.com/article/202612049993i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/06 06:00",
-      "published_iso": "2026-12-06T06:00:05+09:00",
-      "sort_key": 1796504405.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "주식 투자가 힘들 때 계좌를 지키는 방법을 다룬 투자 칼럼.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "6562201b97",
-      "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
-      "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/06 04:59",
-      "published_iso": "2026-12-06T04:59:07+09:00",
-      "sort_key": 1796500747.0,
-      "excerpt": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
-      "matched": [],
-      "analysis": {
-        "summary": "스카이댄스(파라마운트 합병사)가 비용 절감으로 유명한 이논 크라이츠를 공동 CEO로 앉혔다.",
-        "impact": "합병 후 구조조정·비용 절감이 강해질 수 있다는 뜻. 시장 전체 영향은 제한적.",
-        "affected": "파라마운트 스카이댄스(PSKY), 미디어"
-      }
-    },
-    {
-      "id": "41252b0086",
-      "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
-      "url": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/06 04:15",
-      "published_iso": "2026-12-06T04:15:45+09:00",
-      "sort_key": 1796498145.0,
-      "excerpt": "Smucker’s, which makes the peanut butter and jelly snacks, stoked worry among parents, athletes and others when it said it was struggling to keep up with demand.",
-      "matched": [],
-      "analysis": {
-        "summary": "스머커스가 인기 간식 언크러스터블 공급 부족 가능성을 알렸다.",
-        "impact": "수요가 생산을 넘을 만큼 강하다는 뜻이지만 회사 규모 대비 영향은 작다.",
-        "affected": "J.M. 스머커(SJM)"
-      }
-    },
-    {
-      "id": "4ddbfadb70",
-      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-      "source": "CNBC Finance",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/06 01:58",
-      "published_iso": "2026-12-06T01:58:33+09:00",
-      "sort_key": 1796489913.0,
-      "excerpt": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-      "matched": [],
-      "analysis": {
-        "summary": "트럼프 대통령이 에너지 사업 인허가를 빠르게 하는 법에 서명했다.",
-        "impact": "송전망·발전소·파이프라인 건설 기간이 줄어 관련 기업에 긍정적일 수 있다.",
-        "affected": "전력·가스 유틸리티, 송전 건설, 에너지 인프라"
-      }
-    },
-    {
-      "id": "b6a8766972",
-      "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
-      "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/05 22:00",
-      "published_iso": "2026-12-05T22:00:07+09:00",
-      "sort_key": 1796475607.0,
-      "excerpt": "Team owners have different incentives.",
-      "matched": [],
-      "analysis": {
-        "summary": "미국 프로야구(MLB)가 직장 폐쇄에 들어갔고 사모펀드 등 월가 자본이 구단 소유에 얽혀 있다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "스포츠 미디어"
-      }
-    },
-    {
-      "id": "5683151c8f",
-      "title": "AI is changing the labor market — even if it’s not killing jobs",
-      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-      "source": "CNBC Economy",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/05 22:00",
-      "published_iso": "2026-12-05T22:00:01+09:00",
-      "sort_key": 1796475601.0,
-      "excerpt": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-      "matched": [],
-      "analysis": {
-        "summary": "AI가 미국 일자리를 크게 없애지는 않았지만 채용 방식과 업무 시간 배분을 바꾸고 있다는 분석.",
-        "impact": "시장 영향은 제한적. 고용 둔화 원인을 둘러싼 논쟁에 참고할 자료.",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "e004838cb9",
-      "title": "평균소득 7587만원의 착시…상위 20%가 전체 소득 절반 차지",
-      "url": "https://www.hankyung.com/article/2026120514747",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/05 20:48",
-      "published_iso": "2026-12-05T20:48:37+09:00",
-      "sort_key": 1796471317.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "우리나라 평균 소득 7,587만 원 이면에 상위 20%가 전체 소득의 절반을 차지하는 쏠림이 있다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "6dd5952fdd",
-      "title": "'물 반 참치 반'이면 뭐하나…손도 못 대던 어민들 '희소식'",
-      "url": "https://www.hankyung.com/article/2026120514387",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/05 20:03",
-      "published_iso": "2026-12-05T20:03:54+09:00",
-      "sort_key": 1796468634.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "참치 어획 규제 완화 등으로 어민에게 희소식이 생겼다는 기사.",
-        "impact": "시장 영향은 제한적",
-        "affected": "수산업"
-      }
-    },
-    {
-      "id": "70c2e89572",
-      "title": "명품도 위스키도 '파격 세일'…한국인 '쇼핑성지' 문 닫는다 [류은혁의 유통기한]",
-      "url": "https://www.hankyung.com/article/202612040864i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/05 20:00",
-      "published_iso": "2026-12-05T20:00:01+09:00",
-      "sort_key": 1796468401.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "한국인이 자주 찾던 해외 쇼핑 명소가 문을 닫으며 명품·위스키 할인 판매를 한다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "84687ab76d",
-      "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
-      "url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/05 19:02",
-      "published_iso": "2026-12-05T19:02:06+09:00",
-      "sort_key": 1796464926.0,
-      "excerpt": "People have been racing to find insurance coverage against Monday’s enrollment deadline. Some have had to search for alternate plans because their initial choices were rejected under limits on membership.",
-      "matched": [],
-      "analysis": {
-        "summary": "미국 일부 민간 메디케어 보험의 가입 제한으로 고령층이 보험을 찾지 못하고 있다.",
-        "impact": "메디케어 어드밴티지 보험사들이 손실 줄이려 가입을 좁히는 흐름. 보험주에는 수익성 개선, 의료 서비스 수요에는 약간 부담.",
-        "affected": "유나이티드헬스·휴매나 등 건강보험, 재택 돌봄(ADUS) 간접"
-      }
-    },
-    {
-      "id": "212ebd8947",
-      "title": "Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’",
-      "url": "https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/05 19:01",
-      "published_iso": "2026-12-05T19:01:54+09:00",
-      "sort_key": 1796464914.0,
-      "excerpt": "Fans waited more than a decade for the game, only to find that the consoles needed to play it are flying off shelves and selling for exorbitant sums online.",
-      "matched": [],
-      "analysis": {
-        "summary": "GTA6 출시로 플레이스테이션5가 품절되고 웃돈 거래가 늘었다.",
-        "impact": "소니 게임 부문과 게임 유통에 긍정적.",
-        "affected": "소니, 테이크투(TTWO), 게임 소매"
-      }
-    },
-    {
-      "id": "9d768a6de0",
-      "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
-      "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/05 18:55",
-      "published_iso": "2026-12-05T18:55:43+09:00",
-      "sort_key": 1796464543.0,
-      "excerpt": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
-      "matched": [],
-      "analysis": {
-        "summary": "젠슨 황의 의회 청문회를 두고 중국에서 동정과 분노가 함께 나왔고, 미국에선 첨단 칩 통제 강화 합의가 굳어지고 있다.",
-        "impact": "대중 반도체 수출 통제가 더 강해질 가능성.",
-        "affected": "엔비디아, 반도체"
-      }
-    },
-    {
-      "id": "7d2e569428",
-      "title": "특별한 날에만 꺼내 마셨는데…요즘 한국인 푹 빠진 술 [권용훈의 트렌드워치]",
-      "url": "https://www.hankyung.com/article/202612023072i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/05 18:00",
-      "published_iso": "2026-12-05T18:00:01+09:00",
-      "sort_key": 1796461201.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "소주·맥주 대신 한국인이 즐겨 찾는 술(하이볼·위스키 등) 트렌드 기사.",
-        "impact": "시장 영향은 제한적",
-        "affected": "주류"
-      }
-    },
-    {
-      "id": "2da85b08bc",
-      "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
-      "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/05 17:22",
-      "published_iso": "2026-12-05T17:22:37+09:00",
-      "sort_key": 1796458957.0,
-      "excerpt": "The House released a transcript of the nearly 11-hour testimony given on Tuesday by Mr. Huang, the embattled chief executive of Nvidia.",
-      "matched": [],
-      "analysis": {
-        "summary": "미 하원이 젠슨 황 엔비디아 CEO의 11시간 비공개 증언 기록을 공개했다. 핵심 내용 5가지 정리.",
-        "impact": "대중 칩 수출 통제를 놓고 의회 압박이 커지고 있음을 보여준다. 엔비디아의 중국 매출과 추가 규제 위험이 다시 부각될 수 있다.",
-        "affected": "엔비디아(NVDA), AMD 등 반도체, 나스닥",
-        "important": true,
-        "important_tag": "정책·무역",
-        "why_important": "엔비디아 CEO의 의회 증언 공개로 대중 반도체 수출 통제 강화 압력이 커져 AI 반도체 주가 변수가 됨"
-      }
-    },
-    {
-      "id": "b8ebac042c",
-      "title": "공짜로 받은 컵을 2만원에?…줄서기 알바 등장한 스타벅스",
-      "url": "https://www.hankyung.com/article/2026120513217",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/05 15:30",
-      "published_iso": "2026-12-05T15:30:48+09:00",
-      "sort_key": 1796452248.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "스타벅스 증정 컵을 받으려 줄서기 아르바이트까지 등장했다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "42e69626ad",
-      "title": "\"이젠 차선도 알아서 바꾸네\"…아빠들의 드림카 직접 타보니 [신차털기]",
-      "url": "https://www.hankyung.com/article/202612049392g",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/05 14:57",
-      "published_iso": "2026-12-05T14:57:31+09:00",
-      "sort_key": 1796450251.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "차선 변경까지 스스로 하는 신형 패밀리카 시승기.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "f3f659e59d",
-      "title": "'60만원 vs 3900원'…크리스마스 앞두고 벌어진 가격 대전",
-      "url": "https://www.hankyung.com/article/2026120512937",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/05 14:54",
-      "published_iso": "2026-12-05T14:54:57+09:00",
-      "sort_key": 1796450097.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "크리스마스를 앞두고 고가 케이크와 초저가 케이크로 가격 경쟁이 갈린다.",
-        "impact": "시장 영향은 제한적. 소비 양극화 사례.",
-        "affected": "해당 없음"
-      }
-    }
-  ],
-  "news_groups": {
-    "국내 경제언론": [
-      {
-        "id": "351e73f11b",
-        "title": "'마약 밀반입 차단'…대구세관, 여행자 검사 체계 강화",
-        "url": "https://www.yna.co.kr/view/AKR20261204098900053",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/06 07:00",
-        "published_iso": "2026-12-06T07:00:13+09:00",
-        "sort_key": 1796508013.0,
-        "excerpt": "(대구=연합뉴스) 김용민 기자 = 대구본부세관은 대구공항을 통한 마약류 밀반입을 선제적으로 차단하기 위해 여행자 검사체계를 대폭 강화한다고 6일...",
-        "matched": []
-      },
-      {
-        "id": "e3d533bf90",
-        "title": "스카프리오 인파·외국인 발길 남대문시장…젠트리피케이션 오나",
-        "url": "https://www.yna.co.kr/view/AKR20261205044700004",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/06 07:00",
-        "published_iso": "2026-12-06T07:00:03+09:00",
-        "sort_key": 1796508003.0,
-        "excerpt": "(서울=연합뉴스) 양수연 기자 = &quot;약국이 들어와야 한다고 그냥 무조건 나가라는 식이에요. 10년 넘게 장사했는데 억울하죠. 코로나 때도 버텼는...",
-        "matched": []
-      },
-      {
-        "id": "149136e80e",
-        "title": "\"반차 쓰고 오픈런\"…두바이초콜릿 잇는 '머랭롤'에 유통가 총력",
-        "url": "https://www.yna.co.kr/view/AKR20261205031800030",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/06 07:00",
-        "published_iso": "2026-12-06T07:00:01+09:00",
-        "sort_key": 1796508001.0,
-        "excerpt": "(서울=연합뉴스) 김수연 기자 = 지난 4일 오후 1시 50분께 신세계백화점 강남점 지하 1층 &apos;스위트파크.&apos;",
-        "matched": []
-      },
-      {
-        "id": "841f872411",
-        "title": "초저가 매장도 '선택과 집중'…단독 앱은 닫고 오프라인은 늘려",
-        "url": "https://www.yna.co.kr/view/AKR20261204172500030",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/06 06:57",
-        "published_iso": "2026-12-06T06:57:00+09:00",
-        "sort_key": 1796507820.0,
-        "excerpt": "(서울=연합뉴스) 조민정 기자 = 고물가 장기화로 가격 경쟁력이 소비의 핵심 기준으로 자리 잡으면서 유통업계의 초저가·재고 할인 사업도 성패가 ...",
-        "matched": []
-      },
-      {
-        "id": "f4547b0b6f",
-        "title": "국회 금융입법 본격화…해킹 과징금·ESG·디지털자산법 주목",
-        "url": "https://www.yna.co.kr/view/AKR20261205052700002",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/06 06:55",
-        "published_iso": "2026-12-06T06:55:00+09:00",
-        "sort_key": 1796507700.0,
-        "excerpt": "(서울=연합뉴스) 강수련 기자 = 국회가 내년도 예산안을 법정시한 내에 처리하면서 해킹 사고에 대한 금융사 책임 강화와 ESG(환경·사회·지배구...",
-        "matched": []
-      },
-      {
-        "id": "c41827c240",
-        "title": "내년 조선업계 수주 17%↓ 전망…발주량 줄고 중국과 경쟁 심화",
-        "url": "https://www.yna.co.kr/view/AKR20261204142200003",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/06 06:47",
-        "published_iso": "2026-12-06T06:47:00+09:00",
-        "sort_key": 1796507220.0,
-        "excerpt": "(서울=연합뉴스) 임성호 기자 = 국내 조선업계의 내년 선박 수주 규모가 세계적인 발주 감소 흐름과 중국 업체와의 경쟁이 심화하는 영향으로 올해...",
-        "matched": []
-      },
-      {
-        "id": "57b349263a",
-        "title": "금융당국, 입출금 적은 코인업체에 '100% 콜드월렛' 권고",
-        "url": "https://www.yna.co.kr/view/AKR20261205049000002",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/06 06:45",
-        "published_iso": "2026-12-06T06:45:01+09:00",
-        "sort_key": 1796507101.0,
-        "excerpt": "(서울=연합뉴스) 유동현 기자 = 가상자산 거래소에서 해킹 사고가 잇따르자 금융당국이 입·출금 거래가 적은 가상자산사업자에게 이용자 자산의 10...",
-        "matched": []
-      },
-      {
-        "id": "ca2d7dd437",
-        "title": "잘나가던 K방산 '고비'…수주 급감·시총 약 100조원 감소",
-        "url": "https://www.yna.co.kr/view/AKR20261205034600003",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/06 06:35",
-        "published_iso": "2026-12-06T06:35:00+09:00",
-        "sort_key": 1796506500.0,
-        "excerpt": "(서울=연합뉴스) 김윤구 기자 = 글로벌 군비 증강과 전쟁 특수에 힘입어 고속 성장해온 K-방산이 고비를 맞았다.",
-        "matched": []
-      },
-      {
-        "id": "88059fc184",
-        "title": "주식 접고 싶을 때 읽어라…흔들리는 계좌 지켜낼 생존법",
-        "url": "https://www.hankyung.com/article/202612049993i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/06 06:00",
-        "published_iso": "2026-12-06T06:00:05+09:00",
-        "sort_key": 1796504405.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "e004838cb9",
-        "title": "평균소득 7587만원의 착시…상위 20%가 전체 소득 절반 차지",
-        "url": "https://www.hankyung.com/article/2026120514747",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/05 20:48",
-        "published_iso": "2026-12-05T20:48:37+09:00",
-        "sort_key": 1796471317.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "6dd5952fdd",
-        "title": "'물 반 참치 반'이면 뭐하나…손도 못 대던 어민들 '희소식'",
-        "url": "https://www.hankyung.com/article/2026120514387",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/05 20:03",
-        "published_iso": "2026-12-05T20:03:54+09:00",
-        "sort_key": 1796468634.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "70c2e89572",
-        "title": "명품도 위스키도 '파격 세일'…한국인 '쇼핑성지' 문 닫는다 [류은혁의 유통기한]",
-        "url": "https://www.hankyung.com/article/202612040864i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/05 20:00",
-        "published_iso": "2026-12-05T20:00:01+09:00",
-        "sort_key": 1796468401.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "7d2e569428",
-        "title": "특별한 날에만 꺼내 마셨는데…요즘 한국인 푹 빠진 술 [권용훈의 트렌드워치]",
-        "url": "https://www.hankyung.com/article/202612023072i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/05 18:00",
-        "published_iso": "2026-12-05T18:00:01+09:00",
-        "sort_key": 1796461201.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "b8ebac042c",
-        "title": "공짜로 받은 컵을 2만원에?…줄서기 알바 등장한 스타벅스",
-        "url": "https://www.hankyung.com/article/2026120513217",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/05 15:30",
-        "published_iso": "2026-12-05T15:30:48+09:00",
-        "sort_key": 1796452248.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "42e69626ad",
-        "title": "\"이젠 차선도 알아서 바꾸네\"…아빠들의 드림카 직접 타보니 [신차털기]",
-        "url": "https://www.hankyung.com/article/202612049392g",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/05 14:57",
-        "published_iso": "2026-12-05T14:57:31+09:00",
-        "sort_key": 1796450251.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "f3f659e59d",
-        "title": "'60만원 vs 3900원'…크리스마스 앞두고 벌어진 가격 대전",
-        "url": "https://www.hankyung.com/article/2026120512937",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/05 14:54",
-        "published_iso": "2026-12-05T14:54:57+09:00",
-        "sort_key": 1796450097.0,
-        "excerpt": "",
-        "matched": []
-      }
-    ],
-    "해외 경제언론": [
-      {
-        "id": "6562201b97",
-        "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
-        "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/06 04:59",
-        "published_iso": "2026-12-06T04:59:07+09:00",
-        "sort_key": 1796500747.0,
-        "excerpt": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
-        "matched": []
-      },
-      {
-        "id": "41252b0086",
-        "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
-        "url": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/06 04:15",
-        "published_iso": "2026-12-06T04:15:45+09:00",
-        "sort_key": 1796498145.0,
-        "excerpt": "Smucker’s, which makes the peanut butter and jelly snacks, stoked worry among parents, athletes and others when it said it was struggling to keep up with demand.",
-        "matched": []
-      },
-      {
-        "id": "4ddbfadb70",
-        "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-        "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-        "source": "CNBC Finance",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/06 01:58",
-        "published_iso": "2026-12-06T01:58:33+09:00",
-        "sort_key": 1796489913.0,
-        "excerpt": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-        "matched": []
-      },
-      {
-        "id": "b6a8766972",
-        "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
-        "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/05 22:00",
-        "published_iso": "2026-12-05T22:00:07+09:00",
-        "sort_key": 1796475607.0,
-        "excerpt": "Team owners have different incentives.",
-        "matched": []
-      },
-      {
-        "id": "5683151c8f",
-        "title": "AI is changing the labor market — even if it’s not killing jobs",
-        "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-        "source": "CNBC Economy",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/05 22:00",
-        "published_iso": "2026-12-05T22:00:01+09:00",
-        "sort_key": 1796475601.0,
-        "excerpt": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-        "matched": []
-      },
-      {
-        "id": "84687ab76d",
-        "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
-        "url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/05 19:02",
-        "published_iso": "2026-12-05T19:02:06+09:00",
-        "sort_key": 1796464926.0,
-        "excerpt": "People have been racing to find insurance coverage against Monday’s enrollment deadline. Some have had to search for alternate plans because their initial choices were rejected under limits on membership.",
-        "matched": []
-      },
-      {
-        "id": "212ebd8947",
-        "title": "Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’",
-        "url": "https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/05 19:01",
-        "published_iso": "2026-12-05T19:01:54+09:00",
-        "sort_key": 1796464914.0,
-        "excerpt": "Fans waited more than a decade for the game, only to find that the consoles needed to play it are flying off shelves and selling for exorbitant sums online.",
-        "matched": []
-      },
-      {
-        "id": "9d768a6de0",
-        "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
-        "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/05 18:55",
-        "published_iso": "2026-12-05T18:55:43+09:00",
-        "sort_key": 1796464543.0,
-        "excerpt": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
-        "matched": []
-      },
-      {
-        "id": "2da85b08bc",
-        "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
-        "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/05 17:22",
-        "published_iso": "2026-12-05T17:22:37+09:00",
-        "sort_key": 1796458957.0,
-        "excerpt": "The House released a transcript of the nearly 11-hour testimony given on Tuesday by Mr. Huang, the embattled chief executive of Nvidia.",
-        "matched": []
-      }
-    ]
+  {
+   "name": "코스닥",
+   "symbol": "^KQ11",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 711.39,
+   "prev_close": 708.99,
+   "change": 2.4,
+   "change_pct": 0.34,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796382340,
+   "asof_date": null
   },
-  "counts": {
-    "indices_ok": 8,
-    "indices_total": 8,
-    "stocks_ok": 9,
-    "stocks_total": 9,
-    "news": 25,
-    "news_new": 25
+  {
+   "name": "S&P 500",
+   "symbol": "^GSPC",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 7297.07,
+   "prev_close": 7297.49,
+   "change": -0.42,
+   "change_pct": -0.01,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796420725,
+   "asof_date": null
   },
-  "errors": [
-    {
-      "stage": "news",
-      "target": "금융위원회 보도자료",
-      "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+  {
+   "name": "나스닥",
+   "symbol": "^IXIC",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 24186.78,
+   "prev_close": 24129.5,
+   "change": 57.28,
+   "change_pct": 0.24,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796422559,
+   "asof_date": null
+  },
+  {
+   "name": "원/달러",
+   "symbol": "KRW=X",
+   "unit": "원",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 1322.7,
+   "prev_close": 1331.47,
+   "change": -8.77,
+   "change_pct": -0.66,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796441430,
+   "asof_date": null
+  },
+  {
+   "name": "미 10년 국채",
+   "symbol": "^TNX",
+   "unit": "%",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 5.022,
+   "prev_close": 4.923,
+   "change": 0.099,
+   "change_pct": 2.01,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796414394,
+   "asof_date": null
+  },
+  {
+   "name": "WTI 유가",
+   "symbol": "CL=F",
+   "unit": "$",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 83.15,
+   "prev_close": 82.4,
+   "change": 0.75,
+   "change_pct": 0.91,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796421598,
+   "asof_date": null
+  },
+  {
+   "name": "금",
+   "symbol": "GC=F",
+   "unit": "$",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 3783.3,
+   "prev_close": 3665.8,
+   "change": 117.5,
+   "change_pct": 3.21,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796421598,
+   "asof_date": null
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "삼성전자",
+   "symbol": "005930.KS",
+   "unit": "",
+   "keywords": [
+    "삼성전자",
+    "Samsung Electronics",
+    "삼성 반도체"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 188800.0,
+   "prev_close": 179100.0,
+   "change": 9700.0,
+   "change_pct": 5.42,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796365803,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "SK하이닉스",
+   "symbol": "000660.KS",
+   "unit": "",
+   "keywords": [
+    "SK하이닉스",
+    "SK Hynix",
+    "하이닉스",
+    "HBM"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 1253000.0,
+   "prev_close": 1110000.0,
+   "change": 143000.0,
+   "change_pct": 12.88,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796365810,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "현대차",
+   "symbol": "005380.KS",
+   "unit": "",
+   "keywords": [
+    "현대차",
+    "현대자동차",
+    "Hyundai Motor"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 269500.0,
+   "prev_close": 269000.0,
+   "change": 500.0,
+   "change_pct": 0.19,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796365810,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "LG에너지솔루션",
+   "symbol": "373220.KS",
+   "unit": "",
+   "keywords": [
+    "LG에너지솔루션",
+    "LG Energy Solution",
+    "이차전지",
+    "배터리"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 310500.0,
+   "prev_close": 316500.0,
+   "change": -6000.0,
+   "change_pct": -1.9,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796365805,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "NAVER",
+   "symbol": "035420.KS",
+   "unit": "",
+   "keywords": [
+    "네이버",
+    "NAVER"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 162200.0,
+   "prev_close": 163400.0,
+   "change": -1200.0,
+   "change_pct": -0.73,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796365817,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "엔비디아",
+   "symbol": "NVDA",
+   "unit": "",
+   "keywords": [
+    "엔비디아",
+    "Nvidia",
+    "NVDA"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 138.81,
+   "prev_close": 150.49,
+   "change": -11.68,
+   "change_pct": -7.76,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796418001,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "애플",
+   "symbol": "AAPL",
+   "unit": "",
+   "keywords": [
+    "애플",
+    "Apple",
+    "AAPL"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 345.87,
+   "prev_close": 358.54,
+   "change": -12.67,
+   "change_pct": -3.53,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796418001,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "테슬라",
+   "symbol": "TSLA",
+   "unit": "",
+   "keywords": [
+    "테슬라",
+    "Tesla",
+    "TSLA"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 410.65,
+   "prev_close": 400.0,
+   "change": 10.65,
+   "change_pct": 2.66,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796418001,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "마이크로소프트",
+   "symbol": "MSFT",
+   "unit": "",
+   "keywords": [
+    "마이크로소프트",
+    "Microsoft",
+    "MSFT"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 450.0,
+   "prev_close": 492.85,
+   "change": -42.85,
+   "change_pct": -8.69,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796418001,
+   "asof_date": null,
+   "news": []
+  }
+ ],
+ "news": [
+  {
+   "id": "dec3bc4ea0",
+   "title": "세계 주요국 뷰티용품 특허등록, 한국이 26.8%로 1위",
+   "url": "https://www.yna.co.kr/view/AKR20261204131900063",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 12:00",
+   "published_iso": "2026-12-06T12:00:14+09:00",
+   "sort_key": 1796526014.0,
+   "excerpt": "(대전=연합뉴스) 유의주 기자 = 지식재산처는 최근 12년간(2014∼2025년) 한국, 미국, 일본, 중국, 유럽연합 등 주요국에 출원된 뷰티...",
+   "matched": []
+  },
+  {
+   "id": "6188481d70",
+   "title": "중기부, 코엑스서 'K-벤처 인베스트먼트 커넥트'…투자전략 공유",
+   "url": "https://www.yna.co.kr/view/AKR20261204170900030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 12:00",
+   "published_iso": "2026-12-06T12:00:06+09:00",
+   "sort_key": 1796526006.0,
+   "excerpt": "(서울=연합뉴스) 이상서 기자 = 중소벤처기업부는 오는 8일부터 이틀간 서울 강남구 코엑스에서 &apos;K-벤처 인베스트먼트 커넥트&apos; 행사를 연다고 6...",
+   "matched": []
+  },
+  {
+   "id": "a9a5b855ce",
+   "title": "대부중개사이트서 등록증 위조·개인정보 불법거래 적발",
+   "url": "https://www.yna.co.kr/view/AKR20261205047200002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 12:00",
+   "published_iso": "2026-12-06T12:00:06+09:00",
+   "sort_key": 1796526006.0,
+   "excerpt": "(서울=연합뉴스) 강수련 기자 = 금융감독원이 경기도 특별사법경찰 등 지방자치단체와 온라인 대부중개사이트 등을 공동점검해 대부업 등록증 위조와 ...",
+   "matched": []
+  },
+  {
+   "id": "93c46c7fe7",
+   "title": "대한상의, 제주서 찾아가는 사회적가치 페스타 첫 개최",
+   "url": "https://www.yna.co.kr/view/AKR20261206012300003",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 12:00",
+   "published_iso": "2026-12-06T12:00:04+09:00",
+   "sort_key": 1796526004.0,
+   "excerpt": "(서울=연합뉴스) 김민지 기자 = 대한상공회의소(이하 대한상의)는 지난 5일 서귀포 호텔 빠레브와 제주월드컵경기장 옥외 광장 일대에서 &apos;2026...",
+   "matched": []
+  },
+  {
+   "id": "cfeb358bf4",
+   "title": "코트라·중진공, 수출바우처 총괄 수행기관 협의회",
+   "url": "https://www.yna.co.kr/view/AKR20261206015300003",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 12:00",
+   "published_iso": "2026-12-06T12:00:04+09:00",
+   "sort_key": 1796526004.0,
+   "excerpt": "(서울=연합뉴스) 장보인 기자 = 대한무역투자진흥공사(코트라)와 중소벤처기업진흥공단은 지난 4일 서울 강남구 조선 팰리스 회의장에서 수출바우처 ...",
+   "matched": []
+  },
+  {
+   "id": "e3c2cede6f",
+   "title": "\"AI 활용기업 44%, AI 확산으로 청년·신입 채용 축소 전망\"",
+   "url": "https://www.yna.co.kr/view/AKR20261206023100003",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 12:00",
+   "published_iso": "2026-12-06T12:00:00+09:00",
+   "sort_key": 1796526000.0,
+   "excerpt": "(서울=연합뉴스) 장하나 기자 = 대다수 기업이 인공지능(AI)을 활용해 업무시간 단축 등 생산성 향상 효과를 체감하고 있는 가운데, AI를 활...",
+   "matched": []
+  },
+  {
+   "id": "6318339121",
+   "title": "\"1분만 늦어도 1천원 보상\"…쿠팡이츠, '도착 보장' 전국 확대",
+   "url": "https://www.yna.co.kr/view/AKR20261206024300030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 11:57",
+   "published_iso": "2026-12-06T11:57:41+09:00",
+   "sort_key": 1796525861.0,
+   "excerpt": "(서울=연합뉴스) 홍국기 기자 = 쿠팡이츠는 &apos;와우 회원&apos;(월회비를 내고 쿠팡의 멤버십 혜택을 이용하는 회원)을 대상으로 운영 중인 도착 보장 ...",
+   "matched": []
+  },
+  {
+   "id": "363314b3dc",
+   "title": "서울시, 60세 이상 근무환경 '시니어 동행기업' 30곳 인증",
+   "url": "https://www.yna.co.kr/view/AKR20261205024400004",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 11:15",
+   "published_iso": "2026-12-06T11:15:05+09:00",
+   "sort_key": 1796523305.0,
+   "excerpt": "(서울=연합뉴스) 김준태 기자 = 서울시는 60세 이상 시니어가 경력과 전문성을 살려 오래 일할 수 있는 근무환경을 갖춘 기업 30곳을 &apos;시니어...",
+   "matched": []
+  },
+  {
+   "id": "351e73f11b",
+   "title": "'마약 밀반입 차단'…대구세관, 여행자 검사 체계 강화",
+   "url": "https://www.yna.co.kr/view/AKR20261204098900053",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 07:00",
+   "published_iso": "2026-12-06T07:00:13+09:00",
+   "sort_key": 1796508013.0,
+   "excerpt": "(대구=연합뉴스) 김용민 기자 = 대구본부세관은 대구공항을 통한 마약류 밀반입을 선제적으로 차단하기 위해 여행자 검사체계를 대폭 강화한다고 6일...",
+   "matched": [],
+   "analysis": {
+    "summary": "대구세관이 공항 여행자 마약 검사를 강화한다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "e3d533bf90",
+   "title": "스카프리오 인파·외국인 발길 남대문시장…젠트리피케이션 오나",
+   "url": "https://www.yna.co.kr/view/AKR20261205044700004",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 07:00",
+   "published_iso": "2026-12-06T07:00:03+09:00",
+   "sort_key": 1796508003.0,
+   "excerpt": "(서울=연합뉴스) 양수연 기자 = &quot;약국이 들어와야 한다고 그냥 무조건 나가라는 식이에요. 10년 넘게 장사했는데 억울하죠. 코로나 때도 버텼는...",
+   "matched": [],
+   "analysis": {
+    "summary": "외국인 관광객이 늘어난 남대문시장에서 임대료 상승으로 기존 상인이 밀려나는 현상이 나타난다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "149136e80e",
+   "title": "\"반차 쓰고 오픈런\"…두바이초콜릿 잇는 '머랭롤'에 유통가 총력",
+   "url": "https://www.yna.co.kr/view/AKR20261205031800030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 07:00",
+   "published_iso": "2026-12-06T07:00:01+09:00",
+   "sort_key": 1796508001.0,
+   "excerpt": "(서울=연합뉴스) 김수연 기자 = 지난 4일 오후 1시 50분께 신세계백화점 강남점 지하 1층 &apos;스위트파크.&apos;",
+   "matched": [],
+   "analysis": {
+    "summary": "두바이초콜릿에 이어 '머랭롤'이 유행하며 백화점·유통업체가 판매 경쟁을 벌인다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "백화점·디저트 유통"
+   }
+  },
+  {
+   "id": "841f872411",
+   "title": "초저가 매장도 '선택과 집중'…단독 앱은 닫고 오프라인은 늘려",
+   "url": "https://www.yna.co.kr/view/AKR20261204172500030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 06:57",
+   "published_iso": "2026-12-06T06:57:00+09:00",
+   "sort_key": 1796507820.0,
+   "excerpt": "(서울=연합뉴스) 조민정 기자 = 고물가 장기화로 가격 경쟁력이 소비의 핵심 기준으로 자리 잡으면서 유통업계의 초저가·재고 할인 사업도 성패가 ...",
+   "matched": [],
+   "analysis": {
+    "summary": "고물가 속 초저가·재고 할인 매장이 앱은 닫고 오프라인 매장은 늘리는 쪽으로 전략을 바꾸고 있다.",
+    "impact": "저가 소매 수요가 견조하다는 신호. 국내 기사지만 미국 할인 소매업과 같은 흐름.",
+    "affected": "국내 할인 유통, 미국 재고 할인 소매(OLLI 등 참고)"
+   }
+  },
+  {
+   "id": "f4547b0b6f",
+   "title": "국회 금융입법 본격화…해킹 과징금·ESG·디지털자산법 주목",
+   "url": "https://www.yna.co.kr/view/AKR20261205052700002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 06:55",
+   "published_iso": "2026-12-06T06:55:00+09:00",
+   "sort_key": 1796507700.0,
+   "excerpt": "(서울=연합뉴스) 강수련 기자 = 국회가 내년도 예산안을 법정시한 내에 처리하면서 해킹 사고에 대한 금융사 책임 강화와 ESG(환경·사회·지배구...",
+   "matched": [],
+   "analysis": {
+    "summary": "국회가 금융사 해킹 과징금 강화, ESG 공시, 디지털자산법 등 금융 입법을 본격 논의한다.",
+    "impact": "입법이 확정되면 금융사 비용과 가상자산 업계 규율이 달라질 수 있다. 아직 논의 단계.",
+    "affected": "은행·증권, 가상자산 거래소"
+   }
+  },
+  {
+   "id": "c41827c240",
+   "title": "내년 조선업계 수주 17%↓ 전망…발주량 줄고 중국과 경쟁 심화",
+   "url": "https://www.yna.co.kr/view/AKR20261204142200003",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 06:47",
+   "published_iso": "2026-12-06T06:47:00+09:00",
+   "sort_key": 1796507220.0,
+   "excerpt": "(서울=연합뉴스) 임성호 기자 = 국내 조선업계의 내년 선박 수주 규모가 세계적인 발주 감소 흐름과 중국 업체와의 경쟁이 심화하는 영향으로 올해...",
+   "matched": [],
+   "analysis": {
+    "summary": "국내 조선업계의 내년 수주가 세계 발주 감소와 중국과의 경쟁으로 올해보다 17% 줄 것으로 전망됐다.",
+    "impact": "수주 감소 전망은 조선주 주가에 부담. 다만 이미 쌓인 수주 잔고로 실적은 당분간 유지될 수 있다.",
+    "affected": "HD한국조선해양·한화오션·삼성중공업 등 조선주",
+    "important": true,
+    "important_tag": "산업·실적",
+    "why_important": "내년 조선 수주 17% 감소 전망으로 또 다른 국내 주도 업종인 조선의 성장 둔화 신호"
+   }
+  },
+  {
+   "id": "57b349263a",
+   "title": "금융당국, 입출금 적은 코인업체에 '100% 콜드월렛' 권고",
+   "url": "https://www.yna.co.kr/view/AKR20261205049000002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 06:45",
+   "published_iso": "2026-12-06T06:45:01+09:00",
+   "sort_key": 1796507101.0,
+   "excerpt": "(서울=연합뉴스) 유동현 기자 = 가상자산 거래소에서 해킹 사고가 잇따르자 금융당국이 입·출금 거래가 적은 가상자산사업자에게 이용자 자산의 10...",
+   "matched": [],
+   "analysis": {
+    "summary": "금융당국이 입출금이 적은 가상자산 사업자에게 이용자 자산 100%를 콜드월렛에 보관하라고 권고했다.",
+    "impact": "거래소 보안 비용이 늘 수 있으나 시장 영향은 제한적.",
+    "affected": "가상자산 거래소"
+   }
+  },
+  {
+   "id": "ca2d7dd437",
+   "title": "잘나가던 K방산 '고비'…수주 급감·시총 약 100조원 감소",
+   "url": "https://www.yna.co.kr/view/AKR20261205034600003",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 06:35",
+   "published_iso": "2026-12-06T06:35:00+09:00",
+   "sort_key": 1796506500.0,
+   "excerpt": "(서울=연합뉴스) 김윤구 기자 = 글로벌 군비 증강과 전쟁 특수에 힘입어 고속 성장해온 K-방산이 고비를 맞았다.",
+   "matched": [],
+   "analysis": {
+    "summary": "K방산이 수주 급감으로 시가총액이 약 100조 원 줄며 고비를 맞았다.",
+    "impact": "방산주의 고성장 기대가 꺾이고 있다는 신호. 코스피 주도주 하나가 약해지는 셈.",
+    "affected": "한화에어로스페이스·현대로템·LIG넥스원 등 방산주, 코스피",
+    "important": true,
+    "important_tag": "산업·실적",
+    "why_important": "코스피 주도주였던 방산이 수주 급감으로 시총 약 100조 원이 줄어 국내 증시 흐름에 영향"
+   }
+  },
+  {
+   "id": "88059fc184",
+   "title": "주식 접고 싶을 때 읽어라…흔들리는 계좌 지켜낼 생존법",
+   "url": "https://www.hankyung.com/article/202612049993i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/06 06:00",
+   "published_iso": "2026-12-06T06:00:05+09:00",
+   "sort_key": 1796504405.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "주식 투자가 힘들 때 계좌를 지키는 방법을 다룬 투자 칼럼.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "6562201b97",
+   "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+   "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/06 04:59",
+   "published_iso": "2026-12-06T04:59:07+09:00",
+   "sort_key": 1796500747.0,
+   "excerpt": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
+   "matched": [],
+   "analysis": {
+    "summary": "스카이댄스(파라마운트 합병사)가 비용 절감으로 유명한 이논 크라이츠를 공동 CEO로 앉혔다.",
+    "impact": "합병 후 구조조정·비용 절감이 강해질 수 있다는 뜻. 시장 전체 영향은 제한적.",
+    "affected": "파라마운트 스카이댄스(PSKY), 미디어"
+   }
+  },
+  {
+   "id": "41252b0086",
+   "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
+   "url": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/06 04:15",
+   "published_iso": "2026-12-06T04:15:45+09:00",
+   "sort_key": 1796498145.0,
+   "excerpt": "Smucker’s, which makes the peanut butter and jelly snacks, stoked worry among parents, athletes and others when it said it was struggling to keep up with demand.",
+   "matched": [],
+   "analysis": {
+    "summary": "스머커스가 인기 간식 언크러스터블 공급 부족 가능성을 알렸다.",
+    "impact": "수요가 생산을 넘을 만큼 강하다는 뜻이지만 회사 규모 대비 영향은 작다.",
+    "affected": "J.M. 스머커(SJM)"
+   }
+  },
+  {
+   "id": "4ddbfadb70",
+   "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "source": "CNBC Finance",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/06 01:58",
+   "published_iso": "2026-12-06T01:58:33+09:00",
+   "sort_key": 1796489913.0,
+   "excerpt": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+   "matched": [],
+   "analysis": {
+    "summary": "트럼프 대통령이 에너지 사업 인허가를 빠르게 하는 법에 서명했다.",
+    "impact": "송전망·발전소·파이프라인 건설 기간이 줄어 관련 기업에 긍정적일 수 있다.",
+    "affected": "전력·가스 유틸리티, 송전 건설, 에너지 인프라"
+   }
+  },
+  {
+   "id": "b6a8766972",
+   "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
+   "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/05 22:00",
+   "published_iso": "2026-12-05T22:00:07+09:00",
+   "sort_key": 1796475607.0,
+   "excerpt": "Team owners have different incentives.",
+   "matched": [],
+   "analysis": {
+    "summary": "미국 프로야구(MLB)가 직장 폐쇄에 들어갔고 사모펀드 등 월가 자본이 구단 소유에 얽혀 있다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "스포츠 미디어"
+   }
+  },
+  {
+   "id": "5683151c8f",
+   "title": "AI is changing the labor market — even if it’s not killing jobs",
+   "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "source": "CNBC Economy",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/05 22:00",
+   "published_iso": "2026-12-05T22:00:01+09:00",
+   "sort_key": 1796475601.0,
+   "excerpt": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+   "matched": [],
+   "analysis": {
+    "summary": "AI가 미국 일자리를 크게 없애지는 않았지만 채용 방식과 업무 시간 배분을 바꾸고 있다는 분석.",
+    "impact": "시장 영향은 제한적. 고용 둔화 원인을 둘러싼 논쟁에 참고할 자료.",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "e004838cb9",
+   "title": "평균소득 7587만원의 착시…상위 20%가 전체 소득 절반 차지",
+   "url": "https://www.hankyung.com/article/2026120514747",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/05 20:48",
+   "published_iso": "2026-12-05T20:48:37+09:00",
+   "sort_key": 1796471317.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "우리나라 평균 소득 7,587만 원 이면에 상위 20%가 전체 소득의 절반을 차지하는 쏠림이 있다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "6dd5952fdd",
+   "title": "'물 반 참치 반'이면 뭐하나…손도 못 대던 어민들 '희소식'",
+   "url": "https://www.hankyung.com/article/2026120514387",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/05 20:03",
+   "published_iso": "2026-12-05T20:03:54+09:00",
+   "sort_key": 1796468634.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "참치 어획 규제 완화 등으로 어민에게 희소식이 생겼다는 기사.",
+    "impact": "시장 영향은 제한적",
+    "affected": "수산업"
+   }
+  },
+  {
+   "id": "70c2e89572",
+   "title": "명품도 위스키도 '파격 세일'…한국인 '쇼핑성지' 문 닫는다 [류은혁의 유통기한]",
+   "url": "https://www.hankyung.com/article/202612040864i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/05 20:00",
+   "published_iso": "2026-12-05T20:00:01+09:00",
+   "sort_key": 1796468401.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "한국인이 자주 찾던 해외 쇼핑 명소가 문을 닫으며 명품·위스키 할인 판매를 한다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "84687ab76d",
+   "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
+   "url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/05 19:02",
+   "published_iso": "2026-12-05T19:02:06+09:00",
+   "sort_key": 1796464926.0,
+   "excerpt": "People have been racing to find insurance coverage against Monday’s enrollment deadline. Some have had to search for alternate plans because their initial choices were rejected under limits on membership.",
+   "matched": [],
+   "analysis": {
+    "summary": "미국 일부 민간 메디케어 보험의 가입 제한으로 고령층이 보험을 찾지 못하고 있다.",
+    "impact": "메디케어 어드밴티지 보험사들이 손실 줄이려 가입을 좁히는 흐름. 보험주에는 수익성 개선, 의료 서비스 수요에는 약간 부담.",
+    "affected": "유나이티드헬스·휴매나 등 건강보험, 재택 돌봄(ADUS) 간접"
+   }
+  },
+  {
+   "id": "212ebd8947",
+   "title": "Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’",
+   "url": "https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/05 19:01",
+   "published_iso": "2026-12-05T19:01:54+09:00",
+   "sort_key": 1796464914.0,
+   "excerpt": "Fans waited more than a decade for the game, only to find that the consoles needed to play it are flying off shelves and selling for exorbitant sums online.",
+   "matched": [],
+   "analysis": {
+    "summary": "GTA6 출시로 플레이스테이션5가 품절되고 웃돈 거래가 늘었다.",
+    "impact": "소니 게임 부문과 게임 유통에 긍정적.",
+    "affected": "소니, 테이크투(TTWO), 게임 소매"
+   }
+  },
+  {
+   "id": "9d768a6de0",
+   "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+   "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/05 18:55",
+   "published_iso": "2026-12-05T18:55:43+09:00",
+   "sort_key": 1796464543.0,
+   "excerpt": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
+   "matched": [],
+   "analysis": {
+    "summary": "젠슨 황의 의회 청문회를 두고 중국에서 동정과 분노가 함께 나왔고, 미국에선 첨단 칩 통제 강화 합의가 굳어지고 있다.",
+    "impact": "대중 반도체 수출 통제가 더 강해질 가능성.",
+    "affected": "엔비디아, 반도체"
+   }
+  },
+  {
+   "id": "7d2e569428",
+   "title": "특별한 날에만 꺼내 마셨는데…요즘 한국인 푹 빠진 술 [권용훈의 트렌드워치]",
+   "url": "https://www.hankyung.com/article/202612023072i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/05 18:00",
+   "published_iso": "2026-12-05T18:00:01+09:00",
+   "sort_key": 1796461201.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "소주·맥주 대신 한국인이 즐겨 찾는 술(하이볼·위스키 등) 트렌드 기사.",
+    "impact": "시장 영향은 제한적",
+    "affected": "주류"
+   }
+  },
+  {
+   "id": "2da85b08bc",
+   "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
+   "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/05 17:22",
+   "published_iso": "2026-12-05T17:22:37+09:00",
+   "sort_key": 1796458957.0,
+   "excerpt": "The House released a transcript of the nearly 11-hour testimony given on Tuesday by Mr. Huang, the embattled chief executive of Nvidia.",
+   "matched": [],
+   "analysis": {
+    "summary": "미 하원이 젠슨 황 엔비디아 CEO의 11시간 비공개 증언 기록을 공개했다. 핵심 내용 5가지 정리.",
+    "impact": "대중 칩 수출 통제를 놓고 의회 압박이 커지고 있음을 보여준다. 엔비디아의 중국 매출과 추가 규제 위험이 다시 부각될 수 있다.",
+    "affected": "엔비디아(NVDA), AMD 등 반도체, 나스닥",
+    "important": true,
+    "important_tag": "정책·무역",
+    "why_important": "엔비디아 CEO의 의회 증언 공개로 대중 반도체 수출 통제 강화 압력이 커져 AI 반도체 주가 변수가 됨"
+   }
+  },
+  {
+   "id": "b8ebac042c",
+   "title": "공짜로 받은 컵을 2만원에?…줄서기 알바 등장한 스타벅스",
+   "url": "https://www.hankyung.com/article/2026120513217",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/05 15:30",
+   "published_iso": "2026-12-05T15:30:48+09:00",
+   "sort_key": 1796452248.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "스타벅스 증정 컵을 받으려 줄서기 아르바이트까지 등장했다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "42e69626ad",
+   "title": "\"이젠 차선도 알아서 바꾸네\"…아빠들의 드림카 직접 타보니 [신차털기]",
+   "url": "https://www.hankyung.com/article/202612049392g",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/05 14:57",
+   "published_iso": "2026-12-05T14:57:31+09:00",
+   "sort_key": 1796450251.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "차선 변경까지 스스로 하는 신형 패밀리카 시승기.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "f3f659e59d",
+   "title": "'60만원 vs 3900원'…크리스마스 앞두고 벌어진 가격 대전",
+   "url": "https://www.hankyung.com/article/2026120512937",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/05 14:54",
+   "published_iso": "2026-12-05T14:54:57+09:00",
+   "sort_key": 1796450097.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "크리스마스를 앞두고 고가 케이크와 초저가 케이크로 가격 경쟁이 갈린다.",
+    "impact": "시장 영향은 제한적. 소비 양극화 사례.",
+    "affected": "해당 없음"
+   }
+  }
+ ],
+ "news_groups": {
+  "국내 경제언론": [
+   {
+    "id": "dec3bc4ea0",
+    "title": "세계 주요국 뷰티용품 특허등록, 한국이 26.8%로 1위",
+    "url": "https://www.yna.co.kr/view/AKR20261204131900063",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 12:00",
+    "published_iso": "2026-12-06T12:00:14+09:00",
+    "sort_key": 1796526014.0,
+    "excerpt": "(대전=연합뉴스) 유의주 기자 = 지식재산처는 최근 12년간(2014∼2025년) 한국, 미국, 일본, 중국, 유럽연합 등 주요국에 출원된 뷰티...",
+    "matched": []
+   },
+   {
+    "id": "6188481d70",
+    "title": "중기부, 코엑스서 'K-벤처 인베스트먼트 커넥트'…투자전략 공유",
+    "url": "https://www.yna.co.kr/view/AKR20261204170900030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 12:00",
+    "published_iso": "2026-12-06T12:00:06+09:00",
+    "sort_key": 1796526006.0,
+    "excerpt": "(서울=연합뉴스) 이상서 기자 = 중소벤처기업부는 오는 8일부터 이틀간 서울 강남구 코엑스에서 &apos;K-벤처 인베스트먼트 커넥트&apos; 행사를 연다고 6...",
+    "matched": []
+   },
+   {
+    "id": "a9a5b855ce",
+    "title": "대부중개사이트서 등록증 위조·개인정보 불법거래 적발",
+    "url": "https://www.yna.co.kr/view/AKR20261205047200002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 12:00",
+    "published_iso": "2026-12-06T12:00:06+09:00",
+    "sort_key": 1796526006.0,
+    "excerpt": "(서울=연합뉴스) 강수련 기자 = 금융감독원이 경기도 특별사법경찰 등 지방자치단체와 온라인 대부중개사이트 등을 공동점검해 대부업 등록증 위조와 ...",
+    "matched": []
+   },
+   {
+    "id": "93c46c7fe7",
+    "title": "대한상의, 제주서 찾아가는 사회적가치 페스타 첫 개최",
+    "url": "https://www.yna.co.kr/view/AKR20261206012300003",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 12:00",
+    "published_iso": "2026-12-06T12:00:04+09:00",
+    "sort_key": 1796526004.0,
+    "excerpt": "(서울=연합뉴스) 김민지 기자 = 대한상공회의소(이하 대한상의)는 지난 5일 서귀포 호텔 빠레브와 제주월드컵경기장 옥외 광장 일대에서 &apos;2026...",
+    "matched": []
+   },
+   {
+    "id": "cfeb358bf4",
+    "title": "코트라·중진공, 수출바우처 총괄 수행기관 협의회",
+    "url": "https://www.yna.co.kr/view/AKR20261206015300003",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 12:00",
+    "published_iso": "2026-12-06T12:00:04+09:00",
+    "sort_key": 1796526004.0,
+    "excerpt": "(서울=연합뉴스) 장보인 기자 = 대한무역투자진흥공사(코트라)와 중소벤처기업진흥공단은 지난 4일 서울 강남구 조선 팰리스 회의장에서 수출바우처 ...",
+    "matched": []
+   },
+   {
+    "id": "e3c2cede6f",
+    "title": "\"AI 활용기업 44%, AI 확산으로 청년·신입 채용 축소 전망\"",
+    "url": "https://www.yna.co.kr/view/AKR20261206023100003",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 12:00",
+    "published_iso": "2026-12-06T12:00:00+09:00",
+    "sort_key": 1796526000.0,
+    "excerpt": "(서울=연합뉴스) 장하나 기자 = 대다수 기업이 인공지능(AI)을 활용해 업무시간 단축 등 생산성 향상 효과를 체감하고 있는 가운데, AI를 활...",
+    "matched": []
+   },
+   {
+    "id": "6318339121",
+    "title": "\"1분만 늦어도 1천원 보상\"…쿠팡이츠, '도착 보장' 전국 확대",
+    "url": "https://www.yna.co.kr/view/AKR20261206024300030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 11:57",
+    "published_iso": "2026-12-06T11:57:41+09:00",
+    "sort_key": 1796525861.0,
+    "excerpt": "(서울=연합뉴스) 홍국기 기자 = 쿠팡이츠는 &apos;와우 회원&apos;(월회비를 내고 쿠팡의 멤버십 혜택을 이용하는 회원)을 대상으로 운영 중인 도착 보장 ...",
+    "matched": []
+   },
+   {
+    "id": "363314b3dc",
+    "title": "서울시, 60세 이상 근무환경 '시니어 동행기업' 30곳 인증",
+    "url": "https://www.yna.co.kr/view/AKR20261205024400004",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 11:15",
+    "published_iso": "2026-12-06T11:15:05+09:00",
+    "sort_key": 1796523305.0,
+    "excerpt": "(서울=연합뉴스) 김준태 기자 = 서울시는 60세 이상 시니어가 경력과 전문성을 살려 오래 일할 수 있는 근무환경을 갖춘 기업 30곳을 &apos;시니어...",
+    "matched": []
+   },
+   {
+    "id": "351e73f11b",
+    "title": "'마약 밀반입 차단'…대구세관, 여행자 검사 체계 강화",
+    "url": "https://www.yna.co.kr/view/AKR20261204098900053",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 07:00",
+    "published_iso": "2026-12-06T07:00:13+09:00",
+    "sort_key": 1796508013.0,
+    "excerpt": "(대구=연합뉴스) 김용민 기자 = 대구본부세관은 대구공항을 통한 마약류 밀반입을 선제적으로 차단하기 위해 여행자 검사체계를 대폭 강화한다고 6일...",
+    "matched": [],
+    "analysis": {
+     "summary": "대구세관이 공항 여행자 마약 검사를 강화한다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
     }
+   },
+   {
+    "id": "e3d533bf90",
+    "title": "스카프리오 인파·외국인 발길 남대문시장…젠트리피케이션 오나",
+    "url": "https://www.yna.co.kr/view/AKR20261205044700004",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 07:00",
+    "published_iso": "2026-12-06T07:00:03+09:00",
+    "sort_key": 1796508003.0,
+    "excerpt": "(서울=연합뉴스) 양수연 기자 = &quot;약국이 들어와야 한다고 그냥 무조건 나가라는 식이에요. 10년 넘게 장사했는데 억울하죠. 코로나 때도 버텼는...",
+    "matched": [],
+    "analysis": {
+     "summary": "외국인 관광객이 늘어난 남대문시장에서 임대료 상승으로 기존 상인이 밀려나는 현상이 나타난다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "149136e80e",
+    "title": "\"반차 쓰고 오픈런\"…두바이초콜릿 잇는 '머랭롤'에 유통가 총력",
+    "url": "https://www.yna.co.kr/view/AKR20261205031800030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 07:00",
+    "published_iso": "2026-12-06T07:00:01+09:00",
+    "sort_key": 1796508001.0,
+    "excerpt": "(서울=연합뉴스) 김수연 기자 = 지난 4일 오후 1시 50분께 신세계백화점 강남점 지하 1층 &apos;스위트파크.&apos;",
+    "matched": [],
+    "analysis": {
+     "summary": "두바이초콜릿에 이어 '머랭롤'이 유행하며 백화점·유통업체가 판매 경쟁을 벌인다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "백화점·디저트 유통"
+    }
+   },
+   {
+    "id": "841f872411",
+    "title": "초저가 매장도 '선택과 집중'…단독 앱은 닫고 오프라인은 늘려",
+    "url": "https://www.yna.co.kr/view/AKR20261204172500030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 06:57",
+    "published_iso": "2026-12-06T06:57:00+09:00",
+    "sort_key": 1796507820.0,
+    "excerpt": "(서울=연합뉴스) 조민정 기자 = 고물가 장기화로 가격 경쟁력이 소비의 핵심 기준으로 자리 잡으면서 유통업계의 초저가·재고 할인 사업도 성패가 ...",
+    "matched": [],
+    "analysis": {
+     "summary": "고물가 속 초저가·재고 할인 매장이 앱은 닫고 오프라인 매장은 늘리는 쪽으로 전략을 바꾸고 있다.",
+     "impact": "저가 소매 수요가 견조하다는 신호. 국내 기사지만 미국 할인 소매업과 같은 흐름.",
+     "affected": "국내 할인 유통, 미국 재고 할인 소매(OLLI 등 참고)"
+    }
+   },
+   {
+    "id": "f4547b0b6f",
+    "title": "국회 금융입법 본격화…해킹 과징금·ESG·디지털자산법 주목",
+    "url": "https://www.yna.co.kr/view/AKR20261205052700002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 06:55",
+    "published_iso": "2026-12-06T06:55:00+09:00",
+    "sort_key": 1796507700.0,
+    "excerpt": "(서울=연합뉴스) 강수련 기자 = 국회가 내년도 예산안을 법정시한 내에 처리하면서 해킹 사고에 대한 금융사 책임 강화와 ESG(환경·사회·지배구...",
+    "matched": [],
+    "analysis": {
+     "summary": "국회가 금융사 해킹 과징금 강화, ESG 공시, 디지털자산법 등 금융 입법을 본격 논의한다.",
+     "impact": "입법이 확정되면 금융사 비용과 가상자산 업계 규율이 달라질 수 있다. 아직 논의 단계.",
+     "affected": "은행·증권, 가상자산 거래소"
+    }
+   },
+   {
+    "id": "c41827c240",
+    "title": "내년 조선업계 수주 17%↓ 전망…발주량 줄고 중국과 경쟁 심화",
+    "url": "https://www.yna.co.kr/view/AKR20261204142200003",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 06:47",
+    "published_iso": "2026-12-06T06:47:00+09:00",
+    "sort_key": 1796507220.0,
+    "excerpt": "(서울=연합뉴스) 임성호 기자 = 국내 조선업계의 내년 선박 수주 규모가 세계적인 발주 감소 흐름과 중국 업체와의 경쟁이 심화하는 영향으로 올해...",
+    "matched": [],
+    "analysis": {
+     "summary": "국내 조선업계의 내년 수주가 세계 발주 감소와 중국과의 경쟁으로 올해보다 17% 줄 것으로 전망됐다.",
+     "impact": "수주 감소 전망은 조선주 주가에 부담. 다만 이미 쌓인 수주 잔고로 실적은 당분간 유지될 수 있다.",
+     "affected": "HD한국조선해양·한화오션·삼성중공업 등 조선주",
+     "important": true,
+     "important_tag": "산업·실적",
+     "why_important": "내년 조선 수주 17% 감소 전망으로 또 다른 국내 주도 업종인 조선의 성장 둔화 신호"
+    }
+   },
+   {
+    "id": "57b349263a",
+    "title": "금융당국, 입출금 적은 코인업체에 '100% 콜드월렛' 권고",
+    "url": "https://www.yna.co.kr/view/AKR20261205049000002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 06:45",
+    "published_iso": "2026-12-06T06:45:01+09:00",
+    "sort_key": 1796507101.0,
+    "excerpt": "(서울=연합뉴스) 유동현 기자 = 가상자산 거래소에서 해킹 사고가 잇따르자 금융당국이 입·출금 거래가 적은 가상자산사업자에게 이용자 자산의 10...",
+    "matched": [],
+    "analysis": {
+     "summary": "금융당국이 입출금이 적은 가상자산 사업자에게 이용자 자산 100%를 콜드월렛에 보관하라고 권고했다.",
+     "impact": "거래소 보안 비용이 늘 수 있으나 시장 영향은 제한적.",
+     "affected": "가상자산 거래소"
+    }
+   },
+   {
+    "id": "ca2d7dd437",
+    "title": "잘나가던 K방산 '고비'…수주 급감·시총 약 100조원 감소",
+    "url": "https://www.yna.co.kr/view/AKR20261205034600003",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 06:35",
+    "published_iso": "2026-12-06T06:35:00+09:00",
+    "sort_key": 1796506500.0,
+    "excerpt": "(서울=연합뉴스) 김윤구 기자 = 글로벌 군비 증강과 전쟁 특수에 힘입어 고속 성장해온 K-방산이 고비를 맞았다.",
+    "matched": [],
+    "analysis": {
+     "summary": "K방산이 수주 급감으로 시가총액이 약 100조 원 줄며 고비를 맞았다.",
+     "impact": "방산주의 고성장 기대가 꺾이고 있다는 신호. 코스피 주도주 하나가 약해지는 셈.",
+     "affected": "한화에어로스페이스·현대로템·LIG넥스원 등 방산주, 코스피",
+     "important": true,
+     "important_tag": "산업·실적",
+     "why_important": "코스피 주도주였던 방산이 수주 급감으로 시총 약 100조 원이 줄어 국내 증시 흐름에 영향"
+    }
+   },
+   {
+    "id": "88059fc184",
+    "title": "주식 접고 싶을 때 읽어라…흔들리는 계좌 지켜낼 생존법",
+    "url": "https://www.hankyung.com/article/202612049993i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/06 06:00",
+    "published_iso": "2026-12-06T06:00:05+09:00",
+    "sort_key": 1796504405.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "주식 투자가 힘들 때 계좌를 지키는 방법을 다룬 투자 칼럼.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "e004838cb9",
+    "title": "평균소득 7587만원의 착시…상위 20%가 전체 소득 절반 차지",
+    "url": "https://www.hankyung.com/article/2026120514747",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/05 20:48",
+    "published_iso": "2026-12-05T20:48:37+09:00",
+    "sort_key": 1796471317.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "우리나라 평균 소득 7,587만 원 이면에 상위 20%가 전체 소득의 절반을 차지하는 쏠림이 있다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "6dd5952fdd",
+    "title": "'물 반 참치 반'이면 뭐하나…손도 못 대던 어민들 '희소식'",
+    "url": "https://www.hankyung.com/article/2026120514387",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/05 20:03",
+    "published_iso": "2026-12-05T20:03:54+09:00",
+    "sort_key": 1796468634.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "참치 어획 규제 완화 등으로 어민에게 희소식이 생겼다는 기사.",
+     "impact": "시장 영향은 제한적",
+     "affected": "수산업"
+    }
+   },
+   {
+    "id": "70c2e89572",
+    "title": "명품도 위스키도 '파격 세일'…한국인 '쇼핑성지' 문 닫는다 [류은혁의 유통기한]",
+    "url": "https://www.hankyung.com/article/202612040864i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/05 20:00",
+    "published_iso": "2026-12-05T20:00:01+09:00",
+    "sort_key": 1796468401.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "한국인이 자주 찾던 해외 쇼핑 명소가 문을 닫으며 명품·위스키 할인 판매를 한다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "7d2e569428",
+    "title": "특별한 날에만 꺼내 마셨는데…요즘 한국인 푹 빠진 술 [권용훈의 트렌드워치]",
+    "url": "https://www.hankyung.com/article/202612023072i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/05 18:00",
+    "published_iso": "2026-12-05T18:00:01+09:00",
+    "sort_key": 1796461201.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "소주·맥주 대신 한국인이 즐겨 찾는 술(하이볼·위스키 등) 트렌드 기사.",
+     "impact": "시장 영향은 제한적",
+     "affected": "주류"
+    }
+   },
+   {
+    "id": "b8ebac042c",
+    "title": "공짜로 받은 컵을 2만원에?…줄서기 알바 등장한 스타벅스",
+    "url": "https://www.hankyung.com/article/2026120513217",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/05 15:30",
+    "published_iso": "2026-12-05T15:30:48+09:00",
+    "sort_key": 1796452248.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "스타벅스 증정 컵을 받으려 줄서기 아르바이트까지 등장했다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "42e69626ad",
+    "title": "\"이젠 차선도 알아서 바꾸네\"…아빠들의 드림카 직접 타보니 [신차털기]",
+    "url": "https://www.hankyung.com/article/202612049392g",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/05 14:57",
+    "published_iso": "2026-12-05T14:57:31+09:00",
+    "sort_key": 1796450251.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "차선 변경까지 스스로 하는 신형 패밀리카 시승기.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "f3f659e59d",
+    "title": "'60만원 vs 3900원'…크리스마스 앞두고 벌어진 가격 대전",
+    "url": "https://www.hankyung.com/article/2026120512937",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/05 14:54",
+    "published_iso": "2026-12-05T14:54:57+09:00",
+    "sort_key": 1796450097.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "크리스마스를 앞두고 고가 케이크와 초저가 케이크로 가격 경쟁이 갈린다.",
+     "impact": "시장 영향은 제한적. 소비 양극화 사례.",
+     "affected": "해당 없음"
+    }
+   }
+  ],
+  "해외 경제언론": [
+   {
+    "id": "6562201b97",
+    "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+    "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/06 04:59",
+    "published_iso": "2026-12-06T04:59:07+09:00",
+    "sort_key": 1796500747.0,
+    "excerpt": "When David Ellison needed someone to clean up his messy merger, he turned to Ynon Kreiz, a no-nonsense executive known for cost-cutting.",
+    "matched": [],
+    "analysis": {
+     "summary": "스카이댄스(파라마운트 합병사)가 비용 절감으로 유명한 이논 크라이츠를 공동 CEO로 앉혔다.",
+     "impact": "합병 후 구조조정·비용 절감이 강해질 수 있다는 뜻. 시장 전체 영향은 제한적.",
+     "affected": "파라마운트 스카이댄스(PSKY), 미디어"
+    }
+   },
+   {
+    "id": "41252b0086",
+    "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
+    "url": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/06 04:15",
+    "published_iso": "2026-12-06T04:15:45+09:00",
+    "sort_key": 1796498145.0,
+    "excerpt": "Smucker’s, which makes the peanut butter and jelly snacks, stoked worry among parents, athletes and others when it said it was struggling to keep up with demand.",
+    "matched": [],
+    "analysis": {
+     "summary": "스머커스가 인기 간식 언크러스터블 공급 부족 가능성을 알렸다.",
+     "impact": "수요가 생산을 넘을 만큼 강하다는 뜻이지만 회사 규모 대비 영향은 작다.",
+     "affected": "J.M. 스머커(SJM)"
+    }
+   },
+   {
+    "id": "4ddbfadb70",
+    "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+    "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+    "source": "CNBC Finance",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/06 01:58",
+    "published_iso": "2026-12-06T01:58:33+09:00",
+    "sort_key": 1796489913.0,
+    "excerpt": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+    "matched": [],
+    "analysis": {
+     "summary": "트럼프 대통령이 에너지 사업 인허가를 빠르게 하는 법에 서명했다.",
+     "impact": "송전망·발전소·파이프라인 건설 기간이 줄어 관련 기업에 긍정적일 수 있다.",
+     "affected": "전력·가스 유틸리티, 송전 건설, 에너지 인프라"
+    }
+   },
+   {
+    "id": "b6a8766972",
+    "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
+    "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/05 22:00",
+    "published_iso": "2026-12-05T22:00:07+09:00",
+    "sort_key": 1796475607.0,
+    "excerpt": "Team owners have different incentives.",
+    "matched": [],
+    "analysis": {
+     "summary": "미국 프로야구(MLB)가 직장 폐쇄에 들어갔고 사모펀드 등 월가 자본이 구단 소유에 얽혀 있다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "스포츠 미디어"
+    }
+   },
+   {
+    "id": "5683151c8f",
+    "title": "AI is changing the labor market — even if it’s not killing jobs",
+    "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+    "source": "CNBC Economy",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/05 22:00",
+    "published_iso": "2026-12-05T22:00:01+09:00",
+    "sort_key": 1796475601.0,
+    "excerpt": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+    "matched": [],
+    "analysis": {
+     "summary": "AI가 미국 일자리를 크게 없애지는 않았지만 채용 방식과 업무 시간 배분을 바꾸고 있다는 분석.",
+     "impact": "시장 영향은 제한적. 고용 둔화 원인을 둘러싼 논쟁에 참고할 자료.",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "84687ab76d",
+    "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
+    "url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/05 19:02",
+    "published_iso": "2026-12-05T19:02:06+09:00",
+    "sort_key": 1796464926.0,
+    "excerpt": "People have been racing to find insurance coverage against Monday’s enrollment deadline. Some have had to search for alternate plans because their initial choices were rejected under limits on membership.",
+    "matched": [],
+    "analysis": {
+     "summary": "미국 일부 민간 메디케어 보험의 가입 제한으로 고령층이 보험을 찾지 못하고 있다.",
+     "impact": "메디케어 어드밴티지 보험사들이 손실 줄이려 가입을 좁히는 흐름. 보험주에는 수익성 개선, 의료 서비스 수요에는 약간 부담.",
+     "affected": "유나이티드헬스·휴매나 등 건강보험, 재택 돌봄(ADUS) 간접"
+    }
+   },
+   {
+    "id": "212ebd8947",
+    "title": "Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’",
+    "url": "https://www.nytimes.com/2026/12/05/business/ps5-gta-6-sony-buyers.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/05 19:01",
+    "published_iso": "2026-12-05T19:01:54+09:00",
+    "sort_key": 1796464914.0,
+    "excerpt": "Fans waited more than a decade for the game, only to find that the consoles needed to play it are flying off shelves and selling for exorbitant sums online.",
+    "matched": [],
+    "analysis": {
+     "summary": "GTA6 출시로 플레이스테이션5가 품절되고 웃돈 거래가 늘었다.",
+     "impact": "소니 게임 부문과 게임 유통에 긍정적.",
+     "affected": "소니, 테이크투(TTWO), 게임 소매"
+    }
+   },
+   {
+    "id": "9d768a6de0",
+    "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+    "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/05 18:55",
+    "published_iso": "2026-12-05T18:55:43+09:00",
+    "sort_key": 1796464543.0,
+    "excerpt": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
+    "matched": [],
+    "analysis": {
+     "summary": "젠슨 황의 의회 청문회를 두고 중국에서 동정과 분노가 함께 나왔고, 미국에선 첨단 칩 통제 강화 합의가 굳어지고 있다.",
+     "impact": "대중 반도체 수출 통제가 더 강해질 가능성.",
+     "affected": "엔비디아, 반도체"
+    }
+   },
+   {
+    "id": "2da85b08bc",
+    "title": "Five Takeaways From Jensen Huang’s Closed-Door Congressional Testimony",
+    "url": "https://www.nytimes.com/2026/12/05/us/jensen-huang-house-transcript-takeaways.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/05 17:22",
+    "published_iso": "2026-12-05T17:22:37+09:00",
+    "sort_key": 1796458957.0,
+    "excerpt": "The House released a transcript of the nearly 11-hour testimony given on Tuesday by Mr. Huang, the embattled chief executive of Nvidia.",
+    "matched": [],
+    "analysis": {
+     "summary": "미 하원이 젠슨 황 엔비디아 CEO의 11시간 비공개 증언 기록을 공개했다. 핵심 내용 5가지 정리.",
+     "impact": "대중 칩 수출 통제를 놓고 의회 압박이 커지고 있음을 보여준다. 엔비디아의 중국 매출과 추가 규제 위험이 다시 부각될 수 있다.",
+     "affected": "엔비디아(NVDA), AMD 등 반도체, 나스닥",
+     "important": true,
+     "important_tag": "정책·무역",
+     "why_important": "엔비디아 CEO의 의회 증언 공개로 대중 반도체 수출 통제 강화 압력이 커져 AI 반도체 주가 변수가 됨"
+    }
+   }
   ]
+ },
+ "counts": {
+  "indices_ok": 8,
+  "indices_total": 8,
+  "stocks_ok": 9,
+  "stocks_total": 9,
+  "news": 33,
+  "news_new": 8
+ },
+ "errors": [
+  {
+   "stage": "news",
+   "target": "금융위원회 보도자료",
+   "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+  },
+  {
+   "stage": "news",
+   "target": "한국경제",
+   "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.hankyung.com/feed/economy"
+  }
+ ]
 }
