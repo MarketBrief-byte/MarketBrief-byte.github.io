@@ -1,0 +1,1213 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08 05:42",
+ "weekday": "화",
+ "site": {
+  "title": "오늘의 경제 한 장",
+  "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
+  "author": "asqwkl3215",
+  "timezone_label": "KST",
+  "base_url": "https://marketbrief-byte.github.io"
+ },
+ "indices": [
+  {
+   "name": "코스피",
+   "symbol": "^KS11",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 5223.94,
+   "prev_close": 5221.17,
+   "change": 2.77,
+   "change_pct": 0.05,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796641540,
+   "asof_date": null
+  },
+  {
+   "name": "코스닥",
+   "symbol": "^KQ11",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 707.27,
+   "prev_close": 736.55,
+   "change": -29.28,
+   "change_pct": -3.98,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796641540,
+   "asof_date": null
+  },
+  {
+   "name": "S&P 500",
+   "symbol": "^GSPC",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 7218.61,
+   "prev_close": 7344.73,
+   "change": -126.12,
+   "change_pct": -1.72,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796676166,
+   "asof_date": null
+  },
+  {
+   "name": "나스닥",
+   "symbol": "^IXIC",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 23812.58,
+   "prev_close": 24479.21,
+   "change": -666.63,
+   "change_pct": -2.72,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796676163,
+   "asof_date": null
+  },
+  {
+   "name": "원/달러",
+   "symbol": "KRW=X",
+   "unit": "원",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 1312.67,
+   "prev_close": 1323.98,
+   "change": -11.31,
+   "change_pct": -0.85,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796676159,
+   "asof_date": null
+  },
+  {
+   "name": "미 10년 국채",
+   "symbol": "^TNX",
+   "unit": "%",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 5.004,
+   "prev_close": 5.054,
+   "change": -0.05,
+   "change_pct": -0.99,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796673592,
+   "asof_date": null
+  },
+  {
+   "name": "WTI 유가",
+   "symbol": "CL=F",
+   "unit": "$",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 81.38,
+   "prev_close": 86.99,
+   "change": -5.61,
+   "change_pct": -6.45,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796675563,
+   "asof_date": null
+  },
+  {
+   "name": "금",
+   "symbol": "GC=F",
+   "unit": "$",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 3801.1,
+   "prev_close": 3679.5,
+   "change": 121.6,
+   "change_pct": 3.3,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796675564,
+   "asof_date": null
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "삼성전자",
+   "symbol": "005930.KS",
+   "unit": "",
+   "keywords": [
+    "삼성전자",
+    "Samsung Electronics",
+    "삼성 반도체"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 185500.0,
+   "prev_close": 191700.0,
+   "change": -6200.0,
+   "change_pct": -3.23,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796625028,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "SK하이닉스",
+   "symbol": "000660.KS",
+   "unit": "",
+   "keywords": [
+    "SK하이닉스",
+    "SK Hynix",
+    "하이닉스",
+    "HBM"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 1234000.0,
+   "prev_close": 1237000.0,
+   "change": -3000.0,
+   "change_pct": -0.24,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796625009,
+   "asof_date": null,
+   "news": [
+    {
+     "id": "298ab0dc8a",
+     "title": "마이크론 목표가 42%낮춘 번스타인…삼성·SK하이닉스와 달라진 운명?",
+     "url": "https://www.hankyung.com/article/202612075225i",
+     "source": "한국경제",
+     "published_kst": "12/07 23:47"
+    }
+   ]
+  },
+  {
+   "name": "현대차",
+   "symbol": "005380.KS",
+   "unit": "",
+   "keywords": [
+    "현대차",
+    "현대자동차",
+    "Hyundai Motor"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 268000.0,
+   "prev_close": 282000.0,
+   "change": -14000.0,
+   "change_pct": -4.96,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796625021,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "LG에너지솔루션",
+   "symbol": "373220.KS",
+   "unit": "",
+   "keywords": [
+    "LG에너지솔루션",
+    "LG Energy Solution",
+    "이차전지",
+    "배터리"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 302000.0,
+   "prev_close": 321000.0,
+   "change": -19000.0,
+   "change_pct": -5.92,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796625026,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "NAVER",
+   "symbol": "035420.KS",
+   "unit": "",
+   "keywords": [
+    "네이버",
+    "NAVER"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 161300.0,
+   "prev_close": 164200.0,
+   "change": -2900.0,
+   "change_pct": -1.77,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796625021,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "엔비디아",
+   "symbol": "NVDA",
+   "unit": "",
+   "keywords": [
+    "엔비디아",
+    "Nvidia",
+    "NVDA"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 130.095,
+   "prev_close": 152.55,
+   "change": -22.455,
+   "change_pct": -14.72,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796676167,
+   "asof_date": null,
+   "news": [
+    {
+     "id": "e189c798d4",
+     "title": "합병무산에 실망한 테슬라 투자자...엔비디아 사태까지 겹치며 산타랠리 위협 [박신영의 개장전 요것만]",
+     "url": "https://www.hankyung.com/article/202612085266i",
+     "source": "한국경제",
+     "published_kst": "12/08 02:39"
+    },
+    {
+     "id": "9b6061cc78",
+     "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+     "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "published_kst": "12/08 02:49"
+    },
+    {
+     "id": "c70988c61d",
+     "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+     "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+     "source": "NYT Business",
+     "published_kst": "12/08 00:18"
+    }
+   ]
+  },
+  {
+   "name": "애플",
+   "symbol": "AAPL",
+   "unit": "",
+   "keywords": [
+    "애플",
+    "Apple",
+    "AAPL"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 348.57,
+   "prev_close": 354.0,
+   "change": -5.43,
+   "change_pct": -1.53,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796676167,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "테슬라",
+   "symbol": "TSLA",
+   "unit": "",
+   "keywords": [
+    "테슬라",
+    "Tesla",
+    "TSLA"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 368.16,
+   "prev_close": 413.73,
+   "change": -45.57,
+   "change_pct": -11.01,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796676167,
+   "asof_date": null,
+   "news": [
+    {
+     "id": "e189c798d4",
+     "title": "합병무산에 실망한 테슬라 투자자...엔비디아 사태까지 겹치며 산타랠리 위협 [박신영의 개장전 요것만]",
+     "url": "https://www.hankyung.com/article/202612085266i",
+     "source": "한국경제",
+     "published_kst": "12/08 02:39"
+    },
+    {
+     "id": "25cac1f17b",
+     "title": "테슬라 몸값 너무 비쌌나…사상최대규모 스페이스X와 합병 무산",
+     "url": "https://www.hankyung.com/article/202612075156i",
+     "source": "한국경제",
+     "published_kst": "12/07 21:18"
+    },
+    {
+     "id": "d78c8723b8",
+     "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+     "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+     "source": "NYT Business",
+     "published_kst": "12/08 03:01"
+    },
+    {
+     "id": "01549ef386",
+     "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "published_kst": "12/07 23:50"
+    },
+    {
+     "id": "032bd84405",
+     "title": "Gaming Out the Fates of SpaceX and Tesla",
+     "url": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html",
+     "source": "NYT Business",
+     "published_kst": "12/07 21:57"
+    }
+   ]
+  },
+  {
+   "name": "마이크로소프트",
+   "symbol": "MSFT",
+   "unit": "",
+   "keywords": [
+    "마이크로소프트",
+    "Microsoft",
+    "MSFT"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 458.17,
+   "prev_close": 487.2,
+   "change": -29.03,
+   "change_pct": -5.96,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1796676166,
+   "asof_date": null,
+   "news": []
+  }
+ ],
+ "news": [
+  {
+   "id": "632f33139c",
+   "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+   "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+   "source": "CNBC Finance",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/08 05:14",
+   "published_iso": "2026-12-08T05:14:20+09:00",
+   "sort_key": 1796674460.0,
+   "excerpt": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
+   "matched": []
+  },
+  {
+   "id": "25dd2bdfa6",
+   "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
+   "url": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/08 03:24",
+   "published_iso": "2026-12-08T03:24:15+09:00",
+   "sort_key": 1796667855.0,
+   "excerpt": "The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration’s rollback of regulations.",
+   "matched": []
+  },
+  {
+   "id": "d78c8723b8",
+   "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+   "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/08 03:01",
+   "published_iso": "2026-12-08T03:01:29+09:00",
+   "sort_key": 1796666489.0,
+   "excerpt": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
+   "matched": [
+    "TSLA"
+   ]
+  },
+  {
+   "id": "9b6061cc78",
+   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/08 02:49",
+   "published_iso": "2026-12-08T02:49:22+09:00",
+   "sort_key": 1796665762.0,
+   "excerpt": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+   "matched": [
+    "NVDA"
+   ]
+  },
+  {
+   "id": "e189c798d4",
+   "title": "합병무산에 실망한 테슬라 투자자...엔비디아 사태까지 겹치며 산타랠리 위협 [박신영의 개장전 요것만]",
+   "url": "https://www.hankyung.com/article/202612085266i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/08 02:39",
+   "published_iso": "2026-12-08T02:39:05+09:00",
+   "sort_key": 1796665145.0,
+   "excerpt": "",
+   "matched": [
+    "NVDA",
+    "TSLA"
+   ]
+  },
+  {
+   "id": "557cfc8012",
+   "title": "2026년 12월 물가연동국고채 종목별 연동계수",
+   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080159",
+   "source": "재정경제부 보도자료",
+   "group": "국내 정책당국",
+   "lang": "ko",
+   "published_kst": "12/08 02:24",
+   "published_iso": "2026-12-08T02:24:38+09:00",
+   "sort_key": 1796664278.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "4aeb858f35",
+   "title": "A24, the Studio Behind ‘You Can See Everything,’ Raises $400 Million",
+   "url": "https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/08 01:12",
+   "published_iso": "2026-12-08T01:12:31+09:00",
+   "sort_key": 1796659951.0,
+   "excerpt": "The new fund-raising round valued A24, which also made the highly profitable horror movie “Backrooms,” at about $5 billion.",
+   "matched": []
+  },
+  {
+   "id": "c70988c61d",
+   "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+   "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/08 00:18",
+   "published_iso": "2026-12-08T00:18:30+09:00",
+   "sort_key": 1796656710.0,
+   "excerpt": "Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.",
+   "matched": [
+    "NVDA"
+   ]
+  },
+  {
+   "id": "9039027b50",
+   "title": "美 \"韓, 대미투자금 76억달러 연내 추가 송금하라\"",
+   "url": "https://www.hankyung.com/article/2026120752321",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/08 00:08",
+   "published_iso": "2026-12-08T00:08:58+09:00",
+   "sort_key": 1796656138.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "1b89eeee62",
+   "title": "‘The Odyssey’ Leads Golden Globe Nominations",
+   "url": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/08 00:06",
+   "published_iso": "2026-12-08T00:06:46+09:00",
+   "sort_key": 1796656006.0,
+   "excerpt": "Christopher Nolan’s adaptation of Homer’s monumental poem received nine nods. “La Bola Negra” and “The Invite” received seven nominations each.",
+   "matched": []
+  },
+  {
+   "id": "01549ef386",
+   "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+   "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/07 23:50",
+   "published_iso": "2026-12-07T23:50:45+09:00",
+   "sort_key": 1796655045.0,
+   "excerpt": "A combination of the two companies would have marked one of the largest mergers in history.",
+   "matched": [
+    "TSLA"
+   ]
+  },
+  {
+   "id": "298ab0dc8a",
+   "title": "마이크론 목표가 42%낮춘 번스타인…삼성·SK하이닉스와 달라진 운명?",
+   "url": "https://www.hankyung.com/article/202612075225i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/07 23:47",
+   "published_iso": "2026-12-07T23:47:16+09:00",
+   "sort_key": 1796654836.0,
+   "excerpt": "",
+   "matched": [
+    "000660.KS"
+   ]
+  },
+  {
+   "id": "dbec565819",
+   "title": "New York Times Co. to Buy Letterboxd for $330 Million",
+   "url": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/07 23:26",
+   "published_iso": "2026-12-07T23:26:45+09:00",
+   "sort_key": 1796653605.0,
+   "excerpt": "The Times said the platform would remain free for the millions of movie lovers who use it to share film reviews and recommendations.",
+   "matched": []
+  },
+  {
+   "id": "c7da251580",
+   "title": "LG엔솔, 사이버공격에 초유의 공장 셧다운 후 재가동 수순(종합3보)",
+   "url": "https://www.yna.co.kr/view/AKR20261207138751003",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/07 22:37",
+   "published_iso": "2026-12-07T22:37:20+09:00",
+   "sort_key": 1796650640.0,
+   "excerpt": "(서울=연합뉴스) 조성흠 박초롱 송정은 김민지 기자 = LG에너지솔루션이 랜섬웨어로 추정되는 사이버 공격을 받은 뒤 전 세계 생산라인 가동을 중...",
+   "matched": []
+  },
+  {
+   "id": "9be2345511",
+   "title": "금값 떨어져도 실물 금괴 사들이는 세계 부자들…왜?",
+   "url": "https://www.hankyung.com/article/202612075190i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/07 22:26",
+   "published_iso": "2026-12-07T22:26:15+09:00",
+   "sort_key": 1796649975.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "032bd84405",
+   "title": "Gaming Out the Fates of SpaceX and Tesla",
+   "url": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/07 21:57",
+   "published_iso": "2026-12-07T21:57:15+09:00",
+   "sort_key": 1796648235.0,
+   "excerpt": "The two companies ended deal talks amid concerns about valuation and other issues. But is it really the end for a merger?",
+   "matched": [
+    "TSLA"
+   ]
+  },
+  {
+   "id": "ebf85f903e",
+   "title": "\"월 255만원이면 될 줄 알았는데\"…노후 생활비 계산해보니",
+   "url": "https://www.hankyung.com/article/2026120751587",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/07 21:25",
+   "published_iso": "2026-12-07T21:25:27+09:00",
+   "sort_key": 1796646327.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "25cac1f17b",
+   "title": "테슬라 몸값 너무 비쌌나…사상최대규모 스페이스X와 합병 무산",
+   "url": "https://www.hankyung.com/article/202612075156i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/07 21:18",
+   "published_iso": "2026-12-07T21:18:31+09:00",
+   "sort_key": 1796645911.0,
+   "excerpt": "",
+   "matched": [
+    "TSLA"
+   ]
+  },
+  {
+   "id": "b93f8e6118",
+   "title": "\"이런 것까지 판다고?\"…'배달앱' 켰다가 깜짝 놀란 이유 [트렌드+]",
+   "url": "https://www.hankyung.com/article/202612074381g",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/07 21:00",
+   "published_iso": "2026-12-07T21:00:06+09:00",
+   "sort_key": 1796644806.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "f512b9ecaa",
+   "title": "AI의 암호해독능력 어느 정도길래…美,암호화연구까지 규제",
+   "url": "https://www.hankyung.com/article/202612075109i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/07 20:48",
+   "published_iso": "2026-12-07T20:48:18+09:00",
+   "sort_key": 1796644098.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "0e4db76812",
+   "title": "한준호, 공개 사과에도 잇단 새 의혹…청문회 앞두고 논란 확산(종합)",
+   "url": "https://www.yna.co.kr/view/AKR20261207135451530",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/07 20:08",
+   "published_iso": "2026-12-07T20:08:38+09:00",
+   "sort_key": 1796641718.0,
+   "excerpt": "(서울=연합뉴스) 송진원 홍준석 기자 = 한준호 행정안전부 장관 후보자가 학력과 이력을 둘러싼 각종 의혹에 대해 공개 사과하며 인사청문회에서 검...",
+   "matched": []
+  },
+  {
+   "id": "41f2827811",
+   "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+   "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/07 19:47",
+   "published_iso": "2026-12-07T19:47:52+09:00",
+   "sort_key": 1796640472.0,
+   "excerpt": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+   "matched": []
+  },
+  {
+   "id": "f8ee5cfbb2",
+   "title": "근로복지공단, 파업 직전 임협 잠정합의…총인건비 4.0% 내 인상",
+   "url": "https://www.yna.co.kr/view/AKR20261207157600530",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/07 19:19",
+   "published_iso": "2026-12-07T19:19:36+09:00",
+   "sort_key": 1796638776.0,
+   "excerpt": "(서울=연합뉴스) 한혜원 기자 = 근로복지공단 노사가 노조의 무기한 전면 파업을 하루 앞둔 7일 2026년도 임금 협약에 잠정 합의했다.",
+   "matched": []
+  },
+  {
+   "id": "c89acc35ac",
+   "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+   "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/07 19:03",
+   "published_iso": "2026-12-07T19:03:01+09:00",
+   "sort_key": 1796637781.0,
+   "excerpt": "Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank’s strategy to tame inflation.",
+   "matched": []
+  },
+  {
+   "id": "33b8612a76",
+   "title": "우박·호우 피해 5천969㏊…농식품부, 긴급 복구 지원",
+   "url": "https://www.yna.co.kr/view/AKR20261207155700030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/07 18:52",
+   "published_iso": "2026-12-07T18:52:21+09:00",
+   "sort_key": 1796637141.0,
+   "excerpt": "(서울=연합뉴스) 한주홍 기자 = 농림축산식품부는 7일 제주 지역 우박 피해 현장을 찾아 농작물 피해 상황과 감귤 수급 상황을 점검했다고 밝혔다...",
+   "matched": []
+  },
+  {
+   "id": "bf5fdf0570",
+   "title": "자본시장대전환위, '의무공개매수 50%+1주' 제동…입법 변수",
+   "url": "https://www.yna.co.kr/view/AKR20261207151100002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/07 18:07",
+   "published_iso": "2026-12-07T18:07:21+09:00",
+   "sort_key": 1796634441.0,
+   "excerpt": "(서울=연합뉴스) 강수련 김지연 강류나 기자 = 자본시장대전환위원회(자대위)가 국회에서 논의 중인 &apos;50%+1주&apos; 방식의 의무공개매수 제도에 대...",
+   "matched": []
+  },
+  {
+   "id": "66384c0afc",
+   "title": "뇌출혈·심근경색 내세운 오메가3 공포마케팅에 '주의'",
+   "url": "https://www.yna.co.kr/view/AKR20261207150800017",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/07 18:00",
+   "published_iso": "2026-12-07T18:00:52+09:00",
+   "sort_key": 1796634052.0,
+   "excerpt": "(서울=연합뉴스) 유현민 기자 = 뇌출혈과 심근경색 등 중대 질환에 대한 소비자의 불안감을 자극해 건강기능식품 구매를 유도한 홈쇼핑 방송들이 법...",
+   "matched": []
+  },
+  {
+   "id": "161e2dae1d",
+   "title": "폴라리스AI, 65억원 유상증자…㈜폴라리스세원에 제3자배정",
+   "url": "https://www.yna.co.kr/view/AKR20261207150500008",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/07 17:53",
+   "published_iso": "2026-12-07T17:53:31+09:00",
+   "sort_key": 1796633611.0,
+   "excerpt": "(서울=연합뉴스) 코스닥 상장사 폴라리스AI[039980]는 운영자금 등 약 65억원을 조달하고자 제3자배정 유상증자를 결정했다고 7일 공시했다...",
+   "matched": []
+  },
+  {
+   "id": "32473d89db",
+   "title": "AI 활용 부정행위 방지 가이드라인 배포, 공공기관 채용시험 대응 강화",
+   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080158",
+   "source": "재정경제부 보도자료",
+   "group": "국내 정책당국",
+   "lang": "ko",
+   "published_kst": "12/07 09:00",
+   "published_iso": "2026-12-07T09:00:00+09:00",
+   "sort_key": 1796601600.0,
+   "excerpt": "",
+   "matched": []
+  }
+ ],
+ "news_groups": {
+  "해외 경제언론": [
+   {
+    "id": "632f33139c",
+    "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+    "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+    "source": "CNBC Finance",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/08 05:14",
+    "published_iso": "2026-12-08T05:14:20+09:00",
+    "sort_key": 1796674460.0,
+    "excerpt": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
+    "matched": []
+   },
+   {
+    "id": "25dd2bdfa6",
+    "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
+    "url": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/08 03:24",
+    "published_iso": "2026-12-08T03:24:15+09:00",
+    "sort_key": 1796667855.0,
+    "excerpt": "The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration’s rollback of regulations.",
+    "matched": []
+   },
+   {
+    "id": "d78c8723b8",
+    "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+    "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/08 03:01",
+    "published_iso": "2026-12-08T03:01:29+09:00",
+    "sort_key": 1796666489.0,
+    "excerpt": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
+    "matched": [
+     "TSLA"
+    ]
+   },
+   {
+    "id": "9b6061cc78",
+    "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+    "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/08 02:49",
+    "published_iso": "2026-12-08T02:49:22+09:00",
+    "sort_key": 1796665762.0,
+    "excerpt": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+    "matched": [
+     "NVDA"
+    ]
+   },
+   {
+    "id": "4aeb858f35",
+    "title": "A24, the Studio Behind ‘You Can See Everything,’ Raises $400 Million",
+    "url": "https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/08 01:12",
+    "published_iso": "2026-12-08T01:12:31+09:00",
+    "sort_key": 1796659951.0,
+    "excerpt": "The new fund-raising round valued A24, which also made the highly profitable horror movie “Backrooms,” at about $5 billion.",
+    "matched": []
+   },
+   {
+    "id": "c70988c61d",
+    "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+    "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/08 00:18",
+    "published_iso": "2026-12-08T00:18:30+09:00",
+    "sort_key": 1796656710.0,
+    "excerpt": "Nvidia’s chief executive has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes.",
+    "matched": [
+     "NVDA"
+    ]
+   },
+   {
+    "id": "1b89eeee62",
+    "title": "‘The Odyssey’ Leads Golden Globe Nominations",
+    "url": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/08 00:06",
+    "published_iso": "2026-12-08T00:06:46+09:00",
+    "sort_key": 1796656006.0,
+    "excerpt": "Christopher Nolan’s adaptation of Homer’s monumental poem received nine nods. “La Bola Negra” and “The Invite” received seven nominations each.",
+    "matched": []
+   },
+   {
+    "id": "01549ef386",
+    "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+    "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/07 23:50",
+    "published_iso": "2026-12-07T23:50:45+09:00",
+    "sort_key": 1796655045.0,
+    "excerpt": "A combination of the two companies would have marked one of the largest mergers in history.",
+    "matched": [
+     "TSLA"
+    ]
+   },
+   {
+    "id": "dbec565819",
+    "title": "New York Times Co. to Buy Letterboxd for $330 Million",
+    "url": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/07 23:26",
+    "published_iso": "2026-12-07T23:26:45+09:00",
+    "sort_key": 1796653605.0,
+    "excerpt": "The Times said the platform would remain free for the millions of movie lovers who use it to share film reviews and recommendations.",
+    "matched": []
+   },
+   {
+    "id": "032bd84405",
+    "title": "Gaming Out the Fates of SpaceX and Tesla",
+    "url": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/07 21:57",
+    "published_iso": "2026-12-07T21:57:15+09:00",
+    "sort_key": 1796648235.0,
+    "excerpt": "The two companies ended deal talks amid concerns about valuation and other issues. But is it really the end for a merger?",
+    "matched": [
+     "TSLA"
+    ]
+   },
+   {
+    "id": "41f2827811",
+    "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+    "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/07 19:47",
+    "published_iso": "2026-12-07T19:47:52+09:00",
+    "sort_key": 1796640472.0,
+    "excerpt": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+    "matched": []
+   },
+   {
+    "id": "c89acc35ac",
+    "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+    "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/07 19:03",
+    "published_iso": "2026-12-07T19:03:01+09:00",
+    "sort_key": 1796637781.0,
+    "excerpt": "Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank’s strategy to tame inflation.",
+    "matched": []
+   }
+  ],
+  "국내 경제언론": [
+   {
+    "id": "e189c798d4",
+    "title": "합병무산에 실망한 테슬라 투자자...엔비디아 사태까지 겹치며 산타랠리 위협 [박신영의 개장전 요것만]",
+    "url": "https://www.hankyung.com/article/202612085266i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/08 02:39",
+    "published_iso": "2026-12-08T02:39:05+09:00",
+    "sort_key": 1796665145.0,
+    "excerpt": "",
+    "matched": [
+     "NVDA",
+     "TSLA"
+    ]
+   },
+   {
+    "id": "9039027b50",
+    "title": "美 \"韓, 대미투자금 76억달러 연내 추가 송금하라\"",
+    "url": "https://www.hankyung.com/article/2026120752321",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/08 00:08",
+    "published_iso": "2026-12-08T00:08:58+09:00",
+    "sort_key": 1796656138.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "298ab0dc8a",
+    "title": "마이크론 목표가 42%낮춘 번스타인…삼성·SK하이닉스와 달라진 운명?",
+    "url": "https://www.hankyung.com/article/202612075225i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/07 23:47",
+    "published_iso": "2026-12-07T23:47:16+09:00",
+    "sort_key": 1796654836.0,
+    "excerpt": "",
+    "matched": [
+     "000660.KS"
+    ]
+   },
+   {
+    "id": "c7da251580",
+    "title": "LG엔솔, 사이버공격에 초유의 공장 셧다운 후 재가동 수순(종합3보)",
+    "url": "https://www.yna.co.kr/view/AKR20261207138751003",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/07 22:37",
+    "published_iso": "2026-12-07T22:37:20+09:00",
+    "sort_key": 1796650640.0,
+    "excerpt": "(서울=연합뉴스) 조성흠 박초롱 송정은 김민지 기자 = LG에너지솔루션이 랜섬웨어로 추정되는 사이버 공격을 받은 뒤 전 세계 생산라인 가동을 중...",
+    "matched": []
+   },
+   {
+    "id": "9be2345511",
+    "title": "금값 떨어져도 실물 금괴 사들이는 세계 부자들…왜?",
+    "url": "https://www.hankyung.com/article/202612075190i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/07 22:26",
+    "published_iso": "2026-12-07T22:26:15+09:00",
+    "sort_key": 1796649975.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "ebf85f903e",
+    "title": "\"월 255만원이면 될 줄 알았는데\"…노후 생활비 계산해보니",
+    "url": "https://www.hankyung.com/article/2026120751587",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/07 21:25",
+    "published_iso": "2026-12-07T21:25:27+09:00",
+    "sort_key": 1796646327.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "25cac1f17b",
+    "title": "테슬라 몸값 너무 비쌌나…사상최대규모 스페이스X와 합병 무산",
+    "url": "https://www.hankyung.com/article/202612075156i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/07 21:18",
+    "published_iso": "2026-12-07T21:18:31+09:00",
+    "sort_key": 1796645911.0,
+    "excerpt": "",
+    "matched": [
+     "TSLA"
+    ]
+   },
+   {
+    "id": "b93f8e6118",
+    "title": "\"이런 것까지 판다고?\"…'배달앱' 켰다가 깜짝 놀란 이유 [트렌드+]",
+    "url": "https://www.hankyung.com/article/202612074381g",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/07 21:00",
+    "published_iso": "2026-12-07T21:00:06+09:00",
+    "sort_key": 1796644806.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "f512b9ecaa",
+    "title": "AI의 암호해독능력 어느 정도길래…美,암호화연구까지 규제",
+    "url": "https://www.hankyung.com/article/202612075109i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/07 20:48",
+    "published_iso": "2026-12-07T20:48:18+09:00",
+    "sort_key": 1796644098.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "0e4db76812",
+    "title": "한준호, 공개 사과에도 잇단 새 의혹…청문회 앞두고 논란 확산(종합)",
+    "url": "https://www.yna.co.kr/view/AKR20261207135451530",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/07 20:08",
+    "published_iso": "2026-12-07T20:08:38+09:00",
+    "sort_key": 1796641718.0,
+    "excerpt": "(서울=연합뉴스) 송진원 홍준석 기자 = 한준호 행정안전부 장관 후보자가 학력과 이력을 둘러싼 각종 의혹에 대해 공개 사과하며 인사청문회에서 검...",
+    "matched": []
+   },
+   {
+    "id": "f8ee5cfbb2",
+    "title": "근로복지공단, 파업 직전 임협 잠정합의…총인건비 4.0% 내 인상",
+    "url": "https://www.yna.co.kr/view/AKR20261207157600530",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/07 19:19",
+    "published_iso": "2026-12-07T19:19:36+09:00",
+    "sort_key": 1796638776.0,
+    "excerpt": "(서울=연합뉴스) 한혜원 기자 = 근로복지공단 노사가 노조의 무기한 전면 파업을 하루 앞둔 7일 2026년도 임금 협약에 잠정 합의했다.",
+    "matched": []
+   },
+   {
+    "id": "33b8612a76",
+    "title": "우박·호우 피해 5천969㏊…농식품부, 긴급 복구 지원",
+    "url": "https://www.yna.co.kr/view/AKR20261207155700030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/07 18:52",
+    "published_iso": "2026-12-07T18:52:21+09:00",
+    "sort_key": 1796637141.0,
+    "excerpt": "(서울=연합뉴스) 한주홍 기자 = 농림축산식품부는 7일 제주 지역 우박 피해 현장을 찾아 농작물 피해 상황과 감귤 수급 상황을 점검했다고 밝혔다...",
+    "matched": []
+   },
+   {
+    "id": "bf5fdf0570",
+    "title": "자본시장대전환위, '의무공개매수 50%+1주' 제동…입법 변수",
+    "url": "https://www.yna.co.kr/view/AKR20261207151100002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/07 18:07",
+    "published_iso": "2026-12-07T18:07:21+09:00",
+    "sort_key": 1796634441.0,
+    "excerpt": "(서울=연합뉴스) 강수련 김지연 강류나 기자 = 자본시장대전환위원회(자대위)가 국회에서 논의 중인 &apos;50%+1주&apos; 방식의 의무공개매수 제도에 대...",
+    "matched": []
+   },
+   {
+    "id": "66384c0afc",
+    "title": "뇌출혈·심근경색 내세운 오메가3 공포마케팅에 '주의'",
+    "url": "https://www.yna.co.kr/view/AKR20261207150800017",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/07 18:00",
+    "published_iso": "2026-12-07T18:00:52+09:00",
+    "sort_key": 1796634052.0,
+    "excerpt": "(서울=연합뉴스) 유현민 기자 = 뇌출혈과 심근경색 등 중대 질환에 대한 소비자의 불안감을 자극해 건강기능식품 구매를 유도한 홈쇼핑 방송들이 법...",
+    "matched": []
+   },
+   {
+    "id": "161e2dae1d",
+    "title": "폴라리스AI, 65억원 유상증자…㈜폴라리스세원에 제3자배정",
+    "url": "https://www.yna.co.kr/view/AKR20261207150500008",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/07 17:53",
+    "published_iso": "2026-12-07T17:53:31+09:00",
+    "sort_key": 1796633611.0,
+    "excerpt": "(서울=연합뉴스) 코스닥 상장사 폴라리스AI[039980]는 운영자금 등 약 65억원을 조달하고자 제3자배정 유상증자를 결정했다고 7일 공시했다...",
+    "matched": []
+   }
+  ],
+  "국내 정책당국": [
+   {
+    "id": "557cfc8012",
+    "title": "2026년 12월 물가연동국고채 종목별 연동계수",
+    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080159",
+    "source": "재정경제부 보도자료",
+    "group": "국내 정책당국",
+    "lang": "ko",
+    "published_kst": "12/08 02:24",
+    "published_iso": "2026-12-08T02:24:38+09:00",
+    "sort_key": 1796664278.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "32473d89db",
+    "title": "AI 활용 부정행위 방지 가이드라인 배포, 공공기관 채용시험 대응 강화",
+    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080158",
+    "source": "재정경제부 보도자료",
+    "group": "국내 정책당국",
+    "lang": "ko",
+    "published_kst": "12/07 09:00",
+    "published_iso": "2026-12-07T09:00:00+09:00",
+    "sort_key": 1796601600.0,
+    "excerpt": "",
+    "matched": []
+   }
+  ]
+ },
+ "counts": {
+  "indices_ok": 8,
+  "indices_total": 8,
+  "stocks_ok": 9,
+  "stocks_total": 9,
+  "news": 29,
+  "news_new": 29
+ },
+ "errors": [
+  {
+   "stage": "news",
+   "target": "금융위원회 보도자료",
+   "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+  }
+ ]
+}
