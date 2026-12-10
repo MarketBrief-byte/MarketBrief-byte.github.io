@@ -1,2668 +1,2813 @@
 {
- "date": "2026-12-10",
- "generated_at": "2026-12-10 16:25",
- "weekday": "목",
- "site": {
-  "title": "오늘의 경제 한 장",
-  "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
-  "author": "asqwkl3215",
-  "timezone_label": "KST",
-  "base_url": "https://marketbrief-byte.github.io"
- },
- "indices": [
-  {
-   "name": "코스피",
-   "symbol": "^KS11",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 5351.09,
-   "prev_close": 5518.27,
-   "change": -167.18,
-   "change_pct": -3.03,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1796884370,
-   "asof_date": null
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10 16:25",
+  "weekday": "목",
+  "site": {
+    "title": "오늘의 경제 한 장",
+    "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
+    "author": "asqwkl3215",
+    "timezone_label": "KST",
+    "base_url": "https://marketbrief-byte.github.io"
   },
-  {
-   "name": "코스닥",
-   "symbol": "^KQ11",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 733.78,
-   "prev_close": 756.13,
-   "change": -22.35,
-   "change_pct": -2.96,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1796884360,
-   "asof_date": null
-  },
-  {
-   "name": "S&P 500",
-   "symbol": "^GSPC",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 7258.07,
-   "prev_close": 7401.26,
-   "change": -143.19,
-   "change_pct": -1.93,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1796853162,
-   "asof_date": null
-  },
-  {
-   "name": "나스닥",
-   "symbol": "^IXIC",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 24063.383,
-   "prev_close": 24689.01,
-   "change": -625.627,
-   "change_pct": -2.53,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1796854559,
-   "asof_date": null
-  },
-  {
-   "name": "원/달러",
-   "symbol": "KRW=X",
-   "unit": "원",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 1320.13,
-   "prev_close": 1316.39,
-   "change": 3.74,
-   "change_pct": 0.28,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1796887542,
-   "asof_date": null
-  },
-  {
-   "name": "미 10년 국채",
-   "symbol": "^TNX",
-   "unit": "%",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 4.937,
-   "prev_close": 5.076,
-   "change": -0.139,
-   "change_pct": -2.74,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1796846395,
-   "asof_date": null
-  },
-  {
-   "name": "WTI 유가",
-   "symbol": "CL=F",
-   "unit": "$",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 82.0,
-   "prev_close": 81.59,
-   "change": 0.41,
-   "change_pct": 0.5,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1796886941,
-   "asof_date": null
-  },
-  {
-   "name": "금",
-   "symbol": "GC=F",
-   "unit": "$",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 3800.3,
-   "prev_close": 3784.8,
-   "change": 15.5,
-   "change_pct": 0.41,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1796886943,
-   "asof_date": null
-  }
- ],
- "watchlist": [
-  {
-   "name": "삼성전자",
-   "symbol": "005930.KS",
-   "unit": "",
-   "keywords": [
-    "삼성전자",
-    "Samsung Electronics",
-    "삼성 반도체"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 186900.0,
-   "prev_close": 201000.0,
-   "change": -14100.0,
-   "change_pct": -7.01,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1796884210,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "SK하이닉스",
-   "symbol": "000660.KS",
-   "unit": "",
-   "keywords": [
-    "SK하이닉스",
-    "SK Hynix",
-    "하이닉스",
-    "HBM"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 1268000.0,
-   "prev_close": 1337000.0,
-   "change": -69000.0,
-   "change_pct": -5.16,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1796884210,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "현대차",
-   "symbol": "005380.KS",
-   "unit": "",
-   "keywords": [
-    "현대차",
-    "현대자동차",
-    "Hyundai Motor"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 278000.0,
-   "prev_close": 280000.0,
-   "change": -2000.0,
-   "change_pct": -0.71,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1796884211,
-   "asof_date": null,
-   "news": [
+  "indices": [
     {
-     "id": "8caa6e97da",
-     "title": "[단독] 현대차그룹, 1차 협력사 부품 관세 보전키로",
-     "url": "https://www.hankyung.com/article/202612101997i",
-     "source": "한국경제",
-     "published_kst": "12/10 14:38"
-    }
-   ]
-  },
-  {
-   "name": "LG에너지솔루션",
-   "symbol": "373220.KS",
-   "unit": "",
-   "keywords": [
-    "LG에너지솔루션",
-    "LG Energy Solution",
-    "이차전지",
-    "배터리"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 340000.0,
-   "prev_close": 326500.0,
-   "change": 13500.0,
-   "change_pct": 4.13,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1796884226,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "NAVER",
-   "symbol": "035420.KS",
-   "unit": "",
-   "keywords": [
-    "네이버",
-    "NAVER"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 164500.0,
-   "prev_close": 169600.0,
-   "change": -5100.0,
-   "change_pct": -3.01,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1796884214,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "엔비디아",
-   "symbol": "NVDA",
-   "unit": "",
-   "keywords": [
-    "엔비디아",
-    "Nvidia",
-    "NVDA"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 132.82,
-   "prev_close": 151.72,
-   "change": -18.9,
-   "change_pct": -12.46,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1796850001,
-   "asof_date": null,
-   "news": [
-    {
-     "id": "7cd768f985",
-     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "published_kst": "12/10 12:59"
+      "name": "코스피",
+      "symbol": "^KS11",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 5351.09,
+      "prev_close": 5518.27,
+      "change": -167.18,
+      "change_pct": -3.03,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1796884370,
+      "asof_date": null
     },
     {
-     "id": "60bb70f361",
-     "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-     "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "published_kst": "12/10 02:45"
-    }
-   ]
-  },
-  {
-   "name": "애플",
-   "symbol": "AAPL",
-   "unit": "",
-   "keywords": [
-    "애플",
-    "Apple",
-    "AAPL"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 352.27,
-   "prev_close": 350.95,
-   "change": 1.32,
-   "change_pct": 0.38,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1796850001,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "테슬라",
-   "symbol": "TSLA",
-   "unit": "",
-   "keywords": [
-    "테슬라",
-    "Tesla",
-    "TSLA"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 349.02,
-   "prev_close": 424.59,
-   "change": -75.57,
-   "change_pct": -17.8,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1796850000,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "마이크로소프트",
-   "symbol": "MSFT",
-   "unit": "",
-   "keywords": [
-    "마이크로소프트",
-    "Microsoft",
-    "MSFT"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 457.89,
-   "prev_close": 476.54,
-   "change": -18.65,
-   "change_pct": -3.91,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1796850001,
-   "asof_date": null,
-   "news": [
+      "name": "코스닥",
+      "symbol": "^KQ11",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 733.78,
+      "prev_close": 756.13,
+      "change": -22.35,
+      "change_pct": -2.96,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1796884360,
+      "asof_date": null
+    },
     {
-     "id": "313367b39e",
-     "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "published_kst": "12/10 04:05"
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 7258.07,
+      "prev_close": 7401.26,
+      "change": -143.19,
+      "change_pct": -1.93,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1796853162,
+      "asof_date": null
+    },
+    {
+      "name": "나스닥",
+      "symbol": "^IXIC",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 24063.383,
+      "prev_close": 24689.01,
+      "change": -625.627,
+      "change_pct": -2.53,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1796854559,
+      "asof_date": null
+    },
+    {
+      "name": "원/달러",
+      "symbol": "KRW=X",
+      "unit": "원",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 1320.13,
+      "prev_close": 1316.39,
+      "change": 3.74,
+      "change_pct": 0.28,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1796887542,
+      "asof_date": null
+    },
+    {
+      "name": "미 10년 국채",
+      "symbol": "^TNX",
+      "unit": "%",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 4.937,
+      "prev_close": 5.076,
+      "change": -0.139,
+      "change_pct": -2.74,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1796846395,
+      "asof_date": null
+    },
+    {
+      "name": "WTI 유가",
+      "symbol": "CL=F",
+      "unit": "$",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 82.0,
+      "prev_close": 81.59,
+      "change": 0.41,
+      "change_pct": 0.5,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1796886941,
+      "asof_date": null
+    },
+    {
+      "name": "금",
+      "symbol": "GC=F",
+      "unit": "$",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 3800.3,
+      "prev_close": 3784.8,
+      "change": 15.5,
+      "change_pct": 0.41,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1796886943,
+      "asof_date": null
     }
-   ]
-  }
- ],
- "news": [
-  {
-   "id": "f901ab573f",
-   "title": "[보도참고]아세안+3 거시경제조사기구(AMRO) 2026 한국 연례협의 결과 발표",
-   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080202",
-   "source": "재정경제부 보도자료",
-   "group": "국내 정책당국",
-   "lang": "ko",
-   "published_kst": "12/10 23:30",
-   "published_iso": "2026-12-10T23:30:00+09:00",
-   "sort_key": 1796913000.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "4d0d3d69ad",
-   "title": "확대 거시경제금융회의 개최",
-   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080200",
-   "source": "재정경제부 보도자료",
-   "group": "국내 정책당국",
-   "lang": "ko",
-   "published_kst": "12/10 19:45",
-   "published_iso": "2026-12-10T19:45:00+09:00",
-   "sort_key": 1796899500.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "fcbf374536",
-   "title": "무역협회, 2026 한-인도 비즈니스 포럼 개최",
-   "url": "https://www.yna.co.kr/view/AKR20261210160400003",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 16:18",
-   "published_iso": "2026-12-10T16:18:21+09:00",
-   "sort_key": 1796887101.0,
-   "excerpt": "(세종=연합뉴스) 김동호 기자 = 한국무역협회(KITA)는 10일 서울 강남구 삼성동 트레이드타워에서 산업통상부, 주한인도상공회의소(ICCK)와...",
-   "matched": []
-  },
-  {
-   "id": "dbe335b65e",
-   "title": "창원시의회, 경남·부산은행 합병 반대 건의안 채택",
-   "url": "https://www.yna.co.kr/view/AKR20261210157400052",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 16:18",
-   "published_iso": "2026-12-10T16:18:14+09:00",
-   "sort_key": 1796887094.0,
-   "excerpt": "(창원=연합뉴스) 김선경 기자 = 경남 창원시의회가 BNK금융지주가 검토하는 경남은행·부산은행 합병에 대해 반대 의견을 내고, 지역금융 독립성 ...",
-   "matched": []
-  },
-  {
-   "id": "b4c765d9bd",
-   "title": "우정사업본부, 3.2조 보유채 신탁 운용…위탁증권사 8곳 선정",
-   "url": "https://www.yna.co.kr/view/AKR20261210156400008",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 16:14",
-   "published_iso": "2026-12-10T16:14:16+09:00",
-   "sort_key": 1796886856.0,
-   "excerpt": "(서울=연합뉴스) 강수지 기자 = 우정사업본부(우본)가 보유 채권을 증권사에 맡겨 운용하는 유가증권신탁을 10일 시작했다.",
-   "matched": []
-  },
-  {
-   "id": "fa40a3668c",
-   "title": "배민 라이더 시민 점검단, 올해 도로 위험 9천653건 제보",
-   "url": "https://www.yna.co.kr/view/AKR20261210156700030",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 16:10",
-   "published_iso": "2026-12-10T16:10:49+09:00",
-   "sort_key": 1796886649.0,
-   "excerpt": "(서울=연합뉴스) 홍국기 기자 = 배달의민족 물류 서비스를 전담하는 우아한청년들은 한국교통안전공단(TS)과 &apos;2026 라이더 도로 안전 시민 점...",
-   "matched": []
-  },
-  {
-   "id": "91aaf5d9e7",
-   "title": "코스피, 美반도체 강세에 1.7% 상승 5,351 마감…코스닥 1%대↑(종합)",
-   "url": "https://www.yna.co.kr/view/AKR20261210149451008",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 16:04",
-   "published_iso": "2026-12-10T16:04:37+09:00",
-   "sort_key": 1796886277.0,
-   "excerpt": "(서울=연합뉴스) 임은진 기자 = 10일 코스피가 미국 반도체주 강세 영향에 2%가까이 상승, 5,300선을 회복한 채 장을 마감했다.",
-   "matched": []
-  },
-  {
-   "id": "3aa14f249d",
-   "title": "'채용과정서 AI에 어디까지 맡길까'…정부, 시민 100명과 논의",
-   "url": "https://www.yna.co.kr/view/AKR20261209135600017",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 16:00",
-   "published_iso": "2026-12-10T16:00:02+09:00",
-   "sort_key": 1796886002.0,
-   "excerpt": "(서울=연합뉴스) 김미정 기자 = 정부가 기업체용 과정에서 인공지능(AI) 판단을 어디까지 허용할지 시민들과 논의한다.",
-   "matched": []
-  },
-  {
-   "id": "2985d3a1b5",
-   "title": "Frank Elderson: Interview with Milano Finanza",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "source": "유럽중앙은행(ECB)",
-   "group": "중앙은행·국제기구",
-   "lang": "en",
-   "published_kst": "12/10 16:00",
-   "published_iso": "2026-12-10T16:00:00+09:00",
-   "sort_key": 1796886000.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "f2d5405d51",
-   "title": "[특징주] 디앤디파마텍, 비만치료제 기술이전 해지 소식에 급락(종합)",
-   "url": "https://www.yna.co.kr/view/AKR20261210066851008",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 15:59",
-   "published_iso": "2026-12-10T15:59:18+09:00",
-   "sort_key": 1796885958.0,
-   "excerpt": "(서울=연합뉴스) 조현영 기자 = 글로벌 제약사와 체결했던 &apos;먹는 비만치료제&apos; 기술이전 계약을 해지한다고 밝힌 디앤디파마텍[347850]의 주가...",
-   "matched": []
-  },
-  {
-   "id": "1e3a1294a5",
-   "title": "NH증권 \"증권사 첫 전환금융 실행\"…저탄소 전환 지원 본격화",
-   "url": "https://www.yna.co.kr/view/AKR20261210154500008",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 15:58",
-   "published_iso": "2026-12-10T15:58:41+09:00",
-   "sort_key": 1796885921.0,
-   "excerpt": "(서울=연합뉴스) 김태종 기자 = NH투자증권[005940]이 증권사로는 처음 전환금융을 실행하고, 저탄소 전환 지원을 본격화했다.",
-   "matched": []
-  },
-  {
-   "id": "0f885df54e",
-   "title": "브로드컴 \"반도체 부품 확보 위해 공급업체에 선급금 지급\"",
-   "url": "https://www.hankyung.com/article/202612102050i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 15:19",
-   "published_iso": "2026-12-10T15:19:04+09:00",
-   "sort_key": 1796883544.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "7a146cbb23",
-   "title": "獨 반도체 장비사 트럼프 \"'전담 기술 팀' 강화해 현지 대응력 높일 것\"",
-   "url": "https://www.hankyung.com/article/202612101820i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 15:18",
-   "published_iso": "2026-12-10T15:18:53+09:00",
-   "sort_key": 1796883533.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "4a0138aa02",
-   "title": "아디다스 '핫아이템' 강남 매장엔 있고, 지방엔 없던 이유 있었다",
-   "url": "https://www.hankyung.com/article/202612102042i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 15:08",
-   "published_iso": "2026-12-10T15:08:52+09:00",
-   "sort_key": 1796882932.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "2f594b7f1c",
-   "title": "에이직랜드, 디노티시아서 AI 반도체 개발 218억 수주",
-   "url": "https://www.hankyung.com/article/202612102034i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 14:52",
-   "published_iso": "2026-12-10T14:52:57+09:00",
-   "sort_key": 1796881977.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "8caa6e97da",
-   "title": "[단독] 현대차그룹, 1차 협력사 부품 관세 보전키로",
-   "url": "https://www.hankyung.com/article/202612101997i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 14:38",
-   "published_iso": "2026-12-10T14:38:00+09:00",
-   "sort_key": 1796881080.0,
-   "excerpt": "",
-   "matched": [
-    "005380.KS"
-   ]
-  },
-  {
-   "id": "9d86c78a6d",
-   "title": "Honda Replaces C.E.O. After a Costly Bet on EVs Falters",
-   "url": "https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 14:25",
-   "published_iso": "2026-12-10T14:25:22+09:00",
-   "sort_key": 1796880322.0,
-   "excerpt": "Honda is bringing on a younger engineer to lead its turnaround efforts, though analysts warn the outgoing chief executive may remain in control behind the scenes.",
-   "matched": []
-  },
-  {
-   "id": "05d12cb3d8",
-   "title": "한은, 외화지준 이자 지급 6개월 연장해 내년 6월 종료",
-   "url": "https://www.hankyung.com/article/202612101925i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 14:16",
-   "published_iso": "2026-12-10T14:16:51+09:00",
-   "sort_key": 1796879811.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "cc3eb5c470",
-   "title": "[단독] 내주 韓·페루 방산협약…최대 2조 잠수함 수출",
-   "url": "https://www.hankyung.com/article/202612101856i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 14:14",
-   "published_iso": "2026-12-10T14:14:01+09:00",
-   "sort_key": 1796879641.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "656a721f61",
-   "title": "최근 두 달간 핀테크 40곳 해킹 피해…60억원 무단이체",
-   "url": "https://www.hankyung.com/article/202612101753i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 14:00",
-   "published_iso": "2026-12-10T14:00:03+09:00",
-   "sort_key": 1796878803.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "7cd768f985",
-   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 12:59",
-   "published_iso": "2026-12-10T12:59:52+09:00",
-   "sort_key": 1796875192.0,
-   "excerpt": "Huang's conduct has led to several investigations into Nvidia's operations.",
-   "matched": [
-    "NVDA"
-   ]
-  },
-  {
-   "id": "52b594bb6c",
-   "title": "Agriculture Department Opens Investigation Into Two Meatpackers",
-   "url": "https://www.nytimes.com/2026/12/09/business/meatpackers-beef-investigation-usda.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 09:19",
-   "published_iso": "2026-12-10T09:19:27+09:00",
-   "sort_key": 1796861967.0,
-   "excerpt": "Brooke Rollins, the secretary of agriculture, said the query would focus on whether JBS and National Beef complied with the Packers and Stockyards Act.",
-   "matched": []
-  },
-  {
-   "id": "3bdebd05fc",
-   "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-   "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 09:00",
-   "published_iso": "2026-12-10T09:00:10+09:00",
-   "sort_key": 1796860810.0,
-   "excerpt": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
-   "matched": []
-  },
-  {
-   "id": "f68c881d3b",
-   "title": "2026 글로벌 인프라 수주지원 협력 컨퍼런스 개최",
-   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080195",
-   "source": "재정경제부 보도자료",
-   "group": "국내 정책당국",
-   "lang": "ko",
-   "published_kst": "12/10 09:00",
-   "published_iso": "2026-12-10T09:00:00+09:00",
-   "sort_key": 1796860800.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "60763245f4",
-   "title": "생산세액공제 시행준비 TF 킥오프회의 개최",
-   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080203",
-   "source": "재정경제부 보도자료",
-   "group": "국내 정책당국",
-   "lang": "ko",
-   "published_kst": "12/10 09:00",
-   "published_iso": "2026-12-10T09:00:00+09:00",
-   "sort_key": 1796860800.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "a15da82e5c",
-   "title": "권대영 제1차관, 서비스산업총연합회 창립 14주년 기념행사 축사",
-   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080199",
-   "source": "재정경제부 보도자료",
-   "group": "국내 정책당국",
-   "lang": "ko",
-   "published_kst": "12/10 09:00",
-   "published_iso": "2026-12-10T09:00:00+09:00",
-   "sort_key": 1796860800.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "6eca1b2f31",
-   "title": "Waymos Clog a Miami Street, Blocking Driveways and Annoying Neighbors",
-   "url": "https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 08:12",
-   "published_iso": "2026-12-10T08:12:10+09:00",
-   "sort_key": 1796857930.0,
-   "excerpt": "Residents awoke early Monday to find about two dozen driverless taxis lined up in front of their homes as confused riders milled about. The company apologized for the “late-night disruption.”",
-   "matched": []
-  },
-  {
-   "id": "b5d66989a0",
-   "title": "Can $34,000 buy you a decent job in China? This family thought so",
-   "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 08:05",
-   "published_iso": "2026-12-10T08:05:22+09:00",
-   "sort_key": 1796857522.0,
-   "excerpt": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
-   "matched": []
-  },
-  {
-   "id": "2a408b34dd",
-   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-   "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-   "source": "CNBC Economy",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 07:59",
-   "published_iso": "2026-12-10T07:59:12+09:00",
-   "sort_key": 1796857152.0,
-   "excerpt": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
-   "matched": []
-  },
-  {
-   "id": "514e350bcc",
-   "title": "LH, 부천시 상대 '160억대 부당이득금 반환' 소송 패소",
-   "url": "https://www.yna.co.kr/view/AKR20261209126000065",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 07:17",
-   "published_iso": "2026-12-10T07:17:00+09:00",
-   "sort_key": 1796854620.0,
-   "excerpt": "(부천=연합뉴스) 최은지 기자 = 한국토지주택공사(LH)와 부천도시공사가 공공주택지구 개발 사업 과정에서 지방자치단체를 상대로 제기한 160억원...",
-   "matched": [],
-   "analysis": {
-    "summary": "LH와 부천도시공사가 부천시를 상대로 낸 160억 원대 부당이득금 반환 소송에서 졌다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "00fc809302",
-   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-   "source": "CNBC Finance",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 07:10",
-   "published_iso": "2026-12-10T07:10:57+09:00",
-   "sort_key": 1796854257.0,
-   "excerpt": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
-   "matched": [],
-   "analysis": {
-    "summary": "연준 금리 결정과 워시 의장 기자회견의 핵심 5가지. 연준은 0.25%p 올렸다.",
-    "impact": "시장 영향은 제한적. 아래 핵심 뉴스(금리 인상·추가 인상 신호)의 정리 기사.",
-    "affected": "미국 국채, 달러, 미국 증시 전반"
-   }
-  },
-  {
-   "id": "e32f05924b",
-   "title": "문화비 소득공제 \"소비 진작 효과 없다\"…축소·폐지 제언",
-   "url": "https://www.yna.co.kr/view/AKR20261209171300002",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 07:05",
-   "published_iso": "2026-12-10T07:05:00+09:00",
-   "sort_key": 1796853900.0,
-   "excerpt": "(세종=연합뉴스) 이미령 기자 = 2018년 도입된 문화비 소득공제가 가구의 문화비 지출을 늘리는 데 별다른 효과를 내지 못했다는 연구 결과가 ...",
-   "matched": [],
-   "analysis": {
-    "summary": "2018년 도입한 문화비 소득공제가 소비를 늘리지 못해 축소·폐지해야 한다는 연구.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "acfe24c65e",
-   "title": "Takeaways from the Fed’s meeting and decision to raise rates.",
-   "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 07:04",
-   "published_iso": "2026-12-10T07:04:33+09:00",
-   "sort_key": 1796853873.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "연준 회의와 금리 인상 결정 정리(같은 내용).",
-    "impact": "시장 영향은 제한적. 같은 내용 정리 기사.",
-    "affected": "미국 국채, 달러, 미국 증시 전반"
-   }
-  },
-  {
-   "id": "5072740c10",
-   "title": "[우분투칼럼] 아프리카 소비자의 일상으로 들어가는 K―소비재",
-   "url": "https://www.yna.co.kr/view/AKR20261207152400898",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 07:00",
-   "published_iso": "2026-12-10T07:00:04+09:00",
-   "sort_key": 1796853604.0,
-   "excerpt": "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 &apos;우분투 칼럼&apos;을 게재합니다. 우분투 칼럼에는 인류...",
-   "matched": [],
-   "analysis": {
-    "summary": "K-소비재가 아프리카 소비자 일상으로 들어가고 있다는 칼럼.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "aad6adbd04",
-   "title": "한미 금리차 다시 1%p…한은 내년에도 긴축 기조 이어갈 듯",
-   "url": "https://www.yna.co.kr/view/AKR20261210018900002",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 06:49",
-   "published_iso": "2026-12-10T06:49:27+09:00",
-   "sort_key": 1796852967.0,
-   "excerpt": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 미국 연방준비제도(연준·Fed)가 기준금리를 추가 인상하면서 한국과 미국의 금리 격차가 다시 1...",
-   "matched": [],
-   "analysis": {
-    "summary": "연준 추가 인상으로 한미 금리차가 다시 1%p로 벌어졌고, 한은은 내년에도 긴축을 이어갈 것으로 보인다.",
-    "impact": "금리차 확대는 원화 약세·외국인 자금 유출 압력. 한은 추가 인상 가능성이 커져 대출 금리와 내수에 부담.",
-    "affected": "원/달러 환율, 국내 금리, 은행주, 내수주",
-    "important": true,
-    "important_tag": "거시경제",
-    "why_important": "한미 금리차가 다시 1%p로 벌어져 원화 약세 압력과 한은 추가 긴축 가능성"
-   }
-  },
-  {
-   "id": "cb7d80155e",
-   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-   "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-   "source": "CNBC Economy",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 06:38",
-   "published_iso": "2026-12-10T06:38:45+09:00",
-   "sort_key": 1796852325.0,
-   "excerpt": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
-   "matched": [],
-   "analysis": {
-    "summary": "목요일 발표될 미국 소비자물가(CPI)는 전월 대비 0.1% 하락이 예상된다.",
-    "impact": "예상보다 높게 나오면 추가 인상 우려가 커지고, 낮으면 부담이 줄어든다. 오늘 밤 시장의 핵심 변수.",
-    "affected": "미국 국채, 미국 증시"
-   }
-  },
-  {
-   "id": "1bc291576e",
-   "title": "[팩트체크] 재정준칙 있다면 825조원 슈퍼예산 불가능?…과거 기준 살펴보니",
-   "url": "https://www.yna.co.kr/view/AKR20261204157700518",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 06:30",
-   "published_iso": "2026-12-10T06:30:01+09:00",
-   "sort_key": 1796851801.0,
-   "excerpt": "(서울=연합뉴스) 김은경 기자 = 내년도 정부 예산이 역대 최대인 825조원 규모로 확정되면서 재정준칙의 도입 필요성을 둘러싼 논쟁이 재점화했다...",
-   "matched": [],
-   "analysis": {
-    "summary": "재정준칙이 있었다면 825조 원 슈퍼 예산이 불가능했는지 따져본 팩트체크.",
-    "impact": "시장 영향은 제한적",
-    "affected": "국고채"
-   }
-  },
-  {
-   "id": "c94f4c9654",
-   "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
-   "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 06:22",
-   "published_iso": "2026-12-10T06:22:53+09:00",
-   "sort_key": 1796851373.0,
-   "excerpt": "Critics warn that the protectionist legislation, which must still pass the Senate, could hinder American automakers’ ability to compete internationally.",
-   "matched": [],
-   "analysis": {
-    "summary": "미국 하원이 중국산 자동차 판매 금지 법안을 통과시켰다. 상원 통과가 남았다.",
-    "impact": "중국 전기차의 미국 진출이 사실상 막힐 수 있다. 미국 완성차에는 보호막이지만 해외 경쟁력 약화 우려도 있다.",
-    "affected": "BYD 등 중국 완성차, 미국 완성차, 한국 자동차(반사 이익 가능)",
-    "important": true,
-    "important_tag": "정책·무역",
-    "why_important": "미 하원이 중국산 자동차 판매 금지 법안 통과 — 미중 자동차 무역 갈등 확대"
-   }
-  },
-  {
-   "id": "7bd338e592",
-   "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-   "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 06:05",
-   "published_iso": "2026-12-10T06:05:59+09:00",
-   "sort_key": 1796850359.0,
-   "excerpt": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-   "matched": [],
-   "analysis": {
-    "summary": "트럼프가 인하를 요구했지만 연준이 금리를 올렸다 — 대출 금리에 미치는 영향 설명.",
-    "impact": "시장 영향은 제한적. 금리 인상 해설 기사.",
-    "affected": "미국 모기지·소비자 대출"
-   }
-  },
-  {
-   "id": "153b7a9c43",
-   "title": "'40억 투자했는데 매출은 0원?'…사업도 못 해보고 문 닫았다 [차이나 워치]",
-   "url": "https://www.hankyung.com/article/202612090308i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 06:04",
-   "published_iso": "2026-12-10T06:04:02+09:00",
-   "sort_key": 1796850242.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "중국에서 40억 원을 투자하고도 매출 없이 문 닫은 사례를 다룬 칼럼.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "f171bfdd15",
-   "title": "[속보] 뉴욕증시, 매파 연준에도 장 막판 반등…국채금리 5% 하회",
-   "url": "https://www.hankyung.com/article/2026121005247",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 06:02",
-   "published_iso": "2026-12-10T06:02:44+09:00",
-   "sort_key": 1796850164.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "뉴욕증시가 매파적 연준에도 장 막판 반등했고, 국채금리는 5% 아래로 내려왔다.",
-    "impact": "인상이 이미 예상된 만큼 시장 충격은 제한적이었다는 뜻.",
-    "affected": "미국 증시, 미국 국채"
-   }
-  },
-  {
-   "id": "1724b988b0",
-   "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-   "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 06:02",
-   "published_iso": "2026-12-10T06:02:37+09:00",
-   "sort_key": 1796850157.0,
-   "excerpt": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-   "matched": [],
-   "analysis": {
-    "summary": "연준이 금리를 올리고 2027년에도 추가 인상 가능성을 시사했다. 트럼프는 높은 금리가 '매우 불공정하다'고 비판했다.",
-    "impact": "긴축이 내년까지 이어질 수 있다는 신호라 성장주·소형주와 대출 의존 업종에 부담. 대통령과 연준의 충돌도 변수.",
-    "affected": "미국 국채, 달러, 성장주, 소형주, 한국 환율",
-    "important": true,
-    "important_tag": "거시경제",
-    "why_important": "연준이 금리를 올리고 2027년 추가 인상까지 시사 — 대통령 압박에도 긴축 지속"
-   }
-  },
-  {
-   "id": "3cb6b62047",
-   "title": "6000원 국밥도 안 통했다…40년 맛집 결국 '눈물의 폐업'",
-   "url": "https://www.hankyung.com/article/2026120999621",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 06:00",
-   "published_iso": "2026-12-10T06:00:16+09:00",
-   "sort_key": 1796850016.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "6천 원 국밥도 버티지 못하고 40년 된 맛집이 폐업했다.",
-    "impact": "시장 영향은 제한적. 자영업 경기 부진 사례.",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "6ebc91e06f",
-   "title": "서울시, 소규모 공사까지 '공사손해보험' 확대",
-   "url": "https://www.yna.co.kr/view/AKR20261209167500004",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 06:00",
-   "published_iso": "2026-12-10T06:00:07+09:00",
-   "sort_key": 1796850007.0,
-   "excerpt": "(서울=연합뉴스) 김준태 기자 = 서울시는 신규 발주하는 공공 건설공사부터 공사손해보험 의무가입 대상을 중·소규모 건설공사까지 확대한다고 10일...",
-   "matched": [],
-   "analysis": {
-    "summary": "서울시가 공사손해보험 의무가입을 중·소규모 공공 공사까지 넓힌다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "손해보험"
-   }
-  },
-  {
-   "id": "a2ad3b1a45",
-   "title": "'사업 능력부터 키워라?'…올리브영·무신사, 대놓고 맞붙었다 [권용훈의 트렌드워치]",
-   "url": "https://www.hankyung.com/article/202612099457i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 06:00",
-   "published_iso": "2026-12-10T06:00:04+09:00",
-   "sort_key": 1796850004.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "올리브영과 무신사가 화장품 유통을 두고 공개적으로 맞붙었다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "CJ올리브영, 무신사"
-   }
-  },
-  {
-   "id": "84c7703126",
-   "title": "외부감사인 선임 기한 놓치면 지정 대상…금감원 안내",
-   "url": "https://www.yna.co.kr/view/AKR20261209163500002",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 06:00",
-   "published_iso": "2026-12-10T06:00:02+09:00",
-   "sort_key": 1796850002.0,
-   "excerpt": "(서울=연합뉴스) 강류나 기자 = 금융감독원이 연말 결산을 앞둔 기업들에 자산 규모와 상장 여부 등에 따라 외부감사인 선임 기한과 절차가 다른 ...",
-   "matched": [],
-   "analysis": {
-    "summary": "금감원이 연말 결산을 앞둔 기업에 외부감사인 선임 기한을 안내했다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "94b26ed4cb",
-   "title": "보험사 지급여력비율 2분기 연속 하락…생·손보 동반 하락",
-   "url": "https://www.yna.co.kr/view/AKR20261209165700002",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 06:00",
-   "published_iso": "2026-12-10T06:00:01+09:00",
-   "sort_key": 1796850001.0,
-   "excerpt": "(서울=연합뉴스) 강류나 기자 = 올해 3분기 주가 하락 등의 영향으로 생명보험사와 손해보험사의 지급여력비율(K-ICS)이 동반 하락했다.",
-   "matched": [],
-   "analysis": {
-    "summary": "3분기 주가 하락 등으로 생명·손해보험사 지급여력비율(K-ICS)이 2분기 연속 내렸다.",
-    "impact": "시장 영향은 제한적. 보험사 자본 여력이 줄고 있다는 신호.",
-    "affected": "보험주"
-   }
-  },
-  {
-   "id": "fa6c91f897",
-   "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "source": "CNBC Finance",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 05:57",
-   "published_iso": "2026-12-10T05:57:44+09:00",
-   "sort_key": 1796849864.0,
-   "excerpt": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
-   "matched": [],
-   "analysis": {
-    "summary": "더블라인 건들락 CEO가 연준의 추가 인상 신호 뒤 '전형적인 신용 악화 징후'가 보인다고 경고했다.",
-    "impact": "금리 인상이 이어지면 회사채·사모신용 부실이 커질 수 있다는 경고. 하이일드 채권과 부채 많은 기업에 부담.",
-    "affected": "하이일드 회사채, 사모신용, 부채 많은 기업",
-    "important": true,
-    "important_tag": "산업·실적",
-    "why_important": "건들락이 연준 추가 인상 뒤 신용 악화 징후 경고 — 회사채·사모신용 부실 위험"
-   }
-  },
-  {
-   "id": "4fcc11f448",
-   "title": "중국 올해 자동차 수출 첫 1천만대 돌파…2천억달러 눈앞",
-   "url": "https://www.yna.co.kr/view/AKR20261209168000003",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 05:55",
-   "published_iso": "2026-12-10T05:55:01+09:00",
-   "sort_key": 1796849701.0,
-   "excerpt": "(서울=연합뉴스) 김윤구 기자 = 중국의 자동차 수출량이 폭발적으로 늘면서 사상 처음으로 연간 1천만대를 돌파했다.",
-   "matched": [],
-   "analysis": {
-    "summary": "중국 자동차 수출이 올해 처음 1천만 대를 넘었다.",
-    "impact": "해외 시장에서 중국차와의 가격 경쟁이 더 치열해진다.",
-    "affected": "현대차·기아, 해외 완성차"
-   }
-  },
-  {
-   "id": "a6c2a6de02",
-   "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
-   "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 05:37",
-   "published_iso": "2026-12-10T05:37:20+09:00",
-   "sort_key": 1796848640.0,
-   "excerpt": "Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.",
-   "matched": [],
-   "analysis": {
-    "summary": "미국 11월 주택 판매가 물가와 높은 모기지 금리로 2010년 이후 최저로 떨어졌다.",
-    "impact": "주택 경기 급랭은 가구·건자재·인테리어 소비 둔화로 이어질 수 있다. 연준 추가 인상 시 더 악화될 수 있다.",
-    "affected": "주택건설·가구·건자재, 모기지, 미국 소비",
-    "important": true,
-    "important_tag": "거시경제",
-    "why_important": "미국 11월 주택 판매가 2010년 이후 최저 — 고금리가 실물 경기를 누르는 신호"
-   }
-  },
-  {
-   "id": "56ea5c8a8b",
-   "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-   "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 05:30",
-   "published_iso": "2026-12-10T05:30:14+09:00",
-   "sort_key": 1796848214.0,
-   "excerpt": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-   "matched": [],
-   "analysis": {
-    "summary": "영국 정부가 러시아에 굴착기를 팔았다는 의혹이 제기된 JCB를 행사에서 뺐다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "f707f66905",
-   "title": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
-   "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 05:10",
-   "published_iso": "2026-12-10T05:10:58+09:00",
-   "sort_key": 1796847058.0,
-   "excerpt": "In a unanimous decision, the justices cleared a path for a newsletter subscriber’s suit against a website covering college sports.",
-   "matched": [],
-   "analysis": {
-    "summary": "미국 대법원이 VHS 시대 법률이 인터넷 개인정보도 보호할 수 있다고 판결했다.",
-    "impact": "시장 영향은 제한적. 웹사이트 이용자 추적 관련 소송이 늘 수 있다.",
-    "affected": "온라인 광고·미디어"
-   }
-  },
-  {
-   "id": "b5c88266c5",
-   "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 04:19",
-   "published_iso": "2026-12-10T04:19:54+09:00",
-   "sort_key": 1796843994.0,
-   "excerpt": "Other personal information including names and dates of birth was compromised in the incident.",
-   "matched": [],
-   "analysis": {
-    "summary": "영국 투자 플랫폼 하그리브스 랜스다운이 사이버 공격으로 고객 정보를 도난당했다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "afbd815b8d",
-   "title": "Here is what changed in the new Fed statement",
-   "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
-   "source": "CNBC Economy",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 04:17",
-   "published_iso": "2026-12-10T04:17:00+09:00",
-   "sort_key": 1796843820.0,
-   "excerpt": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
-   "matched": [],
-   "analysis": {
-    "summary": "새 연준 성명서에서 바뀐 부분 비교.",
-    "impact": "시장 영향은 제한적",
-    "affected": "미국 국채, 달러, 미국 증시 전반"
-   }
-  },
-  {
-   "id": "6fc6ec59fe",
-   "title": "What a Fed rate increase means for credit cards, mortgages and more.",
-   "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 04:09",
-   "published_iso": "2026-12-10T04:09:07+09:00",
-   "sort_key": 1796843347.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "연준 금리 인상이 신용카드·모기지 등에 미치는 영향.",
-    "impact": "시장 영향은 제한적",
-    "affected": "미국 소비자 대출"
-   }
-  },
-  {
-   "id": "56296fe123",
-   "title": "Reading the Fed’s Projections Like a Pro.",
-   "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/how-to-read-the-feds-projections-like-a-pro",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 04:08",
-   "published_iso": "2026-12-10T04:08:18+09:00",
-   "sort_key": 1796843298.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "연준 경제 전망(점도표) 읽는 법.",
-    "impact": "시장 영향은 제한적",
-    "affected": "미국 국채, 달러, 미국 증시 전반"
-   }
-  },
-  {
-   "id": "e7014f0231",
-   "title": "The recent stock market slide complicates the Fed’s interest rate plan.",
-   "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 04:07",
-   "published_iso": "2026-12-10T04:07:49+09:00",
-   "sort_key": 1796843269.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "최근 증시 하락이 연준의 금리 계획을 복잡하게 만든다는 분석.",
-    "impact": "시장 영향은 제한적",
-    "affected": "미국 국채, 달러, 미국 증시 전반"
-   }
-  },
-  {
-   "id": "ee28a8915b",
-   "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
-   "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 04:05",
-   "published_iso": "2026-12-10T04:05:35+09:00",
-   "sort_key": 1796843135.0,
-   "excerpt": "Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”",
-   "matched": [],
-   "analysis": {
-    "summary": "트럼프는 낮은 금리를 원하지만 금리를 올리는 요인들을 정리한 기사. 경제학자 대부분은 트럼프 주장에 동의하지 않는다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "미국 국채, 달러, 미국 증시 전반"
-   }
-  },
-  {
-   "id": "313367b39e",
-   "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 04:05",
-   "published_iso": "2026-12-10T04:05:08+09:00",
-   "sort_key": 1796843108.0,
-   "excerpt": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-   "matched": [
-    "MSFT"
-   ],
-   "analysis": {
-    "summary": "영국 사이버보안센터가 마이크로소프트 소프트웨어 취약점 패치를 권고했다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "마이크로소프트"
-   }
-  },
-  {
-   "id": "7d23662968",
-   "title": "Federal Reserve issues FOMC statement",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "source": "연준(Fed) 보도자료",
-   "group": "중앙은행·국제기구",
-   "lang": "en",
-   "published_kst": "12/10 04:00",
-   "published_iso": "2026-12-10T04:00:00+09:00",
-   "sort_key": 1796842800.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "연준 FOMC 성명서 발표(원문).",
-    "impact": "시장 영향은 제한적",
-    "affected": "미국 국채, 달러, 미국 증시 전반"
-   }
-  },
-  {
-   "id": "df5e436ca7",
-   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-   "source": "연준(Fed) 보도자료",
-   "group": "중앙은행·국제기구",
-   "lang": "en",
-   "published_kst": "12/10 04:00",
-   "published_iso": "2026-12-10T04:00:00+09:00",
-   "sort_key": 1796842800.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "연준 12월 8~9일 FOMC 경제 전망 발표(원문).",
-    "impact": "시장 영향은 제한적",
-    "affected": "미국 국채, 달러, 미국 증시 전반"
-   }
-  },
-  {
-   "id": "60bb70f361",
-   "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-   "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 02:45",
-   "published_iso": "2026-12-10T02:45:48+09:00",
-   "sort_key": 1796838348.0,
-   "excerpt": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
-   "matched": [
-    "NVDA"
-   ],
-   "analysis": {
-    "summary": "메가스피드가 엔비디아 칩을 중국으로 빼돌린 혐의를 받는 인물과 관계가 없다고 부인했다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "엔비디아"
-   }
-  },
-  {
-   "id": "cc9e63466a",
-   "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
-   "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-   "source": "CNBC Economy",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/10 02:41",
-   "published_iso": "2026-12-10T02:41:15+09:00",
-   "sort_key": 1796838075.0,
-   "excerpt": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
-   "matched": [],
-   "analysis": {
-    "summary": "트럼프 압박이 커져도 워시 의장은 금리에서 다시 맞설 것이란 분석. CNBC 설문에서 워시의 통화정책 점수는 C+.",
-    "impact": "시장 영향은 제한적",
-    "affected": "미국 국채, 달러, 미국 증시 전반"
-   }
-  },
-  {
-   "id": "a25bec53a9",
-   "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-   "source": "유럽중앙은행(ECB)",
-   "group": "중앙은행·국제기구",
-   "lang": "en",
-   "published_kst": "12/10 02:30",
-   "published_iso": "2026-12-10T02:30:00+09:00",
-   "sort_key": 1796837400.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "유럽중앙은행 엘더슨 이사의 AI 시대 은행 회복력과 암호 위험 연설.",
-    "impact": "시장 영향은 제한적",
-    "affected": "유럽 은행"
-   }
-  },
-  {
-   "id": "8df69acf09",
-   "title": "KSP 업계 라운드 테이블 개최",
-   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080190",
-   "source": "재정경제부 보도자료",
-   "group": "국내 정책당국",
-   "lang": "ko",
-   "published_kst": "12/10 02:30",
-   "published_iso": "2026-12-10T02:30:00+09:00",
-   "sort_key": 1796837400.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "KSP 업계 라운드테이블 개최(보도자료).",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "13d8588abc",
-   "title": "LG엔솔 글로벌 공장 15곳 모두 재가동",
-   "url": "https://www.hankyung.com/article/2026120903791",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 02:03",
-   "published_iso": "2026-12-10T02:03:57+09:00",
-   "sort_key": 1796835837.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "LG에너지솔루션이 사이버 공격으로 멈췄던 글로벌 공장 15곳을 모두 재가동했다.",
-    "impact": "생산 중단이 사흘로 끝나 공급 차질 우려가 줄었다.",
-    "affected": "LG에너지솔루션, 배터리"
-   }
-  },
-  {
-   "id": "33b923dd97",
-   "title": "오늘밤 美금리인상보다 중요한 숫자…점도표로 내년 금리 읽기",
-   "url": "https://www.hankyung.com/article/202612090399i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/10 00:05",
-   "published_iso": "2026-12-10T00:05:20+09:00",
-   "sort_key": 1796828720.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "오늘 밤 금리 인상보다 점도표로 내년 금리 경로를 읽는 게 중요하다는 기사.",
-    "impact": "시장 영향은 제한적",
-    "affected": "미국 국채, 달러, 미국 증시 전반"
-   }
-  },
-  {
-   "id": "868e6564a2",
-   "title": "美 국민 절반 \"AI는 인류에 해롭다\"…젠슨 황에도 싸늘한 시선",
-   "url": "https://www.hankyung.com/article/202612090364i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/09 22:19",
-   "published_iso": "2026-12-09T22:19:22+09:00",
-   "sort_key": 1796822362.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "미국인 절반이 AI가 인류에 해롭다고 답했다는 조사.",
-    "impact": "시장 영향은 제한적",
-    "affected": "AI 업종"
-   }
-  },
-  {
-   "id": "74c6caeac6",
-   "title": "[속보] LG엔솔, 글로벌 공장 15곳 전부 생산 재개…중단 사흘만",
-   "url": "https://www.hankyung.com/article/2026120903727",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/09 22:18",
-   "published_iso": "2026-12-09T22:18:45+09:00",
-   "sort_key": 1796822325.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "[속보] LG엔솔 글로벌 공장 15곳 전부 생산 재개, 중단 사흘 만(같은 내용).",
-    "impact": "시장 영향은 제한적",
-    "affected": "LG에너지솔루션"
-   }
-  },
-  {
-   "id": "1021dcbb11",
-   "title": "무늬만 Made In Korea, 한국을 경유한 우회 수출 대응 방안 마련",
-   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080178",
-   "source": "재정경제부 보도자료",
-   "group": "국내 정책당국",
-   "lang": "ko",
-   "published_kst": "12/09 09:00",
-   "published_iso": "2026-12-09T09:00:00+09:00",
-   "sort_key": 1796774400.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "'메이드 인 코리아'로 위장한 우회 수출 대응 방안이 마련됐다.",
-    "impact": "시장 영향은 제한적. 미국 관세 회피용 원산지 세탁 단속 강화.",
-    "affected": "해당 없음"
-   }
-  }
- ],
- "news_groups": {
-  "국내 정책당국": [
-   {
-    "id": "f901ab573f",
-    "title": "[보도참고]아세안+3 거시경제조사기구(AMRO) 2026 한국 연례협의 결과 발표",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080202",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/10 23:30",
-    "published_iso": "2026-12-10T23:30:00+09:00",
-    "sort_key": 1796913000.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "4d0d3d69ad",
-    "title": "확대 거시경제금융회의 개최",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080200",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/10 19:45",
-    "published_iso": "2026-12-10T19:45:00+09:00",
-    "sort_key": 1796899500.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "f68c881d3b",
-    "title": "2026 글로벌 인프라 수주지원 협력 컨퍼런스 개최",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080195",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/10 09:00",
-    "published_iso": "2026-12-10T09:00:00+09:00",
-    "sort_key": 1796860800.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "60763245f4",
-    "title": "생산세액공제 시행준비 TF 킥오프회의 개최",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080203",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/10 09:00",
-    "published_iso": "2026-12-10T09:00:00+09:00",
-    "sort_key": 1796860800.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "a15da82e5c",
-    "title": "권대영 제1차관, 서비스산업총연합회 창립 14주년 기념행사 축사",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080199",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/10 09:00",
-    "published_iso": "2026-12-10T09:00:00+09:00",
-    "sort_key": 1796860800.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "8df69acf09",
-    "title": "KSP 업계 라운드 테이블 개최",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080190",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/10 02:30",
-    "published_iso": "2026-12-10T02:30:00+09:00",
-    "sort_key": 1796837400.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "KSP 업계 라운드테이블 개최(보도자료).",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "1021dcbb11",
-    "title": "무늬만 Made In Korea, 한국을 경유한 우회 수출 대응 방안 마련",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080178",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/09 09:00",
-    "published_iso": "2026-12-09T09:00:00+09:00",
-    "sort_key": 1796774400.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "'메이드 인 코리아'로 위장한 우회 수출 대응 방안이 마련됐다.",
-     "impact": "시장 영향은 제한적. 미국 관세 회피용 원산지 세탁 단속 강화.",
-     "affected": "해당 없음"
-    }
-   }
   ],
-  "국내 경제언론": [
-   {
-    "id": "fcbf374536",
-    "title": "무역협회, 2026 한-인도 비즈니스 포럼 개최",
-    "url": "https://www.yna.co.kr/view/AKR20261210160400003",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 16:18",
-    "published_iso": "2026-12-10T16:18:21+09:00",
-    "sort_key": 1796887101.0,
-    "excerpt": "(세종=연합뉴스) 김동호 기자 = 한국무역협회(KITA)는 10일 서울 강남구 삼성동 트레이드타워에서 산업통상부, 주한인도상공회의소(ICCK)와...",
-    "matched": []
-   },
-   {
-    "id": "dbe335b65e",
-    "title": "창원시의회, 경남·부산은행 합병 반대 건의안 채택",
-    "url": "https://www.yna.co.kr/view/AKR20261210157400052",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 16:18",
-    "published_iso": "2026-12-10T16:18:14+09:00",
-    "sort_key": 1796887094.0,
-    "excerpt": "(창원=연합뉴스) 김선경 기자 = 경남 창원시의회가 BNK금융지주가 검토하는 경남은행·부산은행 합병에 대해 반대 의견을 내고, 지역금융 독립성 ...",
-    "matched": []
-   },
-   {
-    "id": "b4c765d9bd",
-    "title": "우정사업본부, 3.2조 보유채 신탁 운용…위탁증권사 8곳 선정",
-    "url": "https://www.yna.co.kr/view/AKR20261210156400008",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 16:14",
-    "published_iso": "2026-12-10T16:14:16+09:00",
-    "sort_key": 1796886856.0,
-    "excerpt": "(서울=연합뉴스) 강수지 기자 = 우정사업본부(우본)가 보유 채권을 증권사에 맡겨 운용하는 유가증권신탁을 10일 시작했다.",
-    "matched": []
-   },
-   {
-    "id": "fa40a3668c",
-    "title": "배민 라이더 시민 점검단, 올해 도로 위험 9천653건 제보",
-    "url": "https://www.yna.co.kr/view/AKR20261210156700030",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 16:10",
-    "published_iso": "2026-12-10T16:10:49+09:00",
-    "sort_key": 1796886649.0,
-    "excerpt": "(서울=연합뉴스) 홍국기 기자 = 배달의민족 물류 서비스를 전담하는 우아한청년들은 한국교통안전공단(TS)과 &apos;2026 라이더 도로 안전 시민 점...",
-    "matched": []
-   },
-   {
-    "id": "91aaf5d9e7",
-    "title": "코스피, 美반도체 강세에 1.7% 상승 5,351 마감…코스닥 1%대↑(종합)",
-    "url": "https://www.yna.co.kr/view/AKR20261210149451008",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 16:04",
-    "published_iso": "2026-12-10T16:04:37+09:00",
-    "sort_key": 1796886277.0,
-    "excerpt": "(서울=연합뉴스) 임은진 기자 = 10일 코스피가 미국 반도체주 강세 영향에 2%가까이 상승, 5,300선을 회복한 채 장을 마감했다.",
-    "matched": []
-   },
-   {
-    "id": "3aa14f249d",
-    "title": "'채용과정서 AI에 어디까지 맡길까'…정부, 시민 100명과 논의",
-    "url": "https://www.yna.co.kr/view/AKR20261209135600017",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 16:00",
-    "published_iso": "2026-12-10T16:00:02+09:00",
-    "sort_key": 1796886002.0,
-    "excerpt": "(서울=연합뉴스) 김미정 기자 = 정부가 기업체용 과정에서 인공지능(AI) 판단을 어디까지 허용할지 시민들과 논의한다.",
-    "matched": []
-   },
-   {
-    "id": "f2d5405d51",
-    "title": "[특징주] 디앤디파마텍, 비만치료제 기술이전 해지 소식에 급락(종합)",
-    "url": "https://www.yna.co.kr/view/AKR20261210066851008",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 15:59",
-    "published_iso": "2026-12-10T15:59:18+09:00",
-    "sort_key": 1796885958.0,
-    "excerpt": "(서울=연합뉴스) 조현영 기자 = 글로벌 제약사와 체결했던 &apos;먹는 비만치료제&apos; 기술이전 계약을 해지한다고 밝힌 디앤디파마텍[347850]의 주가...",
-    "matched": []
-   },
-   {
-    "id": "1e3a1294a5",
-    "title": "NH증권 \"증권사 첫 전환금융 실행\"…저탄소 전환 지원 본격화",
-    "url": "https://www.yna.co.kr/view/AKR20261210154500008",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 15:58",
-    "published_iso": "2026-12-10T15:58:41+09:00",
-    "sort_key": 1796885921.0,
-    "excerpt": "(서울=연합뉴스) 김태종 기자 = NH투자증권[005940]이 증권사로는 처음 전환금융을 실행하고, 저탄소 전환 지원을 본격화했다.",
-    "matched": []
-   },
-   {
-    "id": "0f885df54e",
-    "title": "브로드컴 \"반도체 부품 확보 위해 공급업체에 선급금 지급\"",
-    "url": "https://www.hankyung.com/article/202612102050i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 15:19",
-    "published_iso": "2026-12-10T15:19:04+09:00",
-    "sort_key": 1796883544.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "7a146cbb23",
-    "title": "獨 반도체 장비사 트럼프 \"'전담 기술 팀' 강화해 현지 대응력 높일 것\"",
-    "url": "https://www.hankyung.com/article/202612101820i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 15:18",
-    "published_iso": "2026-12-10T15:18:53+09:00",
-    "sort_key": 1796883533.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "4a0138aa02",
-    "title": "아디다스 '핫아이템' 강남 매장엔 있고, 지방엔 없던 이유 있었다",
-    "url": "https://www.hankyung.com/article/202612102042i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 15:08",
-    "published_iso": "2026-12-10T15:08:52+09:00",
-    "sort_key": 1796882932.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "2f594b7f1c",
-    "title": "에이직랜드, 디노티시아서 AI 반도체 개발 218억 수주",
-    "url": "https://www.hankyung.com/article/202612102034i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 14:52",
-    "published_iso": "2026-12-10T14:52:57+09:00",
-    "sort_key": 1796881977.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "8caa6e97da",
-    "title": "[단독] 현대차그룹, 1차 협력사 부품 관세 보전키로",
-    "url": "https://www.hankyung.com/article/202612101997i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 14:38",
-    "published_iso": "2026-12-10T14:38:00+09:00",
-    "sort_key": 1796881080.0,
-    "excerpt": "",
-    "matched": [
-     "005380.KS"
-    ]
-   },
-   {
-    "id": "05d12cb3d8",
-    "title": "한은, 외화지준 이자 지급 6개월 연장해 내년 6월 종료",
-    "url": "https://www.hankyung.com/article/202612101925i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 14:16",
-    "published_iso": "2026-12-10T14:16:51+09:00",
-    "sort_key": 1796879811.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "cc3eb5c470",
-    "title": "[단독] 내주 韓·페루 방산협약…최대 2조 잠수함 수출",
-    "url": "https://www.hankyung.com/article/202612101856i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 14:14",
-    "published_iso": "2026-12-10T14:14:01+09:00",
-    "sort_key": 1796879641.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "656a721f61",
-    "title": "최근 두 달간 핀테크 40곳 해킹 피해…60억원 무단이체",
-    "url": "https://www.hankyung.com/article/202612101753i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 14:00",
-    "published_iso": "2026-12-10T14:00:03+09:00",
-    "sort_key": 1796878803.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "514e350bcc",
-    "title": "LH, 부천시 상대 '160억대 부당이득금 반환' 소송 패소",
-    "url": "https://www.yna.co.kr/view/AKR20261209126000065",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 07:17",
-    "published_iso": "2026-12-10T07:17:00+09:00",
-    "sort_key": 1796854620.0,
-    "excerpt": "(부천=연합뉴스) 최은지 기자 = 한국토지주택공사(LH)와 부천도시공사가 공공주택지구 개발 사업 과정에서 지방자치단체를 상대로 제기한 160억원...",
-    "matched": [],
-    "analysis": {
-     "summary": "LH와 부천도시공사가 부천시를 상대로 낸 160억 원대 부당이득금 반환 소송에서 졌다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
+  "watchlist": [
+    {
+      "name": "삼성전자",
+      "symbol": "005930.KS",
+      "unit": "",
+      "keywords": [
+        "삼성전자",
+        "Samsung Electronics",
+        "삼성 반도체"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 186900.0,
+      "prev_close": 201000.0,
+      "change": -14100.0,
+      "change_pct": -7.01,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1796884210,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "SK하이닉스",
+      "symbol": "000660.KS",
+      "unit": "",
+      "keywords": [
+        "SK하이닉스",
+        "SK Hynix",
+        "하이닉스",
+        "HBM"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 1268000.0,
+      "prev_close": 1337000.0,
+      "change": -69000.0,
+      "change_pct": -5.16,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1796884210,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "현대차",
+      "symbol": "005380.KS",
+      "unit": "",
+      "keywords": [
+        "현대차",
+        "현대자동차",
+        "Hyundai Motor"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 278000.0,
+      "prev_close": 280000.0,
+      "change": -2000.0,
+      "change_pct": -0.71,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1796884211,
+      "asof_date": null,
+      "news": [
+        {
+          "id": "8caa6e97da",
+          "title": "[단독] 현대차그룹, 1차 협력사 부품 관세 보전키로",
+          "url": "https://www.hankyung.com/article/202612101997i",
+          "source": "한국경제",
+          "published_kst": "12/10 14:38"
+        }
+      ]
+    },
+    {
+      "name": "LG에너지솔루션",
+      "symbol": "373220.KS",
+      "unit": "",
+      "keywords": [
+        "LG에너지솔루션",
+        "LG Energy Solution",
+        "이차전지",
+        "배터리"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 340000.0,
+      "prev_close": 326500.0,
+      "change": 13500.0,
+      "change_pct": 4.13,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1796884226,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "NAVER",
+      "symbol": "035420.KS",
+      "unit": "",
+      "keywords": [
+        "네이버",
+        "NAVER"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 164500.0,
+      "prev_close": 169600.0,
+      "change": -5100.0,
+      "change_pct": -3.01,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1796884214,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "엔비디아",
+      "symbol": "NVDA",
+      "unit": "",
+      "keywords": [
+        "엔비디아",
+        "Nvidia",
+        "NVDA"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 132.82,
+      "prev_close": 151.72,
+      "change": -18.9,
+      "change_pct": -12.46,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1796850001,
+      "asof_date": null,
+      "news": [
+        {
+          "id": "7cd768f985",
+          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published_kst": "12/10 12:59"
+        },
+        {
+          "id": "60bb70f361",
+          "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+          "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published_kst": "12/10 02:45"
+        }
+      ]
+    },
+    {
+      "name": "애플",
+      "symbol": "AAPL",
+      "unit": "",
+      "keywords": [
+        "애플",
+        "Apple",
+        "AAPL"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 352.27,
+      "prev_close": 350.95,
+      "change": 1.32,
+      "change_pct": 0.38,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1796850001,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "테슬라",
+      "symbol": "TSLA",
+      "unit": "",
+      "keywords": [
+        "테슬라",
+        "Tesla",
+        "TSLA"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 349.02,
+      "prev_close": 424.59,
+      "change": -75.57,
+      "change_pct": -17.8,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1796850000,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "마이크로소프트",
+      "symbol": "MSFT",
+      "unit": "",
+      "keywords": [
+        "마이크로소프트",
+        "Microsoft",
+        "MSFT"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 457.89,
+      "prev_close": 476.54,
+      "change": -18.65,
+      "change_pct": -3.91,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1796850001,
+      "asof_date": null,
+      "news": [
+        {
+          "id": "313367b39e",
+          "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published_kst": "12/10 04:05"
+        }
+      ]
     }
-   },
-   {
-    "id": "e32f05924b",
-    "title": "문화비 소득공제 \"소비 진작 효과 없다\"…축소·폐지 제언",
-    "url": "https://www.yna.co.kr/view/AKR20261209171300002",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 07:05",
-    "published_iso": "2026-12-10T07:05:00+09:00",
-    "sort_key": 1796853900.0,
-    "excerpt": "(세종=연합뉴스) 이미령 기자 = 2018년 도입된 문화비 소득공제가 가구의 문화비 지출을 늘리는 데 별다른 효과를 내지 못했다는 연구 결과가 ...",
-    "matched": [],
-    "analysis": {
-     "summary": "2018년 도입한 문화비 소득공제가 소비를 늘리지 못해 축소·폐지해야 한다는 연구.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "5072740c10",
-    "title": "[우분투칼럼] 아프리카 소비자의 일상으로 들어가는 K―소비재",
-    "url": "https://www.yna.co.kr/view/AKR20261207152400898",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 07:00",
-    "published_iso": "2026-12-10T07:00:04+09:00",
-    "sort_key": 1796853604.0,
-    "excerpt": "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 &apos;우분투 칼럼&apos;을 게재합니다. 우분투 칼럼에는 인류...",
-    "matched": [],
-    "analysis": {
-     "summary": "K-소비재가 아프리카 소비자 일상으로 들어가고 있다는 칼럼.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "aad6adbd04",
-    "title": "한미 금리차 다시 1%p…한은 내년에도 긴축 기조 이어갈 듯",
-    "url": "https://www.yna.co.kr/view/AKR20261210018900002",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 06:49",
-    "published_iso": "2026-12-10T06:49:27+09:00",
-    "sort_key": 1796852967.0,
-    "excerpt": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 미국 연방준비제도(연준·Fed)가 기준금리를 추가 인상하면서 한국과 미국의 금리 격차가 다시 1...",
-    "matched": [],
-    "analysis": {
-     "summary": "연준 추가 인상으로 한미 금리차가 다시 1%p로 벌어졌고, 한은은 내년에도 긴축을 이어갈 것으로 보인다.",
-     "impact": "금리차 확대는 원화 약세·외국인 자금 유출 압력. 한은 추가 인상 가능성이 커져 대출 금리와 내수에 부담.",
-     "affected": "원/달러 환율, 국내 금리, 은행주, 내수주",
-     "important": true,
-     "important_tag": "거시경제",
-     "why_important": "한미 금리차가 다시 1%p로 벌어져 원화 약세 압력과 한은 추가 긴축 가능성"
-    }
-   },
-   {
-    "id": "1bc291576e",
-    "title": "[팩트체크] 재정준칙 있다면 825조원 슈퍼예산 불가능?…과거 기준 살펴보니",
-    "url": "https://www.yna.co.kr/view/AKR20261204157700518",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 06:30",
-    "published_iso": "2026-12-10T06:30:01+09:00",
-    "sort_key": 1796851801.0,
-    "excerpt": "(서울=연합뉴스) 김은경 기자 = 내년도 정부 예산이 역대 최대인 825조원 규모로 확정되면서 재정준칙의 도입 필요성을 둘러싼 논쟁이 재점화했다...",
-    "matched": [],
-    "analysis": {
-     "summary": "재정준칙이 있었다면 825조 원 슈퍼 예산이 불가능했는지 따져본 팩트체크.",
-     "impact": "시장 영향은 제한적",
-     "affected": "국고채"
-    }
-   },
-   {
-    "id": "153b7a9c43",
-    "title": "'40억 투자했는데 매출은 0원?'…사업도 못 해보고 문 닫았다 [차이나 워치]",
-    "url": "https://www.hankyung.com/article/202612090308i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 06:04",
-    "published_iso": "2026-12-10T06:04:02+09:00",
-    "sort_key": 1796850242.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "중국에서 40억 원을 투자하고도 매출 없이 문 닫은 사례를 다룬 칼럼.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "f171bfdd15",
-    "title": "[속보] 뉴욕증시, 매파 연준에도 장 막판 반등…국채금리 5% 하회",
-    "url": "https://www.hankyung.com/article/2026121005247",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 06:02",
-    "published_iso": "2026-12-10T06:02:44+09:00",
-    "sort_key": 1796850164.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "뉴욕증시가 매파적 연준에도 장 막판 반등했고, 국채금리는 5% 아래로 내려왔다.",
-     "impact": "인상이 이미 예상된 만큼 시장 충격은 제한적이었다는 뜻.",
-     "affected": "미국 증시, 미국 국채"
-    }
-   },
-   {
-    "id": "3cb6b62047",
-    "title": "6000원 국밥도 안 통했다…40년 맛집 결국 '눈물의 폐업'",
-    "url": "https://www.hankyung.com/article/2026120999621",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 06:00",
-    "published_iso": "2026-12-10T06:00:16+09:00",
-    "sort_key": 1796850016.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "6천 원 국밥도 버티지 못하고 40년 된 맛집이 폐업했다.",
-     "impact": "시장 영향은 제한적. 자영업 경기 부진 사례.",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "6ebc91e06f",
-    "title": "서울시, 소규모 공사까지 '공사손해보험' 확대",
-    "url": "https://www.yna.co.kr/view/AKR20261209167500004",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 06:00",
-    "published_iso": "2026-12-10T06:00:07+09:00",
-    "sort_key": 1796850007.0,
-    "excerpt": "(서울=연합뉴스) 김준태 기자 = 서울시는 신규 발주하는 공공 건설공사부터 공사손해보험 의무가입 대상을 중·소규모 건설공사까지 확대한다고 10일...",
-    "matched": [],
-    "analysis": {
-     "summary": "서울시가 공사손해보험 의무가입을 중·소규모 공공 공사까지 넓힌다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "손해보험"
-    }
-   },
-   {
-    "id": "a2ad3b1a45",
-    "title": "'사업 능력부터 키워라?'…올리브영·무신사, 대놓고 맞붙었다 [권용훈의 트렌드워치]",
-    "url": "https://www.hankyung.com/article/202612099457i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 06:00",
-    "published_iso": "2026-12-10T06:00:04+09:00",
-    "sort_key": 1796850004.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "올리브영과 무신사가 화장품 유통을 두고 공개적으로 맞붙었다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "CJ올리브영, 무신사"
-    }
-   },
-   {
-    "id": "84c7703126",
-    "title": "외부감사인 선임 기한 놓치면 지정 대상…금감원 안내",
-    "url": "https://www.yna.co.kr/view/AKR20261209163500002",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 06:00",
-    "published_iso": "2026-12-10T06:00:02+09:00",
-    "sort_key": 1796850002.0,
-    "excerpt": "(서울=연합뉴스) 강류나 기자 = 금융감독원이 연말 결산을 앞둔 기업들에 자산 규모와 상장 여부 등에 따라 외부감사인 선임 기한과 절차가 다른 ...",
-    "matched": [],
-    "analysis": {
-     "summary": "금감원이 연말 결산을 앞둔 기업에 외부감사인 선임 기한을 안내했다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "94b26ed4cb",
-    "title": "보험사 지급여력비율 2분기 연속 하락…생·손보 동반 하락",
-    "url": "https://www.yna.co.kr/view/AKR20261209165700002",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 06:00",
-    "published_iso": "2026-12-10T06:00:01+09:00",
-    "sort_key": 1796850001.0,
-    "excerpt": "(서울=연합뉴스) 강류나 기자 = 올해 3분기 주가 하락 등의 영향으로 생명보험사와 손해보험사의 지급여력비율(K-ICS)이 동반 하락했다.",
-    "matched": [],
-    "analysis": {
-     "summary": "3분기 주가 하락 등으로 생명·손해보험사 지급여력비율(K-ICS)이 2분기 연속 내렸다.",
-     "impact": "시장 영향은 제한적. 보험사 자본 여력이 줄고 있다는 신호.",
-     "affected": "보험주"
-    }
-   },
-   {
-    "id": "4fcc11f448",
-    "title": "중국 올해 자동차 수출 첫 1천만대 돌파…2천억달러 눈앞",
-    "url": "https://www.yna.co.kr/view/AKR20261209168000003",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 05:55",
-    "published_iso": "2026-12-10T05:55:01+09:00",
-    "sort_key": 1796849701.0,
-    "excerpt": "(서울=연합뉴스) 김윤구 기자 = 중국의 자동차 수출량이 폭발적으로 늘면서 사상 처음으로 연간 1천만대를 돌파했다.",
-    "matched": [],
-    "analysis": {
-     "summary": "중국 자동차 수출이 올해 처음 1천만 대를 넘었다.",
-     "impact": "해외 시장에서 중국차와의 가격 경쟁이 더 치열해진다.",
-     "affected": "현대차·기아, 해외 완성차"
-    }
-   },
-   {
-    "id": "13d8588abc",
-    "title": "LG엔솔 글로벌 공장 15곳 모두 재가동",
-    "url": "https://www.hankyung.com/article/2026120903791",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 02:03",
-    "published_iso": "2026-12-10T02:03:57+09:00",
-    "sort_key": 1796835837.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "LG에너지솔루션이 사이버 공격으로 멈췄던 글로벌 공장 15곳을 모두 재가동했다.",
-     "impact": "생산 중단이 사흘로 끝나 공급 차질 우려가 줄었다.",
-     "affected": "LG에너지솔루션, 배터리"
-    }
-   },
-   {
-    "id": "33b923dd97",
-    "title": "오늘밤 美금리인상보다 중요한 숫자…점도표로 내년 금리 읽기",
-    "url": "https://www.hankyung.com/article/202612090399i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/10 00:05",
-    "published_iso": "2026-12-10T00:05:20+09:00",
-    "sort_key": 1796828720.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "오늘 밤 금리 인상보다 점도표로 내년 금리 경로를 읽는 게 중요하다는 기사.",
-     "impact": "시장 영향은 제한적",
-     "affected": "미국 국채, 달러, 미국 증시 전반"
-    }
-   },
-   {
-    "id": "868e6564a2",
-    "title": "美 국민 절반 \"AI는 인류에 해롭다\"…젠슨 황에도 싸늘한 시선",
-    "url": "https://www.hankyung.com/article/202612090364i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/09 22:19",
-    "published_iso": "2026-12-09T22:19:22+09:00",
-    "sort_key": 1796822362.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "미국인 절반이 AI가 인류에 해롭다고 답했다는 조사.",
-     "impact": "시장 영향은 제한적",
-     "affected": "AI 업종"
-    }
-   },
-   {
-    "id": "74c6caeac6",
-    "title": "[속보] LG엔솔, 글로벌 공장 15곳 전부 생산 재개…중단 사흘만",
-    "url": "https://www.hankyung.com/article/2026120903727",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/09 22:18",
-    "published_iso": "2026-12-09T22:18:45+09:00",
-    "sort_key": 1796822325.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "[속보] LG엔솔 글로벌 공장 15곳 전부 생산 재개, 중단 사흘 만(같은 내용).",
-     "impact": "시장 영향은 제한적",
-     "affected": "LG에너지솔루션"
-    }
-   }
   ],
-  "중앙은행·국제기구": [
-   {
-    "id": "2985d3a1b5",
-    "title": "Frank Elderson: Interview with Milano Finanza",
-    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-    "source": "유럽중앙은행(ECB)",
-    "group": "중앙은행·국제기구",
-    "lang": "en",
-    "published_kst": "12/10 16:00",
-    "published_iso": "2026-12-10T16:00:00+09:00",
-    "sort_key": 1796886000.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "7d23662968",
-    "title": "Federal Reserve issues FOMC statement",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-    "source": "연준(Fed) 보도자료",
-    "group": "중앙은행·국제기구",
-    "lang": "en",
-    "published_kst": "12/10 04:00",
-    "published_iso": "2026-12-10T04:00:00+09:00",
-    "sort_key": 1796842800.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "연준 FOMC 성명서 발표(원문).",
-     "impact": "시장 영향은 제한적",
-     "affected": "미국 국채, 달러, 미국 증시 전반"
+  "news": [
+    {
+      "id": "f901ab573f",
+      "title": "[보도참고]아세안+3 거시경제조사기구(AMRO) 2026 한국 연례협의 결과 발표",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080202",
+      "source": "재정경제부 보도자료",
+      "group": "국내 정책당국",
+      "lang": "ko",
+      "published_kst": "12/10 23:30",
+      "published_iso": "2026-12-10T23:30:00+09:00",
+      "sort_key": 1796913000.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "아세안+3 거시경제조사기구(AMRO)의 2026년 한국 연례협의 결과 발표(보도참고).",
+        "impact": "시장 영향은 제한적. 제목만 있어 내용 판단 어려움.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "4d0d3d69ad",
+      "title": "확대 거시경제금융회의 개최",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080200",
+      "source": "재정경제부 보도자료",
+      "group": "국내 정책당국",
+      "lang": "ko",
+      "published_kst": "12/10 19:45",
+      "published_iso": "2026-12-10T19:45:00+09:00",
+      "sort_key": 1796899500.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "확대 거시경제금융회의 개최(보도자료). 연준 인상 뒤 시장 점검 회의로 보임.",
+        "impact": "시장 영향은 제한적",
+        "affected": "국내 금융시장"
+      }
+    },
+    {
+      "id": "fcbf374536",
+      "title": "무역협회, 2026 한-인도 비즈니스 포럼 개최",
+      "url": "https://www.yna.co.kr/view/AKR20261210160400003",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 16:18",
+      "published_iso": "2026-12-10T16:18:21+09:00",
+      "sort_key": 1796887101.0,
+      "excerpt": "(세종=연합뉴스) 김동호 기자 = 한국무역협회(KITA)는 10일 서울 강남구 삼성동 트레이드타워에서 산업통상부, 주한인도상공회의소(ICCK)와...",
+      "matched": [],
+      "analysis": {
+        "summary": "무역협회가 한-인도 비즈니스 포럼을 열었다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "인도 진출 기업"
+      }
+    },
+    {
+      "id": "dbe335b65e",
+      "title": "창원시의회, 경남·부산은행 합병 반대 건의안 채택",
+      "url": "https://www.yna.co.kr/view/AKR20261210157400052",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 16:18",
+      "published_iso": "2026-12-10T16:18:14+09:00",
+      "sort_key": 1796887094.0,
+      "excerpt": "(창원=연합뉴스) 김선경 기자 = 경남 창원시의회가 BNK금융지주가 검토하는 경남은행·부산은행 합병에 대해 반대 의견을 내고, 지역금융 독립성 ...",
+      "matched": [],
+      "analysis": {
+        "summary": "창원시의회가 BNK금융의 경남·부산은행 합병 검토에 반대하는 건의안을 채택했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "BNK금융지주"
+      }
+    },
+    {
+      "id": "b4c765d9bd",
+      "title": "우정사업본부, 3.2조 보유채 신탁 운용…위탁증권사 8곳 선정",
+      "url": "https://www.yna.co.kr/view/AKR20261210156400008",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 16:14",
+      "published_iso": "2026-12-10T16:14:16+09:00",
+      "sort_key": 1796886856.0,
+      "excerpt": "(서울=연합뉴스) 강수지 기자 = 우정사업본부(우본)가 보유 채권을 증권사에 맡겨 운용하는 유가증권신탁을 10일 시작했다.",
+      "matched": [],
+      "analysis": {
+        "summary": "우정사업본부가 보유 채권 3.2조 원을 증권사 8곳에 맡겨 운용한다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "증권사, 채권 시장"
+      }
+    },
+    {
+      "id": "fa40a3668c",
+      "title": "배민 라이더 시민 점검단, 올해 도로 위험 9천653건 제보",
+      "url": "https://www.yna.co.kr/view/AKR20261210156700030",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 16:10",
+      "published_iso": "2026-12-10T16:10:49+09:00",
+      "sort_key": 1796886649.0,
+      "excerpt": "(서울=연합뉴스) 홍국기 기자 = 배달의민족 물류 서비스를 전담하는 우아한청년들은 한국교통안전공단(TS)과 &apos;2026 라이더 도로 안전 시민 점...",
+      "matched": [],
+      "analysis": {
+        "summary": "배민 라이더 시민 점검단이 올해 도로 위험 9,653건을 제보했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "91aaf5d9e7",
+      "title": "코스피, 美반도체 강세에 1.7% 상승 5,351 마감…코스닥 1%대↑(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261210149451008",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 16:04",
+      "published_iso": "2026-12-10T16:04:37+09:00",
+      "sort_key": 1796886277.0,
+      "excerpt": "(서울=연합뉴스) 임은진 기자 = 10일 코스피가 미국 반도체주 강세 영향에 2%가까이 상승, 5,300선을 회복한 채 장을 마감했다.",
+      "matched": [],
+      "analysis": {
+        "summary": "미국 반도체주 강세에 코스피가 1.7% 오른 5,351에 마감하고 코스닥도 1%대 올랐다.",
+        "impact": "시장 영향은 제한적. 연준 인상 뒤 안도 반등.",
+        "affected": "코스피, 반도체 대형주"
+      }
+    },
+    {
+      "id": "3aa14f249d",
+      "title": "'채용과정서 AI에 어디까지 맡길까'…정부, 시민 100명과 논의",
+      "url": "https://www.yna.co.kr/view/AKR20261209135600017",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 16:00",
+      "published_iso": "2026-12-10T16:00:02+09:00",
+      "sort_key": 1796886002.0,
+      "excerpt": "(서울=연합뉴스) 김미정 기자 = 정부가 기업체용 과정에서 인공지능(AI) 판단을 어디까지 허용할지 시민들과 논의한다.",
+      "matched": [],
+      "analysis": {
+        "summary": "정부가 기업 채용에서 AI 판단을 어디까지 허용할지 시민 100명과 논의한다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "2985d3a1b5",
+      "title": "Frank Elderson: Interview with Milano Finanza",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+      "source": "유럽중앙은행(ECB)",
+      "group": "중앙은행·국제기구",
+      "lang": "en",
+      "published_kst": "12/10 16:00",
+      "published_iso": "2026-12-10T16:00:00+09:00",
+      "sort_key": 1796886000.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "유럽중앙은행 엘더슨 이사의 이탈리아 경제지 인터뷰.",
+        "impact": "시장 영향은 제한적",
+        "affected": "유럽 은행"
+      }
+    },
+    {
+      "id": "f2d5405d51",
+      "title": "[특징주] 디앤디파마텍, 비만치료제 기술이전 해지 소식에 급락(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261210066851008",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 15:59",
+      "published_iso": "2026-12-10T15:59:18+09:00",
+      "sort_key": 1796885958.0,
+      "excerpt": "(서울=연합뉴스) 조현영 기자 = 글로벌 제약사와 체결했던 &apos;먹는 비만치료제&apos; 기술이전 계약을 해지한다고 밝힌 디앤디파마텍[347850]의 주가...",
+      "matched": [],
+      "analysis": {
+        "summary": "디앤디파마텍이 글로벌 제약사와의 먹는 비만치료제 기술이전 계약을 해지해 주가가 급락했다.",
+        "impact": "시장 영향은 제한적. 개별 종목 이슈.",
+        "affected": "디앤디파마텍, 비만치료제 관련주"
+      }
+    },
+    {
+      "id": "1e3a1294a5",
+      "title": "NH증권 \"증권사 첫 전환금융 실행\"…저탄소 전환 지원 본격화",
+      "url": "https://www.yna.co.kr/view/AKR20261210154500008",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 15:58",
+      "published_iso": "2026-12-10T15:58:41+09:00",
+      "sort_key": 1796885921.0,
+      "excerpt": "(서울=연합뉴스) 김태종 기자 = NH투자증권[005940]이 증권사로는 처음 전환금융을 실행하고, 저탄소 전환 지원을 본격화했다.",
+      "matched": [],
+      "analysis": {
+        "summary": "NH투자증권이 증권사 처음으로 저탄소 전환금융을 실행했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "NH투자증권"
+      }
+    },
+    {
+      "id": "0f885df54e",
+      "title": "브로드컴 \"반도체 부품 확보 위해 공급업체에 선급금 지급\"",
+      "url": "https://www.hankyung.com/article/202612102050i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 15:19",
+      "published_iso": "2026-12-10T15:19:04+09:00",
+      "sort_key": 1796883544.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "브로드컴이 반도체 부품을 확보하려 공급업체에 선급금을 준다.",
+        "impact": "AI 칩 수요가 부품 공급보다 빠르다는 신호. 반도체 부품·소재 업체에 긍정적.",
+        "affected": "브로드컴(AVGO), 반도체 부품·기판 업체"
+      }
+    },
+    {
+      "id": "7a146cbb23",
+      "title": "獨 반도체 장비사 트럼프 \"'전담 기술 팀' 강화해 현지 대응력 높일 것\"",
+      "url": "https://www.hankyung.com/article/202612101820i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 15:18",
+      "published_iso": "2026-12-10T15:18:53+09:00",
+      "sort_key": 1796883533.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "독일 반도체 장비사 트럼프(TRUMPF)가 전담 기술팀을 강화해 현지 대응력을 높인다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "반도체 장비"
+      }
+    },
+    {
+      "id": "4a0138aa02",
+      "title": "아디다스 '핫아이템' 강남 매장엔 있고, 지방엔 없던 이유 있었다",
+      "url": "https://www.hankyung.com/article/202612102042i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 15:08",
+      "published_iso": "2026-12-10T15:08:52+09:00",
+      "sort_key": 1796882932.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "아디다스 인기 상품이 강남 매장에만 있고 지방엔 없던 이유를 다룬 기사.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "2f594b7f1c",
+      "title": "에이직랜드, 디노티시아서 AI 반도체 개발 218억 수주",
+      "url": "https://www.hankyung.com/article/202612102034i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 14:52",
+      "published_iso": "2026-12-10T14:52:57+09:00",
+      "sort_key": 1796881977.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "에이직랜드가 디노티시아에서 218억 원 규모 AI 반도체 개발을 수주했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "에이직랜드"
+      }
+    },
+    {
+      "id": "8caa6e97da",
+      "title": "[단독] 현대차그룹, 1차 협력사 부품 관세 보전키로",
+      "url": "https://www.hankyung.com/article/202612101997i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 14:38",
+      "published_iso": "2026-12-10T14:38:00+09:00",
+      "sort_key": 1796881080.0,
+      "excerpt": "",
+      "matched": [
+        "005380.KS"
+      ],
+      "analysis": {
+        "summary": "현대차그룹이 1차 협력사의 미국 부품 관세를 보전해 주기로 했다.",
+        "impact": "협력사 부담은 줄지만 현대차그룹 비용이 늘어 이익률에 부담.",
+        "affected": "현대차·기아, 자동차 부품주"
+      }
+    },
+    {
+      "id": "9d86c78a6d",
+      "title": "Honda Replaces C.E.O. After a Costly Bet on EVs Falters",
+      "url": "https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 14:25",
+      "published_iso": "2026-12-10T14:25:22+09:00",
+      "sort_key": 1796880322.0,
+      "excerpt": "Honda is bringing on a younger engineer to lead its turnaround efforts, though analysts warn the outgoing chief executive may remain in control behind the scenes.",
+      "matched": [],
+      "analysis": {
+        "summary": "혼다가 전기차 투자 실패 뒤 CEO를 젊은 엔지니어로 교체했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "혼다(HMC)"
+      }
+    },
+    {
+      "id": "05d12cb3d8",
+      "title": "한은, 외화지준 이자 지급 6개월 연장해 내년 6월 종료",
+      "url": "https://www.hankyung.com/article/202612101925i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 14:16",
+      "published_iso": "2026-12-10T14:16:51+09:00",
+      "sort_key": 1796879811.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "한은이 외화지급준비금 이자 지급을 6개월 연장해 내년 6월에 끝낸다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "은행"
+      }
+    },
+    {
+      "id": "cc3eb5c470",
+      "title": "[단독] 내주 韓·페루 방산협약…최대 2조 잠수함 수출",
+      "url": "https://www.hankyung.com/article/202612101856i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 14:14",
+      "published_iso": "2026-12-10T14:14:01+09:00",
+      "sort_key": 1796879641.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "다음 주 한국·페루 방산 협약으로 최대 2조 원 규모 잠수함 수출이 추진된다.",
+        "impact": "방산 수주 감소 우려 속 대형 수출 기대.",
+        "affected": "한화오션, HD현대중공업, 방산주"
+      }
+    },
+    {
+      "id": "656a721f61",
+      "title": "최근 두 달간 핀테크 40곳 해킹 피해…60억원 무단이체",
+      "url": "https://www.hankyung.com/article/202612101753i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 14:00",
+      "published_iso": "2026-12-10T14:00:03+09:00",
+      "sort_key": 1796878803.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "최근 두 달 동안 핀테크 40곳이 해킹 피해를 입어 60억 원이 무단 이체됐다.",
+        "impact": "시장 영향은 제한적. 금융권 해킹 확산 흐름.",
+        "affected": "핀테크, 보안주"
+      }
+    },
+    {
+      "id": "7cd768f985",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 12:59",
+      "published_iso": "2026-12-10T12:59:52+09:00",
+      "sort_key": 1796875192.0,
+      "excerpt": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "matched": [
+        "NVDA"
+      ],
+      "analysis": {
+        "summary": "엔비디아가 젠슨 황 연봉을 1달러로 깎고, 중국 스파이 의혹으로 벌금 가능성이 있다고 경고했다.",
+        "impact": "벌금·조사 위험이 공식화돼 엔비디아 주가 변동성이 이어질 수 있다. 같은 사태의 후속 소식.",
+        "affected": "엔비디아(NVDA), 반도체"
+      }
+    },
+    {
+      "id": "52b594bb6c",
+      "title": "Agriculture Department Opens Investigation Into Two Meatpackers",
+      "url": "https://www.nytimes.com/2026/12/09/business/meatpackers-beef-investigation-usda.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 09:19",
+      "published_iso": "2026-12-10T09:19:27+09:00",
+      "sort_key": 1796861967.0,
+      "excerpt": "Brooke Rollins, the secretary of agriculture, said the query would focus on whether JBS and National Beef complied with the Packers and Stockyards Act.",
+      "matched": [],
+      "analysis": {
+        "summary": "미국 농무부가 육가공업체 JBS와 내셔널비프의 법 위반 여부를 조사한다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "JBS, 육가공"
+      }
+    },
+    {
+      "id": "3bdebd05fc",
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 09:00",
+      "published_iso": "2026-12-10T09:00:10+09:00",
+      "sort_key": 1796860810.0,
+      "excerpt": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+      "matched": [],
+      "analysis": {
+        "summary": "금주 인구 증가와 무역 분쟁으로 캘리포니아 와인 산업이 어려움을 겪는다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "주류"
+      }
+    },
+    {
+      "id": "f68c881d3b",
+      "title": "2026 글로벌 인프라 수주지원 협력 컨퍼런스 개최",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080195",
+      "source": "재정경제부 보도자료",
+      "group": "국내 정책당국",
+      "lang": "ko",
+      "published_kst": "12/10 09:00",
+      "published_iso": "2026-12-10T09:00:00+09:00",
+      "sort_key": 1796860800.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "2026 글로벌 인프라 수주지원 협력 컨퍼런스 개최(보도자료).",
+        "impact": "시장 영향은 제한적",
+        "affected": "해외 건설"
+      }
+    },
+    {
+      "id": "60763245f4",
+      "title": "생산세액공제 시행준비 TF 킥오프회의 개최",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080203",
+      "source": "재정경제부 보도자료",
+      "group": "국내 정책당국",
+      "lang": "ko",
+      "published_kst": "12/10 09:00",
+      "published_iso": "2026-12-10T09:00:00+09:00",
+      "sort_key": 1796860800.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "생산세액공제 시행 준비 TF 첫 회의 개최(보도자료).",
+        "impact": "시장 영향은 제한적",
+        "affected": "제조업"
+      }
+    },
+    {
+      "id": "a15da82e5c",
+      "title": "권대영 제1차관, 서비스산업총연합회 창립 14주년 기념행사 축사",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080199",
+      "source": "재정경제부 보도자료",
+      "group": "국내 정책당국",
+      "lang": "ko",
+      "published_kst": "12/10 09:00",
+      "published_iso": "2026-12-10T09:00:00+09:00",
+      "sort_key": 1796860800.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "기재부 제1차관이 서비스산업총연합회 창립 기념행사에서 축사했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "6eca1b2f31",
+      "title": "Waymos Clog a Miami Street, Blocking Driveways and Annoying Neighbors",
+      "url": "https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 08:12",
+      "published_iso": "2026-12-10T08:12:10+09:00",
+      "sort_key": 1796857930.0,
+      "excerpt": "Residents awoke early Monday to find about two dozen driverless taxis lined up in front of their homes as confused riders milled about. The company apologized for the “late-night disruption.”",
+      "matched": [],
+      "analysis": {
+        "summary": "마이애미 거리에 웨이모 무인택시 수십 대가 몰려 주민 불편을 일으켰다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "알파벳(웨이모), 자율주행"
+      }
+    },
+    {
+      "id": "b5d66989a0",
+      "title": "Can $34,000 buy you a decent job in China? This family thought so",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 08:05",
+      "published_iso": "2026-12-10T08:05:22+09:00",
+      "sort_key": 1796857522.0,
+      "excerpt": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+      "matched": [],
+      "analysis": {
+        "summary": "중국 대졸자들이 취업 사기로 수천만 달러를 잃었다는 BBC 조사.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "2a408b34dd",
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+      "source": "CNBC Economy",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 07:59",
+      "published_iso": "2026-12-10T07:59:12+09:00",
+      "sort_key": 1796857152.0,
+      "excerpt": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+      "matched": [],
+      "analysis": {
+        "summary": "워시 연준 의장은 증시 흔들림과 트럼프 요구에도 금리 인상을 옹호했다 — 월가를 구하지도, 트럼프 편을 들지도 않는다는 분석.",
+        "impact": "시장 영향은 제한적. 아침에 고른 연준 인상 기사의 후속 분석.",
+        "affected": "미국 국채, 미국 증시"
+      }
+    },
+    {
+      "id": "514e350bcc",
+      "title": "LH, 부천시 상대 '160억대 부당이득금 반환' 소송 패소",
+      "url": "https://www.yna.co.kr/view/AKR20261209126000065",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 07:17",
+      "published_iso": "2026-12-10T07:17:00+09:00",
+      "sort_key": 1796854620.0,
+      "excerpt": "(부천=연합뉴스) 최은지 기자 = 한국토지주택공사(LH)와 부천도시공사가 공공주택지구 개발 사업 과정에서 지방자치단체를 상대로 제기한 160억원...",
+      "matched": [],
+      "analysis": {
+        "summary": "LH와 부천도시공사가 부천시를 상대로 낸 160억 원대 부당이득금 반환 소송에서 졌다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "00fc809302",
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "source": "CNBC Finance",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 07:10",
+      "published_iso": "2026-12-10T07:10:57+09:00",
+      "sort_key": 1796854257.0,
+      "excerpt": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+      "matched": [],
+      "analysis": {
+        "summary": "연준 금리 결정과 워시 의장 기자회견의 핵심 5가지. 연준은 0.25%p 올렸다.",
+        "impact": "시장 영향은 제한적. 아래 핵심 뉴스(금리 인상·추가 인상 신호)의 정리 기사.",
+        "affected": "미국 국채, 달러, 미국 증시 전반"
+      }
+    },
+    {
+      "id": "e32f05924b",
+      "title": "문화비 소득공제 \"소비 진작 효과 없다\"…축소·폐지 제언",
+      "url": "https://www.yna.co.kr/view/AKR20261209171300002",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 07:05",
+      "published_iso": "2026-12-10T07:05:00+09:00",
+      "sort_key": 1796853900.0,
+      "excerpt": "(세종=연합뉴스) 이미령 기자 = 2018년 도입된 문화비 소득공제가 가구의 문화비 지출을 늘리는 데 별다른 효과를 내지 못했다는 연구 결과가 ...",
+      "matched": [],
+      "analysis": {
+        "summary": "2018년 도입한 문화비 소득공제가 소비를 늘리지 못해 축소·폐지해야 한다는 연구.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "acfe24c65e",
+      "title": "Takeaways from the Fed’s meeting and decision to raise rates.",
+      "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 07:04",
+      "published_iso": "2026-12-10T07:04:33+09:00",
+      "sort_key": 1796853873.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "연준 회의와 금리 인상 결정 정리(같은 내용).",
+        "impact": "시장 영향은 제한적. 같은 내용 정리 기사.",
+        "affected": "미국 국채, 달러, 미국 증시 전반"
+      }
+    },
+    {
+      "id": "5072740c10",
+      "title": "[우분투칼럼] 아프리카 소비자의 일상으로 들어가는 K―소비재",
+      "url": "https://www.yna.co.kr/view/AKR20261207152400898",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 07:00",
+      "published_iso": "2026-12-10T07:00:04+09:00",
+      "sort_key": 1796853604.0,
+      "excerpt": "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 &apos;우분투 칼럼&apos;을 게재합니다. 우분투 칼럼에는 인류...",
+      "matched": [],
+      "analysis": {
+        "summary": "K-소비재가 아프리카 소비자 일상으로 들어가고 있다는 칼럼.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "aad6adbd04",
+      "title": "한미 금리차 다시 1%p…한은 내년에도 긴축 기조 이어갈 듯",
+      "url": "https://www.yna.co.kr/view/AKR20261210018900002",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 06:49",
+      "published_iso": "2026-12-10T06:49:27+09:00",
+      "sort_key": 1796852967.0,
+      "excerpt": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 미국 연방준비제도(연준·Fed)가 기준금리를 추가 인상하면서 한국과 미국의 금리 격차가 다시 1...",
+      "matched": [],
+      "analysis": {
+        "summary": "연준 추가 인상으로 한미 금리차가 다시 1%p로 벌어졌고, 한은은 내년에도 긴축을 이어갈 것으로 보인다.",
+        "impact": "금리차 확대는 원화 약세·외국인 자금 유출 압력. 한은 추가 인상 가능성이 커져 대출 금리와 내수에 부담.",
+        "affected": "원/달러 환율, 국내 금리, 은행주, 내수주",
+        "important": true,
+        "important_tag": "거시경제",
+        "why_important": "한미 금리차가 다시 1%p로 벌어져 원화 약세 압력과 한은 추가 긴축 가능성"
+      }
+    },
+    {
+      "id": "cb7d80155e",
+      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+      "source": "CNBC Economy",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 06:38",
+      "published_iso": "2026-12-10T06:38:45+09:00",
+      "sort_key": 1796852325.0,
+      "excerpt": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+      "matched": [],
+      "analysis": {
+        "summary": "목요일 발표될 미국 소비자물가(CPI)는 전월 대비 0.1% 하락이 예상된다.",
+        "impact": "예상보다 높게 나오면 추가 인상 우려가 커지고, 낮으면 부담이 줄어든다. 오늘 밤 시장의 핵심 변수.",
+        "affected": "미국 국채, 미국 증시"
+      }
+    },
+    {
+      "id": "1bc291576e",
+      "title": "[팩트체크] 재정준칙 있다면 825조원 슈퍼예산 불가능?…과거 기준 살펴보니",
+      "url": "https://www.yna.co.kr/view/AKR20261204157700518",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 06:30",
+      "published_iso": "2026-12-10T06:30:01+09:00",
+      "sort_key": 1796851801.0,
+      "excerpt": "(서울=연합뉴스) 김은경 기자 = 내년도 정부 예산이 역대 최대인 825조원 규모로 확정되면서 재정준칙의 도입 필요성을 둘러싼 논쟁이 재점화했다...",
+      "matched": [],
+      "analysis": {
+        "summary": "재정준칙이 있었다면 825조 원 슈퍼 예산이 불가능했는지 따져본 팩트체크.",
+        "impact": "시장 영향은 제한적",
+        "affected": "국고채"
+      }
+    },
+    {
+      "id": "c94f4c9654",
+      "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+      "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 06:22",
+      "published_iso": "2026-12-10T06:22:53+09:00",
+      "sort_key": 1796851373.0,
+      "excerpt": "Critics warn that the protectionist legislation, which must still pass the Senate, could hinder American automakers’ ability to compete internationally.",
+      "matched": [],
+      "analysis": {
+        "summary": "미국 하원이 중국산 자동차 판매 금지 법안을 통과시켰다. 상원 통과가 남았다.",
+        "impact": "중국 전기차의 미국 진출이 사실상 막힐 수 있다. 미국 완성차에는 보호막이지만 해외 경쟁력 약화 우려도 있다.",
+        "affected": "BYD 등 중국 완성차, 미국 완성차, 한국 자동차(반사 이익 가능)",
+        "important": true,
+        "important_tag": "정책·무역",
+        "why_important": "미 하원이 중국산 자동차 판매 금지 법안 통과 — 미중 자동차 무역 갈등 확대"
+      }
+    },
+    {
+      "id": "7bd338e592",
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 06:05",
+      "published_iso": "2026-12-10T06:05:59+09:00",
+      "sort_key": 1796850359.0,
+      "excerpt": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+      "matched": [],
+      "analysis": {
+        "summary": "트럼프가 인하를 요구했지만 연준이 금리를 올렸다 — 대출 금리에 미치는 영향 설명.",
+        "impact": "시장 영향은 제한적. 금리 인상 해설 기사.",
+        "affected": "미국 모기지·소비자 대출"
+      }
+    },
+    {
+      "id": "153b7a9c43",
+      "title": "'40억 투자했는데 매출은 0원?'…사업도 못 해보고 문 닫았다 [차이나 워치]",
+      "url": "https://www.hankyung.com/article/202612090308i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 06:04",
+      "published_iso": "2026-12-10T06:04:02+09:00",
+      "sort_key": 1796850242.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "중국에서 40억 원을 투자하고도 매출 없이 문 닫은 사례를 다룬 칼럼.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "f171bfdd15",
+      "title": "[속보] 뉴욕증시, 매파 연준에도 장 막판 반등…국채금리 5% 하회",
+      "url": "https://www.hankyung.com/article/2026121005247",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 06:02",
+      "published_iso": "2026-12-10T06:02:44+09:00",
+      "sort_key": 1796850164.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "뉴욕증시가 매파적 연준에도 장 막판 반등했고, 국채금리는 5% 아래로 내려왔다.",
+        "impact": "인상이 이미 예상된 만큼 시장 충격은 제한적이었다는 뜻.",
+        "affected": "미국 증시, 미국 국채"
+      }
+    },
+    {
+      "id": "1724b988b0",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 06:02",
+      "published_iso": "2026-12-10T06:02:37+09:00",
+      "sort_key": 1796850157.0,
+      "excerpt": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "matched": [],
+      "analysis": {
+        "summary": "연준이 금리를 올리고 2027년에도 추가 인상 가능성을 시사했다. 트럼프는 높은 금리가 '매우 불공정하다'고 비판했다.",
+        "impact": "긴축이 내년까지 이어질 수 있다는 신호라 성장주·소형주와 대출 의존 업종에 부담. 대통령과 연준의 충돌도 변수.",
+        "affected": "미국 국채, 달러, 성장주, 소형주, 한국 환율",
+        "important": true,
+        "important_tag": "거시경제",
+        "why_important": "연준이 금리를 올리고 2027년 추가 인상까지 시사 — 대통령 압박에도 긴축 지속"
+      }
+    },
+    {
+      "id": "3cb6b62047",
+      "title": "6000원 국밥도 안 통했다…40년 맛집 결국 '눈물의 폐업'",
+      "url": "https://www.hankyung.com/article/2026120999621",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 06:00",
+      "published_iso": "2026-12-10T06:00:16+09:00",
+      "sort_key": 1796850016.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "6천 원 국밥도 버티지 못하고 40년 된 맛집이 폐업했다.",
+        "impact": "시장 영향은 제한적. 자영업 경기 부진 사례.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "6ebc91e06f",
+      "title": "서울시, 소규모 공사까지 '공사손해보험' 확대",
+      "url": "https://www.yna.co.kr/view/AKR20261209167500004",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 06:00",
+      "published_iso": "2026-12-10T06:00:07+09:00",
+      "sort_key": 1796850007.0,
+      "excerpt": "(서울=연합뉴스) 김준태 기자 = 서울시는 신규 발주하는 공공 건설공사부터 공사손해보험 의무가입 대상을 중·소규모 건설공사까지 확대한다고 10일...",
+      "matched": [],
+      "analysis": {
+        "summary": "서울시가 공사손해보험 의무가입을 중·소규모 공공 공사까지 넓힌다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "손해보험"
+      }
+    },
+    {
+      "id": "a2ad3b1a45",
+      "title": "'사업 능력부터 키워라?'…올리브영·무신사, 대놓고 맞붙었다 [권용훈의 트렌드워치]",
+      "url": "https://www.hankyung.com/article/202612099457i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 06:00",
+      "published_iso": "2026-12-10T06:00:04+09:00",
+      "sort_key": 1796850004.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "올리브영과 무신사가 화장품 유통을 두고 공개적으로 맞붙었다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "CJ올리브영, 무신사"
+      }
+    },
+    {
+      "id": "84c7703126",
+      "title": "외부감사인 선임 기한 놓치면 지정 대상…금감원 안내",
+      "url": "https://www.yna.co.kr/view/AKR20261209163500002",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 06:00",
+      "published_iso": "2026-12-10T06:00:02+09:00",
+      "sort_key": 1796850002.0,
+      "excerpt": "(서울=연합뉴스) 강류나 기자 = 금융감독원이 연말 결산을 앞둔 기업들에 자산 규모와 상장 여부 등에 따라 외부감사인 선임 기한과 절차가 다른 ...",
+      "matched": [],
+      "analysis": {
+        "summary": "금감원이 연말 결산을 앞둔 기업에 외부감사인 선임 기한을 안내했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "94b26ed4cb",
+      "title": "보험사 지급여력비율 2분기 연속 하락…생·손보 동반 하락",
+      "url": "https://www.yna.co.kr/view/AKR20261209165700002",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 06:00",
+      "published_iso": "2026-12-10T06:00:01+09:00",
+      "sort_key": 1796850001.0,
+      "excerpt": "(서울=연합뉴스) 강류나 기자 = 올해 3분기 주가 하락 등의 영향으로 생명보험사와 손해보험사의 지급여력비율(K-ICS)이 동반 하락했다.",
+      "matched": [],
+      "analysis": {
+        "summary": "3분기 주가 하락 등으로 생명·손해보험사 지급여력비율(K-ICS)이 2분기 연속 내렸다.",
+        "impact": "시장 영향은 제한적. 보험사 자본 여력이 줄고 있다는 신호.",
+        "affected": "보험주"
+      }
+    },
+    {
+      "id": "fa6c91f897",
+      "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+      "source": "CNBC Finance",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 05:57",
+      "published_iso": "2026-12-10T05:57:44+09:00",
+      "sort_key": 1796849864.0,
+      "excerpt": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+      "matched": [],
+      "analysis": {
+        "summary": "더블라인 건들락 CEO가 연준의 추가 인상 신호 뒤 '전형적인 신용 악화 징후'가 보인다고 경고했다.",
+        "impact": "금리 인상이 이어지면 회사채·사모신용 부실이 커질 수 있다는 경고. 하이일드 채권과 부채 많은 기업에 부담.",
+        "affected": "하이일드 회사채, 사모신용, 부채 많은 기업",
+        "important": true,
+        "important_tag": "산업·실적",
+        "why_important": "건들락이 연준 추가 인상 뒤 신용 악화 징후 경고 — 회사채·사모신용 부실 위험"
+      }
+    },
+    {
+      "id": "4fcc11f448",
+      "title": "중국 올해 자동차 수출 첫 1천만대 돌파…2천억달러 눈앞",
+      "url": "https://www.yna.co.kr/view/AKR20261209168000003",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 05:55",
+      "published_iso": "2026-12-10T05:55:01+09:00",
+      "sort_key": 1796849701.0,
+      "excerpt": "(서울=연합뉴스) 김윤구 기자 = 중국의 자동차 수출량이 폭발적으로 늘면서 사상 처음으로 연간 1천만대를 돌파했다.",
+      "matched": [],
+      "analysis": {
+        "summary": "중국 자동차 수출이 올해 처음 1천만 대를 넘었다.",
+        "impact": "해외 시장에서 중국차와의 가격 경쟁이 더 치열해진다.",
+        "affected": "현대차·기아, 해외 완성차"
+      }
+    },
+    {
+      "id": "a6c2a6de02",
+      "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+      "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 05:37",
+      "published_iso": "2026-12-10T05:37:20+09:00",
+      "sort_key": 1796848640.0,
+      "excerpt": "Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.",
+      "matched": [],
+      "analysis": {
+        "summary": "미국 11월 주택 판매가 물가와 높은 모기지 금리로 2010년 이후 최저로 떨어졌다.",
+        "impact": "주택 경기 급랭은 가구·건자재·인테리어 소비 둔화로 이어질 수 있다. 연준 추가 인상 시 더 악화될 수 있다.",
+        "affected": "주택건설·가구·건자재, 모기지, 미국 소비",
+        "important": true,
+        "important_tag": "거시경제",
+        "why_important": "미국 11월 주택 판매가 2010년 이후 최저 — 고금리가 실물 경기를 누르는 신호"
+      }
+    },
+    {
+      "id": "56ea5c8a8b",
+      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 05:30",
+      "published_iso": "2026-12-10T05:30:14+09:00",
+      "sort_key": 1796848214.0,
+      "excerpt": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+      "matched": [],
+      "analysis": {
+        "summary": "영국 정부가 러시아에 굴착기를 팔았다는 의혹이 제기된 JCB를 행사에서 뺐다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "f707f66905",
+      "title": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
+      "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 05:10",
+      "published_iso": "2026-12-10T05:10:58+09:00",
+      "sort_key": 1796847058.0,
+      "excerpt": "In a unanimous decision, the justices cleared a path for a newsletter subscriber’s suit against a website covering college sports.",
+      "matched": [],
+      "analysis": {
+        "summary": "미국 대법원이 VHS 시대 법률이 인터넷 개인정보도 보호할 수 있다고 판결했다.",
+        "impact": "시장 영향은 제한적. 웹사이트 이용자 추적 관련 소송이 늘 수 있다.",
+        "affected": "온라인 광고·미디어"
+      }
+    },
+    {
+      "id": "b5c88266c5",
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 04:19",
+      "published_iso": "2026-12-10T04:19:54+09:00",
+      "sort_key": 1796843994.0,
+      "excerpt": "Other personal information including names and dates of birth was compromised in the incident.",
+      "matched": [],
+      "analysis": {
+        "summary": "영국 투자 플랫폼 하그리브스 랜스다운이 사이버 공격으로 고객 정보를 도난당했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "afbd815b8d",
+      "title": "Here is what changed in the new Fed statement",
+      "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+      "source": "CNBC Economy",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 04:17",
+      "published_iso": "2026-12-10T04:17:00+09:00",
+      "sort_key": 1796843820.0,
+      "excerpt": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
+      "matched": [],
+      "analysis": {
+        "summary": "새 연준 성명서에서 바뀐 부분 비교.",
+        "impact": "시장 영향은 제한적",
+        "affected": "미국 국채, 달러, 미국 증시 전반"
+      }
+    },
+    {
+      "id": "6fc6ec59fe",
+      "title": "What a Fed rate increase means for credit cards, mortgages and more.",
+      "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 04:09",
+      "published_iso": "2026-12-10T04:09:07+09:00",
+      "sort_key": 1796843347.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "연준 금리 인상이 신용카드·모기지 등에 미치는 영향.",
+        "impact": "시장 영향은 제한적",
+        "affected": "미국 소비자 대출"
+      }
+    },
+    {
+      "id": "56296fe123",
+      "title": "Reading the Fed’s Projections Like a Pro.",
+      "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/how-to-read-the-feds-projections-like-a-pro",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 04:08",
+      "published_iso": "2026-12-10T04:08:18+09:00",
+      "sort_key": 1796843298.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "연준 경제 전망(점도표) 읽는 법.",
+        "impact": "시장 영향은 제한적",
+        "affected": "미국 국채, 달러, 미국 증시 전반"
+      }
+    },
+    {
+      "id": "e7014f0231",
+      "title": "The recent stock market slide complicates the Fed’s interest rate plan.",
+      "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 04:07",
+      "published_iso": "2026-12-10T04:07:49+09:00",
+      "sort_key": 1796843269.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "최근 증시 하락이 연준의 금리 계획을 복잡하게 만든다는 분석.",
+        "impact": "시장 영향은 제한적",
+        "affected": "미국 국채, 달러, 미국 증시 전반"
+      }
+    },
+    {
+      "id": "ee28a8915b",
+      "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
+      "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 04:05",
+      "published_iso": "2026-12-10T04:05:35+09:00",
+      "sort_key": 1796843135.0,
+      "excerpt": "Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”",
+      "matched": [],
+      "analysis": {
+        "summary": "트럼프는 낮은 금리를 원하지만 금리를 올리는 요인들을 정리한 기사. 경제학자 대부분은 트럼프 주장에 동의하지 않는다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "미국 국채, 달러, 미국 증시 전반"
+      }
+    },
+    {
+      "id": "313367b39e",
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 04:05",
+      "published_iso": "2026-12-10T04:05:08+09:00",
+      "sort_key": 1796843108.0,
+      "excerpt": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "matched": [
+        "MSFT"
+      ],
+      "analysis": {
+        "summary": "영국 사이버보안센터가 마이크로소프트 소프트웨어 취약점 패치를 권고했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "마이크로소프트"
+      }
+    },
+    {
+      "id": "7d23662968",
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source": "연준(Fed) 보도자료",
+      "group": "중앙은행·국제기구",
+      "lang": "en",
+      "published_kst": "12/10 04:00",
+      "published_iso": "2026-12-10T04:00:00+09:00",
+      "sort_key": 1796842800.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "연준 FOMC 성명서 발표(원문).",
+        "impact": "시장 영향은 제한적",
+        "affected": "미국 국채, 달러, 미국 증시 전반"
+      }
+    },
+    {
+      "id": "df5e436ca7",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "source": "연준(Fed) 보도자료",
+      "group": "중앙은행·국제기구",
+      "lang": "en",
+      "published_kst": "12/10 04:00",
+      "published_iso": "2026-12-10T04:00:00+09:00",
+      "sort_key": 1796842800.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "연준 12월 8~9일 FOMC 경제 전망 발표(원문).",
+        "impact": "시장 영향은 제한적",
+        "affected": "미국 국채, 달러, 미국 증시 전반"
+      }
+    },
+    {
+      "id": "60bb70f361",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 02:45",
+      "published_iso": "2026-12-10T02:45:48+09:00",
+      "sort_key": 1796838348.0,
+      "excerpt": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+      "matched": [
+        "NVDA"
+      ],
+      "analysis": {
+        "summary": "메가스피드가 엔비디아 칩을 중국으로 빼돌린 혐의를 받는 인물과 관계가 없다고 부인했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "엔비디아"
+      }
+    },
+    {
+      "id": "cc9e63466a",
+      "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+      "source": "CNBC Economy",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/10 02:41",
+      "published_iso": "2026-12-10T02:41:15+09:00",
+      "sort_key": 1796838075.0,
+      "excerpt": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
+      "matched": [],
+      "analysis": {
+        "summary": "트럼프 압박이 커져도 워시 의장은 금리에서 다시 맞설 것이란 분석. CNBC 설문에서 워시의 통화정책 점수는 C+.",
+        "impact": "시장 영향은 제한적",
+        "affected": "미국 국채, 달러, 미국 증시 전반"
+      }
+    },
+    {
+      "id": "a25bec53a9",
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "source": "유럽중앙은행(ECB)",
+      "group": "중앙은행·국제기구",
+      "lang": "en",
+      "published_kst": "12/10 02:30",
+      "published_iso": "2026-12-10T02:30:00+09:00",
+      "sort_key": 1796837400.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "유럽중앙은행 엘더슨 이사의 AI 시대 은행 회복력과 암호 위험 연설.",
+        "impact": "시장 영향은 제한적",
+        "affected": "유럽 은행"
+      }
+    },
+    {
+      "id": "8df69acf09",
+      "title": "KSP 업계 라운드 테이블 개최",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080190",
+      "source": "재정경제부 보도자료",
+      "group": "국내 정책당국",
+      "lang": "ko",
+      "published_kst": "12/10 02:30",
+      "published_iso": "2026-12-10T02:30:00+09:00",
+      "sort_key": 1796837400.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "KSP 업계 라운드테이블 개최(보도자료).",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "13d8588abc",
+      "title": "LG엔솔 글로벌 공장 15곳 모두 재가동",
+      "url": "https://www.hankyung.com/article/2026120903791",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 02:03",
+      "published_iso": "2026-12-10T02:03:57+09:00",
+      "sort_key": 1796835837.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "LG에너지솔루션이 사이버 공격으로 멈췄던 글로벌 공장 15곳을 모두 재가동했다.",
+        "impact": "생산 중단이 사흘로 끝나 공급 차질 우려가 줄었다.",
+        "affected": "LG에너지솔루션, 배터리"
+      }
+    },
+    {
+      "id": "33b923dd97",
+      "title": "오늘밤 美금리인상보다 중요한 숫자…점도표로 내년 금리 읽기",
+      "url": "https://www.hankyung.com/article/202612090399i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/10 00:05",
+      "published_iso": "2026-12-10T00:05:20+09:00",
+      "sort_key": 1796828720.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "오늘 밤 금리 인상보다 점도표로 내년 금리 경로를 읽는 게 중요하다는 기사.",
+        "impact": "시장 영향은 제한적",
+        "affected": "미국 국채, 달러, 미국 증시 전반"
+      }
+    },
+    {
+      "id": "868e6564a2",
+      "title": "美 국민 절반 \"AI는 인류에 해롭다\"…젠슨 황에도 싸늘한 시선",
+      "url": "https://www.hankyung.com/article/202612090364i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/09 22:19",
+      "published_iso": "2026-12-09T22:19:22+09:00",
+      "sort_key": 1796822362.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "미국인 절반이 AI가 인류에 해롭다고 답했다는 조사.",
+        "impact": "시장 영향은 제한적",
+        "affected": "AI 업종"
+      }
+    },
+    {
+      "id": "74c6caeac6",
+      "title": "[속보] LG엔솔, 글로벌 공장 15곳 전부 생산 재개…중단 사흘만",
+      "url": "https://www.hankyung.com/article/2026120903727",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/09 22:18",
+      "published_iso": "2026-12-09T22:18:45+09:00",
+      "sort_key": 1796822325.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "[속보] LG엔솔 글로벌 공장 15곳 전부 생산 재개, 중단 사흘 만(같은 내용).",
+        "impact": "시장 영향은 제한적",
+        "affected": "LG에너지솔루션"
+      }
+    },
+    {
+      "id": "1021dcbb11",
+      "title": "무늬만 Made In Korea, 한국을 경유한 우회 수출 대응 방안 마련",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080178",
+      "source": "재정경제부 보도자료",
+      "group": "국내 정책당국",
+      "lang": "ko",
+      "published_kst": "12/09 09:00",
+      "published_iso": "2026-12-09T09:00:00+09:00",
+      "sort_key": 1796774400.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "'메이드 인 코리아'로 위장한 우회 수출 대응 방안이 마련됐다.",
+        "impact": "시장 영향은 제한적. 미국 관세 회피용 원산지 세탁 단속 강화.",
+        "affected": "해당 없음"
+      }
     }
-   },
-   {
-    "id": "df5e436ca7",
-    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-    "source": "연준(Fed) 보도자료",
-    "group": "중앙은행·국제기구",
-    "lang": "en",
-    "published_kst": "12/10 04:00",
-    "published_iso": "2026-12-10T04:00:00+09:00",
-    "sort_key": 1796842800.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "연준 12월 8~9일 FOMC 경제 전망 발표(원문).",
-     "impact": "시장 영향은 제한적",
-     "affected": "미국 국채, 달러, 미국 증시 전반"
-    }
-   },
-   {
-    "id": "a25bec53a9",
-    "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-    "source": "유럽중앙은행(ECB)",
-    "group": "중앙은행·국제기구",
-    "lang": "en",
-    "published_kst": "12/10 02:30",
-    "published_iso": "2026-12-10T02:30:00+09:00",
-    "sort_key": 1796837400.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "유럽중앙은행 엘더슨 이사의 AI 시대 은행 회복력과 암호 위험 연설.",
-     "impact": "시장 영향은 제한적",
-     "affected": "유럽 은행"
-    }
-   }
   ],
-  "해외 경제언론": [
-   {
-    "id": "9d86c78a6d",
-    "title": "Honda Replaces C.E.O. After a Costly Bet on EVs Falters",
-    "url": "https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 14:25",
-    "published_iso": "2026-12-10T14:25:22+09:00",
-    "sort_key": 1796880322.0,
-    "excerpt": "Honda is bringing on a younger engineer to lead its turnaround efforts, though analysts warn the outgoing chief executive may remain in control behind the scenes.",
-    "matched": []
-   },
-   {
-    "id": "7cd768f985",
-    "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-    "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 12:59",
-    "published_iso": "2026-12-10T12:59:52+09:00",
-    "sort_key": 1796875192.0,
-    "excerpt": "Huang's conduct has led to several investigations into Nvidia's operations.",
-    "matched": [
-     "NVDA"
-    ]
-   },
-   {
-    "id": "52b594bb6c",
-    "title": "Agriculture Department Opens Investigation Into Two Meatpackers",
-    "url": "https://www.nytimes.com/2026/12/09/business/meatpackers-beef-investigation-usda.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 09:19",
-    "published_iso": "2026-12-10T09:19:27+09:00",
-    "sort_key": 1796861967.0,
-    "excerpt": "Brooke Rollins, the secretary of agriculture, said the query would focus on whether JBS and National Beef complied with the Packers and Stockyards Act.",
-    "matched": []
-   },
-   {
-    "id": "3bdebd05fc",
-    "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-    "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 09:00",
-    "published_iso": "2026-12-10T09:00:10+09:00",
-    "sort_key": 1796860810.0,
-    "excerpt": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
-    "matched": []
-   },
-   {
-    "id": "6eca1b2f31",
-    "title": "Waymos Clog a Miami Street, Blocking Driveways and Annoying Neighbors",
-    "url": "https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 08:12",
-    "published_iso": "2026-12-10T08:12:10+09:00",
-    "sort_key": 1796857930.0,
-    "excerpt": "Residents awoke early Monday to find about two dozen driverless taxis lined up in front of their homes as confused riders milled about. The company apologized for the “late-night disruption.”",
-    "matched": []
-   },
-   {
-    "id": "b5d66989a0",
-    "title": "Can $34,000 buy you a decent job in China? This family thought so",
-    "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 08:05",
-    "published_iso": "2026-12-10T08:05:22+09:00",
-    "sort_key": 1796857522.0,
-    "excerpt": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
-    "matched": []
-   },
-   {
-    "id": "2a408b34dd",
-    "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-    "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-    "source": "CNBC Economy",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 07:59",
-    "published_iso": "2026-12-10T07:59:12+09:00",
-    "sort_key": 1796857152.0,
-    "excerpt": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
-    "matched": []
-   },
-   {
-    "id": "00fc809302",
-    "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-    "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-    "source": "CNBC Finance",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 07:10",
-    "published_iso": "2026-12-10T07:10:57+09:00",
-    "sort_key": 1796854257.0,
-    "excerpt": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
-    "matched": [],
-    "analysis": {
-     "summary": "연준 금리 결정과 워시 의장 기자회견의 핵심 5가지. 연준은 0.25%p 올렸다.",
-     "impact": "시장 영향은 제한적. 아래 핵심 뉴스(금리 인상·추가 인상 신호)의 정리 기사.",
-     "affected": "미국 국채, 달러, 미국 증시 전반"
-    }
-   },
-   {
-    "id": "acfe24c65e",
-    "title": "Takeaways from the Fed’s meeting and decision to raise rates.",
-    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 07:04",
-    "published_iso": "2026-12-10T07:04:33+09:00",
-    "sort_key": 1796853873.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "연준 회의와 금리 인상 결정 정리(같은 내용).",
-     "impact": "시장 영향은 제한적. 같은 내용 정리 기사.",
-     "affected": "미국 국채, 달러, 미국 증시 전반"
-    }
-   },
-   {
-    "id": "cb7d80155e",
-    "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-    "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-    "source": "CNBC Economy",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 06:38",
-    "published_iso": "2026-12-10T06:38:45+09:00",
-    "sort_key": 1796852325.0,
-    "excerpt": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
-    "matched": [],
-    "analysis": {
-     "summary": "목요일 발표될 미국 소비자물가(CPI)는 전월 대비 0.1% 하락이 예상된다.",
-     "impact": "예상보다 높게 나오면 추가 인상 우려가 커지고, 낮으면 부담이 줄어든다. 오늘 밤 시장의 핵심 변수.",
-     "affected": "미국 국채, 미국 증시"
-    }
-   },
-   {
-    "id": "c94f4c9654",
-    "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
-    "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 06:22",
-    "published_iso": "2026-12-10T06:22:53+09:00",
-    "sort_key": 1796851373.0,
-    "excerpt": "Critics warn that the protectionist legislation, which must still pass the Senate, could hinder American automakers’ ability to compete internationally.",
-    "matched": [],
-    "analysis": {
-     "summary": "미국 하원이 중국산 자동차 판매 금지 법안을 통과시켰다. 상원 통과가 남았다.",
-     "impact": "중국 전기차의 미국 진출이 사실상 막힐 수 있다. 미국 완성차에는 보호막이지만 해외 경쟁력 약화 우려도 있다.",
-     "affected": "BYD 등 중국 완성차, 미국 완성차, 한국 자동차(반사 이익 가능)",
-     "important": true,
-     "important_tag": "정책·무역",
-     "why_important": "미 하원이 중국산 자동차 판매 금지 법안 통과 — 미중 자동차 무역 갈등 확대"
-    }
-   },
-   {
-    "id": "7bd338e592",
-    "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-    "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 06:05",
-    "published_iso": "2026-12-10T06:05:59+09:00",
-    "sort_key": 1796850359.0,
-    "excerpt": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-    "matched": [],
-    "analysis": {
-     "summary": "트럼프가 인하를 요구했지만 연준이 금리를 올렸다 — 대출 금리에 미치는 영향 설명.",
-     "impact": "시장 영향은 제한적. 금리 인상 해설 기사.",
-     "affected": "미국 모기지·소비자 대출"
-    }
-   },
-   {
-    "id": "1724b988b0",
-    "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-    "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 06:02",
-    "published_iso": "2026-12-10T06:02:37+09:00",
-    "sort_key": 1796850157.0,
-    "excerpt": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-    "matched": [],
-    "analysis": {
-     "summary": "연준이 금리를 올리고 2027년에도 추가 인상 가능성을 시사했다. 트럼프는 높은 금리가 '매우 불공정하다'고 비판했다.",
-     "impact": "긴축이 내년까지 이어질 수 있다는 신호라 성장주·소형주와 대출 의존 업종에 부담. 대통령과 연준의 충돌도 변수.",
-     "affected": "미국 국채, 달러, 성장주, 소형주, 한국 환율",
-     "important": true,
-     "important_tag": "거시경제",
-     "why_important": "연준이 금리를 올리고 2027년 추가 인상까지 시사 — 대통령 압박에도 긴축 지속"
-    }
-   },
-   {
-    "id": "fa6c91f897",
-    "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-    "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-    "source": "CNBC Finance",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 05:57",
-    "published_iso": "2026-12-10T05:57:44+09:00",
-    "sort_key": 1796849864.0,
-    "excerpt": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
-    "matched": [],
-    "analysis": {
-     "summary": "더블라인 건들락 CEO가 연준의 추가 인상 신호 뒤 '전형적인 신용 악화 징후'가 보인다고 경고했다.",
-     "impact": "금리 인상이 이어지면 회사채·사모신용 부실이 커질 수 있다는 경고. 하이일드 채권과 부채 많은 기업에 부담.",
-     "affected": "하이일드 회사채, 사모신용, 부채 많은 기업",
-     "important": true,
-     "important_tag": "산업·실적",
-     "why_important": "건들락이 연준 추가 인상 뒤 신용 악화 징후 경고 — 회사채·사모신용 부실 위험"
-    }
-   },
-   {
-    "id": "a6c2a6de02",
-    "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
-    "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 05:37",
-    "published_iso": "2026-12-10T05:37:20+09:00",
-    "sort_key": 1796848640.0,
-    "excerpt": "Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.",
-    "matched": [],
-    "analysis": {
-     "summary": "미국 11월 주택 판매가 물가와 높은 모기지 금리로 2010년 이후 최저로 떨어졌다.",
-     "impact": "주택 경기 급랭은 가구·건자재·인테리어 소비 둔화로 이어질 수 있다. 연준 추가 인상 시 더 악화될 수 있다.",
-     "affected": "주택건설·가구·건자재, 모기지, 미국 소비",
-     "important": true,
-     "important_tag": "거시경제",
-     "why_important": "미국 11월 주택 판매가 2010년 이후 최저 — 고금리가 실물 경기를 누르는 신호"
-    }
-   },
-   {
-    "id": "56ea5c8a8b",
-    "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-    "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 05:30",
-    "published_iso": "2026-12-10T05:30:14+09:00",
-    "sort_key": 1796848214.0,
-    "excerpt": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-    "matched": [],
-    "analysis": {
-     "summary": "영국 정부가 러시아에 굴착기를 팔았다는 의혹이 제기된 JCB를 행사에서 뺐다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "f707f66905",
-    "title": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
-    "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 05:10",
-    "published_iso": "2026-12-10T05:10:58+09:00",
-    "sort_key": 1796847058.0,
-    "excerpt": "In a unanimous decision, the justices cleared a path for a newsletter subscriber’s suit against a website covering college sports.",
-    "matched": [],
-    "analysis": {
-     "summary": "미국 대법원이 VHS 시대 법률이 인터넷 개인정보도 보호할 수 있다고 판결했다.",
-     "impact": "시장 영향은 제한적. 웹사이트 이용자 추적 관련 소송이 늘 수 있다.",
-     "affected": "온라인 광고·미디어"
-    }
-   },
-   {
-    "id": "b5c88266c5",
-    "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-    "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 04:19",
-    "published_iso": "2026-12-10T04:19:54+09:00",
-    "sort_key": 1796843994.0,
-    "excerpt": "Other personal information including names and dates of birth was compromised in the incident.",
-    "matched": [],
-    "analysis": {
-     "summary": "영국 투자 플랫폼 하그리브스 랜스다운이 사이버 공격으로 고객 정보를 도난당했다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "afbd815b8d",
-    "title": "Here is what changed in the new Fed statement",
-    "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
-    "source": "CNBC Economy",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 04:17",
-    "published_iso": "2026-12-10T04:17:00+09:00",
-    "sort_key": 1796843820.0,
-    "excerpt": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
-    "matched": [],
-    "analysis": {
-     "summary": "새 연준 성명서에서 바뀐 부분 비교.",
-     "impact": "시장 영향은 제한적",
-     "affected": "미국 국채, 달러, 미국 증시 전반"
-    }
-   },
-   {
-    "id": "6fc6ec59fe",
-    "title": "What a Fed rate increase means for credit cards, mortgages and more.",
-    "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 04:09",
-    "published_iso": "2026-12-10T04:09:07+09:00",
-    "sort_key": 1796843347.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "연준 금리 인상이 신용카드·모기지 등에 미치는 영향.",
-     "impact": "시장 영향은 제한적",
-     "affected": "미국 소비자 대출"
-    }
-   },
-   {
-    "id": "56296fe123",
-    "title": "Reading the Fed’s Projections Like a Pro.",
-    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/how-to-read-the-feds-projections-like-a-pro",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 04:08",
-    "published_iso": "2026-12-10T04:08:18+09:00",
-    "sort_key": 1796843298.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "연준 경제 전망(점도표) 읽는 법.",
-     "impact": "시장 영향은 제한적",
-     "affected": "미국 국채, 달러, 미국 증시 전반"
-    }
-   },
-   {
-    "id": "e7014f0231",
-    "title": "The recent stock market slide complicates the Fed’s interest rate plan.",
-    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 04:07",
-    "published_iso": "2026-12-10T04:07:49+09:00",
-    "sort_key": 1796843269.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "최근 증시 하락이 연준의 금리 계획을 복잡하게 만든다는 분석.",
-     "impact": "시장 영향은 제한적",
-     "affected": "미국 국채, 달러, 미국 증시 전반"
-    }
-   },
-   {
-    "id": "ee28a8915b",
-    "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
-    "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 04:05",
-    "published_iso": "2026-12-10T04:05:35+09:00",
-    "sort_key": 1796843135.0,
-    "excerpt": "Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”",
-    "matched": [],
-    "analysis": {
-     "summary": "트럼프는 낮은 금리를 원하지만 금리를 올리는 요인들을 정리한 기사. 경제학자 대부분은 트럼프 주장에 동의하지 않는다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "미국 국채, 달러, 미국 증시 전반"
-    }
-   },
-   {
-    "id": "313367b39e",
-    "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-    "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 04:05",
-    "published_iso": "2026-12-10T04:05:08+09:00",
-    "sort_key": 1796843108.0,
-    "excerpt": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-    "matched": [
-     "MSFT"
+  "news_groups": {
+    "국내 정책당국": [
+      {
+        "id": "f901ab573f",
+        "title": "[보도참고]아세안+3 거시경제조사기구(AMRO) 2026 한국 연례협의 결과 발표",
+        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080202",
+        "source": "재정경제부 보도자료",
+        "group": "국내 정책당국",
+        "lang": "ko",
+        "published_kst": "12/10 23:30",
+        "published_iso": "2026-12-10T23:30:00+09:00",
+        "sort_key": 1796913000.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "4d0d3d69ad",
+        "title": "확대 거시경제금융회의 개최",
+        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080200",
+        "source": "재정경제부 보도자료",
+        "group": "국내 정책당국",
+        "lang": "ko",
+        "published_kst": "12/10 19:45",
+        "published_iso": "2026-12-10T19:45:00+09:00",
+        "sort_key": 1796899500.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "f68c881d3b",
+        "title": "2026 글로벌 인프라 수주지원 협력 컨퍼런스 개최",
+        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080195",
+        "source": "재정경제부 보도자료",
+        "group": "국내 정책당국",
+        "lang": "ko",
+        "published_kst": "12/10 09:00",
+        "published_iso": "2026-12-10T09:00:00+09:00",
+        "sort_key": 1796860800.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "60763245f4",
+        "title": "생산세액공제 시행준비 TF 킥오프회의 개최",
+        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080203",
+        "source": "재정경제부 보도자료",
+        "group": "국내 정책당국",
+        "lang": "ko",
+        "published_kst": "12/10 09:00",
+        "published_iso": "2026-12-10T09:00:00+09:00",
+        "sort_key": 1796860800.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "a15da82e5c",
+        "title": "권대영 제1차관, 서비스산업총연합회 창립 14주년 기념행사 축사",
+        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080199",
+        "source": "재정경제부 보도자료",
+        "group": "국내 정책당국",
+        "lang": "ko",
+        "published_kst": "12/10 09:00",
+        "published_iso": "2026-12-10T09:00:00+09:00",
+        "sort_key": 1796860800.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "8df69acf09",
+        "title": "KSP 업계 라운드 테이블 개최",
+        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080190",
+        "source": "재정경제부 보도자료",
+        "group": "국내 정책당국",
+        "lang": "ko",
+        "published_kst": "12/10 02:30",
+        "published_iso": "2026-12-10T02:30:00+09:00",
+        "sort_key": 1796837400.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "KSP 업계 라운드테이블 개최(보도자료).",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "1021dcbb11",
+        "title": "무늬만 Made In Korea, 한국을 경유한 우회 수출 대응 방안 마련",
+        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080178",
+        "source": "재정경제부 보도자료",
+        "group": "국내 정책당국",
+        "lang": "ko",
+        "published_kst": "12/09 09:00",
+        "published_iso": "2026-12-09T09:00:00+09:00",
+        "sort_key": 1796774400.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "'메이드 인 코리아'로 위장한 우회 수출 대응 방안이 마련됐다.",
+          "impact": "시장 영향은 제한적. 미국 관세 회피용 원산지 세탁 단속 강화.",
+          "affected": "해당 없음"
+        }
+      }
     ],
-    "analysis": {
-     "summary": "영국 사이버보안센터가 마이크로소프트 소프트웨어 취약점 패치를 권고했다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "마이크로소프트"
-    }
-   },
-   {
-    "id": "60bb70f361",
-    "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-    "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 02:45",
-    "published_iso": "2026-12-10T02:45:48+09:00",
-    "sort_key": 1796838348.0,
-    "excerpt": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
-    "matched": [
-     "NVDA"
+    "국내 경제언론": [
+      {
+        "id": "fcbf374536",
+        "title": "무역협회, 2026 한-인도 비즈니스 포럼 개최",
+        "url": "https://www.yna.co.kr/view/AKR20261210160400003",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 16:18",
+        "published_iso": "2026-12-10T16:18:21+09:00",
+        "sort_key": 1796887101.0,
+        "excerpt": "(세종=연합뉴스) 김동호 기자 = 한국무역협회(KITA)는 10일 서울 강남구 삼성동 트레이드타워에서 산업통상부, 주한인도상공회의소(ICCK)와...",
+        "matched": []
+      },
+      {
+        "id": "dbe335b65e",
+        "title": "창원시의회, 경남·부산은행 합병 반대 건의안 채택",
+        "url": "https://www.yna.co.kr/view/AKR20261210157400052",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 16:18",
+        "published_iso": "2026-12-10T16:18:14+09:00",
+        "sort_key": 1796887094.0,
+        "excerpt": "(창원=연합뉴스) 김선경 기자 = 경남 창원시의회가 BNK금융지주가 검토하는 경남은행·부산은행 합병에 대해 반대 의견을 내고, 지역금융 독립성 ...",
+        "matched": []
+      },
+      {
+        "id": "b4c765d9bd",
+        "title": "우정사업본부, 3.2조 보유채 신탁 운용…위탁증권사 8곳 선정",
+        "url": "https://www.yna.co.kr/view/AKR20261210156400008",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 16:14",
+        "published_iso": "2026-12-10T16:14:16+09:00",
+        "sort_key": 1796886856.0,
+        "excerpt": "(서울=연합뉴스) 강수지 기자 = 우정사업본부(우본)가 보유 채권을 증권사에 맡겨 운용하는 유가증권신탁을 10일 시작했다.",
+        "matched": []
+      },
+      {
+        "id": "fa40a3668c",
+        "title": "배민 라이더 시민 점검단, 올해 도로 위험 9천653건 제보",
+        "url": "https://www.yna.co.kr/view/AKR20261210156700030",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 16:10",
+        "published_iso": "2026-12-10T16:10:49+09:00",
+        "sort_key": 1796886649.0,
+        "excerpt": "(서울=연합뉴스) 홍국기 기자 = 배달의민족 물류 서비스를 전담하는 우아한청년들은 한국교통안전공단(TS)과 &apos;2026 라이더 도로 안전 시민 점...",
+        "matched": []
+      },
+      {
+        "id": "91aaf5d9e7",
+        "title": "코스피, 美반도체 강세에 1.7% 상승 5,351 마감…코스닥 1%대↑(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261210149451008",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 16:04",
+        "published_iso": "2026-12-10T16:04:37+09:00",
+        "sort_key": 1796886277.0,
+        "excerpt": "(서울=연합뉴스) 임은진 기자 = 10일 코스피가 미국 반도체주 강세 영향에 2%가까이 상승, 5,300선을 회복한 채 장을 마감했다.",
+        "matched": []
+      },
+      {
+        "id": "3aa14f249d",
+        "title": "'채용과정서 AI에 어디까지 맡길까'…정부, 시민 100명과 논의",
+        "url": "https://www.yna.co.kr/view/AKR20261209135600017",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 16:00",
+        "published_iso": "2026-12-10T16:00:02+09:00",
+        "sort_key": 1796886002.0,
+        "excerpt": "(서울=연합뉴스) 김미정 기자 = 정부가 기업체용 과정에서 인공지능(AI) 판단을 어디까지 허용할지 시민들과 논의한다.",
+        "matched": []
+      },
+      {
+        "id": "f2d5405d51",
+        "title": "[특징주] 디앤디파마텍, 비만치료제 기술이전 해지 소식에 급락(종합)",
+        "url": "https://www.yna.co.kr/view/AKR20261210066851008",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 15:59",
+        "published_iso": "2026-12-10T15:59:18+09:00",
+        "sort_key": 1796885958.0,
+        "excerpt": "(서울=연합뉴스) 조현영 기자 = 글로벌 제약사와 체결했던 &apos;먹는 비만치료제&apos; 기술이전 계약을 해지한다고 밝힌 디앤디파마텍[347850]의 주가...",
+        "matched": []
+      },
+      {
+        "id": "1e3a1294a5",
+        "title": "NH증권 \"증권사 첫 전환금융 실행\"…저탄소 전환 지원 본격화",
+        "url": "https://www.yna.co.kr/view/AKR20261210154500008",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 15:58",
+        "published_iso": "2026-12-10T15:58:41+09:00",
+        "sort_key": 1796885921.0,
+        "excerpt": "(서울=연합뉴스) 김태종 기자 = NH투자증권[005940]이 증권사로는 처음 전환금융을 실행하고, 저탄소 전환 지원을 본격화했다.",
+        "matched": []
+      },
+      {
+        "id": "0f885df54e",
+        "title": "브로드컴 \"반도체 부품 확보 위해 공급업체에 선급금 지급\"",
+        "url": "https://www.hankyung.com/article/202612102050i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 15:19",
+        "published_iso": "2026-12-10T15:19:04+09:00",
+        "sort_key": 1796883544.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "7a146cbb23",
+        "title": "獨 반도체 장비사 트럼프 \"'전담 기술 팀' 강화해 현지 대응력 높일 것\"",
+        "url": "https://www.hankyung.com/article/202612101820i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 15:18",
+        "published_iso": "2026-12-10T15:18:53+09:00",
+        "sort_key": 1796883533.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "4a0138aa02",
+        "title": "아디다스 '핫아이템' 강남 매장엔 있고, 지방엔 없던 이유 있었다",
+        "url": "https://www.hankyung.com/article/202612102042i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 15:08",
+        "published_iso": "2026-12-10T15:08:52+09:00",
+        "sort_key": 1796882932.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "2f594b7f1c",
+        "title": "에이직랜드, 디노티시아서 AI 반도체 개발 218억 수주",
+        "url": "https://www.hankyung.com/article/202612102034i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 14:52",
+        "published_iso": "2026-12-10T14:52:57+09:00",
+        "sort_key": 1796881977.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "8caa6e97da",
+        "title": "[단독] 현대차그룹, 1차 협력사 부품 관세 보전키로",
+        "url": "https://www.hankyung.com/article/202612101997i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 14:38",
+        "published_iso": "2026-12-10T14:38:00+09:00",
+        "sort_key": 1796881080.0,
+        "excerpt": "",
+        "matched": [
+          "005380.KS"
+        ]
+      },
+      {
+        "id": "05d12cb3d8",
+        "title": "한은, 외화지준 이자 지급 6개월 연장해 내년 6월 종료",
+        "url": "https://www.hankyung.com/article/202612101925i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 14:16",
+        "published_iso": "2026-12-10T14:16:51+09:00",
+        "sort_key": 1796879811.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "cc3eb5c470",
+        "title": "[단독] 내주 韓·페루 방산협약…최대 2조 잠수함 수출",
+        "url": "https://www.hankyung.com/article/202612101856i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 14:14",
+        "published_iso": "2026-12-10T14:14:01+09:00",
+        "sort_key": 1796879641.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "656a721f61",
+        "title": "최근 두 달간 핀테크 40곳 해킹 피해…60억원 무단이체",
+        "url": "https://www.hankyung.com/article/202612101753i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 14:00",
+        "published_iso": "2026-12-10T14:00:03+09:00",
+        "sort_key": 1796878803.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "514e350bcc",
+        "title": "LH, 부천시 상대 '160억대 부당이득금 반환' 소송 패소",
+        "url": "https://www.yna.co.kr/view/AKR20261209126000065",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 07:17",
+        "published_iso": "2026-12-10T07:17:00+09:00",
+        "sort_key": 1796854620.0,
+        "excerpt": "(부천=연합뉴스) 최은지 기자 = 한국토지주택공사(LH)와 부천도시공사가 공공주택지구 개발 사업 과정에서 지방자치단체를 상대로 제기한 160억원...",
+        "matched": [],
+        "analysis": {
+          "summary": "LH와 부천도시공사가 부천시를 상대로 낸 160억 원대 부당이득금 반환 소송에서 졌다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "e32f05924b",
+        "title": "문화비 소득공제 \"소비 진작 효과 없다\"…축소·폐지 제언",
+        "url": "https://www.yna.co.kr/view/AKR20261209171300002",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 07:05",
+        "published_iso": "2026-12-10T07:05:00+09:00",
+        "sort_key": 1796853900.0,
+        "excerpt": "(세종=연합뉴스) 이미령 기자 = 2018년 도입된 문화비 소득공제가 가구의 문화비 지출을 늘리는 데 별다른 효과를 내지 못했다는 연구 결과가 ...",
+        "matched": [],
+        "analysis": {
+          "summary": "2018년 도입한 문화비 소득공제가 소비를 늘리지 못해 축소·폐지해야 한다는 연구.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "5072740c10",
+        "title": "[우분투칼럼] 아프리카 소비자의 일상으로 들어가는 K―소비재",
+        "url": "https://www.yna.co.kr/view/AKR20261207152400898",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 07:00",
+        "published_iso": "2026-12-10T07:00:04+09:00",
+        "sort_key": 1796853604.0,
+        "excerpt": "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 &apos;우분투 칼럼&apos;을 게재합니다. 우분투 칼럼에는 인류...",
+        "matched": [],
+        "analysis": {
+          "summary": "K-소비재가 아프리카 소비자 일상으로 들어가고 있다는 칼럼.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "aad6adbd04",
+        "title": "한미 금리차 다시 1%p…한은 내년에도 긴축 기조 이어갈 듯",
+        "url": "https://www.yna.co.kr/view/AKR20261210018900002",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 06:49",
+        "published_iso": "2026-12-10T06:49:27+09:00",
+        "sort_key": 1796852967.0,
+        "excerpt": "(서울=연합뉴스) 한지훈 채새롬 이도흔 기자 = 미국 연방준비제도(연준·Fed)가 기준금리를 추가 인상하면서 한국과 미국의 금리 격차가 다시 1...",
+        "matched": [],
+        "analysis": {
+          "summary": "연준 추가 인상으로 한미 금리차가 다시 1%p로 벌어졌고, 한은은 내년에도 긴축을 이어갈 것으로 보인다.",
+          "impact": "금리차 확대는 원화 약세·외국인 자금 유출 압력. 한은 추가 인상 가능성이 커져 대출 금리와 내수에 부담.",
+          "affected": "원/달러 환율, 국내 금리, 은행주, 내수주",
+          "important": true,
+          "important_tag": "거시경제",
+          "why_important": "한미 금리차가 다시 1%p로 벌어져 원화 약세 압력과 한은 추가 긴축 가능성"
+        }
+      },
+      {
+        "id": "1bc291576e",
+        "title": "[팩트체크] 재정준칙 있다면 825조원 슈퍼예산 불가능?…과거 기준 살펴보니",
+        "url": "https://www.yna.co.kr/view/AKR20261204157700518",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 06:30",
+        "published_iso": "2026-12-10T06:30:01+09:00",
+        "sort_key": 1796851801.0,
+        "excerpt": "(서울=연합뉴스) 김은경 기자 = 내년도 정부 예산이 역대 최대인 825조원 규모로 확정되면서 재정준칙의 도입 필요성을 둘러싼 논쟁이 재점화했다...",
+        "matched": [],
+        "analysis": {
+          "summary": "재정준칙이 있었다면 825조 원 슈퍼 예산이 불가능했는지 따져본 팩트체크.",
+          "impact": "시장 영향은 제한적",
+          "affected": "국고채"
+        }
+      },
+      {
+        "id": "153b7a9c43",
+        "title": "'40억 투자했는데 매출은 0원?'…사업도 못 해보고 문 닫았다 [차이나 워치]",
+        "url": "https://www.hankyung.com/article/202612090308i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 06:04",
+        "published_iso": "2026-12-10T06:04:02+09:00",
+        "sort_key": 1796850242.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "중국에서 40억 원을 투자하고도 매출 없이 문 닫은 사례를 다룬 칼럼.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "f171bfdd15",
+        "title": "[속보] 뉴욕증시, 매파 연준에도 장 막판 반등…국채금리 5% 하회",
+        "url": "https://www.hankyung.com/article/2026121005247",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 06:02",
+        "published_iso": "2026-12-10T06:02:44+09:00",
+        "sort_key": 1796850164.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "뉴욕증시가 매파적 연준에도 장 막판 반등했고, 국채금리는 5% 아래로 내려왔다.",
+          "impact": "인상이 이미 예상된 만큼 시장 충격은 제한적이었다는 뜻.",
+          "affected": "미국 증시, 미국 국채"
+        }
+      },
+      {
+        "id": "3cb6b62047",
+        "title": "6000원 국밥도 안 통했다…40년 맛집 결국 '눈물의 폐업'",
+        "url": "https://www.hankyung.com/article/2026120999621",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 06:00",
+        "published_iso": "2026-12-10T06:00:16+09:00",
+        "sort_key": 1796850016.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "6천 원 국밥도 버티지 못하고 40년 된 맛집이 폐업했다.",
+          "impact": "시장 영향은 제한적. 자영업 경기 부진 사례.",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "6ebc91e06f",
+        "title": "서울시, 소규모 공사까지 '공사손해보험' 확대",
+        "url": "https://www.yna.co.kr/view/AKR20261209167500004",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 06:00",
+        "published_iso": "2026-12-10T06:00:07+09:00",
+        "sort_key": 1796850007.0,
+        "excerpt": "(서울=연합뉴스) 김준태 기자 = 서울시는 신규 발주하는 공공 건설공사부터 공사손해보험 의무가입 대상을 중·소규모 건설공사까지 확대한다고 10일...",
+        "matched": [],
+        "analysis": {
+          "summary": "서울시가 공사손해보험 의무가입을 중·소규모 공공 공사까지 넓힌다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "손해보험"
+        }
+      },
+      {
+        "id": "a2ad3b1a45",
+        "title": "'사업 능력부터 키워라?'…올리브영·무신사, 대놓고 맞붙었다 [권용훈의 트렌드워치]",
+        "url": "https://www.hankyung.com/article/202612099457i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 06:00",
+        "published_iso": "2026-12-10T06:00:04+09:00",
+        "sort_key": 1796850004.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "올리브영과 무신사가 화장품 유통을 두고 공개적으로 맞붙었다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "CJ올리브영, 무신사"
+        }
+      },
+      {
+        "id": "84c7703126",
+        "title": "외부감사인 선임 기한 놓치면 지정 대상…금감원 안내",
+        "url": "https://www.yna.co.kr/view/AKR20261209163500002",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 06:00",
+        "published_iso": "2026-12-10T06:00:02+09:00",
+        "sort_key": 1796850002.0,
+        "excerpt": "(서울=연합뉴스) 강류나 기자 = 금융감독원이 연말 결산을 앞둔 기업들에 자산 규모와 상장 여부 등에 따라 외부감사인 선임 기한과 절차가 다른 ...",
+        "matched": [],
+        "analysis": {
+          "summary": "금감원이 연말 결산을 앞둔 기업에 외부감사인 선임 기한을 안내했다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "94b26ed4cb",
+        "title": "보험사 지급여력비율 2분기 연속 하락…생·손보 동반 하락",
+        "url": "https://www.yna.co.kr/view/AKR20261209165700002",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 06:00",
+        "published_iso": "2026-12-10T06:00:01+09:00",
+        "sort_key": 1796850001.0,
+        "excerpt": "(서울=연합뉴스) 강류나 기자 = 올해 3분기 주가 하락 등의 영향으로 생명보험사와 손해보험사의 지급여력비율(K-ICS)이 동반 하락했다.",
+        "matched": [],
+        "analysis": {
+          "summary": "3분기 주가 하락 등으로 생명·손해보험사 지급여력비율(K-ICS)이 2분기 연속 내렸다.",
+          "impact": "시장 영향은 제한적. 보험사 자본 여력이 줄고 있다는 신호.",
+          "affected": "보험주"
+        }
+      },
+      {
+        "id": "4fcc11f448",
+        "title": "중국 올해 자동차 수출 첫 1천만대 돌파…2천억달러 눈앞",
+        "url": "https://www.yna.co.kr/view/AKR20261209168000003",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 05:55",
+        "published_iso": "2026-12-10T05:55:01+09:00",
+        "sort_key": 1796849701.0,
+        "excerpt": "(서울=연합뉴스) 김윤구 기자 = 중국의 자동차 수출량이 폭발적으로 늘면서 사상 처음으로 연간 1천만대를 돌파했다.",
+        "matched": [],
+        "analysis": {
+          "summary": "중국 자동차 수출이 올해 처음 1천만 대를 넘었다.",
+          "impact": "해외 시장에서 중국차와의 가격 경쟁이 더 치열해진다.",
+          "affected": "현대차·기아, 해외 완성차"
+        }
+      },
+      {
+        "id": "13d8588abc",
+        "title": "LG엔솔 글로벌 공장 15곳 모두 재가동",
+        "url": "https://www.hankyung.com/article/2026120903791",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 02:03",
+        "published_iso": "2026-12-10T02:03:57+09:00",
+        "sort_key": 1796835837.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "LG에너지솔루션이 사이버 공격으로 멈췄던 글로벌 공장 15곳을 모두 재가동했다.",
+          "impact": "생산 중단이 사흘로 끝나 공급 차질 우려가 줄었다.",
+          "affected": "LG에너지솔루션, 배터리"
+        }
+      },
+      {
+        "id": "33b923dd97",
+        "title": "오늘밤 美금리인상보다 중요한 숫자…점도표로 내년 금리 읽기",
+        "url": "https://www.hankyung.com/article/202612090399i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/10 00:05",
+        "published_iso": "2026-12-10T00:05:20+09:00",
+        "sort_key": 1796828720.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "오늘 밤 금리 인상보다 점도표로 내년 금리 경로를 읽는 게 중요하다는 기사.",
+          "impact": "시장 영향은 제한적",
+          "affected": "미국 국채, 달러, 미국 증시 전반"
+        }
+      },
+      {
+        "id": "868e6564a2",
+        "title": "美 국민 절반 \"AI는 인류에 해롭다\"…젠슨 황에도 싸늘한 시선",
+        "url": "https://www.hankyung.com/article/202612090364i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/09 22:19",
+        "published_iso": "2026-12-09T22:19:22+09:00",
+        "sort_key": 1796822362.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "미국인 절반이 AI가 인류에 해롭다고 답했다는 조사.",
+          "impact": "시장 영향은 제한적",
+          "affected": "AI 업종"
+        }
+      },
+      {
+        "id": "74c6caeac6",
+        "title": "[속보] LG엔솔, 글로벌 공장 15곳 전부 생산 재개…중단 사흘만",
+        "url": "https://www.hankyung.com/article/2026120903727",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/09 22:18",
+        "published_iso": "2026-12-09T22:18:45+09:00",
+        "sort_key": 1796822325.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "[속보] LG엔솔 글로벌 공장 15곳 전부 생산 재개, 중단 사흘 만(같은 내용).",
+          "impact": "시장 영향은 제한적",
+          "affected": "LG에너지솔루션"
+        }
+      }
     ],
-    "analysis": {
-     "summary": "메가스피드가 엔비디아 칩을 중국으로 빼돌린 혐의를 받는 인물과 관계가 없다고 부인했다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "엔비디아"
+    "중앙은행·국제기구": [
+      {
+        "id": "2985d3a1b5",
+        "title": "Frank Elderson: Interview with Milano Finanza",
+        "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+        "source": "유럽중앙은행(ECB)",
+        "group": "중앙은행·국제기구",
+        "lang": "en",
+        "published_kst": "12/10 16:00",
+        "published_iso": "2026-12-10T16:00:00+09:00",
+        "sort_key": 1796886000.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "7d23662968",
+        "title": "Federal Reserve issues FOMC statement",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "source": "연준(Fed) 보도자료",
+        "group": "중앙은행·국제기구",
+        "lang": "en",
+        "published_kst": "12/10 04:00",
+        "published_iso": "2026-12-10T04:00:00+09:00",
+        "sort_key": 1796842800.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "연준 FOMC 성명서 발표(원문).",
+          "impact": "시장 영향은 제한적",
+          "affected": "미국 국채, 달러, 미국 증시 전반"
+        }
+      },
+      {
+        "id": "df5e436ca7",
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "source": "연준(Fed) 보도자료",
+        "group": "중앙은행·국제기구",
+        "lang": "en",
+        "published_kst": "12/10 04:00",
+        "published_iso": "2026-12-10T04:00:00+09:00",
+        "sort_key": 1796842800.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "연준 12월 8~9일 FOMC 경제 전망 발표(원문).",
+          "impact": "시장 영향은 제한적",
+          "affected": "미국 국채, 달러, 미국 증시 전반"
+        }
+      },
+      {
+        "id": "a25bec53a9",
+        "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+        "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+        "source": "유럽중앙은행(ECB)",
+        "group": "중앙은행·국제기구",
+        "lang": "en",
+        "published_kst": "12/10 02:30",
+        "published_iso": "2026-12-10T02:30:00+09:00",
+        "sort_key": 1796837400.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "유럽중앙은행 엘더슨 이사의 AI 시대 은행 회복력과 암호 위험 연설.",
+          "impact": "시장 영향은 제한적",
+          "affected": "유럽 은행"
+        }
+      }
+    ],
+    "해외 경제언론": [
+      {
+        "id": "9d86c78a6d",
+        "title": "Honda Replaces C.E.O. After a Costly Bet on EVs Falters",
+        "url": "https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 14:25",
+        "published_iso": "2026-12-10T14:25:22+09:00",
+        "sort_key": 1796880322.0,
+        "excerpt": "Honda is bringing on a younger engineer to lead its turnaround efforts, though analysts warn the outgoing chief executive may remain in control behind the scenes.",
+        "matched": []
+      },
+      {
+        "id": "7cd768f985",
+        "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 12:59",
+        "published_iso": "2026-12-10T12:59:52+09:00",
+        "sort_key": 1796875192.0,
+        "excerpt": "Huang's conduct has led to several investigations into Nvidia's operations.",
+        "matched": [
+          "NVDA"
+        ]
+      },
+      {
+        "id": "52b594bb6c",
+        "title": "Agriculture Department Opens Investigation Into Two Meatpackers",
+        "url": "https://www.nytimes.com/2026/12/09/business/meatpackers-beef-investigation-usda.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 09:19",
+        "published_iso": "2026-12-10T09:19:27+09:00",
+        "sort_key": 1796861967.0,
+        "excerpt": "Brooke Rollins, the secretary of agriculture, said the query would focus on whether JBS and National Beef complied with the Packers and Stockyards Act.",
+        "matched": []
+      },
+      {
+        "id": "3bdebd05fc",
+        "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+        "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 09:00",
+        "published_iso": "2026-12-10T09:00:10+09:00",
+        "sort_key": 1796860810.0,
+        "excerpt": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+        "matched": []
+      },
+      {
+        "id": "6eca1b2f31",
+        "title": "Waymos Clog a Miami Street, Blocking Driveways and Annoying Neighbors",
+        "url": "https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 08:12",
+        "published_iso": "2026-12-10T08:12:10+09:00",
+        "sort_key": 1796857930.0,
+        "excerpt": "Residents awoke early Monday to find about two dozen driverless taxis lined up in front of their homes as confused riders milled about. The company apologized for the “late-night disruption.”",
+        "matched": []
+      },
+      {
+        "id": "b5d66989a0",
+        "title": "Can $34,000 buy you a decent job in China? This family thought so",
+        "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 08:05",
+        "published_iso": "2026-12-10T08:05:22+09:00",
+        "sort_key": 1796857522.0,
+        "excerpt": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+        "matched": []
+      },
+      {
+        "id": "2a408b34dd",
+        "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+        "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+        "source": "CNBC Economy",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 07:59",
+        "published_iso": "2026-12-10T07:59:12+09:00",
+        "sort_key": 1796857152.0,
+        "excerpt": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+        "matched": []
+      },
+      {
+        "id": "00fc809302",
+        "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+        "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+        "source": "CNBC Finance",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 07:10",
+        "published_iso": "2026-12-10T07:10:57+09:00",
+        "sort_key": 1796854257.0,
+        "excerpt": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+        "matched": [],
+        "analysis": {
+          "summary": "연준 금리 결정과 워시 의장 기자회견의 핵심 5가지. 연준은 0.25%p 올렸다.",
+          "impact": "시장 영향은 제한적. 아래 핵심 뉴스(금리 인상·추가 인상 신호)의 정리 기사.",
+          "affected": "미국 국채, 달러, 미국 증시 전반"
+        }
+      },
+      {
+        "id": "acfe24c65e",
+        "title": "Takeaways from the Fed’s meeting and decision to raise rates.",
+        "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 07:04",
+        "published_iso": "2026-12-10T07:04:33+09:00",
+        "sort_key": 1796853873.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "연준 회의와 금리 인상 결정 정리(같은 내용).",
+          "impact": "시장 영향은 제한적. 같은 내용 정리 기사.",
+          "affected": "미국 국채, 달러, 미국 증시 전반"
+        }
+      },
+      {
+        "id": "cb7d80155e",
+        "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+        "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+        "source": "CNBC Economy",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 06:38",
+        "published_iso": "2026-12-10T06:38:45+09:00",
+        "sort_key": 1796852325.0,
+        "excerpt": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+        "matched": [],
+        "analysis": {
+          "summary": "목요일 발표될 미국 소비자물가(CPI)는 전월 대비 0.1% 하락이 예상된다.",
+          "impact": "예상보다 높게 나오면 추가 인상 우려가 커지고, 낮으면 부담이 줄어든다. 오늘 밤 시장의 핵심 변수.",
+          "affected": "미국 국채, 미국 증시"
+        }
+      },
+      {
+        "id": "c94f4c9654",
+        "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+        "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 06:22",
+        "published_iso": "2026-12-10T06:22:53+09:00",
+        "sort_key": 1796851373.0,
+        "excerpt": "Critics warn that the protectionist legislation, which must still pass the Senate, could hinder American automakers’ ability to compete internationally.",
+        "matched": [],
+        "analysis": {
+          "summary": "미국 하원이 중국산 자동차 판매 금지 법안을 통과시켰다. 상원 통과가 남았다.",
+          "impact": "중국 전기차의 미국 진출이 사실상 막힐 수 있다. 미국 완성차에는 보호막이지만 해외 경쟁력 약화 우려도 있다.",
+          "affected": "BYD 등 중국 완성차, 미국 완성차, 한국 자동차(반사 이익 가능)",
+          "important": true,
+          "important_tag": "정책·무역",
+          "why_important": "미 하원이 중국산 자동차 판매 금지 법안 통과 — 미중 자동차 무역 갈등 확대"
+        }
+      },
+      {
+        "id": "7bd338e592",
+        "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+        "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 06:05",
+        "published_iso": "2026-12-10T06:05:59+09:00",
+        "sort_key": 1796850359.0,
+        "excerpt": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+        "matched": [],
+        "analysis": {
+          "summary": "트럼프가 인하를 요구했지만 연준이 금리를 올렸다 — 대출 금리에 미치는 영향 설명.",
+          "impact": "시장 영향은 제한적. 금리 인상 해설 기사.",
+          "affected": "미국 모기지·소비자 대출"
+        }
+      },
+      {
+        "id": "1724b988b0",
+        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+        "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 06:02",
+        "published_iso": "2026-12-10T06:02:37+09:00",
+        "sort_key": 1796850157.0,
+        "excerpt": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+        "matched": [],
+        "analysis": {
+          "summary": "연준이 금리를 올리고 2027년에도 추가 인상 가능성을 시사했다. 트럼프는 높은 금리가 '매우 불공정하다'고 비판했다.",
+          "impact": "긴축이 내년까지 이어질 수 있다는 신호라 성장주·소형주와 대출 의존 업종에 부담. 대통령과 연준의 충돌도 변수.",
+          "affected": "미국 국채, 달러, 성장주, 소형주, 한국 환율",
+          "important": true,
+          "important_tag": "거시경제",
+          "why_important": "연준이 금리를 올리고 2027년 추가 인상까지 시사 — 대통령 압박에도 긴축 지속"
+        }
+      },
+      {
+        "id": "fa6c91f897",
+        "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+        "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+        "source": "CNBC Finance",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 05:57",
+        "published_iso": "2026-12-10T05:57:44+09:00",
+        "sort_key": 1796849864.0,
+        "excerpt": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+        "matched": [],
+        "analysis": {
+          "summary": "더블라인 건들락 CEO가 연준의 추가 인상 신호 뒤 '전형적인 신용 악화 징후'가 보인다고 경고했다.",
+          "impact": "금리 인상이 이어지면 회사채·사모신용 부실이 커질 수 있다는 경고. 하이일드 채권과 부채 많은 기업에 부담.",
+          "affected": "하이일드 회사채, 사모신용, 부채 많은 기업",
+          "important": true,
+          "important_tag": "산업·실적",
+          "why_important": "건들락이 연준 추가 인상 뒤 신용 악화 징후 경고 — 회사채·사모신용 부실 위험"
+        }
+      },
+      {
+        "id": "a6c2a6de02",
+        "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+        "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 05:37",
+        "published_iso": "2026-12-10T05:37:20+09:00",
+        "sort_key": 1796848640.0,
+        "excerpt": "Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.",
+        "matched": [],
+        "analysis": {
+          "summary": "미국 11월 주택 판매가 물가와 높은 모기지 금리로 2010년 이후 최저로 떨어졌다.",
+          "impact": "주택 경기 급랭은 가구·건자재·인테리어 소비 둔화로 이어질 수 있다. 연준 추가 인상 시 더 악화될 수 있다.",
+          "affected": "주택건설·가구·건자재, 모기지, 미국 소비",
+          "important": true,
+          "important_tag": "거시경제",
+          "why_important": "미국 11월 주택 판매가 2010년 이후 최저 — 고금리가 실물 경기를 누르는 신호"
+        }
+      },
+      {
+        "id": "56ea5c8a8b",
+        "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+        "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 05:30",
+        "published_iso": "2026-12-10T05:30:14+09:00",
+        "sort_key": 1796848214.0,
+        "excerpt": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+        "matched": [],
+        "analysis": {
+          "summary": "영국 정부가 러시아에 굴착기를 팔았다는 의혹이 제기된 JCB를 행사에서 뺐다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "f707f66905",
+        "title": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
+        "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 05:10",
+        "published_iso": "2026-12-10T05:10:58+09:00",
+        "sort_key": 1796847058.0,
+        "excerpt": "In a unanimous decision, the justices cleared a path for a newsletter subscriber’s suit against a website covering college sports.",
+        "matched": [],
+        "analysis": {
+          "summary": "미국 대법원이 VHS 시대 법률이 인터넷 개인정보도 보호할 수 있다고 판결했다.",
+          "impact": "시장 영향은 제한적. 웹사이트 이용자 추적 관련 소송이 늘 수 있다.",
+          "affected": "온라인 광고·미디어"
+        }
+      },
+      {
+        "id": "b5c88266c5",
+        "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+        "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 04:19",
+        "published_iso": "2026-12-10T04:19:54+09:00",
+        "sort_key": 1796843994.0,
+        "excerpt": "Other personal information including names and dates of birth was compromised in the incident.",
+        "matched": [],
+        "analysis": {
+          "summary": "영국 투자 플랫폼 하그리브스 랜스다운이 사이버 공격으로 고객 정보를 도난당했다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "afbd815b8d",
+        "title": "Here is what changed in the new Fed statement",
+        "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+        "source": "CNBC Economy",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 04:17",
+        "published_iso": "2026-12-10T04:17:00+09:00",
+        "sort_key": 1796843820.0,
+        "excerpt": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
+        "matched": [],
+        "analysis": {
+          "summary": "새 연준 성명서에서 바뀐 부분 비교.",
+          "impact": "시장 영향은 제한적",
+          "affected": "미국 국채, 달러, 미국 증시 전반"
+        }
+      },
+      {
+        "id": "6fc6ec59fe",
+        "title": "What a Fed rate increase means for credit cards, mortgages and more.",
+        "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 04:09",
+        "published_iso": "2026-12-10T04:09:07+09:00",
+        "sort_key": 1796843347.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "연준 금리 인상이 신용카드·모기지 등에 미치는 영향.",
+          "impact": "시장 영향은 제한적",
+          "affected": "미국 소비자 대출"
+        }
+      },
+      {
+        "id": "56296fe123",
+        "title": "Reading the Fed’s Projections Like a Pro.",
+        "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/how-to-read-the-feds-projections-like-a-pro",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 04:08",
+        "published_iso": "2026-12-10T04:08:18+09:00",
+        "sort_key": 1796843298.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "연준 경제 전망(점도표) 읽는 법.",
+          "impact": "시장 영향은 제한적",
+          "affected": "미국 국채, 달러, 미국 증시 전반"
+        }
+      },
+      {
+        "id": "e7014f0231",
+        "title": "The recent stock market slide complicates the Fed’s interest rate plan.",
+        "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 04:07",
+        "published_iso": "2026-12-10T04:07:49+09:00",
+        "sort_key": 1796843269.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "최근 증시 하락이 연준의 금리 계획을 복잡하게 만든다는 분석.",
+          "impact": "시장 영향은 제한적",
+          "affected": "미국 국채, 달러, 미국 증시 전반"
+        }
+      },
+      {
+        "id": "ee28a8915b",
+        "title": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
+        "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 04:05",
+        "published_iso": "2026-12-10T04:05:35+09:00",
+        "sort_key": 1796843135.0,
+        "excerpt": "Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”",
+        "matched": [],
+        "analysis": {
+          "summary": "트럼프는 낮은 금리를 원하지만 금리를 올리는 요인들을 정리한 기사. 경제학자 대부분은 트럼프 주장에 동의하지 않는다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "미국 국채, 달러, 미국 증시 전반"
+        }
+      },
+      {
+        "id": "313367b39e",
+        "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 04:05",
+        "published_iso": "2026-12-10T04:05:08+09:00",
+        "sort_key": 1796843108.0,
+        "excerpt": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+        "matched": [
+          "MSFT"
+        ],
+        "analysis": {
+          "summary": "영국 사이버보안센터가 마이크로소프트 소프트웨어 취약점 패치를 권고했다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "마이크로소프트"
+        }
+      },
+      {
+        "id": "60bb70f361",
+        "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+        "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 02:45",
+        "published_iso": "2026-12-10T02:45:48+09:00",
+        "sort_key": 1796838348.0,
+        "excerpt": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+        "matched": [
+          "NVDA"
+        ],
+        "analysis": {
+          "summary": "메가스피드가 엔비디아 칩을 중국으로 빼돌린 혐의를 받는 인물과 관계가 없다고 부인했다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "엔비디아"
+        }
+      },
+      {
+        "id": "cc9e63466a",
+        "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+        "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+        "source": "CNBC Economy",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/10 02:41",
+        "published_iso": "2026-12-10T02:41:15+09:00",
+        "sort_key": 1796838075.0,
+        "excerpt": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
+        "matched": [],
+        "analysis": {
+          "summary": "트럼프 압박이 커져도 워시 의장은 금리에서 다시 맞설 것이란 분석. CNBC 설문에서 워시의 통화정책 점수는 C+.",
+          "impact": "시장 영향은 제한적",
+          "affected": "미국 국채, 달러, 미국 증시 전반"
+        }
+      }
+    ]
+  },
+  "counts": {
+    "indices_ok": 8,
+    "indices_total": 8,
+    "stocks_ok": 9,
+    "stocks_total": 9,
+    "news": 70,
+    "news_new": 29
+  },
+  "errors": [
+    {
+      "stage": "news",
+      "target": "금융위원회 보도자료",
+      "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
     }
-   },
-   {
-    "id": "cc9e63466a",
-    "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
-    "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-    "source": "CNBC Economy",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/10 02:41",
-    "published_iso": "2026-12-10T02:41:15+09:00",
-    "sort_key": 1796838075.0,
-    "excerpt": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
-    "matched": [],
-    "analysis": {
-     "summary": "트럼프 압박이 커져도 워시 의장은 금리에서 다시 맞설 것이란 분석. CNBC 설문에서 워시의 통화정책 점수는 C+.",
-     "impact": "시장 영향은 제한적",
-     "affected": "미국 국채, 달러, 미국 증시 전반"
-    }
-   }
   ]
- },
- "counts": {
-  "indices_ok": 8,
-  "indices_total": 8,
-  "stocks_ok": 9,
-  "stocks_total": 9,
-  "news": 70,
-  "news_new": 29
- },
- "errors": [
-  {
-   "stage": "news",
-   "target": "금융위원회 보도자료",
-   "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
-  }
- ]
 }
