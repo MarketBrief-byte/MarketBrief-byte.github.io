@@ -1,1047 +1,1345 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12 07:25",
-  "weekday": "토",
-  "site": {
-    "title": "오늘의 경제 한 장",
-    "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
-    "author": "asqwkl3215",
-    "timezone_label": "KST",
-    "base_url": "https://marketbrief-byte.github.io"
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12 09:25",
+ "weekday": "토",
+ "site": {
+  "title": "오늘의 경제 한 장",
+  "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
+  "author": "asqwkl3215",
+  "timezone_label": "KST",
+  "base_url": "https://marketbrief-byte.github.io"
+ },
+ "indices": [
+  {
+   "name": "코스피",
+   "symbol": "^KS11",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 5064.32,
+   "prev_close": 5241.55,
+   "change": -177.23,
+   "change_pct": -3.38,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796987140,
+   "asof_date": null
   },
-  "indices": [
-    {
-      "name": "코스피",
-      "symbol": "^KS11",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 5064.32,
-      "prev_close": 5241.55,
-      "change": -177.23,
-      "change_pct": -3.38,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1796987140,
-      "asof_date": null
-    },
-    {
-      "name": "코스닥",
-      "symbol": "^KQ11",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 707.88,
-      "prev_close": 711.39,
-      "change": -3.51,
-      "change_pct": -0.49,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1796987140,
-      "asof_date": null
-    },
-    {
-      "name": "S&P 500",
-      "symbol": "^GSPC",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 7066.17,
-      "prev_close": 7297.07,
-      "change": -230.9,
-      "change_pct": -3.16,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797025192,
-      "asof_date": null
-    },
-    {
-      "name": "나스닥",
-      "symbol": "^IXIC",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 23587.96,
-      "prev_close": 24186.78,
-      "change": -598.82,
-      "change_pct": -2.48,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797027359,
-      "asof_date": null
-    },
-    {
-      "name": "원/달러",
-      "symbol": "KRW=X",
-      "unit": "원",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 1324.97,
-      "prev_close": 1315.91,
-      "change": 9.06,
-      "change_pct": 0.69,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1797027685,
-      "asof_date": null
-    },
-    {
-      "name": "미 10년 국채",
-      "symbol": "^TNX",
-      "unit": "%",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 4.883,
-      "prev_close": 5.004,
-      "change": -0.121,
-      "change_pct": -2.42,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797019195,
-      "asof_date": null
-    },
-    {
-      "name": "WTI 유가",
-      "symbol": "CL=F",
-      "unit": "$",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 76.95,
-      "prev_close": 81.59,
-      "change": -4.64,
-      "change_pct": -5.69,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797026398,
-      "asof_date": null
-    },
-    {
-      "name": "금",
-      "symbol": "GC=F",
-      "unit": "$",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 3753.4,
-      "prev_close": 3784.8,
-      "change": -31.4,
-      "change_pct": -0.83,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797026395,
-      "asof_date": null
-    }
-  ],
-  "watchlist": [
-    {
-      "name": "삼성전자",
-      "symbol": "005930.KS",
-      "unit": "",
-      "keywords": [
-        "삼성전자",
-        "Samsung Electronics",
-        "삼성 반도체"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 175900.0,
-      "prev_close": 188800.0,
-      "change": -12900.0,
-      "change_pct": -6.83,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1796970612,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "SK하이닉스",
-      "symbol": "000660.KS",
-      "unit": "",
-      "keywords": [
-        "SK하이닉스",
-        "SK Hynix",
-        "하이닉스",
-        "HBM"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 1165000.0,
-      "prev_close": 1253000.0,
-      "change": -88000.0,
-      "change_pct": -7.02,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1796970623,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "현대차",
-      "symbol": "005380.KS",
-      "unit": "",
-      "keywords": [
-        "현대차",
-        "현대자동차",
-        "Hyundai Motor"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 271500.0,
-      "prev_close": 269500.0,
-      "change": 2000.0,
-      "change_pct": 0.74,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1796970606,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "LG에너지솔루션",
-      "symbol": "373220.KS",
-      "unit": "",
-      "keywords": [
-        "LG에너지솔루션",
-        "LG Energy Solution",
-        "이차전지",
-        "배터리"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 330000.0,
-      "prev_close": 310500.0,
-      "change": 19500.0,
-      "change_pct": 6.28,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1796970620,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "NAVER",
-      "symbol": "035420.KS",
-      "unit": "",
-      "keywords": [
-        "네이버",
-        "NAVER"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 159000.0,
-      "prev_close": 162200.0,
-      "change": -3200.0,
-      "change_pct": -1.97,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1796970615,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "엔비디아",
-      "symbol": "NVDA",
-      "unit": "",
-      "keywords": [
-        "엔비디아",
-        "Nvidia",
-        "NVDA"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 127.53,
-      "prev_close": 138.81,
-      "change": -11.28,
-      "change_pct": -8.13,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797022800,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "애플",
-      "symbol": "AAPL",
-      "unit": "",
-      "keywords": [
-        "애플",
-        "Apple",
-        "AAPL"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 338.65,
-      "prev_close": 345.87,
-      "change": -7.22,
-      "change_pct": -2.09,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797022801,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "테슬라",
-      "symbol": "TSLA",
-      "unit": "",
-      "keywords": [
-        "테슬라",
-        "Tesla",
-        "TSLA"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 349.17,
-      "prev_close": 410.65,
-      "change": -61.48,
-      "change_pct": -14.97,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797022801,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "마이크로소프트",
-      "symbol": "MSFT",
-      "unit": "",
-      "keywords": [
-        "마이크로소프트",
-        "Microsoft",
-        "MSFT"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 439.91,
-      "prev_close": 450.0,
-      "change": -10.09,
-      "change_pct": -2.24,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797022801,
-      "asof_date": null,
-      "news": []
-    }
-  ],
-  "news": [
-    {
-      "id": "95c33f21a5",
-      "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
-      "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/12 07:01",
-      "published_iso": "2026-12-12T07:01:54+09:00",
-      "sort_key": 1797026514.0,
-      "excerpt": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
-      "matched": [],
-      "analysis": {
-        "summary": "미국 실업급여 시스템 사이버 공격 피해 주가 최소 25곳으로 늘고 메릴랜드가 비상사태를 선포했다. 일부는 AI를 이용한 공격으로 본다.",
-        "impact": "시장 영향은 제한적. AI발 사이버 공격 확산 흐름.",
-        "affected": "보안 업체"
-      }
-    },
-    {
-      "id": "3b1b36f9b8",
-      "title": "[부동산캘린더] 서초 롯데캐슬 아트팰리스 등 전국 8곳 1천821가구 청약",
-      "url": "https://www.yna.co.kr/view/AKR20261211158000003",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/12 07:01",
-      "published_iso": "2026-12-12T07:01:01+09:00",
-      "sort_key": 1797026461.0,
-      "excerpt": "(세종=연합뉴스) 오진송 기자 = 다음 주에는 서울 서초구에서 분양가상한제가 적용되는 소형 아파트 146가구가 청약을 받는다.",
-      "matched": [],
-      "analysis": {
-        "summary": "다음 주 서울 서초 롯데캐슬 아트팰리스 등 전국 8곳 1,821가구가 청약을 받는다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "건설사"
-      }
-    },
-    {
-      "id": "1e0405e4fd",
-      "title": "[신상잇슈] 오뚜기 '당을 줄인 쌀 컵케이크'·던킨 '모찌 크림 먼치킨'",
-      "url": "https://www.yna.co.kr/view/AKR20261211077000030",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/12 07:00",
-      "published_iso": "2026-12-12T07:00:08+09:00",
-      "sort_key": 1797026408.0,
-      "excerpt": "▲ 오뚜기[007310]는 인기 애니메이션 &apos;캐치! 티니핑&apos; 디자인을 적용한 &apos;당을 줄인 쌀 컵케이크&apos; 3종 한정판을 출시했다. 초코맛·스윗바나...",
-      "matched": [],
-      "analysis": {
-        "summary": "오뚜기 저당 쌀 컵케이크, 던킨 모찌 먼치킨 등 신제품 소개.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "ef8e2a6944",
-      "title": "[금주핫템] 에이피 뷰티 '프라임 리저브' 클렌저·아이더 '폴라리스'",
-      "url": "https://www.yna.co.kr/view/AKR20261211072100030",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/12 07:00",
-      "published_iso": "2026-12-12T07:00:06+09:00",
-      "sort_key": 1797026406.0,
-      "excerpt": "▲ 아모레퍼시픽[090430]의 럭셔리 스킨케어 브랜드 에이피 뷰티가 노화 방지 제품군인 &apos;프라임 리저브&apos;의 신제품 &apos;리트리니티 오일 인 젤 클...",
-      "matched": [],
-      "analysis": {
-        "summary": "아모레퍼시픽 에이피 뷰티 클렌저, 아이더 패딩 등 금주 신상품.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "569f924ae0",
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/12 06:49",
-      "published_iso": "2026-12-12T06:49:15+09:00",
-      "sort_key": 1797025755.0,
-      "excerpt": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-      "matched": [],
-      "analysis": {
-        "summary": "젠슨 황이 자신에게 보안 인가가 있는지 몰랐다고 증언해 국가안보 문제에 대한 의문이 커졌다.",
-        "impact": "시장 영향은 제한적. 엔비디아 사태 후속 소식.",
-        "affected": "엔비디아"
-      }
-    },
-    {
-      "id": "6f2944270f",
-      "title": "Inside the Tumult at New York Public Radio",
-      "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/12 06:26",
-      "published_iso": "2026-12-12T06:26:41+09:00",
-      "sort_key": 1797024401.0,
-      "excerpt": "Months of tension at an iconic New York institution led to the sudden dismissal of its sixth chief executive in eight years.",
-      "matched": [],
-      "analysis": {
-        "summary": "뉴욕 공영 라디오에서 8년간 여섯 번째 CEO가 갑자기 해임됐다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "e8e0c96d4e",
-      "title": "Ryanair reports data breach, affecting half a million passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/12 06:22",
-      "published_iso": "2026-12-12T06:22:27+09:00",
-      "sort_key": 1797024147.0,
-      "excerpt": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-      "matched": [],
-      "analysis": {
-        "summary": "라이언에어에서 승객 50만 명 정보가 유출됐고 영국 검트리도 해킹을 보고했다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "라이언에어"
-      }
-    },
-    {
-      "id": "64bb0bcc0d",
-      "title": "주유소 기름값 30주째 하락…서울 4주 연속 평균 1천800원대",
-      "url": "https://www.yna.co.kr/view/AKR20261211105800003",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/12 06:01",
-      "published_iso": "2026-12-12T06:01:01+09:00",
-      "sort_key": 1797022861.0,
-      "excerpt": "(서울=연합뉴스) 김민지 기자 = 전국 주유소 기름값이 30주 연속 하락했다. 서울 휘발유 평균 가격은 4주 연속 1천800원대를 기록했다.",
-      "matched": [],
-      "analysis": {
-        "summary": "전국 주유소 기름값이 30주 연속 내렸고 서울 휘발유는 4주째 1,800원대다.",
-        "impact": "시장 영향은 제한적. 유가 하락이 물가 안정에 도움.",
-        "affected": "정유, 운송"
-      }
-    },
-    {
-      "id": "9bf5b7bd92",
-      "title": "'입증' 없어도 산재로 인정",
-      "url": "https://www.hankyung.com/article/2026121151001",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/12 06:00",
-      "published_iso": "2026-12-12T06:00:06+09:00",
-      "sort_key": 1797022806.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "입증 책임 없이도 산업재해로 인정하는 제도 변화.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "674ba87b53",
-      "title": "\"감자 좀 외상으로 될까요\"…통장에 20만원 있던 청년의 반전 [권용훈의 직업불만족(族)]",
-      "url": "https://www.hankyung.com/article/202612090202i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/12 06:00",
-      "published_iso": "2026-12-12T06:00:02+09:00",
-      "sort_key": 1797022802.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "통장에 20만 원 있던 청년이 외상으로 감자를 사던 시절에서 반전을 이룬 이야기.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "69e6e6fac2",
-      "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-      "source": "CNBC Economy",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/12 05:37",
-      "published_iso": "2026-12-12T05:37:45+09:00",
-      "sort_key": 1797021465.0,
-      "excerpt": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
-      "matched": [],
-      "analysis": {
-        "summary": "CNBC 조사: 미국 유권자 48%가 새 의회 최우선 과제로 공직자 주식 보유 금지를 꼽았다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "e27d7493d5",
-      "title": "숨겨왔던 워시의 매파 본능…흔들리는 연말 랠리 기대감 [월가 백브리핑]",
-      "url": "https://www.hankyung.com/article/202612125454i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/12 05:02",
-      "published_iso": "2026-12-12T05:02:36+09:00",
-      "sort_key": 1797019356.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "워시 연준 의장의 매파 성향이 드러나 연말 랠리 기대가 흔들린다는 분석.",
-        "impact": "시장 영향은 제한적. 아래 연준 인사 발언 기사와 같은 흐름.",
-        "affected": "미국 증시"
-      }
-    },
-    {
-      "id": "e7d303bdad",
-      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-      "source": "CNBC Finance",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/12 04:52",
-      "published_iso": "2026-12-12T04:52:02+09:00",
-      "sort_key": 1797018722.0,
-      "excerpt": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-      "matched": [],
-      "analysis": {
-        "summary": "연준 굴스비 총재는 물가가 '나빠지고 있다'고 걱정했고, 월러 이사는 추가 인상을 주장했다. 서비스 물가와 AI 투자 관련 품목이 우려 대상.",
-        "impact": "연준 안에서 추가 인상 목소리가 커지고 있다. 성장주와 신흥국 통화에 부담.",
-        "affected": "미국 국채 금리, 달러, 성장주, 원/달러 환율",
-        "important": true,
-        "important_tag": "거시경제",
-        "why_important": "연준 굴스비·월러가 물가 악화와 추가 인상을 언급 — 내년 금리 경로에 대한 매파 신호"
-      }
-    },
-    {
-      "id": "2da031316c",
-      "title": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
-      "url": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/12 04:51",
-      "published_iso": "2026-12-12T04:51:52+09:00",
-      "sort_key": 1797018712.0,
-      "excerpt": "The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports.",
-      "matched": [],
-      "analysis": {
-        "summary": "넷플릭스가 35억 달러 이상을 내고 2030·2034년 월드컵 미국 중계권을 따냈다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "넷플릭스(NFLX), 폭스"
-      }
-    },
-    {
-      "id": "dc70ef0f43",
-      "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-      "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/12 04:37",
-      "published_iso": "2026-12-12T04:37:26+09:00",
-      "sort_key": 1797017846.0,
-      "excerpt": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
-      "matched": [],
-      "analysis": {
-        "summary": "보안 연구자가 6개국 출입국 시스템을 뚫어 해리 왕자·빌 게이츠·마크롱 등의 여권 정보에 접근했다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "5d1f6e0b4a",
-      "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
-      "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/12 03:38",
-      "published_iso": "2026-12-12T03:38:08+09:00",
-      "sort_key": 1797014288.0,
-      "excerpt": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
-      "matched": [],
-      "analysis": {
-        "summary": "캐나다 정부가 스텔란티스에 돈을 주고 트럼프 임기 끝까지 공장 가동을 멈춘 채 직원을 유지하게 한다.",
-        "impact": "시장 영향은 제한적. 미국 관세가 북미 자동차 생산에 주는 충격을 보여주는 사례.",
-        "affected": "스텔란티스, 북미 자동차"
-      }
-    },
-    {
-      "id": "d5ae1cf7f3",
-      "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’",
-      "url": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/12 03:14",
-      "published_iso": "2026-12-12T03:14:15+09:00",
-      "sort_key": 1797012855.0,
-      "excerpt": "The department has been asked to present at a closed-door hearing next week to investigate Lisa D. Cook, whom the president has tried to fire.",
-      "matched": [],
-      "analysis": {
-        "summary": "트럼프가 해임하려는 리사 쿡 연준 이사의 변호인들이 비공개 청문회를 '매복'이라며 우려했다.",
-        "impact": "시장 영향은 제한적. 연준 독립성 논란 지속.",
-        "affected": "미국 국채"
-      }
-    },
-    {
-      "id": "dac1bd543b",
-      "title": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
-      "url": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/12 01:36",
-      "published_iso": "2026-12-12T01:36:22+09:00",
-      "sort_key": 1797006982.0,
-      "excerpt": "The Connecticut senator said federal agencies should investigate whether Google exploited its large presence in U.S. schools to push its A.I. into classrooms.",
-      "matched": [],
-      "analysis": {
-        "summary": "블루멘탈 상원의원이 구글의 학교 기술 독점 가능성 조사를 촉구했다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "알파벳(GOOGL)"
-      }
-    },
-    {
-      "id": "bf2cf10e82",
-      "title": "Former New York Public Radio C.E.O. Sues, Alleging Discrimination",
-      "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/12 01:29",
-      "published_iso": "2026-12-12T01:29:23+09:00",
-      "sort_key": 1797006563.0,
-      "excerpt": "In a 48-page lawsuit, Christy Tanner said she was fired because she complained about a culture of “gender discrimination.”",
-      "matched": [],
-      "analysis": {
-        "summary": "뉴욕 공영 라디오 전 CEO가 차별을 주장하며 소송을 냈다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "d0d0930caf",
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-      "source": "연준(Fed) 보도자료",
-      "group": "중앙은행·국제기구",
-      "lang": "en",
-      "published_kst": "12/12 01:00",
-      "published_iso": "2026-12-12T01:00:00+09:00",
-      "sort_key": 1797004800.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "연준이 여러 은행 전 직원에 대한 제재 조치를 발표했다(원문).",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "d59f501238",
-      "title": "[포토] 쌍둥이 판다 “이젠 안녕”",
-      "url": "https://www.hankyung.com/article/2026121151791",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/12 00:32",
-      "published_iso": "2026-12-12T00:32:42+09:00",
-      "sort_key": 1797003162.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "쌍둥이 판다가 중국으로 떠나 작별했다(사진).",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "51211daafa",
-      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/11 22:53",
-      "published_iso": "2026-12-11T22:53:36+09:00",
-      "sort_key": 1796997216.0,
-      "excerpt": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-      "matched": [],
-      "analysis": {
-        "summary": "미국·이란 전쟁 휴전 기대에 국제유가가 8월 이후 최저로 떨어졌다.",
-        "impact": "중동 긴장 완화 기대로 유가가 내려 물가 부담이 줄어든다. 정유·에너지주에는 부담, 항공·운송에는 호재.",
-        "affected": "원유, 정유·에너지주, 항공, 물가",
-        "important": true,
-        "important_tag": "거시경제",
-        "why_important": "미국·이란 휴전 기대로 국제유가가 8월 이후 최저 — 물가·에너지 업종 흐름 변화"
-      }
-    }
-  ],
-  "news_groups": {
-    "해외 경제언론": [
-      {
-        "id": "95c33f21a5",
-        "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
-        "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/12 07:01",
-        "published_iso": "2026-12-12T07:01:54+09:00",
-        "sort_key": 1797026514.0,
-        "excerpt": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
-        "matched": []
-      },
-      {
-        "id": "569f924ae0",
-        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-        "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/12 06:49",
-        "published_iso": "2026-12-12T06:49:15+09:00",
-        "sort_key": 1797025755.0,
-        "excerpt": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-        "matched": []
-      },
-      {
-        "id": "6f2944270f",
-        "title": "Inside the Tumult at New York Public Radio",
-        "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/12 06:26",
-        "published_iso": "2026-12-12T06:26:41+09:00",
-        "sort_key": 1797024401.0,
-        "excerpt": "Months of tension at an iconic New York institution led to the sudden dismissal of its sixth chief executive in eight years.",
-        "matched": []
-      },
-      {
-        "id": "e8e0c96d4e",
-        "title": "Ryanair reports data breach, affecting half a million passengers",
-        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/12 06:22",
-        "published_iso": "2026-12-12T06:22:27+09:00",
-        "sort_key": 1797024147.0,
-        "excerpt": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-        "matched": []
-      },
-      {
-        "id": "69e6e6fac2",
-        "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-        "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-        "source": "CNBC Economy",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/12 05:37",
-        "published_iso": "2026-12-12T05:37:45+09:00",
-        "sort_key": 1797021465.0,
-        "excerpt": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
-        "matched": []
-      },
-      {
-        "id": "e7d303bdad",
-        "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-        "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-        "source": "CNBC Finance",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/12 04:52",
-        "published_iso": "2026-12-12T04:52:02+09:00",
-        "sort_key": 1797018722.0,
-        "excerpt": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-        "matched": []
-      },
-      {
-        "id": "2da031316c",
-        "title": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
-        "url": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/12 04:51",
-        "published_iso": "2026-12-12T04:51:52+09:00",
-        "sort_key": 1797018712.0,
-        "excerpt": "The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports.",
-        "matched": []
-      },
-      {
-        "id": "dc70ef0f43",
-        "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-        "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/12 04:37",
-        "published_iso": "2026-12-12T04:37:26+09:00",
-        "sort_key": 1797017846.0,
-        "excerpt": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
-        "matched": []
-      },
-      {
-        "id": "5d1f6e0b4a",
-        "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
-        "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/12 03:38",
-        "published_iso": "2026-12-12T03:38:08+09:00",
-        "sort_key": 1797014288.0,
-        "excerpt": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
-        "matched": []
-      },
-      {
-        "id": "d5ae1cf7f3",
-        "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’",
-        "url": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/12 03:14",
-        "published_iso": "2026-12-12T03:14:15+09:00",
-        "sort_key": 1797012855.0,
-        "excerpt": "The department has been asked to present at a closed-door hearing next week to investigate Lisa D. Cook, whom the president has tried to fire.",
-        "matched": []
-      },
-      {
-        "id": "dac1bd543b",
-        "title": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
-        "url": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/12 01:36",
-        "published_iso": "2026-12-12T01:36:22+09:00",
-        "sort_key": 1797006982.0,
-        "excerpt": "The Connecticut senator said federal agencies should investigate whether Google exploited its large presence in U.S. schools to push its A.I. into classrooms.",
-        "matched": []
-      },
-      {
-        "id": "bf2cf10e82",
-        "title": "Former New York Public Radio C.E.O. Sues, Alleging Discrimination",
-        "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/12 01:29",
-        "published_iso": "2026-12-12T01:29:23+09:00",
-        "sort_key": 1797006563.0,
-        "excerpt": "In a 48-page lawsuit, Christy Tanner said she was fired because she complained about a culture of “gender discrimination.”",
-        "matched": []
-      },
-      {
-        "id": "51211daafa",
-        "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-        "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/11 22:53",
-        "published_iso": "2026-12-11T22:53:36+09:00",
-        "sort_key": 1796997216.0,
-        "excerpt": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-        "matched": []
-      }
-    ],
-    "국내 경제언론": [
-      {
-        "id": "3b1b36f9b8",
-        "title": "[부동산캘린더] 서초 롯데캐슬 아트팰리스 등 전국 8곳 1천821가구 청약",
-        "url": "https://www.yna.co.kr/view/AKR20261211158000003",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/12 07:01",
-        "published_iso": "2026-12-12T07:01:01+09:00",
-        "sort_key": 1797026461.0,
-        "excerpt": "(세종=연합뉴스) 오진송 기자 = 다음 주에는 서울 서초구에서 분양가상한제가 적용되는 소형 아파트 146가구가 청약을 받는다.",
-        "matched": []
-      },
-      {
-        "id": "1e0405e4fd",
-        "title": "[신상잇슈] 오뚜기 '당을 줄인 쌀 컵케이크'·던킨 '모찌 크림 먼치킨'",
-        "url": "https://www.yna.co.kr/view/AKR20261211077000030",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/12 07:00",
-        "published_iso": "2026-12-12T07:00:08+09:00",
-        "sort_key": 1797026408.0,
-        "excerpt": "▲ 오뚜기[007310]는 인기 애니메이션 &apos;캐치! 티니핑&apos; 디자인을 적용한 &apos;당을 줄인 쌀 컵케이크&apos; 3종 한정판을 출시했다. 초코맛·스윗바나...",
-        "matched": []
-      },
-      {
-        "id": "ef8e2a6944",
-        "title": "[금주핫템] 에이피 뷰티 '프라임 리저브' 클렌저·아이더 '폴라리스'",
-        "url": "https://www.yna.co.kr/view/AKR20261211072100030",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/12 07:00",
-        "published_iso": "2026-12-12T07:00:06+09:00",
-        "sort_key": 1797026406.0,
-        "excerpt": "▲ 아모레퍼시픽[090430]의 럭셔리 스킨케어 브랜드 에이피 뷰티가 노화 방지 제품군인 &apos;프라임 리저브&apos;의 신제품 &apos;리트리니티 오일 인 젤 클...",
-        "matched": []
-      },
-      {
-        "id": "64bb0bcc0d",
-        "title": "주유소 기름값 30주째 하락…서울 4주 연속 평균 1천800원대",
-        "url": "https://www.yna.co.kr/view/AKR20261211105800003",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/12 06:01",
-        "published_iso": "2026-12-12T06:01:01+09:00",
-        "sort_key": 1797022861.0,
-        "excerpt": "(서울=연합뉴스) 김민지 기자 = 전국 주유소 기름값이 30주 연속 하락했다. 서울 휘발유 평균 가격은 4주 연속 1천800원대를 기록했다.",
-        "matched": []
-      },
-      {
-        "id": "9bf5b7bd92",
-        "title": "'입증' 없어도 산재로 인정",
-        "url": "https://www.hankyung.com/article/2026121151001",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/12 06:00",
-        "published_iso": "2026-12-12T06:00:06+09:00",
-        "sort_key": 1797022806.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "674ba87b53",
-        "title": "\"감자 좀 외상으로 될까요\"…통장에 20만원 있던 청년의 반전 [권용훈의 직업불만족(族)]",
-        "url": "https://www.hankyung.com/article/202612090202i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/12 06:00",
-        "published_iso": "2026-12-12T06:00:02+09:00",
-        "sort_key": 1797022802.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "e27d7493d5",
-        "title": "숨겨왔던 워시의 매파 본능…흔들리는 연말 랠리 기대감 [월가 백브리핑]",
-        "url": "https://www.hankyung.com/article/202612125454i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/12 05:02",
-        "published_iso": "2026-12-12T05:02:36+09:00",
-        "sort_key": 1797019356.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "d59f501238",
-        "title": "[포토] 쌍둥이 판다 “이젠 안녕”",
-        "url": "https://www.hankyung.com/article/2026121151791",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/12 00:32",
-        "published_iso": "2026-12-12T00:32:42+09:00",
-        "sort_key": 1797003162.0,
-        "excerpt": "",
-        "matched": []
-      }
-    ],
-    "중앙은행·국제기구": [
-      {
-        "id": "d0d0930caf",
-        "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-        "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-        "source": "연준(Fed) 보도자료",
-        "group": "중앙은행·국제기구",
-        "lang": "en",
-        "published_kst": "12/12 01:00",
-        "published_iso": "2026-12-12T01:00:00+09:00",
-        "sort_key": 1797004800.0,
-        "excerpt": "",
-        "matched": []
-      }
-    ]
+  {
+   "name": "코스닥",
+   "symbol": "^KQ11",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 707.88,
+   "prev_close": 711.39,
+   "change": -3.51,
+   "change_pct": -0.49,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796987140,
+   "asof_date": null
   },
-  "counts": {
-    "indices_ok": 8,
-    "indices_total": 8,
-    "stocks_ok": 9,
-    "stocks_total": 9,
-    "news": 22,
-    "news_new": 22
+  {
+   "name": "S&P 500",
+   "symbol": "^GSPC",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 7066.17,
+   "prev_close": 7297.07,
+   "change": -230.9,
+   "change_pct": -3.16,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797025192,
+   "asof_date": null
   },
-  "errors": [
-    {
-      "stage": "news",
-      "target": "금융위원회 보도자료",
-      "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+  {
+   "name": "나스닥",
+   "symbol": "^IXIC",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 23587.96,
+   "prev_close": 24186.78,
+   "change": -598.82,
+   "change_pct": -2.48,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797027359,
+   "asof_date": null
+  },
+  {
+   "name": "원/달러",
+   "symbol": "KRW=X",
+   "unit": "원",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 1324.97,
+   "prev_close": 1315.91,
+   "change": 9.06,
+   "change_pct": 0.69,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1797027685,
+   "asof_date": null
+  },
+  {
+   "name": "미 10년 국채",
+   "symbol": "^TNX",
+   "unit": "%",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 4.883,
+   "prev_close": 5.004,
+   "change": -0.121,
+   "change_pct": -2.42,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797019195,
+   "asof_date": null
+  },
+  {
+   "name": "WTI 유가",
+   "symbol": "CL=F",
+   "unit": "$",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 76.95,
+   "prev_close": 81.59,
+   "change": -4.64,
+   "change_pct": -5.69,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797026398,
+   "asof_date": null
+  },
+  {
+   "name": "금",
+   "symbol": "GC=F",
+   "unit": "$",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 3753.4,
+   "prev_close": 3784.8,
+   "change": -31.4,
+   "change_pct": -0.83,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797026395,
+   "asof_date": null
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "삼성전자",
+   "symbol": "005930.KS",
+   "unit": "",
+   "keywords": [
+    "삼성전자",
+    "Samsung Electronics",
+    "삼성 반도체"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 175900.0,
+   "prev_close": 188800.0,
+   "change": -12900.0,
+   "change_pct": -6.83,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796970612,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "SK하이닉스",
+   "symbol": "000660.KS",
+   "unit": "",
+   "keywords": [
+    "SK하이닉스",
+    "SK Hynix",
+    "하이닉스",
+    "HBM"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 1165000.0,
+   "prev_close": 1253000.0,
+   "change": -88000.0,
+   "change_pct": -7.02,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796970623,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "현대차",
+   "symbol": "005380.KS",
+   "unit": "",
+   "keywords": [
+    "현대차",
+    "현대자동차",
+    "Hyundai Motor"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 271500.0,
+   "prev_close": 269500.0,
+   "change": 2000.0,
+   "change_pct": 0.74,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796970606,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "LG에너지솔루션",
+   "symbol": "373220.KS",
+   "unit": "",
+   "keywords": [
+    "LG에너지솔루션",
+    "LG Energy Solution",
+    "이차전지",
+    "배터리"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 330000.0,
+   "prev_close": 310500.0,
+   "change": 19500.0,
+   "change_pct": 6.28,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796970620,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "NAVER",
+   "symbol": "035420.KS",
+   "unit": "",
+   "keywords": [
+    "네이버",
+    "NAVER"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 159000.0,
+   "prev_close": 162200.0,
+   "change": -3200.0,
+   "change_pct": -1.97,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1796970615,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "엔비디아",
+   "symbol": "NVDA",
+   "unit": "",
+   "keywords": [
+    "엔비디아",
+    "Nvidia",
+    "NVDA"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 127.53,
+   "prev_close": 138.81,
+   "change": -11.28,
+   "change_pct": -8.13,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797022800,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "애플",
+   "symbol": "AAPL",
+   "unit": "",
+   "keywords": [
+    "애플",
+    "Apple",
+    "AAPL"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 338.65,
+   "prev_close": 345.87,
+   "change": -7.22,
+   "change_pct": -2.09,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797022801,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "테슬라",
+   "symbol": "TSLA",
+   "unit": "",
+   "keywords": [
+    "테슬라",
+    "Tesla",
+    "TSLA"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 349.17,
+   "prev_close": 410.65,
+   "change": -61.48,
+   "change_pct": -14.97,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797022801,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "마이크로소프트",
+   "symbol": "MSFT",
+   "unit": "",
+   "keywords": [
+    "마이크로소프트",
+    "Microsoft",
+    "MSFT"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 439.91,
+   "prev_close": 450.0,
+   "change": -10.09,
+   "change_pct": -2.24,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797022801,
+   "asof_date": null,
+   "news": []
+  }
+ ],
+ "news": [
+  {
+   "id": "65e16f0e9b",
+   "title": "원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까",
+   "url": "https://www.yna.co.kr/view/AKR20261211175600003",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/12 09:05",
+   "published_iso": "2026-12-12T09:05:00+09:00",
+   "sort_key": 1797033900.0,
+   "excerpt": "(서울=연합뉴스) 장보인 기자 = 원전 수출 체계를 정비하기 위한 원전수출진흥법이 이달 발의될 전망이다.",
+   "matched": []
+  },
+  {
+   "id": "92726f0f12",
+   "title": "[코인인사이트] 디지털자산법, '코인 다단계' 처벌 사각지대 메울까",
+   "url": "https://www.yna.co.kr/view/AKR20261211174900002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/12 09:00",
+   "published_iso": "2026-12-12T09:00:02+09:00",
+   "sort_key": 1797033602.0,
+   "excerpt": "(서울=연합뉴스) 박수현 기자 = 고수익과 거래소 상장을 내세워 비상장 가상자산(코인)을 판매하고 다단계 방식으로 투자자를 끌어모은 업체들이 금...",
+   "matched": []
+  },
+  {
+   "id": "feee46ab18",
+   "title": "[다음주 경제] 11월 고용 성적표 나온다…물가지수도 개편",
+   "url": "https://www.yna.co.kr/view/AKR20261212017300002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/12 08:27",
+   "published_iso": "2026-12-12T08:27:47+09:00",
+   "sort_key": 1797031667.0,
+   "excerpt": "(서울·세종=연합뉴스) 이대희 한지훈 강수련 기자 = 다음 주(14∼18일)에는 11월 고용동향과 수출입물가지수가 발표되고 최근 소비 패턴 변화...",
+   "matched": []
+  },
+  {
+   "id": "a4603fe34b",
+   "title": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\"",
+   "url": "https://www.yna.co.kr/view/AKR20261212019100009",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/12 08:16",
+   "published_iso": "2026-12-12T08:16:45+09:00",
+   "sort_key": 1797031005.0,
+   "excerpt": "(서울=연합뉴스) 박상돈 기자 = 미국 중앙은행인 연방준비제도(Fed·연준)의 크리스토퍼 월러 이사가 기준금리 인하를 촉구하는 도널드 트럼프 대...",
+   "matched": []
+  },
+  {
+   "id": "7b6baaddde",
+   "title": "양평 양근대교 4차로 확장공사 본격화…2030년 4월 준공",
+   "url": "https://www.yna.co.kr/view/AKR20261211129300061",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/12 08:00",
+   "published_iso": "2026-12-12T08:00:09+09:00",
+   "sort_key": 1797030009.0,
+   "excerpt": "(양평=연합뉴스) 이우성 기자 = 경기 양평군은 남한강을 가로지르는 양근대교(국가지원지방도 98호선)를 왕복 4차로 확장하는 공사가 본격 추진된...",
+   "matched": []
+  },
+  {
+   "id": "f295863b37",
+   "title": "[줌in제주] 부동산 침체 직격탄 맞은 미분양 대형 아파트들 공매행",
+   "url": "https://www.yna.co.kr/view/AKR20261211096200056",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/12 08:00",
+   "published_iso": "2026-12-12T08:00:05+09:00",
+   "sort_key": 1797030005.0,
+   "excerpt": "(제주=연합뉴스) 고성식 기자 = 부동산 시장 침체를 겪는 제주에서 미분양된 대형 아파트 단지들이 통째로 공매에 넘겨지고 있다.",
+   "matched": []
+  },
+  {
+   "id": "18d15fe8c4",
+   "title": "\"회사에 주식 팔았다가 날벼락\"…50대 공무원 당황한 이유 [고정삼의 절세GPT]",
+   "url": "https://www.hankyung.com/article/2026121143806",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/12 07:30",
+   "published_iso": "2026-12-12T07:30:02+09:00",
+   "sort_key": 1797028202.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "95c33f21a5",
+   "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+   "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/12 07:01",
+   "published_iso": "2026-12-12T07:01:54+09:00",
+   "sort_key": 1797026514.0,
+   "excerpt": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
+   "matched": [],
+   "analysis": {
+    "summary": "미국 실업급여 시스템 사이버 공격 피해 주가 최소 25곳으로 늘고 메릴랜드가 비상사태를 선포했다. 일부는 AI를 이용한 공격으로 본다.",
+    "impact": "시장 영향은 제한적. AI발 사이버 공격 확산 흐름.",
+    "affected": "보안 업체"
+   }
+  },
+  {
+   "id": "3b1b36f9b8",
+   "title": "[부동산캘린더] 서초 롯데캐슬 아트팰리스 등 전국 8곳 1천821가구 청약",
+   "url": "https://www.yna.co.kr/view/AKR20261211158000003",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/12 07:01",
+   "published_iso": "2026-12-12T07:01:01+09:00",
+   "sort_key": 1797026461.0,
+   "excerpt": "(세종=연합뉴스) 오진송 기자 = 다음 주에는 서울 서초구에서 분양가상한제가 적용되는 소형 아파트 146가구가 청약을 받는다.",
+   "matched": [],
+   "analysis": {
+    "summary": "다음 주 서울 서초 롯데캐슬 아트팰리스 등 전국 8곳 1,821가구가 청약을 받는다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "건설사"
+   }
+  },
+  {
+   "id": "1e0405e4fd",
+   "title": "[신상잇슈] 오뚜기 '당을 줄인 쌀 컵케이크'·던킨 '모찌 크림 먼치킨'",
+   "url": "https://www.yna.co.kr/view/AKR20261211077000030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/12 07:00",
+   "published_iso": "2026-12-12T07:00:08+09:00",
+   "sort_key": 1797026408.0,
+   "excerpt": "▲ 오뚜기[007310]는 인기 애니메이션 &apos;캐치! 티니핑&apos; 디자인을 적용한 &apos;당을 줄인 쌀 컵케이크&apos; 3종 한정판을 출시했다. 초코맛·스윗바나...",
+   "matched": [],
+   "analysis": {
+    "summary": "오뚜기 저당 쌀 컵케이크, 던킨 모찌 먼치킨 등 신제품 소개.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "ef8e2a6944",
+   "title": "[금주핫템] 에이피 뷰티 '프라임 리저브' 클렌저·아이더 '폴라리스'",
+   "url": "https://www.yna.co.kr/view/AKR20261211072100030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/12 07:00",
+   "published_iso": "2026-12-12T07:00:06+09:00",
+   "sort_key": 1797026406.0,
+   "excerpt": "▲ 아모레퍼시픽[090430]의 럭셔리 스킨케어 브랜드 에이피 뷰티가 노화 방지 제품군인 &apos;프라임 리저브&apos;의 신제품 &apos;리트리니티 오일 인 젤 클...",
+   "matched": [],
+   "analysis": {
+    "summary": "아모레퍼시픽 에이피 뷰티 클렌저, 아이더 패딩 등 금주 신상품.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "569f924ae0",
+   "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+   "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/12 06:49",
+   "published_iso": "2026-12-12T06:49:15+09:00",
+   "sort_key": 1797025755.0,
+   "excerpt": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+   "matched": [],
+   "analysis": {
+    "summary": "젠슨 황이 자신에게 보안 인가가 있는지 몰랐다고 증언해 국가안보 문제에 대한 의문이 커졌다.",
+    "impact": "시장 영향은 제한적. 엔비디아 사태 후속 소식.",
+    "affected": "엔비디아"
+   }
+  },
+  {
+   "id": "6f2944270f",
+   "title": "Inside the Tumult at New York Public Radio",
+   "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/12 06:26",
+   "published_iso": "2026-12-12T06:26:41+09:00",
+   "sort_key": 1797024401.0,
+   "excerpt": "Months of tension at an iconic New York institution led to the sudden dismissal of its sixth chief executive in eight years.",
+   "matched": [],
+   "analysis": {
+    "summary": "뉴욕 공영 라디오에서 8년간 여섯 번째 CEO가 갑자기 해임됐다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "e8e0c96d4e",
+   "title": "Ryanair reports data breach, affecting half a million passengers",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/12 06:22",
+   "published_iso": "2026-12-12T06:22:27+09:00",
+   "sort_key": 1797024147.0,
+   "excerpt": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+   "matched": [],
+   "analysis": {
+    "summary": "라이언에어에서 승객 50만 명 정보가 유출됐고 영국 검트리도 해킹을 보고했다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "라이언에어"
+   }
+  },
+  {
+   "id": "64bb0bcc0d",
+   "title": "주유소 기름값 30주째 하락…서울 4주 연속 평균 1천800원대",
+   "url": "https://www.yna.co.kr/view/AKR20261211105800003",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/12 06:01",
+   "published_iso": "2026-12-12T06:01:01+09:00",
+   "sort_key": 1797022861.0,
+   "excerpt": "(서울=연합뉴스) 김민지 기자 = 전국 주유소 기름값이 30주 연속 하락했다. 서울 휘발유 평균 가격은 4주 연속 1천800원대를 기록했다.",
+   "matched": [],
+   "analysis": {
+    "summary": "전국 주유소 기름값이 30주 연속 내렸고 서울 휘발유는 4주째 1,800원대다.",
+    "impact": "시장 영향은 제한적. 유가 하락이 물가 안정에 도움.",
+    "affected": "정유, 운송"
+   }
+  },
+  {
+   "id": "9bf5b7bd92",
+   "title": "'입증' 없어도 산재로 인정",
+   "url": "https://www.hankyung.com/article/2026121151001",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/12 06:00",
+   "published_iso": "2026-12-12T06:00:06+09:00",
+   "sort_key": 1797022806.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "입증 책임 없이도 산업재해로 인정하는 제도 변화.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "674ba87b53",
+   "title": "\"감자 좀 외상으로 될까요\"…통장에 20만원 있던 청년의 반전 [권용훈의 직업불만족(族)]",
+   "url": "https://www.hankyung.com/article/202612090202i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/12 06:00",
+   "published_iso": "2026-12-12T06:00:02+09:00",
+   "sort_key": 1797022802.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "통장에 20만 원 있던 청년이 외상으로 감자를 사던 시절에서 반전을 이룬 이야기.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "69e6e6fac2",
+   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+   "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+   "source": "CNBC Economy",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/12 05:37",
+   "published_iso": "2026-12-12T05:37:45+09:00",
+   "sort_key": 1797021465.0,
+   "excerpt": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+   "matched": [],
+   "analysis": {
+    "summary": "CNBC 조사: 미국 유권자 48%가 새 의회 최우선 과제로 공직자 주식 보유 금지를 꼽았다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "e27d7493d5",
+   "title": "숨겨왔던 워시의 매파 본능…흔들리는 연말 랠리 기대감 [월가 백브리핑]",
+   "url": "https://www.hankyung.com/article/202612125454i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/12 05:02",
+   "published_iso": "2026-12-12T05:02:36+09:00",
+   "sort_key": 1797019356.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "워시 연준 의장의 매파 성향이 드러나 연말 랠리 기대가 흔들린다는 분석.",
+    "impact": "시장 영향은 제한적. 아래 연준 인사 발언 기사와 같은 흐름.",
+    "affected": "미국 증시"
+   }
+  },
+  {
+   "id": "e7d303bdad",
+   "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+   "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "source": "CNBC Finance",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/12 04:52",
+   "published_iso": "2026-12-12T04:52:02+09:00",
+   "sort_key": 1797018722.0,
+   "excerpt": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+   "matched": [],
+   "analysis": {
+    "summary": "연준 굴스비 총재는 물가가 '나빠지고 있다'고 걱정했고, 월러 이사는 추가 인상을 주장했다. 서비스 물가와 AI 투자 관련 품목이 우려 대상.",
+    "impact": "연준 안에서 추가 인상 목소리가 커지고 있다. 성장주와 신흥국 통화에 부담.",
+    "affected": "미국 국채 금리, 달러, 성장주, 원/달러 환율",
+    "important": true,
+    "important_tag": "거시경제",
+    "why_important": "연준 굴스비·월러가 물가 악화와 추가 인상을 언급 — 내년 금리 경로에 대한 매파 신호"
+   }
+  },
+  {
+   "id": "2da031316c",
+   "title": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
+   "url": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/12 04:51",
+   "published_iso": "2026-12-12T04:51:52+09:00",
+   "sort_key": 1797018712.0,
+   "excerpt": "The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports.",
+   "matched": [],
+   "analysis": {
+    "summary": "넷플릭스가 35억 달러 이상을 내고 2030·2034년 월드컵 미국 중계권을 따냈다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "넷플릭스(NFLX), 폭스"
+   }
+  },
+  {
+   "id": "dc70ef0f43",
+   "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+   "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/12 04:37",
+   "published_iso": "2026-12-12T04:37:26+09:00",
+   "sort_key": 1797017846.0,
+   "excerpt": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
+   "matched": [],
+   "analysis": {
+    "summary": "보안 연구자가 6개국 출입국 시스템을 뚫어 해리 왕자·빌 게이츠·마크롱 등의 여권 정보에 접근했다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "5d1f6e0b4a",
+   "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+   "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/12 03:38",
+   "published_iso": "2026-12-12T03:38:08+09:00",
+   "sort_key": 1797014288.0,
+   "excerpt": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
+   "matched": [],
+   "analysis": {
+    "summary": "캐나다 정부가 스텔란티스에 돈을 주고 트럼프 임기 끝까지 공장 가동을 멈춘 채 직원을 유지하게 한다.",
+    "impact": "시장 영향은 제한적. 미국 관세가 북미 자동차 생산에 주는 충격을 보여주는 사례.",
+    "affected": "스텔란티스, 북미 자동차"
+   }
+  },
+  {
+   "id": "d5ae1cf7f3",
+   "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’",
+   "url": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/12 03:14",
+   "published_iso": "2026-12-12T03:14:15+09:00",
+   "sort_key": 1797012855.0,
+   "excerpt": "The department has been asked to present at a closed-door hearing next week to investigate Lisa D. Cook, whom the president has tried to fire.",
+   "matched": [],
+   "analysis": {
+    "summary": "트럼프가 해임하려는 리사 쿡 연준 이사의 변호인들이 비공개 청문회를 '매복'이라며 우려했다.",
+    "impact": "시장 영향은 제한적. 연준 독립성 논란 지속.",
+    "affected": "미국 국채"
+   }
+  },
+  {
+   "id": "dac1bd543b",
+   "title": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
+   "url": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/12 01:36",
+   "published_iso": "2026-12-12T01:36:22+09:00",
+   "sort_key": 1797006982.0,
+   "excerpt": "The Connecticut senator said federal agencies should investigate whether Google exploited its large presence in U.S. schools to push its A.I. into classrooms.",
+   "matched": [],
+   "analysis": {
+    "summary": "블루멘탈 상원의원이 구글의 학교 기술 독점 가능성 조사를 촉구했다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "알파벳(GOOGL)"
+   }
+  },
+  {
+   "id": "bf2cf10e82",
+   "title": "Former New York Public Radio C.E.O. Sues, Alleging Discrimination",
+   "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/12 01:29",
+   "published_iso": "2026-12-12T01:29:23+09:00",
+   "sort_key": 1797006563.0,
+   "excerpt": "In a 48-page lawsuit, Christy Tanner said she was fired because she complained about a culture of “gender discrimination.”",
+   "matched": [],
+   "analysis": {
+    "summary": "뉴욕 공영 라디오 전 CEO가 차별을 주장하며 소송을 냈다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "d0d0930caf",
+   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+   "source": "연준(Fed) 보도자료",
+   "group": "중앙은행·국제기구",
+   "lang": "en",
+   "published_kst": "12/12 01:00",
+   "published_iso": "2026-12-12T01:00:00+09:00",
+   "sort_key": 1797004800.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "연준이 여러 은행 전 직원에 대한 제재 조치를 발표했다(원문).",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "d59f501238",
+   "title": "[포토] 쌍둥이 판다 “이젠 안녕”",
+   "url": "https://www.hankyung.com/article/2026121151791",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/12 00:32",
+   "published_iso": "2026-12-12T00:32:42+09:00",
+   "sort_key": 1797003162.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "쌍둥이 판다가 중국으로 떠나 작별했다(사진).",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "51211daafa",
+   "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+   "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/11 22:53",
+   "published_iso": "2026-12-11T22:53:36+09:00",
+   "sort_key": 1796997216.0,
+   "excerpt": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+   "matched": [],
+   "analysis": {
+    "summary": "미국·이란 전쟁 휴전 기대에 국제유가가 8월 이후 최저로 떨어졌다.",
+    "impact": "중동 긴장 완화 기대로 유가가 내려 물가 부담이 줄어든다. 정유·에너지주에는 부담, 항공·운송에는 호재.",
+    "affected": "원유, 정유·에너지주, 항공, 물가",
+    "important": true,
+    "important_tag": "거시경제",
+    "why_important": "미국·이란 휴전 기대로 국제유가가 8월 이후 최저 — 물가·에너지 업종 흐름 변화"
+   }
+  }
+ ],
+ "news_groups": {
+  "국내 경제언론": [
+   {
+    "id": "65e16f0e9b",
+    "title": "원전수출진흥법 이달 발의…팀코리아 균열 재발 막을까",
+    "url": "https://www.yna.co.kr/view/AKR20261211175600003",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/12 09:05",
+    "published_iso": "2026-12-12T09:05:00+09:00",
+    "sort_key": 1797033900.0,
+    "excerpt": "(서울=연합뉴스) 장보인 기자 = 원전 수출 체계를 정비하기 위한 원전수출진흥법이 이달 발의될 전망이다.",
+    "matched": []
+   },
+   {
+    "id": "92726f0f12",
+    "title": "[코인인사이트] 디지털자산법, '코인 다단계' 처벌 사각지대 메울까",
+    "url": "https://www.yna.co.kr/view/AKR20261211174900002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/12 09:00",
+    "published_iso": "2026-12-12T09:00:02+09:00",
+    "sort_key": 1797033602.0,
+    "excerpt": "(서울=연합뉴스) 박수현 기자 = 고수익과 거래소 상장을 내세워 비상장 가상자산(코인)을 판매하고 다단계 방식으로 투자자를 끌어모은 업체들이 금...",
+    "matched": []
+   },
+   {
+    "id": "feee46ab18",
+    "title": "[다음주 경제] 11월 고용 성적표 나온다…물가지수도 개편",
+    "url": "https://www.yna.co.kr/view/AKR20261212017300002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/12 08:27",
+    "published_iso": "2026-12-12T08:27:47+09:00",
+    "sort_key": 1797031667.0,
+    "excerpt": "(서울·세종=연합뉴스) 이대희 한지훈 강수련 기자 = 다음 주(14∼18일)에는 11월 고용동향과 수출입물가지수가 발표되고 최근 소비 패턴 변화...",
+    "matched": []
+   },
+   {
+    "id": "a4603fe34b",
+    "title": "'빅스텝 언급' 美연준 월러 \"트럼프 이메일 읽고 바로 삭제\"",
+    "url": "https://www.yna.co.kr/view/AKR20261212019100009",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/12 08:16",
+    "published_iso": "2026-12-12T08:16:45+09:00",
+    "sort_key": 1797031005.0,
+    "excerpt": "(서울=연합뉴스) 박상돈 기자 = 미국 중앙은행인 연방준비제도(Fed·연준)의 크리스토퍼 월러 이사가 기준금리 인하를 촉구하는 도널드 트럼프 대...",
+    "matched": []
+   },
+   {
+    "id": "7b6baaddde",
+    "title": "양평 양근대교 4차로 확장공사 본격화…2030년 4월 준공",
+    "url": "https://www.yna.co.kr/view/AKR20261211129300061",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/12 08:00",
+    "published_iso": "2026-12-12T08:00:09+09:00",
+    "sort_key": 1797030009.0,
+    "excerpt": "(양평=연합뉴스) 이우성 기자 = 경기 양평군은 남한강을 가로지르는 양근대교(국가지원지방도 98호선)를 왕복 4차로 확장하는 공사가 본격 추진된...",
+    "matched": []
+   },
+   {
+    "id": "f295863b37",
+    "title": "[줌in제주] 부동산 침체 직격탄 맞은 미분양 대형 아파트들 공매행",
+    "url": "https://www.yna.co.kr/view/AKR20261211096200056",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/12 08:00",
+    "published_iso": "2026-12-12T08:00:05+09:00",
+    "sort_key": 1797030005.0,
+    "excerpt": "(제주=연합뉴스) 고성식 기자 = 부동산 시장 침체를 겪는 제주에서 미분양된 대형 아파트 단지들이 통째로 공매에 넘겨지고 있다.",
+    "matched": []
+   },
+   {
+    "id": "18d15fe8c4",
+    "title": "\"회사에 주식 팔았다가 날벼락\"…50대 공무원 당황한 이유 [고정삼의 절세GPT]",
+    "url": "https://www.hankyung.com/article/2026121143806",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/12 07:30",
+    "published_iso": "2026-12-12T07:30:02+09:00",
+    "sort_key": 1797028202.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "3b1b36f9b8",
+    "title": "[부동산캘린더] 서초 롯데캐슬 아트팰리스 등 전국 8곳 1천821가구 청약",
+    "url": "https://www.yna.co.kr/view/AKR20261211158000003",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/12 07:01",
+    "published_iso": "2026-12-12T07:01:01+09:00",
+    "sort_key": 1797026461.0,
+    "excerpt": "(세종=연합뉴스) 오진송 기자 = 다음 주에는 서울 서초구에서 분양가상한제가 적용되는 소형 아파트 146가구가 청약을 받는다.",
+    "matched": [],
+    "analysis": {
+     "summary": "다음 주 서울 서초 롯데캐슬 아트팰리스 등 전국 8곳 1,821가구가 청약을 받는다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "건설사"
     }
+   },
+   {
+    "id": "1e0405e4fd",
+    "title": "[신상잇슈] 오뚜기 '당을 줄인 쌀 컵케이크'·던킨 '모찌 크림 먼치킨'",
+    "url": "https://www.yna.co.kr/view/AKR20261211077000030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/12 07:00",
+    "published_iso": "2026-12-12T07:00:08+09:00",
+    "sort_key": 1797026408.0,
+    "excerpt": "▲ 오뚜기[007310]는 인기 애니메이션 &apos;캐치! 티니핑&apos; 디자인을 적용한 &apos;당을 줄인 쌀 컵케이크&apos; 3종 한정판을 출시했다. 초코맛·스윗바나...",
+    "matched": [],
+    "analysis": {
+     "summary": "오뚜기 저당 쌀 컵케이크, 던킨 모찌 먼치킨 등 신제품 소개.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "ef8e2a6944",
+    "title": "[금주핫템] 에이피 뷰티 '프라임 리저브' 클렌저·아이더 '폴라리스'",
+    "url": "https://www.yna.co.kr/view/AKR20261211072100030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/12 07:00",
+    "published_iso": "2026-12-12T07:00:06+09:00",
+    "sort_key": 1797026406.0,
+    "excerpt": "▲ 아모레퍼시픽[090430]의 럭셔리 스킨케어 브랜드 에이피 뷰티가 노화 방지 제품군인 &apos;프라임 리저브&apos;의 신제품 &apos;리트리니티 오일 인 젤 클...",
+    "matched": [],
+    "analysis": {
+     "summary": "아모레퍼시픽 에이피 뷰티 클렌저, 아이더 패딩 등 금주 신상품.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "64bb0bcc0d",
+    "title": "주유소 기름값 30주째 하락…서울 4주 연속 평균 1천800원대",
+    "url": "https://www.yna.co.kr/view/AKR20261211105800003",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/12 06:01",
+    "published_iso": "2026-12-12T06:01:01+09:00",
+    "sort_key": 1797022861.0,
+    "excerpt": "(서울=연합뉴스) 김민지 기자 = 전국 주유소 기름값이 30주 연속 하락했다. 서울 휘발유 평균 가격은 4주 연속 1천800원대를 기록했다.",
+    "matched": [],
+    "analysis": {
+     "summary": "전국 주유소 기름값이 30주 연속 내렸고 서울 휘발유는 4주째 1,800원대다.",
+     "impact": "시장 영향은 제한적. 유가 하락이 물가 안정에 도움.",
+     "affected": "정유, 운송"
+    }
+   },
+   {
+    "id": "9bf5b7bd92",
+    "title": "'입증' 없어도 산재로 인정",
+    "url": "https://www.hankyung.com/article/2026121151001",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/12 06:00",
+    "published_iso": "2026-12-12T06:00:06+09:00",
+    "sort_key": 1797022806.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "입증 책임 없이도 산업재해로 인정하는 제도 변화.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "674ba87b53",
+    "title": "\"감자 좀 외상으로 될까요\"…통장에 20만원 있던 청년의 반전 [권용훈의 직업불만족(族)]",
+    "url": "https://www.hankyung.com/article/202612090202i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/12 06:00",
+    "published_iso": "2026-12-12T06:00:02+09:00",
+    "sort_key": 1797022802.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "통장에 20만 원 있던 청년이 외상으로 감자를 사던 시절에서 반전을 이룬 이야기.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "e27d7493d5",
+    "title": "숨겨왔던 워시의 매파 본능…흔들리는 연말 랠리 기대감 [월가 백브리핑]",
+    "url": "https://www.hankyung.com/article/202612125454i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/12 05:02",
+    "published_iso": "2026-12-12T05:02:36+09:00",
+    "sort_key": 1797019356.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "워시 연준 의장의 매파 성향이 드러나 연말 랠리 기대가 흔들린다는 분석.",
+     "impact": "시장 영향은 제한적. 아래 연준 인사 발언 기사와 같은 흐름.",
+     "affected": "미국 증시"
+    }
+   },
+   {
+    "id": "d59f501238",
+    "title": "[포토] 쌍둥이 판다 “이젠 안녕”",
+    "url": "https://www.hankyung.com/article/2026121151791",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/12 00:32",
+    "published_iso": "2026-12-12T00:32:42+09:00",
+    "sort_key": 1797003162.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "쌍둥이 판다가 중국으로 떠나 작별했다(사진).",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   }
+  ],
+  "해외 경제언론": [
+   {
+    "id": "95c33f21a5",
+    "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
+    "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/12 07:01",
+    "published_iso": "2026-12-12T07:01:54+09:00",
+    "sort_key": 1797026514.0,
+    "excerpt": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
+    "matched": [],
+    "analysis": {
+     "summary": "미국 실업급여 시스템 사이버 공격 피해 주가 최소 25곳으로 늘고 메릴랜드가 비상사태를 선포했다. 일부는 AI를 이용한 공격으로 본다.",
+     "impact": "시장 영향은 제한적. AI발 사이버 공격 확산 흐름.",
+     "affected": "보안 업체"
+    }
+   },
+   {
+    "id": "569f924ae0",
+    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/12 06:49",
+    "published_iso": "2026-12-12T06:49:15+09:00",
+    "sort_key": 1797025755.0,
+    "excerpt": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+    "matched": [],
+    "analysis": {
+     "summary": "젠슨 황이 자신에게 보안 인가가 있는지 몰랐다고 증언해 국가안보 문제에 대한 의문이 커졌다.",
+     "impact": "시장 영향은 제한적. 엔비디아 사태 후속 소식.",
+     "affected": "엔비디아"
+    }
+   },
+   {
+    "id": "6f2944270f",
+    "title": "Inside the Tumult at New York Public Radio",
+    "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/12 06:26",
+    "published_iso": "2026-12-12T06:26:41+09:00",
+    "sort_key": 1797024401.0,
+    "excerpt": "Months of tension at an iconic New York institution led to the sudden dismissal of its sixth chief executive in eight years.",
+    "matched": [],
+    "analysis": {
+     "summary": "뉴욕 공영 라디오에서 8년간 여섯 번째 CEO가 갑자기 해임됐다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "e8e0c96d4e",
+    "title": "Ryanair reports data breach, affecting half a million passengers",
+    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/12 06:22",
+    "published_iso": "2026-12-12T06:22:27+09:00",
+    "sort_key": 1797024147.0,
+    "excerpt": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+    "matched": [],
+    "analysis": {
+     "summary": "라이언에어에서 승객 50만 명 정보가 유출됐고 영국 검트리도 해킹을 보고했다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "라이언에어"
+    }
+   },
+   {
+    "id": "69e6e6fac2",
+    "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+    "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+    "source": "CNBC Economy",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/12 05:37",
+    "published_iso": "2026-12-12T05:37:45+09:00",
+    "sort_key": 1797021465.0,
+    "excerpt": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+    "matched": [],
+    "analysis": {
+     "summary": "CNBC 조사: 미국 유권자 48%가 새 의회 최우선 과제로 공직자 주식 보유 금지를 꼽았다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "e7d303bdad",
+    "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+    "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+    "source": "CNBC Finance",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/12 04:52",
+    "published_iso": "2026-12-12T04:52:02+09:00",
+    "sort_key": 1797018722.0,
+    "excerpt": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+    "matched": [],
+    "analysis": {
+     "summary": "연준 굴스비 총재는 물가가 '나빠지고 있다'고 걱정했고, 월러 이사는 추가 인상을 주장했다. 서비스 물가와 AI 투자 관련 품목이 우려 대상.",
+     "impact": "연준 안에서 추가 인상 목소리가 커지고 있다. 성장주와 신흥국 통화에 부담.",
+     "affected": "미국 국채 금리, 달러, 성장주, 원/달러 환율",
+     "important": true,
+     "important_tag": "거시경제",
+     "why_important": "연준 굴스비·월러가 물가 악화와 추가 인상을 언급 — 내년 금리 경로에 대한 매파 신호"
+    }
+   },
+   {
+    "id": "2da031316c",
+    "title": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
+    "url": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/12 04:51",
+    "published_iso": "2026-12-12T04:51:52+09:00",
+    "sort_key": 1797018712.0,
+    "excerpt": "The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports.",
+    "matched": [],
+    "analysis": {
+     "summary": "넷플릭스가 35억 달러 이상을 내고 2030·2034년 월드컵 미국 중계권을 따냈다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "넷플릭스(NFLX), 폭스"
+    }
+   },
+   {
+    "id": "dc70ef0f43",
+    "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+    "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/12 04:37",
+    "published_iso": "2026-12-12T04:37:26+09:00",
+    "sort_key": 1797017846.0,
+    "excerpt": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
+    "matched": [],
+    "analysis": {
+     "summary": "보안 연구자가 6개국 출입국 시스템을 뚫어 해리 왕자·빌 게이츠·마크롱 등의 여권 정보에 접근했다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "5d1f6e0b4a",
+    "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+    "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/12 03:38",
+    "published_iso": "2026-12-12T03:38:08+09:00",
+    "sort_key": 1797014288.0,
+    "excerpt": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
+    "matched": [],
+    "analysis": {
+     "summary": "캐나다 정부가 스텔란티스에 돈을 주고 트럼프 임기 끝까지 공장 가동을 멈춘 채 직원을 유지하게 한다.",
+     "impact": "시장 영향은 제한적. 미국 관세가 북미 자동차 생산에 주는 충격을 보여주는 사례.",
+     "affected": "스텔란티스, 북미 자동차"
+    }
+   },
+   {
+    "id": "d5ae1cf7f3",
+    "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’",
+    "url": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/12 03:14",
+    "published_iso": "2026-12-12T03:14:15+09:00",
+    "sort_key": 1797012855.0,
+    "excerpt": "The department has been asked to present at a closed-door hearing next week to investigate Lisa D. Cook, whom the president has tried to fire.",
+    "matched": [],
+    "analysis": {
+     "summary": "트럼프가 해임하려는 리사 쿡 연준 이사의 변호인들이 비공개 청문회를 '매복'이라며 우려했다.",
+     "impact": "시장 영향은 제한적. 연준 독립성 논란 지속.",
+     "affected": "미국 국채"
+    }
+   },
+   {
+    "id": "dac1bd543b",
+    "title": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
+    "url": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/12 01:36",
+    "published_iso": "2026-12-12T01:36:22+09:00",
+    "sort_key": 1797006982.0,
+    "excerpt": "The Connecticut senator said federal agencies should investigate whether Google exploited its large presence in U.S. schools to push its A.I. into classrooms.",
+    "matched": [],
+    "analysis": {
+     "summary": "블루멘탈 상원의원이 구글의 학교 기술 독점 가능성 조사를 촉구했다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "알파벳(GOOGL)"
+    }
+   },
+   {
+    "id": "bf2cf10e82",
+    "title": "Former New York Public Radio C.E.O. Sues, Alleging Discrimination",
+    "url": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/12 01:29",
+    "published_iso": "2026-12-12T01:29:23+09:00",
+    "sort_key": 1797006563.0,
+    "excerpt": "In a 48-page lawsuit, Christy Tanner said she was fired because she complained about a culture of “gender discrimination.”",
+    "matched": [],
+    "analysis": {
+     "summary": "뉴욕 공영 라디오 전 CEO가 차별을 주장하며 소송을 냈다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "51211daafa",
+    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+    "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/11 22:53",
+    "published_iso": "2026-12-11T22:53:36+09:00",
+    "sort_key": 1796997216.0,
+    "excerpt": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+    "matched": [],
+    "analysis": {
+     "summary": "미국·이란 전쟁 휴전 기대에 국제유가가 8월 이후 최저로 떨어졌다.",
+     "impact": "중동 긴장 완화 기대로 유가가 내려 물가 부담이 줄어든다. 정유·에너지주에는 부담, 항공·운송에는 호재.",
+     "affected": "원유, 정유·에너지주, 항공, 물가",
+     "important": true,
+     "important_tag": "거시경제",
+     "why_important": "미국·이란 휴전 기대로 국제유가가 8월 이후 최저 — 물가·에너지 업종 흐름 변화"
+    }
+   }
+  ],
+  "중앙은행·국제기구": [
+   {
+    "id": "d0d0930caf",
+    "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+    "source": "연준(Fed) 보도자료",
+    "group": "중앙은행·국제기구",
+    "lang": "en",
+    "published_kst": "12/12 01:00",
+    "published_iso": "2026-12-12T01:00:00+09:00",
+    "sort_key": 1797004800.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "연준이 여러 은행 전 직원에 대한 제재 조치를 발표했다(원문).",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   }
   ]
+ },
+ "counts": {
+  "indices_ok": 8,
+  "indices_total": 8,
+  "stocks_ok": 9,
+  "stocks_total": 9,
+  "news": 29,
+  "news_new": 7
+ },
+ "errors": [
+  {
+   "stage": "news",
+   "target": "금융위원회 보도자료",
+   "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+  }
+ ]
 }
