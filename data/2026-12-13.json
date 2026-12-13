@@ -1,1500 +1,1565 @@
 {
- "date": "2026-12-13",
- "generated_at": "2026-12-13 18:38",
- "weekday": "일",
- "site": {
-  "title": "오늘의 경제 한 장",
-  "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
-  "author": "asqwkl3215",
-  "timezone_label": "KST",
-  "base_url": "https://marketbrief-byte.github.io"
- },
- "indices": [
-  {
-   "name": "코스피",
-   "symbol": "^KS11",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 5064.32,
-   "prev_close": 5241.55,
-   "change": -177.23,
-   "change_pct": -3.38,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1796987140,
-   "asof_date": null
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13 18:38",
+  "weekday": "일",
+  "site": {
+    "title": "오늘의 경제 한 장",
+    "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
+    "author": "asqwkl3215",
+    "timezone_label": "KST",
+    "base_url": "https://marketbrief-byte.github.io"
   },
-  {
-   "name": "코스닥",
-   "symbol": "^KQ11",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 707.88,
-   "prev_close": 711.39,
-   "change": -3.51,
-   "change_pct": -0.49,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1796987140,
-   "asof_date": null
-  },
-  {
-   "name": "S&P 500",
-   "symbol": "^GSPC",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 7066.17,
-   "prev_close": 7297.07,
-   "change": -230.9,
-   "change_pct": -3.16,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797025192,
-   "asof_date": null
-  },
-  {
-   "name": "나스닥",
-   "symbol": "^IXIC",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 23587.96,
-   "prev_close": 24186.78,
-   "change": -598.82,
-   "change_pct": -2.48,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797027359,
-   "asof_date": null
-  },
-  {
-   "name": "원/달러",
-   "symbol": "KRW=X",
-   "unit": "원",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 1323.7,
-   "prev_close": 1315.91,
-   "change": 7.79,
-   "change_pct": 0.59,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1797132635,
-   "asof_date": null
-  },
-  {
-   "name": "미 10년 국채",
-   "symbol": "^TNX",
-   "unit": "%",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 4.883,
-   "prev_close": 5.004,
-   "change": -0.121,
-   "change_pct": -2.42,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797019195,
-   "asof_date": null
-  },
-  {
-   "name": "WTI 유가",
-   "symbol": "CL=F",
-   "unit": "$",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 77.2,
-   "prev_close": 82.29,
-   "change": -5.09,
-   "change_pct": -6.19,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797026398,
-   "asof_date": null
-  },
-  {
-   "name": "금",
-   "symbol": "GC=F",
-   "unit": "$",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 3743.7,
-   "prev_close": 3797.1,
-   "change": -53.4,
-   "change_pct": -1.41,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797026395,
-   "asof_date": null
-  }
- ],
- "watchlist": [
-  {
-   "name": "삼성전자",
-   "symbol": "005930.KS",
-   "unit": "",
-   "keywords": [
-    "삼성전자",
-    "Samsung Electronics",
-    "삼성 반도체"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 175900.0,
-   "prev_close": 188800.0,
-   "change": -12900.0,
-   "change_pct": -6.83,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1796970612,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "SK하이닉스",
-   "symbol": "000660.KS",
-   "unit": "",
-   "keywords": [
-    "SK하이닉스",
-    "SK Hynix",
-    "하이닉스",
-    "HBM"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 1165000.0,
-   "prev_close": 1253000.0,
-   "change": -88000.0,
-   "change_pct": -7.02,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1796970623,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "현대차",
-   "symbol": "005380.KS",
-   "unit": "",
-   "keywords": [
-    "현대차",
-    "현대자동차",
-    "Hyundai Motor"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 271500.0,
-   "prev_close": 269500.0,
-   "change": 2000.0,
-   "change_pct": 0.74,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1796970606,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "LG에너지솔루션",
-   "symbol": "373220.KS",
-   "unit": "",
-   "keywords": [
-    "LG에너지솔루션",
-    "LG Energy Solution",
-    "이차전지",
-    "배터리"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 330000.0,
-   "prev_close": 310500.0,
-   "change": 19500.0,
-   "change_pct": 6.28,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1796970620,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "NAVER",
-   "symbol": "035420.KS",
-   "unit": "",
-   "keywords": [
-    "네이버",
-    "NAVER"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 159000.0,
-   "prev_close": 162200.0,
-   "change": -3200.0,
-   "change_pct": -1.97,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1796970615,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "엔비디아",
-   "symbol": "NVDA",
-   "unit": "",
-   "keywords": [
-    "엔비디아",
-    "Nvidia",
-    "NVDA"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 127.53,
-   "prev_close": 138.81,
-   "change": -11.28,
-   "change_pct": -8.13,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797022800,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "애플",
-   "symbol": "AAPL",
-   "unit": "",
-   "keywords": [
-    "애플",
-    "Apple",
-    "AAPL"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 338.65,
-   "prev_close": 345.87,
-   "change": -7.22,
-   "change_pct": -2.09,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797022801,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "테슬라",
-   "symbol": "TSLA",
-   "unit": "",
-   "keywords": [
-    "테슬라",
-    "Tesla",
-    "TSLA"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 349.17,
-   "prev_close": 410.65,
-   "change": -61.48,
-   "change_pct": -14.97,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797022801,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "마이크로소프트",
-   "symbol": "MSFT",
-   "unit": "",
-   "keywords": [
-    "마이크로소프트",
-    "Microsoft",
-    "MSFT"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 439.91,
-   "prev_close": 450.0,
-   "change": -10.09,
-   "change_pct": -2.24,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797022801,
-   "asof_date": null,
-   "news": []
-  }
- ],
- "news": [
-  {
-   "id": "e19784dc8b",
-   "title": "선진시장 수준의 주식투자 환경 조성 추진 - 제4차 글로벌 핵심 투자자 협의체 개최 -",
-   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080223",
-   "source": "재정경제부 보도자료",
-   "group": "국내 정책당국",
-   "lang": "ko",
-   "published_kst": "12/13 22:48",
-   "published_iso": "2026-12-13T22:48:46+09:00",
-   "sort_key": 1797169726.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "4336b2089a",
-   "title": "지식공유로 여는 경제협력의 길... 재정경제부, 학계와 KSP 혁신 논의",
-   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080222",
-   "source": "재정경제부 보도자료",
-   "group": "국내 정책당국",
-   "lang": "ko",
-   "published_kst": "12/13 19:00",
-   "published_iso": "2026-12-13T19:00:00+09:00",
-   "sort_key": 1797156000.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "a82340e66e",
-   "title": "국민의힘 경남도당 \"부산·경남은행 합병반대…독립성 보장해야\"",
-   "url": "https://www.yna.co.kr/view/AKR20261213038000052",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/13 16:11",
-   "published_iso": "2026-12-13T16:11:08+09:00",
-   "sort_key": 1797145868.0,
-   "excerpt": "(창원=연합뉴스) 이정훈 기자 = 국민의힘 경남도당은 13일 BNK금융지주가 추진하는 부산은행과 경남은행 합병에 반대하면서 경남은행 독립성 보장...",
-   "matched": []
-  },
-  {
-   "id": "880f8be35c",
-   "title": "[게시판] 무보, '안심 수출 파트너스 DAY' 행사",
-   "url": "https://www.yna.co.kr/view/AKR20261213035900003",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/13 15:25",
-   "published_iso": "2026-12-13T15:25:54+09:00",
-   "sort_key": 1797143154.0,
-   "excerpt": "▲ 한국무역보험공사는 11일 서울 용산구에서 전국 80여개 지자체, 공공기관 및 협회·단체 관계자를 초청해 &apos;안심 수출 파트너스 DAY&apos; 행사를...",
-   "matched": []
-  },
-  {
-   "id": "393b80fc6c",
-   "title": "Palace warning over Andrew bankers' North Korea links",
-   "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/13 15:01",
-   "published_iso": "2026-12-13T15:01:25+09:00",
-   "sort_key": 1797141685.0,
-   "excerpt": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-   "matched": []
-  },
-  {
-   "id": "c970a95440",
-   "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
-   "url": "https://www.yna.co.kr/view/AKR20261213033200011",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/13 15:00",
-   "published_iso": "2026-12-13T15:00:00+09:00",
-   "sort_key": 1797141600.0,
-   "excerpt": "■ 李대통령 &quot;허위 선동은 사회악&quot;…26분 뒤 한준호 &quot;책임 묻겠다&quot;",
-   "matched": []
-  },
-  {
-   "id": "393558f90e",
-   "title": "제주산 돼지고기 마카오 간다…초도물량 1t 이달 선적",
-   "url": "https://www.yna.co.kr/view/AKR20261213033700056",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/13 14:54",
-   "published_iso": "2026-12-13T14:54:56+09:00",
-   "sort_key": 1797141296.0,
-   "excerpt": "(제주=연합뉴스) 김호천 기자 = 제주양돈농협은 마카오 현지 축산물 유통업체인 카토야푸드(KATOYA FOOD COMPANY)와 제주산 돼지고기...",
-   "matched": []
-  },
-  {
-   "id": "08b1646180",
-   "title": "강원도·일본 나가노현 '우호 교류 10년'…산림 분야 협력 확대",
-   "url": "https://www.yna.co.kr/view/AKR20261213017000062",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/13 14:00",
-   "published_iso": "2026-12-13T14:00:01+09:00",
-   "sort_key": 1797138001.0,
-   "excerpt": "(춘천=연합뉴스) 이재현 기자 = 강원특별자치도와 일본 나가노현이 우호교류 10주년을 맞아 산림 분야의 협력을 확대한다.",
-   "matched": []
-  },
-  {
-   "id": "ea27b752cc",
-   "title": "[인사] 고용노동부",
-   "url": "https://www.yna.co.kr/view/AKR20261213028600530",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/13 12:35",
-   "published_iso": "2026-12-13T12:35:26+09:00",
-   "sort_key": 1797132926.0,
-   "excerpt": "◇ 과장급 전보",
-   "matched": []
-  },
-  {
-   "id": "8c8c2001e8",
-   "title": "임광현 \"내년 예산 상반기 중 조기 집행…내수 활성화 마중물\"",
-   "url": "https://www.yna.co.kr/view/AKR20261213026200001",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/13 12:02",
-   "published_iso": "2026-12-13T12:02:09+09:00",
-   "sort_key": 1797130929.0,
-   "excerpt": "(서울=연합뉴스) 고동욱 기자 = 임광현 대통령 비서실장은 13일 &quot;예산이 내수 활성화의 마중물&quot;이라며 &quot;내년 예산 825조원을 1분기, 또는 ...",
-   "matched": []
-  },
-  {
-   "id": "2ba1720538",
-   "title": "중남미 4개국에 협력사절단…AI정부·공공행정 혁신 성과 소개",
-   "url": "https://www.yna.co.kr/view/AKR20261211161900530",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/13 12:00",
-   "published_iso": "2026-12-13T12:00:10+09:00",
-   "sort_key": 1797130810.0,
-   "excerpt": "(서울=연합뉴스) 송진원 기자 = 정부가 중남미 국가들에 잇따라 대표단을 파견해 인공지능(AI)·디지털 정부를 비롯한 공공행정 분야의 협력을 확...",
-   "matched": []
-  },
-  {
-   "id": "3e291854af",
-   "title": "How to keep your parcels safe from thieves ahead of Christmas",
-   "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/13 10:30",
-   "published_iso": "2026-12-13T10:30:35+09:00",
-   "sort_key": 1797125435.0,
-   "excerpt": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
-   "matched": []
-  },
-  {
-   "id": "d09c49a748",
-   "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-   "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/13 09:27",
-   "published_iso": "2026-12-13T09:27:57+09:00",
-   "sort_key": 1797121677.0,
-   "excerpt": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
-   "matched": []
-  },
-  {
-   "id": "fb62d06037",
-   "title": "\"일본은 신입 채용 선호\"…취업난에 눈돌리는 한국 청년들",
-   "url": "https://www.yna.co.kr/view/AKR20261212046600004",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/13 07:15",
-   "published_iso": "2026-12-13T07:15:00+09:00",
-   "sort_key": 1797113700.0,
-   "excerpt": "(서울=연합뉴스) 이민영 양수연 기자 = &quot;한국에서 1년 7개월간 취업을 준비했지만 원하는 업계에 들어가지 못했는데, 일본에서는 5개월 만에 합...",
-   "matched": [],
-   "analysis": {
-    "summary": "한국 청년들이 신입 채용을 선호하는 일본 취업으로 눈을 돌리고 있다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "5e3d33b05d",
-   "title": "부산시민공원 인근 재개발구역서 문화재 정밀 발굴조사",
-   "url": "https://www.yna.co.kr/view/AKR20261211108300051",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/13 07:10",
-   "published_iso": "2026-12-13T07:10:04+09:00",
-   "sort_key": 1797113404.0,
-   "excerpt": "(부산=연합뉴스) 김재홍 기자 = 부산시민공원 인근의 한 대규모 재개발 구역에서 문화재 정밀 발굴조사가 진행된다.",
-   "matched": [],
-   "analysis": {
-    "summary": "부산시민공원 인근 재개발 구역에서 문화재 정밀 발굴조사가 진행된다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "ada8ed656c",
-   "title": "달러 강세에도 원화는 왜 강세인가…반도체 수출의 힘",
-   "url": "https://www.yna.co.kr/view/AKR20261212046500002",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/13 07:05",
-   "published_iso": "2026-12-13T07:05:01+09:00",
-   "sort_key": 1797113101.0,
-   "excerpt": "(서울=연합뉴스) 이도흔 기자 = 글로벌 달러 강세에도 원화 가치가 오르는 이례적인 흐름이 이어지고 있다.",
-   "matched": [],
-   "analysis": {
-    "summary": "세계적인 달러 강세 속에서도 반도체 수출 호조로 원화가 강세를 보이는 이례적 흐름이 이어지고 있다.",
-    "impact": "반도체 수출 대금이 원화를 받치고 있다는 뜻. 다만 최근 외국인 증시 이탈로 환율이 1,330원대로 올라 방향이 바뀔지 지켜봐야 한다.",
-    "affected": "원/달러 환율, 반도체 수출주, 외국인 수급",
-    "important": true,
-    "important_tag": "거시경제",
-    "why_important": "달러 강세에도 반도체 수출 덕에 원화가 강세 — 환율과 외국인 수급 방향을 가늠할 핵심 흐름"
-   }
-  },
-  {
-   "id": "bf69ba25da",
-   "title": "'15년째 빈집 방치' 대전 공동관리아파트 개발계획 또 해넘긴다",
-   "url": "https://www.yna.co.kr/view/AKR20261211131600063",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/13 07:00",
-   "published_iso": "2026-12-13T07:00:08+09:00",
-   "sort_key": 1797112808.0,
-   "excerpt": "(대전=연합뉴스) 박주영 기자 = 15년째 빈집으로 방치되고 있는 대전 대덕특구 공동관리아파트 부지 개발이 또다시 미뤄질 전망이다.",
-   "matched": [],
-   "analysis": {
-    "summary": "15년째 빈집인 대전 대덕특구 공동관리아파트 개발이 또 미뤄진다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "980befeae8",
-   "title": "기획처 직원들이 뽑은 '닮고 싶은 상사'에 김명중·김정애",
-   "url": "https://www.yna.co.kr/view/AKR20261212045800002",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/13 07:00",
-   "published_iso": "2026-12-13T07:00:05+09:00",
-   "sort_key": 1797112805.0,
-   "excerpt": "(세종=연합뉴스) 이세원 기자 = 조직 개편으로 올해 새로 출범한 기획예산처 직원들이 뽑은 &apos;닮고 싶은 상사&apos;에 김명중 예산실장 등이 선정됐다.",
-   "matched": [],
-   "analysis": {
-    "summary": "기획예산처 직원들이 뽑은 '닮고 싶은 상사' 발표.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "5009cdeb00",
-   "title": "농협금융 회장 최종 후보군에 금감원 임원 포함…이해충돌 우려",
-   "url": "https://www.yna.co.kr/view/AKR20261212047800002",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/13 06:37",
-   "published_iso": "2026-12-13T06:37:00+09:00",
-   "sort_key": 1797111420.0,
-   "excerpt": "(서울=연합뉴스) 채새롬 기자 = 차기 농협금융지주 회장 최종 후보군에 금융회사 검사·감독 권한을 가진 금융감독원의 현직 임원이 포함된 것으로 ...",
-   "matched": [],
-   "analysis": {
-    "summary": "농협금융 회장 최종 후보군에 금감원 현직 임원이 포함돼 이해충돌 우려가 나온다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "농협금융"
-   }
-  },
-  {
-   "id": "dcb29c45ca",
-   "title": "회계사시험 AI 부정 차단…스마트기기 금지·10년 응시제한 검토",
-   "url": "https://www.yna.co.kr/view/AKR20261212044000002",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/13 06:33",
-   "published_iso": "2026-12-13T06:33:00+09:00",
-   "sort_key": 1797111180.0,
-   "excerpt": "(서울=연합뉴스) 강수련 기자 = 금융위원회가 인공지능(AI)을 활용한 시험 부정행위를 막기 위해 내년 2월 치러지는 공인회계사 1차 시험에서 ...",
-   "matched": [],
-   "analysis": {
-    "summary": "금융위가 AI 부정행위를 막기 위해 공인회계사 시험에서 스마트기기 금지와 10년 응시 제한을 검토한다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "9ccc2c44d9",
-   "title": "비트코인 폭락에 저가매수?…'대량보유' 스트래티지 등에 자금유입",
-   "url": "https://www.yna.co.kr/view/AKR20261212028000008",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/13 06:30",
-   "published_iso": "2026-12-13T06:30:01+09:00",
-   "sort_key": 1797111001.0,
-   "excerpt": "(서울=연합뉴스) 조현영 기자 = 인공지능(AI)과 양자컴퓨터로 인해 가상화폐 보안이 위협받을 수 있다는 우려로 가상화폐 가치가 폭락한 시기에 ...",
-   "matched": [],
-   "analysis": {
-    "summary": "AI·양자컴퓨터 보안 우려로 비트코인이 폭락하자 비트코인을 대량 보유한 스트래티지 등에 저가 매수 자금이 들어왔다.",
-    "impact": "시장 영향은 제한적. 가상자산 변동성 확대 국면.",
-    "affected": "비트코인, 스트래티지(MSTR)"
-   }
-  },
-  {
-   "id": "4d1ebddc40",
-   "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
-   "url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/13 05:09",
-   "published_iso": "2026-12-13T05:09:35+09:00",
-   "sort_key": 1797106175.0,
-   "excerpt": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.",
-   "matched": [],
-   "analysis": {
-    "summary": "미국 연방 정부의 대마(헴프) 제품 판매 금지가 발효돼 수십억 달러 규모 시장이 사실상 금지됐다.",
-    "impact": "시장 영향은 제한적. 관련 음료·식품 업체에 타격.",
-    "affected": "헴프·대마 관련 기업"
-   }
-  },
-  {
-   "id": "d35b54192b",
-   "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-   "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "source": "CNBC Finance",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/13 03:00",
-   "published_iso": "2026-12-13T03:00:01+09:00",
-   "sort_key": 1797098401.0,
-   "excerpt": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
-   "matched": [],
-   "analysis": {
-    "summary": "야누스 헨더슨이 성장 둔화 우려가 커지며 강세장에 경고 신호가 나온다고 밝혔다. 연준이 딜레마에 빠질 수 있다는 지적.",
-    "impact": "시장 영향은 제한적. 운용사의 시장 전망 의견.",
-    "affected": "미국 증시"
-   }
-  },
-  {
-   "id": "246d810d92",
-   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-   "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-   "source": "CNBC Finance",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/13 01:00",
-   "published_iso": "2026-12-13T01:00:01+09:00",
-   "sort_key": 1797091201.0,
-   "excerpt": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
-   "matched": [],
-   "analysis": {
-    "summary": "핌코가 변동성 장세에서 하이일드 채권 ETF를 대응 수단으로 제시했다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "채권 ETF"
-   }
-  },
-  {
-   "id": "5c08de2ddb",
-   "title": "Helene Hahn Loyd, a Hollywood Force With a Cinderella Story, Has Died",
-   "url": "https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/13 00:24",
-   "published_iso": "2026-12-13T00:24:18+09:00",
-   "sort_key": 1797089058.0,
-   "excerpt": "Her hard-nosed approach made her a top dealmaker at Disney and DreamWorks SKG, and one of the most powerful women in the movie business. She was 78.",
-   "matched": [],
-   "analysis": {
-    "summary": "디즈니·드림웍스에서 활약한 할리우드 협상가 헬렌 한 로이드가 78세로 별세했다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "93fdb378b4",
-   "title": "The Lavish Company Holiday Party is Back. $20,000 Tuna Anyone?",
-   "url": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/12 22:00",
-   "published_iso": "2026-12-12T22:00:07+09:00",
-   "sort_key": 1797080407.0,
-   "excerpt": "Larger and more expensive parties fit into a wider spending trend.",
-   "matched": [],
-   "analysis": {
-    "summary": "호화 기업 연말 파티가 돌아왔다는 기사. 고급 지출 흐름의 일부.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "f1af7dbe9d",
-   "title": "'손님이 눈치채면 안 돼요'…비즈니스석 커튼 뒤 승무원들의 비밀",
-   "url": "https://www.hankyung.com/article/202612113730g",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/12 21:00",
-   "published_iso": "2026-12-12T21:00:02+09:00",
-   "sort_key": 1797076802.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "비즈니스석 커튼 뒤 승무원들의 일을 다룬 기사.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "b3c9797f82",
-   "title": "'이거 방송사고야' 했는데 일부러?…20일 만에 1300만뷰 '대박' [류은혁의 유통기한]",
-   "url": "https://www.hankyung.com/article/202612115395i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/12 20:00",
-   "published_iso": "2026-12-12T20:00:05+09:00",
-   "sort_key": 1797073205.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "방송사고처럼 보이게 한 광고가 20일 만에 1,300만 뷰를 기록했다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "e12d74e6ad",
-   "title": "너도나도 심더니 '헐값' 됐는데 대반전…'이 과일' 무슨 일이 [프라이스&]",
-   "url": "https://www.hankyung.com/article/202612125740i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/12 20:00",
-   "published_iso": "2026-12-12T20:00:02+09:00",
-   "sort_key": 1797073202.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "너도나도 심어 값이 폭락했던 과일 가격이 반전했다는 기사.",
-    "impact": "시장 영향은 제한적",
-    "affected": "농산물"
-   }
-  },
-  {
-   "id": "1e9b7a5430",
-   "title": "불황에 더 잘 팔렸다…코스트코 '깜짝 실적'에도 웃지 못하는 이유",
-   "url": "https://www.hankyung.com/article/2026121259397",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/12 19:55",
-   "published_iso": "2026-12-12T19:55:46+09:00",
-   "sort_key": 1797072946.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "코스트코가 불황 속 깜짝 실적을 냈지만 주가는 웃지 못하는 이유.",
-    "impact": "시장 영향은 제한적. 할인 소매가 불황에 강하다는 흐름(보유 종목 OLLI와 같은 업종 성격)이지만 제목만으로는 세부 판단이 어렵다.",
-    "affected": "코스트코(COST), 할인 소매"
-   }
-  },
-  {
-   "id": "8cab9679b6",
-   "title": "컵라면이 3900원인데 20만개 팔렸다…성시경 두번째 승부수",
-   "url": "https://www.hankyung.com/article/2026121259157",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/12 19:20",
-   "published_iso": "2026-12-12T19:20:59+09:00",
-   "sort_key": 1797070859.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "성시경 브랜드 3,900원 컵라면이 20만 개 팔렸다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "식품"
-   }
-  },
-  {
-   "id": "e974d7c5ef",
-   "title": "Lego owner set to take over UK theme park giant",
-   "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/12 16:25",
-   "published_iso": "2026-12-12T16:25:38+09:00",
-   "sort_key": 1797060338.0,
-   "excerpt": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
-   "matched": [],
-   "analysis": {
-    "summary": "레고 모회사 커비가 영국 테마파크 기업 멀린의 나머지 지분 52.5%를 인수한다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "멀린 엔터테인먼트"
-   }
-  },
-  {
-   "id": "19fe870347",
-   "title": "일본 사진 올렸다가 뭇매 맞은 김유정…'48만원 점퍼' 알고 보니 [트렌드+]",
-   "url": "https://www.hankyung.com/article/2026121258477",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/12 16:20",
-   "published_iso": "2026-12-12T16:20:20+09:00",
-   "sort_key": 1797060020.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "연예인이 입은 48만 원 점퍼가 화제가 된 기사.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "a470a7b961",
-   "title": "내년 국민연금 또 오른다는데…'월 300만원' 직장인 얼마나 더 내나",
-   "url": "https://www.hankyung.com/article/2026121258297",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/12 15:35",
-   "published_iso": "2026-12-12T15:35:47+09:00",
-   "sort_key": 1797057347.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "내년 국민연금 보험료율이 또 올라 월 300만 원 직장인 부담이 늘어난다.",
-    "impact": "시장 영향은 제한적. 가계 가처분소득에 작은 부담.",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "2f5e360d82",
-   "title": "\"집 현관 비번까지 털렸다\"…풀무원 고객 57만명 정보 유출",
-   "url": "https://www.hankyung.com/article/2026121258247",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/12 15:15",
-   "published_iso": "2026-12-12T15:15:23+09:00",
-   "sort_key": 1797056123.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "풀무원 고객 57만 명 정보가 유출돼 집 현관 비밀번호까지 털렸다.",
-    "impact": "시장 영향은 제한적. 기업 해킹이 잇따르는 흐름.",
-    "affected": "풀무원, 보안주"
-   }
-  }
- ],
- "news_groups": {
-  "국내 정책당국": [
-   {
-    "id": "e19784dc8b",
-    "title": "선진시장 수준의 주식투자 환경 조성 추진 - 제4차 글로벌 핵심 투자자 협의체 개최 -",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080223",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/13 22:48",
-    "published_iso": "2026-12-13T22:48:46+09:00",
-    "sort_key": 1797169726.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "4336b2089a",
-    "title": "지식공유로 여는 경제협력의 길... 재정경제부, 학계와 KSP 혁신 논의",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080222",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/13 19:00",
-    "published_iso": "2026-12-13T19:00:00+09:00",
-    "sort_key": 1797156000.0,
-    "excerpt": "",
-    "matched": []
-   }
+  "indices": [
+    {
+      "name": "코스피",
+      "symbol": "^KS11",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 5064.32,
+      "prev_close": 5241.55,
+      "change": -177.23,
+      "change_pct": -3.38,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1796987140,
+      "asof_date": null
+    },
+    {
+      "name": "코스닥",
+      "symbol": "^KQ11",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 707.88,
+      "prev_close": 711.39,
+      "change": -3.51,
+      "change_pct": -0.49,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1796987140,
+      "asof_date": null
+    },
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 7066.17,
+      "prev_close": 7297.07,
+      "change": -230.9,
+      "change_pct": -3.16,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797025192,
+      "asof_date": null
+    },
+    {
+      "name": "나스닥",
+      "symbol": "^IXIC",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 23587.96,
+      "prev_close": 24186.78,
+      "change": -598.82,
+      "change_pct": -2.48,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797027359,
+      "asof_date": null
+    },
+    {
+      "name": "원/달러",
+      "symbol": "KRW=X",
+      "unit": "원",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 1323.7,
+      "prev_close": 1315.91,
+      "change": 7.79,
+      "change_pct": 0.59,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1797132635,
+      "asof_date": null
+    },
+    {
+      "name": "미 10년 국채",
+      "symbol": "^TNX",
+      "unit": "%",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 4.883,
+      "prev_close": 5.004,
+      "change": -0.121,
+      "change_pct": -2.42,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797019195,
+      "asof_date": null
+    },
+    {
+      "name": "WTI 유가",
+      "symbol": "CL=F",
+      "unit": "$",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 77.2,
+      "prev_close": 82.29,
+      "change": -5.09,
+      "change_pct": -6.19,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797026398,
+      "asof_date": null
+    },
+    {
+      "name": "금",
+      "symbol": "GC=F",
+      "unit": "$",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 3743.7,
+      "prev_close": 3797.1,
+      "change": -53.4,
+      "change_pct": -1.41,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797026395,
+      "asof_date": null
+    }
   ],
-  "국내 경제언론": [
-   {
-    "id": "a82340e66e",
-    "title": "국민의힘 경남도당 \"부산·경남은행 합병반대…독립성 보장해야\"",
-    "url": "https://www.yna.co.kr/view/AKR20261213038000052",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/13 16:11",
-    "published_iso": "2026-12-13T16:11:08+09:00",
-    "sort_key": 1797145868.0,
-    "excerpt": "(창원=연합뉴스) 이정훈 기자 = 국민의힘 경남도당은 13일 BNK금융지주가 추진하는 부산은행과 경남은행 합병에 반대하면서 경남은행 독립성 보장...",
-    "matched": []
-   },
-   {
-    "id": "880f8be35c",
-    "title": "[게시판] 무보, '안심 수출 파트너스 DAY' 행사",
-    "url": "https://www.yna.co.kr/view/AKR20261213035900003",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/13 15:25",
-    "published_iso": "2026-12-13T15:25:54+09:00",
-    "sort_key": 1797143154.0,
-    "excerpt": "▲ 한국무역보험공사는 11일 서울 용산구에서 전국 80여개 지자체, 공공기관 및 협회·단체 관계자를 초청해 &apos;안심 수출 파트너스 DAY&apos; 행사를...",
-    "matched": []
-   },
-   {
-    "id": "c970a95440",
-    "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
-    "url": "https://www.yna.co.kr/view/AKR20261213033200011",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/13 15:00",
-    "published_iso": "2026-12-13T15:00:00+09:00",
-    "sort_key": 1797141600.0,
-    "excerpt": "■ 李대통령 &quot;허위 선동은 사회악&quot;…26분 뒤 한준호 &quot;책임 묻겠다&quot;",
-    "matched": []
-   },
-   {
-    "id": "393558f90e",
-    "title": "제주산 돼지고기 마카오 간다…초도물량 1t 이달 선적",
-    "url": "https://www.yna.co.kr/view/AKR20261213033700056",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/13 14:54",
-    "published_iso": "2026-12-13T14:54:56+09:00",
-    "sort_key": 1797141296.0,
-    "excerpt": "(제주=연합뉴스) 김호천 기자 = 제주양돈농협은 마카오 현지 축산물 유통업체인 카토야푸드(KATOYA FOOD COMPANY)와 제주산 돼지고기...",
-    "matched": []
-   },
-   {
-    "id": "08b1646180",
-    "title": "강원도·일본 나가노현 '우호 교류 10년'…산림 분야 협력 확대",
-    "url": "https://www.yna.co.kr/view/AKR20261213017000062",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/13 14:00",
-    "published_iso": "2026-12-13T14:00:01+09:00",
-    "sort_key": 1797138001.0,
-    "excerpt": "(춘천=연합뉴스) 이재현 기자 = 강원특별자치도와 일본 나가노현이 우호교류 10주년을 맞아 산림 분야의 협력을 확대한다.",
-    "matched": []
-   },
-   {
-    "id": "ea27b752cc",
-    "title": "[인사] 고용노동부",
-    "url": "https://www.yna.co.kr/view/AKR20261213028600530",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/13 12:35",
-    "published_iso": "2026-12-13T12:35:26+09:00",
-    "sort_key": 1797132926.0,
-    "excerpt": "◇ 과장급 전보",
-    "matched": []
-   },
-   {
-    "id": "8c8c2001e8",
-    "title": "임광현 \"내년 예산 상반기 중 조기 집행…내수 활성화 마중물\"",
-    "url": "https://www.yna.co.kr/view/AKR20261213026200001",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/13 12:02",
-    "published_iso": "2026-12-13T12:02:09+09:00",
-    "sort_key": 1797130929.0,
-    "excerpt": "(서울=연합뉴스) 고동욱 기자 = 임광현 대통령 비서실장은 13일 &quot;예산이 내수 활성화의 마중물&quot;이라며 &quot;내년 예산 825조원을 1분기, 또는 ...",
-    "matched": []
-   },
-   {
-    "id": "2ba1720538",
-    "title": "중남미 4개국에 협력사절단…AI정부·공공행정 혁신 성과 소개",
-    "url": "https://www.yna.co.kr/view/AKR20261211161900530",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/13 12:00",
-    "published_iso": "2026-12-13T12:00:10+09:00",
-    "sort_key": 1797130810.0,
-    "excerpt": "(서울=연합뉴스) 송진원 기자 = 정부가 중남미 국가들에 잇따라 대표단을 파견해 인공지능(AI)·디지털 정부를 비롯한 공공행정 분야의 협력을 확...",
-    "matched": []
-   },
-   {
-    "id": "fb62d06037",
-    "title": "\"일본은 신입 채용 선호\"…취업난에 눈돌리는 한국 청년들",
-    "url": "https://www.yna.co.kr/view/AKR20261212046600004",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/13 07:15",
-    "published_iso": "2026-12-13T07:15:00+09:00",
-    "sort_key": 1797113700.0,
-    "excerpt": "(서울=연합뉴스) 이민영 양수연 기자 = &quot;한국에서 1년 7개월간 취업을 준비했지만 원하는 업계에 들어가지 못했는데, 일본에서는 5개월 만에 합...",
-    "matched": [],
-    "analysis": {
-     "summary": "한국 청년들이 신입 채용을 선호하는 일본 취업으로 눈을 돌리고 있다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
+  "watchlist": [
+    {
+      "name": "삼성전자",
+      "symbol": "005930.KS",
+      "unit": "",
+      "keywords": [
+        "삼성전자",
+        "Samsung Electronics",
+        "삼성 반도체"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 175900.0,
+      "prev_close": 188800.0,
+      "change": -12900.0,
+      "change_pct": -6.83,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1796970612,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "SK하이닉스",
+      "symbol": "000660.KS",
+      "unit": "",
+      "keywords": [
+        "SK하이닉스",
+        "SK Hynix",
+        "하이닉스",
+        "HBM"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 1165000.0,
+      "prev_close": 1253000.0,
+      "change": -88000.0,
+      "change_pct": -7.02,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1796970623,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "현대차",
+      "symbol": "005380.KS",
+      "unit": "",
+      "keywords": [
+        "현대차",
+        "현대자동차",
+        "Hyundai Motor"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 271500.0,
+      "prev_close": 269500.0,
+      "change": 2000.0,
+      "change_pct": 0.74,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1796970606,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "LG에너지솔루션",
+      "symbol": "373220.KS",
+      "unit": "",
+      "keywords": [
+        "LG에너지솔루션",
+        "LG Energy Solution",
+        "이차전지",
+        "배터리"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 330000.0,
+      "prev_close": 310500.0,
+      "change": 19500.0,
+      "change_pct": 6.28,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1796970620,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "NAVER",
+      "symbol": "035420.KS",
+      "unit": "",
+      "keywords": [
+        "네이버",
+        "NAVER"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 159000.0,
+      "prev_close": 162200.0,
+      "change": -3200.0,
+      "change_pct": -1.97,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1796970615,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "엔비디아",
+      "symbol": "NVDA",
+      "unit": "",
+      "keywords": [
+        "엔비디아",
+        "Nvidia",
+        "NVDA"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 127.53,
+      "prev_close": 138.81,
+      "change": -11.28,
+      "change_pct": -8.13,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797022800,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "애플",
+      "symbol": "AAPL",
+      "unit": "",
+      "keywords": [
+        "애플",
+        "Apple",
+        "AAPL"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 338.65,
+      "prev_close": 345.87,
+      "change": -7.22,
+      "change_pct": -2.09,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797022801,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "테슬라",
+      "symbol": "TSLA",
+      "unit": "",
+      "keywords": [
+        "테슬라",
+        "Tesla",
+        "TSLA"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 349.17,
+      "prev_close": 410.65,
+      "change": -61.48,
+      "change_pct": -14.97,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797022801,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "마이크로소프트",
+      "symbol": "MSFT",
+      "unit": "",
+      "keywords": [
+        "마이크로소프트",
+        "Microsoft",
+        "MSFT"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 439.91,
+      "prev_close": 450.0,
+      "change": -10.09,
+      "change_pct": -2.24,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797022801,
+      "asof_date": null,
+      "news": []
     }
-   },
-   {
-    "id": "5e3d33b05d",
-    "title": "부산시민공원 인근 재개발구역서 문화재 정밀 발굴조사",
-    "url": "https://www.yna.co.kr/view/AKR20261211108300051",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/13 07:10",
-    "published_iso": "2026-12-13T07:10:04+09:00",
-    "sort_key": 1797113404.0,
-    "excerpt": "(부산=연합뉴스) 김재홍 기자 = 부산시민공원 인근의 한 대규모 재개발 구역에서 문화재 정밀 발굴조사가 진행된다.",
-    "matched": [],
-    "analysis": {
-     "summary": "부산시민공원 인근 재개발 구역에서 문화재 정밀 발굴조사가 진행된다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "ada8ed656c",
-    "title": "달러 강세에도 원화는 왜 강세인가…반도체 수출의 힘",
-    "url": "https://www.yna.co.kr/view/AKR20261212046500002",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/13 07:05",
-    "published_iso": "2026-12-13T07:05:01+09:00",
-    "sort_key": 1797113101.0,
-    "excerpt": "(서울=연합뉴스) 이도흔 기자 = 글로벌 달러 강세에도 원화 가치가 오르는 이례적인 흐름이 이어지고 있다.",
-    "matched": [],
-    "analysis": {
-     "summary": "세계적인 달러 강세 속에서도 반도체 수출 호조로 원화가 강세를 보이는 이례적 흐름이 이어지고 있다.",
-     "impact": "반도체 수출 대금이 원화를 받치고 있다는 뜻. 다만 최근 외국인 증시 이탈로 환율이 1,330원대로 올라 방향이 바뀔지 지켜봐야 한다.",
-     "affected": "원/달러 환율, 반도체 수출주, 외국인 수급",
-     "important": true,
-     "important_tag": "거시경제",
-     "why_important": "달러 강세에도 반도체 수출 덕에 원화가 강세 — 환율과 외국인 수급 방향을 가늠할 핵심 흐름"
-    }
-   },
-   {
-    "id": "bf69ba25da",
-    "title": "'15년째 빈집 방치' 대전 공동관리아파트 개발계획 또 해넘긴다",
-    "url": "https://www.yna.co.kr/view/AKR20261211131600063",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/13 07:00",
-    "published_iso": "2026-12-13T07:00:08+09:00",
-    "sort_key": 1797112808.0,
-    "excerpt": "(대전=연합뉴스) 박주영 기자 = 15년째 빈집으로 방치되고 있는 대전 대덕특구 공동관리아파트 부지 개발이 또다시 미뤄질 전망이다.",
-    "matched": [],
-    "analysis": {
-     "summary": "15년째 빈집인 대전 대덕특구 공동관리아파트 개발이 또 미뤄진다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "980befeae8",
-    "title": "기획처 직원들이 뽑은 '닮고 싶은 상사'에 김명중·김정애",
-    "url": "https://www.yna.co.kr/view/AKR20261212045800002",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/13 07:00",
-    "published_iso": "2026-12-13T07:00:05+09:00",
-    "sort_key": 1797112805.0,
-    "excerpt": "(세종=연합뉴스) 이세원 기자 = 조직 개편으로 올해 새로 출범한 기획예산처 직원들이 뽑은 &apos;닮고 싶은 상사&apos;에 김명중 예산실장 등이 선정됐다.",
-    "matched": [],
-    "analysis": {
-     "summary": "기획예산처 직원들이 뽑은 '닮고 싶은 상사' 발표.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "5009cdeb00",
-    "title": "농협금융 회장 최종 후보군에 금감원 임원 포함…이해충돌 우려",
-    "url": "https://www.yna.co.kr/view/AKR20261212047800002",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/13 06:37",
-    "published_iso": "2026-12-13T06:37:00+09:00",
-    "sort_key": 1797111420.0,
-    "excerpt": "(서울=연합뉴스) 채새롬 기자 = 차기 농협금융지주 회장 최종 후보군에 금융회사 검사·감독 권한을 가진 금융감독원의 현직 임원이 포함된 것으로 ...",
-    "matched": [],
-    "analysis": {
-     "summary": "농협금융 회장 최종 후보군에 금감원 현직 임원이 포함돼 이해충돌 우려가 나온다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "농협금융"
-    }
-   },
-   {
-    "id": "dcb29c45ca",
-    "title": "회계사시험 AI 부정 차단…스마트기기 금지·10년 응시제한 검토",
-    "url": "https://www.yna.co.kr/view/AKR20261212044000002",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/13 06:33",
-    "published_iso": "2026-12-13T06:33:00+09:00",
-    "sort_key": 1797111180.0,
-    "excerpt": "(서울=연합뉴스) 강수련 기자 = 금융위원회가 인공지능(AI)을 활용한 시험 부정행위를 막기 위해 내년 2월 치러지는 공인회계사 1차 시험에서 ...",
-    "matched": [],
-    "analysis": {
-     "summary": "금융위가 AI 부정행위를 막기 위해 공인회계사 시험에서 스마트기기 금지와 10년 응시 제한을 검토한다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "9ccc2c44d9",
-    "title": "비트코인 폭락에 저가매수?…'대량보유' 스트래티지 등에 자금유입",
-    "url": "https://www.yna.co.kr/view/AKR20261212028000008",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/13 06:30",
-    "published_iso": "2026-12-13T06:30:01+09:00",
-    "sort_key": 1797111001.0,
-    "excerpt": "(서울=연합뉴스) 조현영 기자 = 인공지능(AI)과 양자컴퓨터로 인해 가상화폐 보안이 위협받을 수 있다는 우려로 가상화폐 가치가 폭락한 시기에 ...",
-    "matched": [],
-    "analysis": {
-     "summary": "AI·양자컴퓨터 보안 우려로 비트코인이 폭락하자 비트코인을 대량 보유한 스트래티지 등에 저가 매수 자금이 들어왔다.",
-     "impact": "시장 영향은 제한적. 가상자산 변동성 확대 국면.",
-     "affected": "비트코인, 스트래티지(MSTR)"
-    }
-   },
-   {
-    "id": "f1af7dbe9d",
-    "title": "'손님이 눈치채면 안 돼요'…비즈니스석 커튼 뒤 승무원들의 비밀",
-    "url": "https://www.hankyung.com/article/202612113730g",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/12 21:00",
-    "published_iso": "2026-12-12T21:00:02+09:00",
-    "sort_key": 1797076802.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "비즈니스석 커튼 뒤 승무원들의 일을 다룬 기사.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "b3c9797f82",
-    "title": "'이거 방송사고야' 했는데 일부러?…20일 만에 1300만뷰 '대박' [류은혁의 유통기한]",
-    "url": "https://www.hankyung.com/article/202612115395i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/12 20:00",
-    "published_iso": "2026-12-12T20:00:05+09:00",
-    "sort_key": 1797073205.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "방송사고처럼 보이게 한 광고가 20일 만에 1,300만 뷰를 기록했다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "e12d74e6ad",
-    "title": "너도나도 심더니 '헐값' 됐는데 대반전…'이 과일' 무슨 일이 [프라이스&]",
-    "url": "https://www.hankyung.com/article/202612125740i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/12 20:00",
-    "published_iso": "2026-12-12T20:00:02+09:00",
-    "sort_key": 1797073202.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "너도나도 심어 값이 폭락했던 과일 가격이 반전했다는 기사.",
-     "impact": "시장 영향은 제한적",
-     "affected": "농산물"
-    }
-   },
-   {
-    "id": "1e9b7a5430",
-    "title": "불황에 더 잘 팔렸다…코스트코 '깜짝 실적'에도 웃지 못하는 이유",
-    "url": "https://www.hankyung.com/article/2026121259397",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/12 19:55",
-    "published_iso": "2026-12-12T19:55:46+09:00",
-    "sort_key": 1797072946.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "코스트코가 불황 속 깜짝 실적을 냈지만 주가는 웃지 못하는 이유.",
-     "impact": "시장 영향은 제한적. 할인 소매가 불황에 강하다는 흐름(보유 종목 OLLI와 같은 업종 성격)이지만 제목만으로는 세부 판단이 어렵다.",
-     "affected": "코스트코(COST), 할인 소매"
-    }
-   },
-   {
-    "id": "8cab9679b6",
-    "title": "컵라면이 3900원인데 20만개 팔렸다…성시경 두번째 승부수",
-    "url": "https://www.hankyung.com/article/2026121259157",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/12 19:20",
-    "published_iso": "2026-12-12T19:20:59+09:00",
-    "sort_key": 1797070859.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "성시경 브랜드 3,900원 컵라면이 20만 개 팔렸다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "식품"
-    }
-   },
-   {
-    "id": "19fe870347",
-    "title": "일본 사진 올렸다가 뭇매 맞은 김유정…'48만원 점퍼' 알고 보니 [트렌드+]",
-    "url": "https://www.hankyung.com/article/2026121258477",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/12 16:20",
-    "published_iso": "2026-12-12T16:20:20+09:00",
-    "sort_key": 1797060020.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "연예인이 입은 48만 원 점퍼가 화제가 된 기사.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "a470a7b961",
-    "title": "내년 국민연금 또 오른다는데…'월 300만원' 직장인 얼마나 더 내나",
-    "url": "https://www.hankyung.com/article/2026121258297",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/12 15:35",
-    "published_iso": "2026-12-12T15:35:47+09:00",
-    "sort_key": 1797057347.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "내년 국민연금 보험료율이 또 올라 월 300만 원 직장인 부담이 늘어난다.",
-     "impact": "시장 영향은 제한적. 가계 가처분소득에 작은 부담.",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "2f5e360d82",
-    "title": "\"집 현관 비번까지 털렸다\"…풀무원 고객 57만명 정보 유출",
-    "url": "https://www.hankyung.com/article/2026121258247",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/12 15:15",
-    "published_iso": "2026-12-12T15:15:23+09:00",
-    "sort_key": 1797056123.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "풀무원 고객 57만 명 정보가 유출돼 집 현관 비밀번호까지 털렸다.",
-     "impact": "시장 영향은 제한적. 기업 해킹이 잇따르는 흐름.",
-     "affected": "풀무원, 보안주"
-    }
-   }
   ],
-  "해외 경제언론": [
-   {
-    "id": "393b80fc6c",
-    "title": "Palace warning over Andrew bankers' North Korea links",
-    "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/13 15:01",
-    "published_iso": "2026-12-13T15:01:25+09:00",
-    "sort_key": 1797141685.0,
-    "excerpt": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-    "matched": []
-   },
-   {
-    "id": "3e291854af",
-    "title": "How to keep your parcels safe from thieves ahead of Christmas",
-    "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/13 10:30",
-    "published_iso": "2026-12-13T10:30:35+09:00",
-    "sort_key": 1797125435.0,
-    "excerpt": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
-    "matched": []
-   },
-   {
-    "id": "d09c49a748",
-    "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-    "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/13 09:27",
-    "published_iso": "2026-12-13T09:27:57+09:00",
-    "sort_key": 1797121677.0,
-    "excerpt": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
-    "matched": []
-   },
-   {
-    "id": "4d1ebddc40",
-    "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
-    "url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/13 05:09",
-    "published_iso": "2026-12-13T05:09:35+09:00",
-    "sort_key": 1797106175.0,
-    "excerpt": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.",
-    "matched": [],
-    "analysis": {
-     "summary": "미국 연방 정부의 대마(헴프) 제품 판매 금지가 발효돼 수십억 달러 규모 시장이 사실상 금지됐다.",
-     "impact": "시장 영향은 제한적. 관련 음료·식품 업체에 타격.",
-     "affected": "헴프·대마 관련 기업"
+  "news": [
+    {
+      "id": "e19784dc8b",
+      "title": "선진시장 수준의 주식투자 환경 조성 추진 - 제4차 글로벌 핵심 투자자 협의체 개최 -",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080223",
+      "source": "재정경제부 보도자료",
+      "group": "국내 정책당국",
+      "lang": "ko",
+      "published_kst": "12/13 22:48",
+      "published_iso": "2026-12-13T22:48:46+09:00",
+      "sort_key": 1797169726.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "정부가 제4차 글로벌 핵심 투자자 협의체를 열고 선진시장 수준의 주식 투자 환경 조성을 추진한다(보도자료).",
+        "impact": "외국인 투자 환경 개선(MSCI 선진지수 편입 준비)의 일환. 단기 영향은 제한적.",
+        "affected": "코스피, 외국인 수급"
+      }
+    },
+    {
+      "id": "4336b2089a",
+      "title": "지식공유로 여는 경제협력의 길... 재정경제부, 학계와 KSP 혁신 논의",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080222",
+      "source": "재정경제부 보도자료",
+      "group": "국내 정책당국",
+      "lang": "ko",
+      "published_kst": "12/13 19:00",
+      "published_iso": "2026-12-13T19:00:00+09:00",
+      "sort_key": 1797156000.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "재경부가 학계와 경제발전경험공유사업(KSP) 혁신을 논의했다(보도자료).",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "a82340e66e",
+      "title": "국민의힘 경남도당 \"부산·경남은행 합병반대…독립성 보장해야\"",
+      "url": "https://www.yna.co.kr/view/AKR20261213038000052",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/13 16:11",
+      "published_iso": "2026-12-13T16:11:08+09:00",
+      "sort_key": 1797145868.0,
+      "excerpt": "(창원=연합뉴스) 이정훈 기자 = 국민의힘 경남도당은 13일 BNK금융지주가 추진하는 부산은행과 경남은행 합병에 반대하면서 경남은행 독립성 보장...",
+      "matched": [],
+      "analysis": {
+        "summary": "국민의힘 경남도당이 BNK금융의 부산·경남은행 합병에 반대했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "BNK금융지주"
+      }
+    },
+    {
+      "id": "880f8be35c",
+      "title": "[게시판] 무보, '안심 수출 파트너스 DAY' 행사",
+      "url": "https://www.yna.co.kr/view/AKR20261213035900003",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/13 15:25",
+      "published_iso": "2026-12-13T15:25:54+09:00",
+      "sort_key": 1797143154.0,
+      "excerpt": "▲ 한국무역보험공사는 11일 서울 용산구에서 전국 80여개 지자체, 공공기관 및 협회·단체 관계자를 초청해 &apos;안심 수출 파트너스 DAY&apos; 행사를...",
+      "matched": [],
+      "analysis": {
+        "summary": "무역보험공사가 '안심 수출 파트너스 데이' 행사를 열었다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "393b80fc6c",
+      "title": "Palace warning over Andrew bankers' North Korea links",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/13 15:01",
+      "published_iso": "2026-12-13T15:01:25+09:00",
+      "sort_key": 1797141685.0,
+      "excerpt": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+      "matched": [],
+      "analysis": {
+        "summary": "영국 왕실이 앤드루 전 왕자 사업 동료들의 북한 연관 정보를 외국 정부에 전달했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "c970a95440",
+      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+      "url": "https://www.yna.co.kr/view/AKR20261213033200011",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/13 15:00",
+      "published_iso": "2026-12-13T15:00:00+09:00",
+      "sort_key": 1797141600.0,
+      "excerpt": "■ 李대통령 &quot;허위 선동은 사회악&quot;…26분 뒤 한준호 &quot;책임 묻겠다&quot;",
+      "matched": [],
+      "analysis": {
+        "summary": "연합뉴스 15시 헤드라인 모음.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "393558f90e",
+      "title": "제주산 돼지고기 마카오 간다…초도물량 1t 이달 선적",
+      "url": "https://www.yna.co.kr/view/AKR20261213033700056",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/13 14:54",
+      "published_iso": "2026-12-13T14:54:56+09:00",
+      "sort_key": 1797141296.0,
+      "excerpt": "(제주=연합뉴스) 김호천 기자 = 제주양돈농협은 마카오 현지 축산물 유통업체인 카토야푸드(KATOYA FOOD COMPANY)와 제주산 돼지고기...",
+      "matched": [],
+      "analysis": {
+        "summary": "제주산 돼지고기 1톤이 이달 마카오로 첫 수출된다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "08b1646180",
+      "title": "강원도·일본 나가노현 '우호 교류 10년'…산림 분야 협력 확대",
+      "url": "https://www.yna.co.kr/view/AKR20261213017000062",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/13 14:00",
+      "published_iso": "2026-12-13T14:00:01+09:00",
+      "sort_key": 1797138001.0,
+      "excerpt": "(춘천=연합뉴스) 이재현 기자 = 강원특별자치도와 일본 나가노현이 우호교류 10주년을 맞아 산림 분야의 협력을 확대한다.",
+      "matched": [],
+      "analysis": {
+        "summary": "강원도와 일본 나가노현이 우호 교류 10년을 맞아 산림 협력을 넓힌다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "ea27b752cc",
+      "title": "[인사] 고용노동부",
+      "url": "https://www.yna.co.kr/view/AKR20261213028600530",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/13 12:35",
+      "published_iso": "2026-12-13T12:35:26+09:00",
+      "sort_key": 1797132926.0,
+      "excerpt": "◇ 과장급 전보",
+      "matched": [],
+      "analysis": {
+        "summary": "고용노동부 과장급 인사.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "8c8c2001e8",
+      "title": "임광현 \"내년 예산 상반기 중 조기 집행…내수 활성화 마중물\"",
+      "url": "https://www.yna.co.kr/view/AKR20261213026200001",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/13 12:02",
+      "published_iso": "2026-12-13T12:02:09+09:00",
+      "sort_key": 1797130929.0,
+      "excerpt": "(서울=연합뉴스) 고동욱 기자 = 임광현 대통령 비서실장은 13일 &quot;예산이 내수 활성화의 마중물&quot;이라며 &quot;내년 예산 825조원을 1분기, 또는 ...",
+      "matched": [],
+      "analysis": {
+        "summary": "대통령 비서실장이 내년 예산 825조 원을 상반기에 조기 집행해 내수를 살리겠다고 밝혔다.",
+        "impact": "상반기 재정 지출이 몰리면 내수 업종에 다소 도움. 국채 발행도 상반기에 집중될 수 있다.",
+        "affected": "내수주, 건설, 국고채"
+      }
+    },
+    {
+      "id": "2ba1720538",
+      "title": "중남미 4개국에 협력사절단…AI정부·공공행정 혁신 성과 소개",
+      "url": "https://www.yna.co.kr/view/AKR20261211161900530",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/13 12:00",
+      "published_iso": "2026-12-13T12:00:10+09:00",
+      "sort_key": 1797130810.0,
+      "excerpt": "(서울=연합뉴스) 송진원 기자 = 정부가 중남미 국가들에 잇따라 대표단을 파견해 인공지능(AI)·디지털 정부를 비롯한 공공행정 분야의 협력을 확...",
+      "matched": [],
+      "analysis": {
+        "summary": "정부가 중남미 4개국에 협력 사절단을 보내 AI 정부·공공행정 성과를 소개한다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "3e291854af",
+      "title": "How to keep your parcels safe from thieves ahead of Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/13 10:30",
+      "published_iso": "2026-12-13T10:30:35+09:00",
+      "sort_key": 1797125435.0,
+      "excerpt": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+      "matched": [],
+      "analysis": {
+        "summary": "크리스마스를 앞두고 택배 도난을 막는 방법.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "d09c49a748",
+      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/13 09:27",
+      "published_iso": "2026-12-13T09:27:57+09:00",
+      "sort_key": 1797121677.0,
+      "excerpt": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+      "matched": [],
+      "analysis": {
+        "summary": "말레이시아항공 MH370 수색이 다시 시작됐다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "fb62d06037",
+      "title": "\"일본은 신입 채용 선호\"…취업난에 눈돌리는 한국 청년들",
+      "url": "https://www.yna.co.kr/view/AKR20261212046600004",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/13 07:15",
+      "published_iso": "2026-12-13T07:15:00+09:00",
+      "sort_key": 1797113700.0,
+      "excerpt": "(서울=연합뉴스) 이민영 양수연 기자 = &quot;한국에서 1년 7개월간 취업을 준비했지만 원하는 업계에 들어가지 못했는데, 일본에서는 5개월 만에 합...",
+      "matched": [],
+      "analysis": {
+        "summary": "한국 청년들이 신입 채용을 선호하는 일본 취업으로 눈을 돌리고 있다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "5e3d33b05d",
+      "title": "부산시민공원 인근 재개발구역서 문화재 정밀 발굴조사",
+      "url": "https://www.yna.co.kr/view/AKR20261211108300051",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/13 07:10",
+      "published_iso": "2026-12-13T07:10:04+09:00",
+      "sort_key": 1797113404.0,
+      "excerpt": "(부산=연합뉴스) 김재홍 기자 = 부산시민공원 인근의 한 대규모 재개발 구역에서 문화재 정밀 발굴조사가 진행된다.",
+      "matched": [],
+      "analysis": {
+        "summary": "부산시민공원 인근 재개발 구역에서 문화재 정밀 발굴조사가 진행된다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "ada8ed656c",
+      "title": "달러 강세에도 원화는 왜 강세인가…반도체 수출의 힘",
+      "url": "https://www.yna.co.kr/view/AKR20261212046500002",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/13 07:05",
+      "published_iso": "2026-12-13T07:05:01+09:00",
+      "sort_key": 1797113101.0,
+      "excerpt": "(서울=연합뉴스) 이도흔 기자 = 글로벌 달러 강세에도 원화 가치가 오르는 이례적인 흐름이 이어지고 있다.",
+      "matched": [],
+      "analysis": {
+        "summary": "세계적인 달러 강세 속에서도 반도체 수출 호조로 원화가 강세를 보이는 이례적 흐름이 이어지고 있다.",
+        "impact": "반도체 수출 대금이 원화를 받치고 있다는 뜻. 다만 최근 외국인 증시 이탈로 환율이 1,330원대로 올라 방향이 바뀔지 지켜봐야 한다.",
+        "affected": "원/달러 환율, 반도체 수출주, 외국인 수급",
+        "important": true,
+        "important_tag": "거시경제",
+        "why_important": "달러 강세에도 반도체 수출 덕에 원화가 강세 — 환율과 외국인 수급 방향을 가늠할 핵심 흐름"
+      }
+    },
+    {
+      "id": "bf69ba25da",
+      "title": "'15년째 빈집 방치' 대전 공동관리아파트 개발계획 또 해넘긴다",
+      "url": "https://www.yna.co.kr/view/AKR20261211131600063",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/13 07:00",
+      "published_iso": "2026-12-13T07:00:08+09:00",
+      "sort_key": 1797112808.0,
+      "excerpt": "(대전=연합뉴스) 박주영 기자 = 15년째 빈집으로 방치되고 있는 대전 대덕특구 공동관리아파트 부지 개발이 또다시 미뤄질 전망이다.",
+      "matched": [],
+      "analysis": {
+        "summary": "15년째 빈집인 대전 대덕특구 공동관리아파트 개발이 또 미뤄진다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "980befeae8",
+      "title": "기획처 직원들이 뽑은 '닮고 싶은 상사'에 김명중·김정애",
+      "url": "https://www.yna.co.kr/view/AKR20261212045800002",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/13 07:00",
+      "published_iso": "2026-12-13T07:00:05+09:00",
+      "sort_key": 1797112805.0,
+      "excerpt": "(세종=연합뉴스) 이세원 기자 = 조직 개편으로 올해 새로 출범한 기획예산처 직원들이 뽑은 &apos;닮고 싶은 상사&apos;에 김명중 예산실장 등이 선정됐다.",
+      "matched": [],
+      "analysis": {
+        "summary": "기획예산처 직원들이 뽑은 '닮고 싶은 상사' 발표.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "5009cdeb00",
+      "title": "농협금융 회장 최종 후보군에 금감원 임원 포함…이해충돌 우려",
+      "url": "https://www.yna.co.kr/view/AKR20261212047800002",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/13 06:37",
+      "published_iso": "2026-12-13T06:37:00+09:00",
+      "sort_key": 1797111420.0,
+      "excerpt": "(서울=연합뉴스) 채새롬 기자 = 차기 농협금융지주 회장 최종 후보군에 금융회사 검사·감독 권한을 가진 금융감독원의 현직 임원이 포함된 것으로 ...",
+      "matched": [],
+      "analysis": {
+        "summary": "농협금융 회장 최종 후보군에 금감원 현직 임원이 포함돼 이해충돌 우려가 나온다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "농협금융"
+      }
+    },
+    {
+      "id": "dcb29c45ca",
+      "title": "회계사시험 AI 부정 차단…스마트기기 금지·10년 응시제한 검토",
+      "url": "https://www.yna.co.kr/view/AKR20261212044000002",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/13 06:33",
+      "published_iso": "2026-12-13T06:33:00+09:00",
+      "sort_key": 1797111180.0,
+      "excerpt": "(서울=연합뉴스) 강수련 기자 = 금융위원회가 인공지능(AI)을 활용한 시험 부정행위를 막기 위해 내년 2월 치러지는 공인회계사 1차 시험에서 ...",
+      "matched": [],
+      "analysis": {
+        "summary": "금융위가 AI 부정행위를 막기 위해 공인회계사 시험에서 스마트기기 금지와 10년 응시 제한을 검토한다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "9ccc2c44d9",
+      "title": "비트코인 폭락에 저가매수?…'대량보유' 스트래티지 등에 자금유입",
+      "url": "https://www.yna.co.kr/view/AKR20261212028000008",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/13 06:30",
+      "published_iso": "2026-12-13T06:30:01+09:00",
+      "sort_key": 1797111001.0,
+      "excerpt": "(서울=연합뉴스) 조현영 기자 = 인공지능(AI)과 양자컴퓨터로 인해 가상화폐 보안이 위협받을 수 있다는 우려로 가상화폐 가치가 폭락한 시기에 ...",
+      "matched": [],
+      "analysis": {
+        "summary": "AI·양자컴퓨터 보안 우려로 비트코인이 폭락하자 비트코인을 대량 보유한 스트래티지 등에 저가 매수 자금이 들어왔다.",
+        "impact": "시장 영향은 제한적. 가상자산 변동성 확대 국면.",
+        "affected": "비트코인, 스트래티지(MSTR)"
+      }
+    },
+    {
+      "id": "4d1ebddc40",
+      "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
+      "url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/13 05:09",
+      "published_iso": "2026-12-13T05:09:35+09:00",
+      "sort_key": 1797106175.0,
+      "excerpt": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.",
+      "matched": [],
+      "analysis": {
+        "summary": "미국 연방 정부의 대마(헴프) 제품 판매 금지가 발효돼 수십억 달러 규모 시장이 사실상 금지됐다.",
+        "impact": "시장 영향은 제한적. 관련 음료·식품 업체에 타격.",
+        "affected": "헴프·대마 관련 기업"
+      }
+    },
+    {
+      "id": "d35b54192b",
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "source": "CNBC Finance",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/13 03:00",
+      "published_iso": "2026-12-13T03:00:01+09:00",
+      "sort_key": 1797098401.0,
+      "excerpt": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+      "matched": [],
+      "analysis": {
+        "summary": "야누스 헨더슨이 성장 둔화 우려가 커지며 강세장에 경고 신호가 나온다고 밝혔다. 연준이 딜레마에 빠질 수 있다는 지적.",
+        "impact": "시장 영향은 제한적. 운용사의 시장 전망 의견.",
+        "affected": "미국 증시"
+      }
+    },
+    {
+      "id": "246d810d92",
+      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+      "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+      "source": "CNBC Finance",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/13 01:00",
+      "published_iso": "2026-12-13T01:00:01+09:00",
+      "sort_key": 1797091201.0,
+      "excerpt": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+      "matched": [],
+      "analysis": {
+        "summary": "핌코가 변동성 장세에서 하이일드 채권 ETF를 대응 수단으로 제시했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "채권 ETF"
+      }
+    },
+    {
+      "id": "5c08de2ddb",
+      "title": "Helene Hahn Loyd, a Hollywood Force With a Cinderella Story, Has Died",
+      "url": "https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/13 00:24",
+      "published_iso": "2026-12-13T00:24:18+09:00",
+      "sort_key": 1797089058.0,
+      "excerpt": "Her hard-nosed approach made her a top dealmaker at Disney and DreamWorks SKG, and one of the most powerful women in the movie business. She was 78.",
+      "matched": [],
+      "analysis": {
+        "summary": "디즈니·드림웍스에서 활약한 할리우드 협상가 헬렌 한 로이드가 78세로 별세했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "93fdb378b4",
+      "title": "The Lavish Company Holiday Party is Back. $20,000 Tuna Anyone?",
+      "url": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/12 22:00",
+      "published_iso": "2026-12-12T22:00:07+09:00",
+      "sort_key": 1797080407.0,
+      "excerpt": "Larger and more expensive parties fit into a wider spending trend.",
+      "matched": [],
+      "analysis": {
+        "summary": "호화 기업 연말 파티가 돌아왔다는 기사. 고급 지출 흐름의 일부.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "f1af7dbe9d",
+      "title": "'손님이 눈치채면 안 돼요'…비즈니스석 커튼 뒤 승무원들의 비밀",
+      "url": "https://www.hankyung.com/article/202612113730g",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/12 21:00",
+      "published_iso": "2026-12-12T21:00:02+09:00",
+      "sort_key": 1797076802.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "비즈니스석 커튼 뒤 승무원들의 일을 다룬 기사.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "b3c9797f82",
+      "title": "'이거 방송사고야' 했는데 일부러?…20일 만에 1300만뷰 '대박' [류은혁의 유통기한]",
+      "url": "https://www.hankyung.com/article/202612115395i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/12 20:00",
+      "published_iso": "2026-12-12T20:00:05+09:00",
+      "sort_key": 1797073205.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "방송사고처럼 보이게 한 광고가 20일 만에 1,300만 뷰를 기록했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "e12d74e6ad",
+      "title": "너도나도 심더니 '헐값' 됐는데 대반전…'이 과일' 무슨 일이 [프라이스&]",
+      "url": "https://www.hankyung.com/article/202612125740i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/12 20:00",
+      "published_iso": "2026-12-12T20:00:02+09:00",
+      "sort_key": 1797073202.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "너도나도 심어 값이 폭락했던 과일 가격이 반전했다는 기사.",
+        "impact": "시장 영향은 제한적",
+        "affected": "농산물"
+      }
+    },
+    {
+      "id": "1e9b7a5430",
+      "title": "불황에 더 잘 팔렸다…코스트코 '깜짝 실적'에도 웃지 못하는 이유",
+      "url": "https://www.hankyung.com/article/2026121259397",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/12 19:55",
+      "published_iso": "2026-12-12T19:55:46+09:00",
+      "sort_key": 1797072946.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "코스트코가 불황 속 깜짝 실적을 냈지만 주가는 웃지 못하는 이유.",
+        "impact": "시장 영향은 제한적. 할인 소매가 불황에 강하다는 흐름(보유 종목 OLLI와 같은 업종 성격)이지만 제목만으로는 세부 판단이 어렵다.",
+        "affected": "코스트코(COST), 할인 소매"
+      }
+    },
+    {
+      "id": "8cab9679b6",
+      "title": "컵라면이 3900원인데 20만개 팔렸다…성시경 두번째 승부수",
+      "url": "https://www.hankyung.com/article/2026121259157",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/12 19:20",
+      "published_iso": "2026-12-12T19:20:59+09:00",
+      "sort_key": 1797070859.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "성시경 브랜드 3,900원 컵라면이 20만 개 팔렸다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "식품"
+      }
+    },
+    {
+      "id": "e974d7c5ef",
+      "title": "Lego owner set to take over UK theme park giant",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/12 16:25",
+      "published_iso": "2026-12-12T16:25:38+09:00",
+      "sort_key": 1797060338.0,
+      "excerpt": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+      "matched": [],
+      "analysis": {
+        "summary": "레고 모회사 커비가 영국 테마파크 기업 멀린의 나머지 지분 52.5%를 인수한다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "멀린 엔터테인먼트"
+      }
+    },
+    {
+      "id": "19fe870347",
+      "title": "일본 사진 올렸다가 뭇매 맞은 김유정…'48만원 점퍼' 알고 보니 [트렌드+]",
+      "url": "https://www.hankyung.com/article/2026121258477",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/12 16:20",
+      "published_iso": "2026-12-12T16:20:20+09:00",
+      "sort_key": 1797060020.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "연예인이 입은 48만 원 점퍼가 화제가 된 기사.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "a470a7b961",
+      "title": "내년 국민연금 또 오른다는데…'월 300만원' 직장인 얼마나 더 내나",
+      "url": "https://www.hankyung.com/article/2026121258297",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/12 15:35",
+      "published_iso": "2026-12-12T15:35:47+09:00",
+      "sort_key": 1797057347.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "내년 국민연금 보험료율이 또 올라 월 300만 원 직장인 부담이 늘어난다.",
+        "impact": "시장 영향은 제한적. 가계 가처분소득에 작은 부담.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "2f5e360d82",
+      "title": "\"집 현관 비번까지 털렸다\"…풀무원 고객 57만명 정보 유출",
+      "url": "https://www.hankyung.com/article/2026121258247",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/12 15:15",
+      "published_iso": "2026-12-12T15:15:23+09:00",
+      "sort_key": 1797056123.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "풀무원 고객 57만 명 정보가 유출돼 집 현관 비밀번호까지 털렸다.",
+        "impact": "시장 영향은 제한적. 기업 해킹이 잇따르는 흐름.",
+        "affected": "풀무원, 보안주"
+      }
     }
-   },
-   {
-    "id": "d35b54192b",
-    "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-    "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-    "source": "CNBC Finance",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/13 03:00",
-    "published_iso": "2026-12-13T03:00:01+09:00",
-    "sort_key": 1797098401.0,
-    "excerpt": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
-    "matched": [],
-    "analysis": {
-     "summary": "야누스 헨더슨이 성장 둔화 우려가 커지며 강세장에 경고 신호가 나온다고 밝혔다. 연준이 딜레마에 빠질 수 있다는 지적.",
-     "impact": "시장 영향은 제한적. 운용사의 시장 전망 의견.",
-     "affected": "미국 증시"
+  ],
+  "news_groups": {
+    "국내 정책당국": [
+      {
+        "id": "e19784dc8b",
+        "title": "선진시장 수준의 주식투자 환경 조성 추진 - 제4차 글로벌 핵심 투자자 협의체 개최 -",
+        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080223",
+        "source": "재정경제부 보도자료",
+        "group": "국내 정책당국",
+        "lang": "ko",
+        "published_kst": "12/13 22:48",
+        "published_iso": "2026-12-13T22:48:46+09:00",
+        "sort_key": 1797169726.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "4336b2089a",
+        "title": "지식공유로 여는 경제협력의 길... 재정경제부, 학계와 KSP 혁신 논의",
+        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080222",
+        "source": "재정경제부 보도자료",
+        "group": "국내 정책당국",
+        "lang": "ko",
+        "published_kst": "12/13 19:00",
+        "published_iso": "2026-12-13T19:00:00+09:00",
+        "sort_key": 1797156000.0,
+        "excerpt": "",
+        "matched": []
+      }
+    ],
+    "국내 경제언론": [
+      {
+        "id": "a82340e66e",
+        "title": "국민의힘 경남도당 \"부산·경남은행 합병반대…독립성 보장해야\"",
+        "url": "https://www.yna.co.kr/view/AKR20261213038000052",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/13 16:11",
+        "published_iso": "2026-12-13T16:11:08+09:00",
+        "sort_key": 1797145868.0,
+        "excerpt": "(창원=연합뉴스) 이정훈 기자 = 국민의힘 경남도당은 13일 BNK금융지주가 추진하는 부산은행과 경남은행 합병에 반대하면서 경남은행 독립성 보장...",
+        "matched": []
+      },
+      {
+        "id": "880f8be35c",
+        "title": "[게시판] 무보, '안심 수출 파트너스 DAY' 행사",
+        "url": "https://www.yna.co.kr/view/AKR20261213035900003",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/13 15:25",
+        "published_iso": "2026-12-13T15:25:54+09:00",
+        "sort_key": 1797143154.0,
+        "excerpt": "▲ 한국무역보험공사는 11일 서울 용산구에서 전국 80여개 지자체, 공공기관 및 협회·단체 관계자를 초청해 &apos;안심 수출 파트너스 DAY&apos; 행사를...",
+        "matched": []
+      },
+      {
+        "id": "c970a95440",
+        "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+        "url": "https://www.yna.co.kr/view/AKR20261213033200011",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/13 15:00",
+        "published_iso": "2026-12-13T15:00:00+09:00",
+        "sort_key": 1797141600.0,
+        "excerpt": "■ 李대통령 &quot;허위 선동은 사회악&quot;…26분 뒤 한준호 &quot;책임 묻겠다&quot;",
+        "matched": []
+      },
+      {
+        "id": "393558f90e",
+        "title": "제주산 돼지고기 마카오 간다…초도물량 1t 이달 선적",
+        "url": "https://www.yna.co.kr/view/AKR20261213033700056",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/13 14:54",
+        "published_iso": "2026-12-13T14:54:56+09:00",
+        "sort_key": 1797141296.0,
+        "excerpt": "(제주=연합뉴스) 김호천 기자 = 제주양돈농협은 마카오 현지 축산물 유통업체인 카토야푸드(KATOYA FOOD COMPANY)와 제주산 돼지고기...",
+        "matched": []
+      },
+      {
+        "id": "08b1646180",
+        "title": "강원도·일본 나가노현 '우호 교류 10년'…산림 분야 협력 확대",
+        "url": "https://www.yna.co.kr/view/AKR20261213017000062",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/13 14:00",
+        "published_iso": "2026-12-13T14:00:01+09:00",
+        "sort_key": 1797138001.0,
+        "excerpt": "(춘천=연합뉴스) 이재현 기자 = 강원특별자치도와 일본 나가노현이 우호교류 10주년을 맞아 산림 분야의 협력을 확대한다.",
+        "matched": []
+      },
+      {
+        "id": "ea27b752cc",
+        "title": "[인사] 고용노동부",
+        "url": "https://www.yna.co.kr/view/AKR20261213028600530",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/13 12:35",
+        "published_iso": "2026-12-13T12:35:26+09:00",
+        "sort_key": 1797132926.0,
+        "excerpt": "◇ 과장급 전보",
+        "matched": []
+      },
+      {
+        "id": "8c8c2001e8",
+        "title": "임광현 \"내년 예산 상반기 중 조기 집행…내수 활성화 마중물\"",
+        "url": "https://www.yna.co.kr/view/AKR20261213026200001",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/13 12:02",
+        "published_iso": "2026-12-13T12:02:09+09:00",
+        "sort_key": 1797130929.0,
+        "excerpt": "(서울=연합뉴스) 고동욱 기자 = 임광현 대통령 비서실장은 13일 &quot;예산이 내수 활성화의 마중물&quot;이라며 &quot;내년 예산 825조원을 1분기, 또는 ...",
+        "matched": []
+      },
+      {
+        "id": "2ba1720538",
+        "title": "중남미 4개국에 협력사절단…AI정부·공공행정 혁신 성과 소개",
+        "url": "https://www.yna.co.kr/view/AKR20261211161900530",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/13 12:00",
+        "published_iso": "2026-12-13T12:00:10+09:00",
+        "sort_key": 1797130810.0,
+        "excerpt": "(서울=연합뉴스) 송진원 기자 = 정부가 중남미 국가들에 잇따라 대표단을 파견해 인공지능(AI)·디지털 정부를 비롯한 공공행정 분야의 협력을 확...",
+        "matched": []
+      },
+      {
+        "id": "fb62d06037",
+        "title": "\"일본은 신입 채용 선호\"…취업난에 눈돌리는 한국 청년들",
+        "url": "https://www.yna.co.kr/view/AKR20261212046600004",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/13 07:15",
+        "published_iso": "2026-12-13T07:15:00+09:00",
+        "sort_key": 1797113700.0,
+        "excerpt": "(서울=연합뉴스) 이민영 양수연 기자 = &quot;한국에서 1년 7개월간 취업을 준비했지만 원하는 업계에 들어가지 못했는데, 일본에서는 5개월 만에 합...",
+        "matched": [],
+        "analysis": {
+          "summary": "한국 청년들이 신입 채용을 선호하는 일본 취업으로 눈을 돌리고 있다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "5e3d33b05d",
+        "title": "부산시민공원 인근 재개발구역서 문화재 정밀 발굴조사",
+        "url": "https://www.yna.co.kr/view/AKR20261211108300051",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/13 07:10",
+        "published_iso": "2026-12-13T07:10:04+09:00",
+        "sort_key": 1797113404.0,
+        "excerpt": "(부산=연합뉴스) 김재홍 기자 = 부산시민공원 인근의 한 대규모 재개발 구역에서 문화재 정밀 발굴조사가 진행된다.",
+        "matched": [],
+        "analysis": {
+          "summary": "부산시민공원 인근 재개발 구역에서 문화재 정밀 발굴조사가 진행된다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "ada8ed656c",
+        "title": "달러 강세에도 원화는 왜 강세인가…반도체 수출의 힘",
+        "url": "https://www.yna.co.kr/view/AKR20261212046500002",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/13 07:05",
+        "published_iso": "2026-12-13T07:05:01+09:00",
+        "sort_key": 1797113101.0,
+        "excerpt": "(서울=연합뉴스) 이도흔 기자 = 글로벌 달러 강세에도 원화 가치가 오르는 이례적인 흐름이 이어지고 있다.",
+        "matched": [],
+        "analysis": {
+          "summary": "세계적인 달러 강세 속에서도 반도체 수출 호조로 원화가 강세를 보이는 이례적 흐름이 이어지고 있다.",
+          "impact": "반도체 수출 대금이 원화를 받치고 있다는 뜻. 다만 최근 외국인 증시 이탈로 환율이 1,330원대로 올라 방향이 바뀔지 지켜봐야 한다.",
+          "affected": "원/달러 환율, 반도체 수출주, 외국인 수급",
+          "important": true,
+          "important_tag": "거시경제",
+          "why_important": "달러 강세에도 반도체 수출 덕에 원화가 강세 — 환율과 외국인 수급 방향을 가늠할 핵심 흐름"
+        }
+      },
+      {
+        "id": "bf69ba25da",
+        "title": "'15년째 빈집 방치' 대전 공동관리아파트 개발계획 또 해넘긴다",
+        "url": "https://www.yna.co.kr/view/AKR20261211131600063",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/13 07:00",
+        "published_iso": "2026-12-13T07:00:08+09:00",
+        "sort_key": 1797112808.0,
+        "excerpt": "(대전=연합뉴스) 박주영 기자 = 15년째 빈집으로 방치되고 있는 대전 대덕특구 공동관리아파트 부지 개발이 또다시 미뤄질 전망이다.",
+        "matched": [],
+        "analysis": {
+          "summary": "15년째 빈집인 대전 대덕특구 공동관리아파트 개발이 또 미뤄진다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "980befeae8",
+        "title": "기획처 직원들이 뽑은 '닮고 싶은 상사'에 김명중·김정애",
+        "url": "https://www.yna.co.kr/view/AKR20261212045800002",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/13 07:00",
+        "published_iso": "2026-12-13T07:00:05+09:00",
+        "sort_key": 1797112805.0,
+        "excerpt": "(세종=연합뉴스) 이세원 기자 = 조직 개편으로 올해 새로 출범한 기획예산처 직원들이 뽑은 &apos;닮고 싶은 상사&apos;에 김명중 예산실장 등이 선정됐다.",
+        "matched": [],
+        "analysis": {
+          "summary": "기획예산처 직원들이 뽑은 '닮고 싶은 상사' 발표.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "5009cdeb00",
+        "title": "농협금융 회장 최종 후보군에 금감원 임원 포함…이해충돌 우려",
+        "url": "https://www.yna.co.kr/view/AKR20261212047800002",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/13 06:37",
+        "published_iso": "2026-12-13T06:37:00+09:00",
+        "sort_key": 1797111420.0,
+        "excerpt": "(서울=연합뉴스) 채새롬 기자 = 차기 농협금융지주 회장 최종 후보군에 금융회사 검사·감독 권한을 가진 금융감독원의 현직 임원이 포함된 것으로 ...",
+        "matched": [],
+        "analysis": {
+          "summary": "농협금융 회장 최종 후보군에 금감원 현직 임원이 포함돼 이해충돌 우려가 나온다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "농협금융"
+        }
+      },
+      {
+        "id": "dcb29c45ca",
+        "title": "회계사시험 AI 부정 차단…스마트기기 금지·10년 응시제한 검토",
+        "url": "https://www.yna.co.kr/view/AKR20261212044000002",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/13 06:33",
+        "published_iso": "2026-12-13T06:33:00+09:00",
+        "sort_key": 1797111180.0,
+        "excerpt": "(서울=연합뉴스) 강수련 기자 = 금융위원회가 인공지능(AI)을 활용한 시험 부정행위를 막기 위해 내년 2월 치러지는 공인회계사 1차 시험에서 ...",
+        "matched": [],
+        "analysis": {
+          "summary": "금융위가 AI 부정행위를 막기 위해 공인회계사 시험에서 스마트기기 금지와 10년 응시 제한을 검토한다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "9ccc2c44d9",
+        "title": "비트코인 폭락에 저가매수?…'대량보유' 스트래티지 등에 자금유입",
+        "url": "https://www.yna.co.kr/view/AKR20261212028000008",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/13 06:30",
+        "published_iso": "2026-12-13T06:30:01+09:00",
+        "sort_key": 1797111001.0,
+        "excerpt": "(서울=연합뉴스) 조현영 기자 = 인공지능(AI)과 양자컴퓨터로 인해 가상화폐 보안이 위협받을 수 있다는 우려로 가상화폐 가치가 폭락한 시기에 ...",
+        "matched": [],
+        "analysis": {
+          "summary": "AI·양자컴퓨터 보안 우려로 비트코인이 폭락하자 비트코인을 대량 보유한 스트래티지 등에 저가 매수 자금이 들어왔다.",
+          "impact": "시장 영향은 제한적. 가상자산 변동성 확대 국면.",
+          "affected": "비트코인, 스트래티지(MSTR)"
+        }
+      },
+      {
+        "id": "f1af7dbe9d",
+        "title": "'손님이 눈치채면 안 돼요'…비즈니스석 커튼 뒤 승무원들의 비밀",
+        "url": "https://www.hankyung.com/article/202612113730g",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/12 21:00",
+        "published_iso": "2026-12-12T21:00:02+09:00",
+        "sort_key": 1797076802.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "비즈니스석 커튼 뒤 승무원들의 일을 다룬 기사.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "b3c9797f82",
+        "title": "'이거 방송사고야' 했는데 일부러?…20일 만에 1300만뷰 '대박' [류은혁의 유통기한]",
+        "url": "https://www.hankyung.com/article/202612115395i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/12 20:00",
+        "published_iso": "2026-12-12T20:00:05+09:00",
+        "sort_key": 1797073205.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "방송사고처럼 보이게 한 광고가 20일 만에 1,300만 뷰를 기록했다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "e12d74e6ad",
+        "title": "너도나도 심더니 '헐값' 됐는데 대반전…'이 과일' 무슨 일이 [프라이스&]",
+        "url": "https://www.hankyung.com/article/202612125740i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/12 20:00",
+        "published_iso": "2026-12-12T20:00:02+09:00",
+        "sort_key": 1797073202.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "너도나도 심어 값이 폭락했던 과일 가격이 반전했다는 기사.",
+          "impact": "시장 영향은 제한적",
+          "affected": "농산물"
+        }
+      },
+      {
+        "id": "1e9b7a5430",
+        "title": "불황에 더 잘 팔렸다…코스트코 '깜짝 실적'에도 웃지 못하는 이유",
+        "url": "https://www.hankyung.com/article/2026121259397",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/12 19:55",
+        "published_iso": "2026-12-12T19:55:46+09:00",
+        "sort_key": 1797072946.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "코스트코가 불황 속 깜짝 실적을 냈지만 주가는 웃지 못하는 이유.",
+          "impact": "시장 영향은 제한적. 할인 소매가 불황에 강하다는 흐름(보유 종목 OLLI와 같은 업종 성격)이지만 제목만으로는 세부 판단이 어렵다.",
+          "affected": "코스트코(COST), 할인 소매"
+        }
+      },
+      {
+        "id": "8cab9679b6",
+        "title": "컵라면이 3900원인데 20만개 팔렸다…성시경 두번째 승부수",
+        "url": "https://www.hankyung.com/article/2026121259157",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/12 19:20",
+        "published_iso": "2026-12-12T19:20:59+09:00",
+        "sort_key": 1797070859.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "성시경 브랜드 3,900원 컵라면이 20만 개 팔렸다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "식품"
+        }
+      },
+      {
+        "id": "19fe870347",
+        "title": "일본 사진 올렸다가 뭇매 맞은 김유정…'48만원 점퍼' 알고 보니 [트렌드+]",
+        "url": "https://www.hankyung.com/article/2026121258477",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/12 16:20",
+        "published_iso": "2026-12-12T16:20:20+09:00",
+        "sort_key": 1797060020.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "연예인이 입은 48만 원 점퍼가 화제가 된 기사.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "a470a7b961",
+        "title": "내년 국민연금 또 오른다는데…'월 300만원' 직장인 얼마나 더 내나",
+        "url": "https://www.hankyung.com/article/2026121258297",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/12 15:35",
+        "published_iso": "2026-12-12T15:35:47+09:00",
+        "sort_key": 1797057347.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "내년 국민연금 보험료율이 또 올라 월 300만 원 직장인 부담이 늘어난다.",
+          "impact": "시장 영향은 제한적. 가계 가처분소득에 작은 부담.",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "2f5e360d82",
+        "title": "\"집 현관 비번까지 털렸다\"…풀무원 고객 57만명 정보 유출",
+        "url": "https://www.hankyung.com/article/2026121258247",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/12 15:15",
+        "published_iso": "2026-12-12T15:15:23+09:00",
+        "sort_key": 1797056123.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "풀무원 고객 57만 명 정보가 유출돼 집 현관 비밀번호까지 털렸다.",
+          "impact": "시장 영향은 제한적. 기업 해킹이 잇따르는 흐름.",
+          "affected": "풀무원, 보안주"
+        }
+      }
+    ],
+    "해외 경제언론": [
+      {
+        "id": "393b80fc6c",
+        "title": "Palace warning over Andrew bankers' North Korea links",
+        "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/13 15:01",
+        "published_iso": "2026-12-13T15:01:25+09:00",
+        "sort_key": 1797141685.0,
+        "excerpt": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+        "matched": []
+      },
+      {
+        "id": "3e291854af",
+        "title": "How to keep your parcels safe from thieves ahead of Christmas",
+        "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/13 10:30",
+        "published_iso": "2026-12-13T10:30:35+09:00",
+        "sort_key": 1797125435.0,
+        "excerpt": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+        "matched": []
+      },
+      {
+        "id": "d09c49a748",
+        "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+        "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/13 09:27",
+        "published_iso": "2026-12-13T09:27:57+09:00",
+        "sort_key": 1797121677.0,
+        "excerpt": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+        "matched": []
+      },
+      {
+        "id": "4d1ebddc40",
+        "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
+        "url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/13 05:09",
+        "published_iso": "2026-12-13T05:09:35+09:00",
+        "sort_key": 1797106175.0,
+        "excerpt": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.",
+        "matched": [],
+        "analysis": {
+          "summary": "미국 연방 정부의 대마(헴프) 제품 판매 금지가 발효돼 수십억 달러 규모 시장이 사실상 금지됐다.",
+          "impact": "시장 영향은 제한적. 관련 음료·식품 업체에 타격.",
+          "affected": "헴프·대마 관련 기업"
+        }
+      },
+      {
+        "id": "d35b54192b",
+        "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+        "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+        "source": "CNBC Finance",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/13 03:00",
+        "published_iso": "2026-12-13T03:00:01+09:00",
+        "sort_key": 1797098401.0,
+        "excerpt": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+        "matched": [],
+        "analysis": {
+          "summary": "야누스 헨더슨이 성장 둔화 우려가 커지며 강세장에 경고 신호가 나온다고 밝혔다. 연준이 딜레마에 빠질 수 있다는 지적.",
+          "impact": "시장 영향은 제한적. 운용사의 시장 전망 의견.",
+          "affected": "미국 증시"
+        }
+      },
+      {
+        "id": "246d810d92",
+        "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+        "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+        "source": "CNBC Finance",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/13 01:00",
+        "published_iso": "2026-12-13T01:00:01+09:00",
+        "sort_key": 1797091201.0,
+        "excerpt": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
+        "matched": [],
+        "analysis": {
+          "summary": "핌코가 변동성 장세에서 하이일드 채권 ETF를 대응 수단으로 제시했다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "채권 ETF"
+        }
+      },
+      {
+        "id": "5c08de2ddb",
+        "title": "Helene Hahn Loyd, a Hollywood Force With a Cinderella Story, Has Died",
+        "url": "https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/13 00:24",
+        "published_iso": "2026-12-13T00:24:18+09:00",
+        "sort_key": 1797089058.0,
+        "excerpt": "Her hard-nosed approach made her a top dealmaker at Disney and DreamWorks SKG, and one of the most powerful women in the movie business. She was 78.",
+        "matched": [],
+        "analysis": {
+          "summary": "디즈니·드림웍스에서 활약한 할리우드 협상가 헬렌 한 로이드가 78세로 별세했다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "93fdb378b4",
+        "title": "The Lavish Company Holiday Party is Back. $20,000 Tuna Anyone?",
+        "url": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/12 22:00",
+        "published_iso": "2026-12-12T22:00:07+09:00",
+        "sort_key": 1797080407.0,
+        "excerpt": "Larger and more expensive parties fit into a wider spending trend.",
+        "matched": [],
+        "analysis": {
+          "summary": "호화 기업 연말 파티가 돌아왔다는 기사. 고급 지출 흐름의 일부.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "e974d7c5ef",
+        "title": "Lego owner set to take over UK theme park giant",
+        "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/12 16:25",
+        "published_iso": "2026-12-12T16:25:38+09:00",
+        "sort_key": 1797060338.0,
+        "excerpt": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+        "matched": [],
+        "analysis": {
+          "summary": "레고 모회사 커비가 영국 테마파크 기업 멀린의 나머지 지분 52.5%를 인수한다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "멀린 엔터테인먼트"
+        }
+      }
+    ]
+  },
+  "counts": {
+    "indices_ok": 8,
+    "indices_total": 8,
+    "stocks_ok": 9,
+    "stocks_total": 9,
+    "news": 35,
+    "news_new": 13
+  },
+  "errors": [
+    {
+      "stage": "news",
+      "target": "금융위원회 보도자료",
+      "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+    },
+    {
+      "stage": "news",
+      "target": "한국경제",
+      "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.hankyung.com/feed/economy"
     }
-   },
-   {
-    "id": "246d810d92",
-    "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-    "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-    "source": "CNBC Finance",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/13 01:00",
-    "published_iso": "2026-12-13T01:00:01+09:00",
-    "sort_key": 1797091201.0,
-    "excerpt": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
-    "matched": [],
-    "analysis": {
-     "summary": "핌코가 변동성 장세에서 하이일드 채권 ETF를 대응 수단으로 제시했다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "채권 ETF"
-    }
-   },
-   {
-    "id": "5c08de2ddb",
-    "title": "Helene Hahn Loyd, a Hollywood Force With a Cinderella Story, Has Died",
-    "url": "https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/13 00:24",
-    "published_iso": "2026-12-13T00:24:18+09:00",
-    "sort_key": 1797089058.0,
-    "excerpt": "Her hard-nosed approach made her a top dealmaker at Disney and DreamWorks SKG, and one of the most powerful women in the movie business. She was 78.",
-    "matched": [],
-    "analysis": {
-     "summary": "디즈니·드림웍스에서 활약한 할리우드 협상가 헬렌 한 로이드가 78세로 별세했다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "93fdb378b4",
-    "title": "The Lavish Company Holiday Party is Back. $20,000 Tuna Anyone?",
-    "url": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/12 22:00",
-    "published_iso": "2026-12-12T22:00:07+09:00",
-    "sort_key": 1797080407.0,
-    "excerpt": "Larger and more expensive parties fit into a wider spending trend.",
-    "matched": [],
-    "analysis": {
-     "summary": "호화 기업 연말 파티가 돌아왔다는 기사. 고급 지출 흐름의 일부.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "e974d7c5ef",
-    "title": "Lego owner set to take over UK theme park giant",
-    "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/12 16:25",
-    "published_iso": "2026-12-12T16:25:38+09:00",
-    "sort_key": 1797060338.0,
-    "excerpt": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
-    "matched": [],
-    "analysis": {
-     "summary": "레고 모회사 커비가 영국 테마파크 기업 멀린의 나머지 지분 52.5%를 인수한다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "멀린 엔터테인먼트"
-    }
-   }
   ]
- },
- "counts": {
-  "indices_ok": 8,
-  "indices_total": 8,
-  "stocks_ok": 9,
-  "stocks_total": 9,
-  "news": 35,
-  "news_new": 13
- },
- "errors": [
-  {
-   "stage": "news",
-   "target": "금융위원회 보도자료",
-   "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
-  },
-  {
-   "stage": "news",
-   "target": "한국경제",
-   "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.hankyung.com/feed/economy"
-  }
- ]
 }
