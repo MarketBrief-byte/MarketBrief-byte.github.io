@@ -1,2293 +1,2494 @@
 {
- "date": "2026-12-21",
- "generated_at": "2026-12-21 16:25",
- "weekday": "월",
- "site": {
-  "title": "오늘의 경제 한 장",
-  "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
-  "author": "asqwkl3215",
-  "timezone_label": "KST",
-  "base_url": "https://marketbrief-byte.github.io"
- },
- "indices": [
-  {
-   "name": "코스피",
-   "symbol": "^KS11",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 5290.34,
-   "prev_close": 5131.24,
-   "change": 159.1,
-   "change_pct": 3.1,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1797834640,
-   "asof_date": null
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21 16:25",
+  "weekday": "월",
+  "site": {
+    "title": "오늘의 경제 한 장",
+    "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
+    "author": "asqwkl3215",
+    "timezone_label": "KST",
+    "base_url": "https://marketbrief-byte.github.io"
   },
-  {
-   "name": "코스닥",
-   "symbol": "^KQ11",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 759.19,
-   "prev_close": 734.17,
-   "change": 25.02,
-   "change_pct": 3.41,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1797834780,
-   "asof_date": null
-  },
-  {
-   "name": "S&P 500",
-   "symbol": "^GSPC",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 7301.33,
-   "prev_close": 7066.17,
-   "change": 235.16,
-   "change_pct": 3.33,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797630032,
-   "asof_date": null
-  },
-  {
-   "name": "나스닥",
-   "symbol": "^IXIC",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 24888.18,
-   "prev_close": 23587.96,
-   "change": 1300.22,
-   "change_pct": 5.51,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797632159,
-   "asof_date": null
-  },
-  {
-   "name": "원/달러",
-   "symbol": "KRW=X",
-   "unit": "원",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 1333.05,
-   "prev_close": 1323.24,
-   "change": 9.81,
-   "change_pct": 0.74,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1797837948,
-   "asof_date": null
-  },
-  {
-   "name": "미 10년 국채",
-   "symbol": "^TNX",
-   "unit": "%",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 4.979,
-   "prev_close": 4.859,
-   "change": 0.12,
-   "change_pct": 2.47,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797623994,
-   "asof_date": null
-  },
-  {
-   "name": "WTI 유가",
-   "symbol": "CL=F",
-   "unit": "$",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 80.57,
-   "prev_close": 78.34,
-   "change": 2.23,
-   "change_pct": 2.85,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797837348,
-   "asof_date": null
-  },
-  {
-   "name": "금",
-   "symbol": "GC=F",
-   "unit": "$",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 3665.5,
-   "prev_close": 3638.8,
-   "change": 26.7,
-   "change_pct": 0.73,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797837350,
-   "asof_date": null
-  }
- ],
- "watchlist": [
-  {
-   "name": "삼성전자",
-   "symbol": "005930.KS",
-   "unit": "",
-   "keywords": [
-    "삼성전자",
-    "Samsung Electronics",
-    "삼성 반도체"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 185600.0,
-   "prev_close": 175500.0,
-   "change": 10100.0,
-   "change_pct": 5.75,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1797834629,
-   "asof_date": null,
-   "news": [
+  "indices": [
     {
-     "id": "92c5361b66",
-     "title": "\"삼성전자, 하이닉스 역전\"…1년 만에 '파격 전망' 나왔다",
-     "url": "https://www.hankyung.com/article/202612213086g",
-     "source": "한국경제",
-     "published_kst": "12/21 15:26"
-    }
-   ]
-  },
-  {
-   "name": "SK하이닉스",
-   "symbol": "000660.KS",
-   "unit": "",
-   "keywords": [
-    "SK하이닉스",
-    "SK Hynix",
-    "하이닉스",
-    "HBM"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 1247000.0,
-   "prev_close": 1191000.0,
-   "change": 56000.0,
-   "change_pct": 4.7,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1797834621,
-   "asof_date": null,
-   "news": [
-    {
-     "id": "e8e1396e10",
-     "title": "호텔 침대까지 싹 빼더니…SK하이닉스 면접장 대체 어떻길래",
-     "url": "https://www.hankyung.com/article/2026122116367",
-     "source": "한국경제",
-     "published_kst": "12/21 07:44"
+      "name": "코스피",
+      "symbol": "^KS11",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 5290.34,
+      "prev_close": 5131.24,
+      "change": 159.1,
+      "change_pct": 3.1,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1797834640,
+      "asof_date": null
     },
     {
-     "id": "92c5361b66",
-     "title": "\"삼성전자, 하이닉스 역전\"…1년 만에 '파격 전망' 나왔다",
-     "url": "https://www.hankyung.com/article/202612213086g",
-     "source": "한국경제",
-     "published_kst": "12/21 15:26"
+      "name": "코스닥",
+      "symbol": "^KQ11",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 759.19,
+      "prev_close": 734.17,
+      "change": 25.02,
+      "change_pct": 3.41,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1797834780,
+      "asof_date": null
     },
     {
-     "id": "e87eab7009",
-     "title": "[단독] 삼성, 내년 HBM4E용 D램 '월 16만장' 확충한다",
-     "url": "https://www.hankyung.com/article/202612212703i",
-     "source": "한국경제",
-     "published_kst": "12/21 15:23"
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 7301.33,
+      "prev_close": 7066.17,
+      "change": 235.16,
+      "change_pct": 3.33,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797630032,
+      "asof_date": null
+    },
+    {
+      "name": "나스닥",
+      "symbol": "^IXIC",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 24888.18,
+      "prev_close": 23587.96,
+      "change": 1300.22,
+      "change_pct": 5.51,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797632159,
+      "asof_date": null
+    },
+    {
+      "name": "원/달러",
+      "symbol": "KRW=X",
+      "unit": "원",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 1333.05,
+      "prev_close": 1323.24,
+      "change": 9.81,
+      "change_pct": 0.74,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1797837948,
+      "asof_date": null
+    },
+    {
+      "name": "미 10년 국채",
+      "symbol": "^TNX",
+      "unit": "%",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 4.979,
+      "prev_close": 4.859,
+      "change": 0.12,
+      "change_pct": 2.47,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797623994,
+      "asof_date": null
+    },
+    {
+      "name": "WTI 유가",
+      "symbol": "CL=F",
+      "unit": "$",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 80.57,
+      "prev_close": 78.34,
+      "change": 2.23,
+      "change_pct": 2.85,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797837348,
+      "asof_date": null
+    },
+    {
+      "name": "금",
+      "symbol": "GC=F",
+      "unit": "$",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 3665.5,
+      "prev_close": 3638.8,
+      "change": 26.7,
+      "change_pct": 0.73,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797837350,
+      "asof_date": null
     }
-   ]
-  },
-  {
-   "name": "현대차",
-   "symbol": "005380.KS",
-   "unit": "",
-   "keywords": [
-    "현대차",
-    "현대자동차",
-    "Hyundai Motor"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 314000.0,
-   "prev_close": 271000.0,
-   "change": 43000.0,
-   "change_pct": 15.87,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1797834614,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "LG에너지솔루션",
-   "symbol": "373220.KS",
-   "unit": "",
-   "keywords": [
-    "LG에너지솔루션",
-    "LG Energy Solution",
-    "이차전지",
-    "배터리"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 352000.0,
-   "prev_close": 346000.0,
-   "change": 6000.0,
-   "change_pct": 1.73,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1797834617,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "NAVER",
-   "symbol": "035420.KS",
-   "unit": "",
-   "keywords": [
-    "네이버",
-    "NAVER"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 156600.0,
-   "prev_close": 159600.0,
-   "change": -3000.0,
-   "change_pct": -1.88,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1797834621,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "엔비디아",
-   "symbol": "NVDA",
-   "unit": "",
-   "keywords": [
-    "엔비디아",
-    "Nvidia",
-    "NVDA"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 141.22,
-   "prev_close": 127.53,
-   "change": 13.69,
-   "change_pct": 10.73,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797627601,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "애플",
-   "symbol": "AAPL",
-   "unit": "",
-   "keywords": [
-    "애플",
-    "Apple",
-    "AAPL"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 337.76,
-   "prev_close": 338.65,
-   "change": -0.89,
-   "change_pct": -0.26,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797627600,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "테슬라",
-   "symbol": "TSLA",
-   "unit": "",
-   "keywords": [
-    "테슬라",
-    "Tesla",
-    "TSLA"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 393.33,
-   "prev_close": 349.17,
-   "change": 44.16,
-   "change_pct": 12.65,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797627600,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "마이크로소프트",
-   "symbol": "MSFT",
-   "unit": "",
-   "keywords": [
-    "마이크로소프트",
-    "Microsoft",
-    "MSFT"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 452.15,
-   "prev_close": 439.91,
-   "change": 12.24,
-   "change_pct": 2.78,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1797627601,
-   "asof_date": null,
-   "news": []
-  }
- ],
- "news": [
-  {
-   "id": "4eb89d0245",
-   "title": "천안·아산·서산·당진 8.36㎢, 경제자유구역 됐다",
-   "url": "https://www.yna.co.kr/view/AKR20261221133200063",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 16:20",
-   "published_iso": "2026-12-21T16:20:36+09:00",
-   "sort_key": 1797837636.0,
-   "excerpt": "(홍성=연합뉴스) 정윤덕 기자 = 충남 천안·아산·서산·당진이 경제자유구역으로 지정돼, 글로벌 첨단산업 투자 유치와 미래 성장동력 확보를 위한 ...",
-   "matched": []
-  },
-  {
-   "id": "1f8c532208",
-   "title": "천안 동천안산단, 충남경제자유구역 지정…2029년 준공 목표",
-   "url": "https://www.yna.co.kr/view/AKR20261221132800063",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 16:12",
-   "published_iso": "2026-12-21T16:12:38+09:00",
-   "sort_key": 1797837158.0,
-   "excerpt": "(천안=연합뉴스) 유의주 기자 = 충남 천안시는 동남구 수신면 해정리 일대에서 조성을 추진 중인 동천안 일반산업단지가 산업통상부로부터 충남경제자...",
-   "matched": []
-  },
-  {
-   "id": "d4196003c1",
-   "title": "양대노총 국회 '초광역특구 특위' 가동에 반발…\"입법 중단하라\"",
-   "url": "https://www.yna.co.kr/view/AKR20261221129100530",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 16:11",
-   "published_iso": "2026-12-21T16:11:31+09:00",
-   "sort_key": 1797837091.0,
-   "excerpt": "(서울=연합뉴스) 한혜원 기자 = 양대 노총은 21일 국회 초광역특구 특별위원회가 첫 회의를 예고하자 사회적 대화가 진행중인 상황에서 입법을 강...",
-   "matched": []
-  },
-  {
-   "id": "3009f81e5a",
-   "title": "\"쿠팡 와우멤버십·이츠 무료배달 결합, 끼워팔기 단정 어려워\"",
-   "url": "https://www.yna.co.kr/view/AKR20261221124000030",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 16:05",
-   "published_iso": "2026-12-21T16:05:58+09:00",
-   "sort_key": 1797836758.0,
-   "excerpt": "(서울=연합뉴스) 조민정 기자 = 공정거래위원회가 쿠팡의 와우 멤버십과 쿠팡이츠 무료 배달 혜택 결합을 끼워 팔기로 보고 제재를 추진하는 가운데...",
-   "matched": []
-  },
-  {
-   "id": "4b0297fce2",
-   "title": "[인사] 국세청",
-   "url": "https://www.yna.co.kr/view/AKR20261221130300002",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 16:05",
-   "published_iso": "2026-12-21T16:05:33+09:00",
-   "sort_key": 1797836733.0,
-   "excerpt": "◇ 서기관 승진",
-   "matched": []
-  },
-  {
-   "id": "8b14fc9b05",
-   "title": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원",
-   "url": "https://www.yna.co.kr/view/AKR20261221130000002",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 16:04",
-   "published_iso": "2026-12-21T16:04:51+09:00",
-   "sort_key": 1797836691.0,
-   "excerpt": "(서울=연합뉴스) 이도흔 기자 = 원/달러 환율이 21일 반도체 수출 호조와 국내 증시 반등에 힘입어 3거래일 연속 하락했다.",
-   "matched": []
-  },
-  {
-   "id": "abc42ed728",
-   "title": "춘천시 공공형 배달앱 '땡겨요' 가입자 2년새 6배 증가",
-   "url": "https://www.yna.co.kr/view/AKR20261221129800062",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 16:01",
-   "published_iso": "2026-12-21T16:01:04+09:00",
-   "sort_key": 1797836464.0,
-   "excerpt": "(춘천=연합뉴스) 이상학 기자 = 강원 춘천시가 지원하는 공공형 배달앱 &apos;땡겨요&apos;의 가입자가 2년여만에 6배로 증가한 것으로 나타났다.",
-   "matched": []
-  },
-  {
-   "id": "11de69fb84",
-   "title": "올해 중소기업협동조합 대상에 한국주물공업협동조합",
-   "url": "https://www.yna.co.kr/view/AKR20261221085000030",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 16:00",
-   "published_iso": "2026-12-21T16:00:01+09:00",
-   "sort_key": 1797836401.0,
-   "excerpt": "(서울=연합뉴스) 구정모 기자 = 중소기업중앙회는 21일 서울 영등포구 여의도동 중앙회에서 &apos;2026 중소기업협동조합 대상 시상식&apos;을 열어 한국...",
-   "matched": []
-  },
-  {
-   "id": "873a6f848b",
-   "title": "놀유니버스 \"투자·유통·해외 판로까지\"…K공연 생태계 키운다",
-   "url": "https://www.hankyung.com/article/202612213034i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 15:43",
-   "published_iso": "2026-12-21T15:43:40+09:00",
-   "sort_key": 1797835420.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "92c5361b66",
-   "title": "\"삼성전자, 하이닉스 역전\"…1년 만에 '파격 전망' 나왔다",
-   "url": "https://www.hankyung.com/article/202612213086g",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 15:26",
-   "published_iso": "2026-12-21T15:26:08+09:00",
-   "sort_key": 1797834368.0,
-   "excerpt": "",
-   "matched": [
-    "005930.KS",
-    "000660.KS"
-   ]
-  },
-  {
-   "id": "e87eab7009",
-   "title": "[단독] 삼성, 내년 HBM4E용 D램 '월 16만장' 확충한다",
-   "url": "https://www.hankyung.com/article/202612212703i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 15:23",
-   "published_iso": "2026-12-21T15:23:01+09:00",
-   "sort_key": 1797834181.0,
-   "excerpt": "",
-   "matched": [
-    "000660.KS"
-   ]
-  },
-  {
-   "id": "1d5342d557",
-   "title": "\"신년 운세 쪽지 들어있네\"…붉은 양 그려진 '이것'",
-   "url": "https://www.hankyung.com/article/202612213119g",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 15:18",
-   "published_iso": "2026-12-21T15:18:53+09:00",
-   "sort_key": 1797833933.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "10927ed4b6",
-   "title": "\"월급날에도 빚 걱정\"…홈플러스 직원들의 '절박한 호소'",
-   "url": "https://www.hankyung.com/article/2026122130297",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 15:10",
-   "published_iso": "2026-12-21T15:10:38+09:00",
-   "sort_key": 1797833438.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "28b34c1302",
-   "title": "이찬진 \"금융사 해킹사고 반복 땐 제재…단종레 지금도 후회\"",
-   "url": "https://www.hankyung.com/article/2026122129606",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 15:00",
-   "published_iso": "2026-12-21T15:00:02+09:00",
-   "sort_key": 1797832802.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "2b9e739e31",
-   "title": "코스맥스, 뷰티 이어 건기식도 수출 확대…엔비티·바이오 'K푸드 수출탑' 수상",
-   "url": "https://www.hankyung.com/article/202612212301g",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 14:54",
-   "published_iso": "2026-12-21T14:54:59+09:00",
-   "sort_key": 1797832499.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "f56edeb92e",
-   "title": "LS전선, 美 희토류 영구자석 공장 부지 확보…\"탈중국 공급망 구축\"",
-   "url": "https://www.hankyung.com/article/202612212883i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 14:20",
-   "published_iso": "2026-12-21T14:20:37+09:00",
-   "sort_key": 1797830437.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "960c35079b",
-   "title": "[게시판] 삼환기업, 건설현장 한파 대비 대표이사 현장점검",
-   "url": "https://www.yna.co.kr/view/AKR20261221048100003",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 10:07",
-   "published_iso": "2026-12-21T10:07:45+09:00",
-   "sort_key": 1797815265.0,
-   "excerpt": "▲ SM그룹 건설부문 계열사 삼환기업은 지난 18일 정환오 대표이사가 충남 천안시 세종-안성 7공구 고속도로 건설현장에서 &apos;혹한기 한랭질환 예방...",
-   "matched": []
-  },
-  {
-   "id": "087c7021fb",
-   "title": "한투증권, 연금저축 투자 일임 서비스 '개인연금 MP랩' 출시",
-   "url": "https://www.yna.co.kr/view/AKR20261221047900008",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 10:07",
-   "published_iso": "2026-12-21T10:07:16+09:00",
-   "sort_key": 1797815236.0,
-   "excerpt": "(서울=연합뉴스) 조현영 기자 = 한국투자증권은 연금저축계좌 가입자를 위한 투자일임 서비스인 &apos;한국투자 개인연금 MP(자산배분 전략) 랩&apos;을 출...",
-   "matched": []
-  },
-  {
-   "id": "6c93f72288",
-   "title": "NH증권, 신설 AX 전략 총괄에 카카오페이증권 출신 영입",
-   "url": "https://www.yna.co.kr/view/AKR20261221045900008",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 10:04",
-   "published_iso": "2026-12-21T10:04:55+09:00",
-   "sort_key": 1797815095.0,
-   "excerpt": "(서울=연합뉴스) 김태종 기자 = NH투자증권[005940]은 전사 AI 전환(AX)을 가속화하고 디지털 경쟁력을 강화하기 위해 신설한 AX본부...",
-   "matched": []
-  },
-  {
-   "id": "bad67d3e6f",
-   "title": "피지컬AI, 실험실 넘어 공장으로…정부, 내년 상용화 본격 지원",
-   "url": "https://www.yna.co.kr/view/AKR20261221029000017",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 10:00",
-   "published_iso": "2026-12-21T10:00:05+09:00",
-   "sort_key": 1797814805.0,
-   "excerpt": "(서울=연합뉴스) 권하영 기자 = 정부가 내년부터 피지컬 인공지능(AI) 기술개발 성과를 산업 현장 실증과 투자, 상용화로 연결하는 데 정책 역...",
-   "matched": []
-  },
-  {
-   "id": "144b4f53b4",
-   "title": "오세훈 \"한미동맹 마지막 골든타임 놓쳐…대통령 직접 설명해야\"",
-   "url": "https://www.yna.co.kr/view/AKR20261221041800004",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 09:58",
-   "published_iso": "2026-12-21T09:58:58+09:00",
-   "sort_key": 1797814738.0,
-   "excerpt": "(서울=연합뉴스) 김동규 기자 = 오세훈 서울시장은 21일 한미정상회담 결과와 관련해 &quot;한미동맹의 마지막 골든타임마저 흘려보냈다는 생각에 등골이...",
-   "matched": []
-  },
-  {
-   "id": "f6ecd60bc2",
-   "title": "소진공 \"올해 소상공인 기술개발 참여 412개사 매출 1천758억원\"",
-   "url": "https://www.yna.co.kr/view/AKR20261221018700030",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 09:55",
-   "published_iso": "2026-12-21T09:55:39+09:00",
-   "sort_key": 1797814539.0,
-   "excerpt": "(서울=연합뉴스) 구정모 기자 = 소상공인시장진흥공단은 올해 처음 시행한 소상공인 전용 기술 개발 지원 사업에 참여한 412개사가 약 1천758...",
-   "matched": []
-  },
-  {
-   "id": "c5c2a883fa",
-   "title": "한은 노조 \"이익금 출연은 독립성 위협\"…지방 이전 땐 파업투표",
-   "url": "https://www.yna.co.kr/view/AKR20261221038800002",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 09:54",
-   "published_iso": "2026-12-21T09:54:22+09:00",
-   "sort_key": 1797814462.0,
-   "excerpt": "(서울=연합뉴스) 채새롬 이도흔 기자 = 정부가 최근 한국은행의 이익금을 서민금융 지원 재원으로 의무 출연하도록 하는 방안을 타진한 데 대해 한...",
-   "matched": []
-  },
-  {
-   "id": "3330ba5839",
-   "title": "[특징주] 철강주 약세…알래스카 LNG 불확실성에 中 가격 하락 겹쳐",
-   "url": "https://www.yna.co.kr/view/AKR20261221040700008",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 09:53",
-   "published_iso": "2026-12-21T09:53:14+09:00",
-   "sort_key": 1797814394.0,
-   "excerpt": "(서울=연합뉴스) 김유아 기자 = 국내 증시에서 철강주가 미국 알래스카 액화천연가스(LNG) 프로젝트 불확실성에 더해 중국의 철강 가격 하락 전...",
-   "matched": []
-  },
-  {
-   "id": "c177107cb5",
-   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/21 09:43",
-   "published_iso": "2026-12-21T09:43:14+09:00",
-   "sort_key": 1797813794.0,
-   "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-   "matched": []
-  },
-  {
-   "id": "6b9b56d5bf",
-   "title": "We're optimistic about the new Spanish government",
-   "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/21 09:27",
-   "published_iso": "2026-12-21T09:27:51+09:00",
-   "sort_key": 1797812871.0,
-   "excerpt": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-   "matched": []
-  },
-  {
-   "id": "62d8c6930d",
-   "title": "이게 돈이 된다고?…대기업까지 뛰어든 '6조 시장' 정체 [트렌드+]",
-   "url": "https://www.hankyung.com/article/202612211676g",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 09:25",
-   "published_iso": "2026-12-21T09:25:38+09:00",
-   "sort_key": 1797812738.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "7c67b119ca",
-   "title": "기아, 'CES 2027'서 PBV·로보틱스 등 미래 모빌리티 비전 제시",
-   "url": "https://www.hankyung.com/article/202612211966g",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 09:19",
-   "published_iso": "2026-12-21T09:19:02+09:00",
-   "sort_key": 1797812342.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "9242bb4848",
-   "title": "\"미국서 한 달 내내 매일 완판\"…뚜레쥬르 샤인머스캣",
-   "url": "https://www.hankyung.com/article/202612211851g",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 09:06",
-   "published_iso": "2026-12-21T09:06:13+09:00",
-   "sort_key": 1797811573.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "f33b172d65",
-   "title": "\"배달비 안 내서 좋았는데\"…쿠팡이츠 무료배달 뜻밖의 논란",
-   "url": "https://www.hankyung.com/article/202612201059i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 09:00",
-   "published_iso": "2026-12-21T09:00:05+09:00",
-   "sort_key": 1797811205.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "b47d773b01",
-   "title": "[보도참고] 양극화 완화 국민 정책제안 공모 실시중",
-   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080278",
-   "source": "재정경제부 보도자료",
-   "group": "국내 정책당국",
-   "lang": "ko",
-   "published_kst": "12/21 09:00",
-   "published_iso": "2026-12-21T09:00:00+09:00",
-   "sort_key": 1797811200.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "4bb2015296",
-   "title": "디지털자산 과세 민관합동 워킹그룹 출범",
-   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080275",
-   "source": "재정경제부 보도자료",
-   "group": "국내 정책당국",
-   "lang": "ko",
-   "published_kst": "12/21 09:00",
-   "published_iso": "2026-12-21T09:00:00+09:00",
-   "sort_key": 1797811200.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "4967081871",
-   "title": "제7차 범부처 EDCF 사업심의위원회 개최",
-   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080276",
-   "source": "재정경제부 보도자료",
-   "group": "국내 정책당국",
-   "lang": "ko",
-   "published_kst": "12/21 09:00",
-   "published_iso": "2026-12-21T09:00:00+09:00",
-   "sort_key": 1797811200.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "c5566b825c",
-   "title": "중소기업기술마켓 도약 한마당 개최",
-   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080292",
-   "source": "재정경제부 보도자료",
-   "group": "국내 정책당국",
-   "lang": "ko",
-   "published_kst": "12/21 09:00",
-   "published_iso": "2026-12-21T09:00:00+09:00",
-   "sort_key": 1797811200.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "5f45e8a61a",
-   "title": "[밤 사이 해외 뉴스 영상] 올해 손실만 450억달러…오픈AI '빨간불'",
-   "url": "https://www.hankyung.com/article/202612211729i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 08:14",
-   "published_iso": "2026-12-21T08:14:47+09:00",
-   "sort_key": 1797808487.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "0ca2378fa1",
-   "title": "[밤 사이 해외 뉴스] 美 AI 20% 쥔 공룡마저 '부도 위기'",
-   "url": "https://www.hankyung.com/article/202612211674i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 08:05",
-   "published_iso": "2026-12-21T08:05:24+09:00",
-   "sort_key": 1797807924.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "e8e1396e10",
-   "title": "호텔 침대까지 싹 빼더니…SK하이닉스 면접장 대체 어떻길래",
-   "url": "https://www.hankyung.com/article/2026122116367",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 07:44",
-   "published_iso": "2026-12-21T07:44:40+09:00",
-   "sort_key": 1797806680.0,
-   "excerpt": "",
-   "matched": [
-    "000660.KS"
-   ]
-  },
-  {
-   "id": "11044b50f2",
-   "title": "중소·중견기업 AI전환 방향은…\"현업이 직접 업무 바꿔야\"",
-   "url": "https://www.yna.co.kr/view/AKR20261220036600003",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 07:30",
-   "published_iso": "2026-12-21T07:30:00+09:00",
-   "sort_key": 1797805800.0,
-   "excerpt": "(서울=연합뉴스) 조성흠 기자 = 대한상공회의소는 21일 서울 중구 상의회관에서 중견·중소기업들의 인공지능(AI) 전환 방향을 모색하고자 &apos;대한...",
-   "matched": [],
-   "analysis": {
-    "summary": "대한상의가 중소·중견기업 AI 전환 방향을 논의하는 행사를 열었다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "ed6a219dc4",
-   "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
-   "url": "https://www.yna.co.kr/view/AKR20261221008300011",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 07:30",
-   "published_iso": "2026-12-21T07:30:00+09:00",
-   "sort_key": 1797805800.0,
-   "excerpt": "■ 美국방수권법 65년만에 연내처리 사실상 무산…주한미군감축 견제 공백",
-   "matched": [],
-   "analysis": {
-    "summary": "연합뉴스 07:30 헤드라인 모음. 미 국방수권법 연내 처리 무산 등.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "afa1b9577a",
-   "title": "정부 \"통폐합 공공기관 직원에 2년간 480만원 특별수당\"",
-   "url": "https://www.yna.co.kr/view/AKR20261221009800002",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 07:25",
-   "published_iso": "2026-12-21T07:25:03+09:00",
-   "sort_key": 1797805503.0,
-   "excerpt": "(세종=연합뉴스) 이대희 기자 = 정부가 공공기관 통폐합에 속도를 내기 위해 협조하는 대상 기관 직원에게 매달 20만원의 특별수당을 주기로 했다...",
-   "matched": [],
-   "analysis": {
-    "summary": "정부가 통폐합 공공기관 직원에게 2년간 월 20만 원 특별수당을 준다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "380deebc45",
-   "title": "GMO 완전 표시제 열흘 앞으로…식품업계는 '분주'",
-   "url": "https://www.yna.co.kr/view/AKR20261218109600017",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 07:01",
-   "published_iso": "2026-12-21T07:01:01+09:00",
-   "sort_key": 1797804061.0,
-   "excerpt": "(서울=연합뉴스) 신선미 기자 = 오는 31일부터 유전자변형 재료로 만든 간장과 식용유 등에 &apos;유전자변형식품(GMO)&apos; 표시가 의무화된다.",
-   "matched": [],
-   "analysis": {
-    "summary": "31일부터 GMO 원료 간장·식용유 등에 GMO 표시가 의무화된다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "식품"
-   }
-  },
-  {
-   "id": "2417730ef7",
-   "title": "도로 건너 주차장도 사옥 부속토지…호텔신라 세금 3천만원 취소",
-   "url": "https://www.yna.co.kr/view/AKR20261218126600004",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 07:00",
-   "published_iso": "2026-12-21T07:00:05+09:00",
-   "sort_key": 1797804005.0,
-   "excerpt": "(서울=연합뉴스) 오보람 기자 = 사옥과 주차장이 도로로 분리돼 있고 소유주도 다르더라도 고객과 직원이 이용하는 주차장이라면 재산세 부과 시 사...",
-   "matched": [],
-   "analysis": {
-    "summary": "법원이 도로 건너 주차장도 사옥 부속토지로 봐 호텔신라 재산세 3천만 원 부과를 취소했다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "호텔신라"
-   }
-  },
-  {
-   "id": "d07b4abc8a",
-   "title": "[단독] 스타벅스 '서울 하늘' 사들인다…신동우 대표의 승부수",
-   "url": "https://www.hankyung.com/article/202611222645i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 07:00",
-   "published_iso": "2026-12-21T07:00:01+09:00",
-   "sort_key": 1797804001.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "스타벅스코리아가 서울 고층 공간을 사들이는 전략을 편다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "SCK컴퍼니"
-   }
-  },
-  {
-   "id": "1da1dedb25",
-   "title": "고금리·내수한파에 멍드는 자영업…대출 연체액 45% 급증",
-   "url": "https://www.yna.co.kr/view/AKR20261220046900002",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 06:36",
-   "published_iso": "2026-12-21T06:36:01+09:00",
-   "sort_key": 1797802561.0,
-   "excerpt": "(서울=연합뉴스) 채새롬 기자 = 고금리 장기화와 내수 부진으로 자영업자들의 채무 상환 부담이 커지면서 5대 은행의 개인사업자 대출 연체액이 올...",
-   "matched": [],
-   "analysis": {
-    "summary": "고금리·내수 부진으로 5대 은행 개인사업자 대출 연체액이 올해 45% 급증했다.",
-    "impact": "자영업 부실이 커지며 은행 건전성 악화 흐름(중소기업 연체율 3.5배, 부실징후기업 17년 최다)이 이어지고 있다.",
-    "affected": "은행주, 자영업, 내수",
-    "important": true,
-    "important_tag": "산업·실적",
-    "why_important": "자영업자 대출 연체액 45% 급증 — 고금리·내수 부진이 은행 건전성으로 번지는 흐름"
-   }
-  },
-  {
-   "id": "3004faa4f6",
-   "title": "젠틀몬스터 AI안경 써보니…'통역' 편리·'도보 길안내' 제한",
-   "url": "https://www.yna.co.kr/view/AKR20261220042000030",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 06:33",
-   "published_iso": "2026-12-21T06:33:00+09:00",
-   "sort_key": 1797802380.0,
-   "excerpt": "(서울=연합뉴스) 이상서 기자 = &quot;저는 중국인이고 지금 한국 여행을 왔습니다. 잠시 후 성수역에 갑니다.&quot;",
-   "matched": [],
-   "analysis": {
-    "summary": "젠틀몬스터 AI 안경 체험기: 통역은 편리하지만 길 안내는 제한적.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "4d8adcbf86",
-   "title": "'무상원조 통합' 시험대 오른 3년 차 K-ODA…코이카에 쏠리는 눈",
-   "url": "https://www.yna.co.kr/view/AKR20261220041800371",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 06:30",
-   "published_iso": "2026-12-21T06:30:01+09:00",
-   "sort_key": 1797802201.0,
-   "excerpt": "(서울=연합뉴스) 성도현 기자 = 이재명 정부가 내년 집권 3년 차를 앞두고 국익과 상생을 앞세운 한국 공적개발원조(ODA) 체질 개선에 속도를...",
-   "matched": [],
-   "analysis": {
-    "summary": "무상원조 통합 시험대에 오른 K-ODA와 코이카.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "d9a2331517",
-   "title": "\"아이유가 입어도 안 사요\"…톱스타 등산복 광고 사라지는 이유 [강윤지의 유통체크인]",
-   "url": "https://www.hankyung.com/article/202612189002i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/21 06:00",
-   "published_iso": "2026-12-21T06:00:03+09:00",
-   "sort_key": 1797800403.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "톱스타 등산복 광고가 사라지는 이유.",
-    "impact": "시장 영향은 제한적",
-    "affected": "아웃도어 의류"
-   }
-  },
-  {
-   "id": "1d0c9ccc9c",
-   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-   "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/21 05:59",
-   "published_iso": "2026-12-21T05:59:44+09:00",
-   "sort_key": 1797800384.0,
-   "excerpt": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
-   "matched": [],
-   "analysis": {
-    "summary": "베네수엘라 억만장자와의 이례적 거래로 트럼프가 베네수엘라 석유에 대한 통제력에 다가섰다.",
-    "impact": "시장 영향은 제한적. 장기적으로 원유 공급 구도에 변수.",
-    "affected": "원유"
-   }
-  },
-  {
-   "id": "44f0f6e11a",
-   "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
-   "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/21 05:34",
-   "published_iso": "2026-12-21T05:34:37+09:00",
-   "sort_key": 1797798877.0,
-   "excerpt": "Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.",
-   "matched": [],
-   "analysis": {
-    "summary": "뉴욕 주지사가 안전 문제로 플러그인 태양광 법안에 거부권을 행사했다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "태양광"
-   }
-  },
-  {
-   "id": "4a76022e19",
-   "title": "'Dunesday' helps smash US box office record with $465m weekend",
-   "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/21 05:05",
-   "published_iso": "2026-12-21T05:05:13+09:00",
-   "sort_key": 1797797113.0,
-   "excerpt": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-   "matched": []
-  },
-  {
-   "id": "189fb95932",
-   "title": "Cancer Research Has Been Disrupted Under Trump",
-   "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/21 03:38",
-   "published_iso": "2026-12-21T03:38:26+09:00",
-   "sort_key": 1797791906.0,
-   "excerpt": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
-   "matched": [],
-   "analysis": {
-    "summary": "트럼프 정부의 과학 예산 개편으로 미국 국립암연구소 연구가 차질을 빚고 있다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "바이오"
-   }
-  },
-  {
-   "id": "3ae5f63962",
-   "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
-   "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/20 23:15",
-   "published_iso": "2026-12-20T23:15:01+09:00",
-   "sort_key": 1797776101.0,
-   "excerpt": "As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
-   "matched": [],
-   "analysis": {
-    "summary": "식품보조(SNAP) 삭감 뒤 손님을 도와 온 식료품점 주인도 어려워졌다.",
-    "impact": "시장 영향은 제한적. 저소득층 소비 위축 사례.",
-    "affected": "미국 할인 소매"
-   }
-  },
-  {
-   "id": "1258c3ac48",
-   "title": "뚜레쥬르 케이크 선물했는데…\"기프티콘은 돈 더 내라고?\"",
-   "url": "https://www.hankyung.com/article/2026122014467",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/20 21:23",
-   "published_iso": "2026-12-20T21:23:14+09:00",
-   "sort_key": 1797769394.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "뚜레쥬르 기프티콘 케이크 추가 요금 논란.",
-    "impact": "시장 영향은 제한적",
-    "affected": "CJ푸드빌"
-   }
-  },
-  {
-   "id": "ff0f2c32ce",
-   "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
-   "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/20 21:13",
-   "published_iso": "2026-12-20T21:13:04+09:00",
-   "sort_key": 1797768784.0,
-   "excerpt": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
-   "matched": [],
-   "analysis": {
-    "summary": "55세 이상 조기 퇴직자의 노후 자금 타격.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "a5eb8f6c9d",
-   "title": "서울 여성 커트비 2만4500원…5년 새 35% 올랐다 [프라이스&]",
-   "url": "https://www.hankyung.com/article/202612201437i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/20 20:55",
-   "published_iso": "2026-12-20T20:55:22+09:00",
-   "sort_key": 1797767722.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "서울 여성 커트비가 2만 4,500원으로 5년 새 35% 올랐다.",
-    "impact": "시장 영향은 제한적. 서비스 물가 상승 사례.",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "ee4c740f53",
-   "title": "Do My Colleagues Want to Ruin My Health?",
-   "url": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/20 19:01",
-   "published_iso": "2026-12-20T19:01:44+09:00",
-   "sort_key": 1797760904.0,
-   "excerpt": "Plus: Surprise days off and a co-worker who throws herself a party.",
-   "matched": [],
-   "analysis": {
-    "summary": "직장 생활 상담 칼럼.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  },
-  {
-   "id": "0177531464",
-   "title": "경제현안간담회 개최",
-   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080279",
-   "source": "재정경제부 보도자료",
-   "group": "국내 정책당국",
-   "lang": "ko",
-   "published_kst": "12/20 18:51",
-   "published_iso": "2026-12-20T18:51:08+09:00",
-   "sort_key": 1797760268.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "4c839b1315",
-   "title": "Iran bans sale of GTA 6 over violence and nudity",
-   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/20 18:37",
-   "published_iso": "2026-12-20T18:37:08+09:00",
-   "sort_key": 1797759428.0,
-   "excerpt": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-   "matched": [],
-   "analysis": {
-    "summary": "이란이 폭력성·선정성을 이유로 GTA6 판매를 금지했다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "테이크투(TTWO)"
-   }
-  },
-  {
-   "id": "766ddc14a7",
-   "title": "비대면진료 횟수 제한 풀고, 연 1회 '한달치 처방' 허용",
-   "url": "https://www.hankyung.com/article/2026122012341",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/20 18:30",
-   "published_iso": "2026-12-20T18:30:12+09:00",
-   "sort_key": 1797759012.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "비대면 진료 횟수 제한이 풀리고 연 1회 한 달치 처방이 허용된다.",
-    "impact": "시장 영향은 제한적",
-    "affected": "원격의료 관련주"
-   }
-  },
-  {
-   "id": "9736a933e7",
-   "title": "\"차라리 일본 간다\"…한국행 기다리던 외국인들 '돌변' 무슨 일이",
-   "url": "https://www.hankyung.com/article/2026122012981",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/20 18:28",
-   "published_iso": "2026-12-20T18:28:25+09:00",
-   "sort_key": 1797758905.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "한국행을 기다리던 외국인 관광객들이 일본으로 발길을 돌린다는 기사.",
-    "impact": "시장 영향은 제한적",
-    "affected": "여행·면세"
-   }
-  },
-  {
-   "id": "7f58f52783",
-   "title": "이 대통령, 한은 이전 공식화…\"지방서도 독립적 업무 가능\"",
-   "url": "https://www.hankyung.com/article/2026122012991",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/20 18:27",
-   "published_iso": "2026-12-20T18:27:47+09:00",
-   "sort_key": 1797758867.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "이재명 대통령이 한은 본점 지방 이전을 공식화하며 지방에서도 독립적 업무가 가능하다고 말했다.",
-    "impact": "중앙은행 독립성 논란이 커지면 원화와 국채 시장 신뢰에 부담이 될 수 있다. 당장의 통화정책 영향은 제한적.",
-    "affected": "원화, 국고채",
-    "important": true,
-    "important_tag": "거시경제",
-    "why_important": "대통령이 한은 본점 지방 이전 공식화 — 중앙은행 독립성 논란과 원화 신뢰 변수"
-   }
-  },
-  {
-   "id": "814e494544",
-   "title": "내년 실손보험료 8~9% 뛸듯…4세대 상품은 두자릿수 전망",
-   "url": "https://www.hankyung.com/article/2026122013001",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/20 18:27",
-   "published_iso": "2026-12-20T18:27:39+09:00",
-   "sort_key": 1797758859.0,
-   "excerpt": "",
-   "matched": [],
-   "analysis": {
-    "summary": "내년 실손보험료가 8~9% 오르고 4세대 상품은 두 자릿수 인상이 예상된다(같은 내용).",
-    "impact": "시장 영향은 제한적",
-    "affected": "보험주"
-   }
-  },
-  {
-   "id": "75b354342b",
-   "title": "I asked an AI bot to make my phone calls. Here's what happened",
-   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/20 09:40",
-   "published_iso": "2026-12-20T09:40:33+09:00",
-   "sort_key": 1797727233.0,
-   "excerpt": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-   "matched": [],
-   "analysis": {
-    "summary": "AI 봇에게 전화 통화를 맡겨 본 체험기.",
-    "impact": "시장 영향은 제한적",
-    "affected": "해당 없음"
-   }
-  }
- ],
- "news_groups": {
-  "국내 경제언론": [
-   {
-    "id": "4eb89d0245",
-    "title": "천안·아산·서산·당진 8.36㎢, 경제자유구역 됐다",
-    "url": "https://www.yna.co.kr/view/AKR20261221133200063",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 16:20",
-    "published_iso": "2026-12-21T16:20:36+09:00",
-    "sort_key": 1797837636.0,
-    "excerpt": "(홍성=연합뉴스) 정윤덕 기자 = 충남 천안·아산·서산·당진이 경제자유구역으로 지정돼, 글로벌 첨단산업 투자 유치와 미래 성장동력 확보를 위한 ...",
-    "matched": []
-   },
-   {
-    "id": "1f8c532208",
-    "title": "천안 동천안산단, 충남경제자유구역 지정…2029년 준공 목표",
-    "url": "https://www.yna.co.kr/view/AKR20261221132800063",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 16:12",
-    "published_iso": "2026-12-21T16:12:38+09:00",
-    "sort_key": 1797837158.0,
-    "excerpt": "(천안=연합뉴스) 유의주 기자 = 충남 천안시는 동남구 수신면 해정리 일대에서 조성을 추진 중인 동천안 일반산업단지가 산업통상부로부터 충남경제자...",
-    "matched": []
-   },
-   {
-    "id": "d4196003c1",
-    "title": "양대노총 국회 '초광역특구 특위' 가동에 반발…\"입법 중단하라\"",
-    "url": "https://www.yna.co.kr/view/AKR20261221129100530",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 16:11",
-    "published_iso": "2026-12-21T16:11:31+09:00",
-    "sort_key": 1797837091.0,
-    "excerpt": "(서울=연합뉴스) 한혜원 기자 = 양대 노총은 21일 국회 초광역특구 특별위원회가 첫 회의를 예고하자 사회적 대화가 진행중인 상황에서 입법을 강...",
-    "matched": []
-   },
-   {
-    "id": "3009f81e5a",
-    "title": "\"쿠팡 와우멤버십·이츠 무료배달 결합, 끼워팔기 단정 어려워\"",
-    "url": "https://www.yna.co.kr/view/AKR20261221124000030",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 16:05",
-    "published_iso": "2026-12-21T16:05:58+09:00",
-    "sort_key": 1797836758.0,
-    "excerpt": "(서울=연합뉴스) 조민정 기자 = 공정거래위원회가 쿠팡의 와우 멤버십과 쿠팡이츠 무료 배달 혜택 결합을 끼워 팔기로 보고 제재를 추진하는 가운데...",
-    "matched": []
-   },
-   {
-    "id": "4b0297fce2",
-    "title": "[인사] 국세청",
-    "url": "https://www.yna.co.kr/view/AKR20261221130300002",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 16:05",
-    "published_iso": "2026-12-21T16:05:33+09:00",
-    "sort_key": 1797836733.0,
-    "excerpt": "◇ 서기관 승진",
-    "matched": []
-   },
-   {
-    "id": "8b14fc9b05",
-    "title": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원",
-    "url": "https://www.yna.co.kr/view/AKR20261221130000002",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 16:04",
-    "published_iso": "2026-12-21T16:04:51+09:00",
-    "sort_key": 1797836691.0,
-    "excerpt": "(서울=연합뉴스) 이도흔 기자 = 원/달러 환율이 21일 반도체 수출 호조와 국내 증시 반등에 힘입어 3거래일 연속 하락했다.",
-    "matched": []
-   },
-   {
-    "id": "abc42ed728",
-    "title": "춘천시 공공형 배달앱 '땡겨요' 가입자 2년새 6배 증가",
-    "url": "https://www.yna.co.kr/view/AKR20261221129800062",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 16:01",
-    "published_iso": "2026-12-21T16:01:04+09:00",
-    "sort_key": 1797836464.0,
-    "excerpt": "(춘천=연합뉴스) 이상학 기자 = 강원 춘천시가 지원하는 공공형 배달앱 &apos;땡겨요&apos;의 가입자가 2년여만에 6배로 증가한 것으로 나타났다.",
-    "matched": []
-   },
-   {
-    "id": "11de69fb84",
-    "title": "올해 중소기업협동조합 대상에 한국주물공업협동조합",
-    "url": "https://www.yna.co.kr/view/AKR20261221085000030",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 16:00",
-    "published_iso": "2026-12-21T16:00:01+09:00",
-    "sort_key": 1797836401.0,
-    "excerpt": "(서울=연합뉴스) 구정모 기자 = 중소기업중앙회는 21일 서울 영등포구 여의도동 중앙회에서 &apos;2026 중소기업협동조합 대상 시상식&apos;을 열어 한국...",
-    "matched": []
-   },
-   {
-    "id": "873a6f848b",
-    "title": "놀유니버스 \"투자·유통·해외 판로까지\"…K공연 생태계 키운다",
-    "url": "https://www.hankyung.com/article/202612213034i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 15:43",
-    "published_iso": "2026-12-21T15:43:40+09:00",
-    "sort_key": 1797835420.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "92c5361b66",
-    "title": "\"삼성전자, 하이닉스 역전\"…1년 만에 '파격 전망' 나왔다",
-    "url": "https://www.hankyung.com/article/202612213086g",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 15:26",
-    "published_iso": "2026-12-21T15:26:08+09:00",
-    "sort_key": 1797834368.0,
-    "excerpt": "",
-    "matched": [
-     "005930.KS",
-     "000660.KS"
-    ]
-   },
-   {
-    "id": "e87eab7009",
-    "title": "[단독] 삼성, 내년 HBM4E용 D램 '월 16만장' 확충한다",
-    "url": "https://www.hankyung.com/article/202612212703i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 15:23",
-    "published_iso": "2026-12-21T15:23:01+09:00",
-    "sort_key": 1797834181.0,
-    "excerpt": "",
-    "matched": [
-     "000660.KS"
-    ]
-   },
-   {
-    "id": "1d5342d557",
-    "title": "\"신년 운세 쪽지 들어있네\"…붉은 양 그려진 '이것'",
-    "url": "https://www.hankyung.com/article/202612213119g",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 15:18",
-    "published_iso": "2026-12-21T15:18:53+09:00",
-    "sort_key": 1797833933.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "10927ed4b6",
-    "title": "\"월급날에도 빚 걱정\"…홈플러스 직원들의 '절박한 호소'",
-    "url": "https://www.hankyung.com/article/2026122130297",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 15:10",
-    "published_iso": "2026-12-21T15:10:38+09:00",
-    "sort_key": 1797833438.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "28b34c1302",
-    "title": "이찬진 \"금융사 해킹사고 반복 땐 제재…단종레 지금도 후회\"",
-    "url": "https://www.hankyung.com/article/2026122129606",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 15:00",
-    "published_iso": "2026-12-21T15:00:02+09:00",
-    "sort_key": 1797832802.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "2b9e739e31",
-    "title": "코스맥스, 뷰티 이어 건기식도 수출 확대…엔비티·바이오 'K푸드 수출탑' 수상",
-    "url": "https://www.hankyung.com/article/202612212301g",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 14:54",
-    "published_iso": "2026-12-21T14:54:59+09:00",
-    "sort_key": 1797832499.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "f56edeb92e",
-    "title": "LS전선, 美 희토류 영구자석 공장 부지 확보…\"탈중국 공급망 구축\"",
-    "url": "https://www.hankyung.com/article/202612212883i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 14:20",
-    "published_iso": "2026-12-21T14:20:37+09:00",
-    "sort_key": 1797830437.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "960c35079b",
-    "title": "[게시판] 삼환기업, 건설현장 한파 대비 대표이사 현장점검",
-    "url": "https://www.yna.co.kr/view/AKR20261221048100003",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 10:07",
-    "published_iso": "2026-12-21T10:07:45+09:00",
-    "sort_key": 1797815265.0,
-    "excerpt": "▲ SM그룹 건설부문 계열사 삼환기업은 지난 18일 정환오 대표이사가 충남 천안시 세종-안성 7공구 고속도로 건설현장에서 &apos;혹한기 한랭질환 예방...",
-    "matched": []
-   },
-   {
-    "id": "087c7021fb",
-    "title": "한투증권, 연금저축 투자 일임 서비스 '개인연금 MP랩' 출시",
-    "url": "https://www.yna.co.kr/view/AKR20261221047900008",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 10:07",
-    "published_iso": "2026-12-21T10:07:16+09:00",
-    "sort_key": 1797815236.0,
-    "excerpt": "(서울=연합뉴스) 조현영 기자 = 한국투자증권은 연금저축계좌 가입자를 위한 투자일임 서비스인 &apos;한국투자 개인연금 MP(자산배분 전략) 랩&apos;을 출...",
-    "matched": []
-   },
-   {
-    "id": "6c93f72288",
-    "title": "NH증권, 신설 AX 전략 총괄에 카카오페이증권 출신 영입",
-    "url": "https://www.yna.co.kr/view/AKR20261221045900008",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 10:04",
-    "published_iso": "2026-12-21T10:04:55+09:00",
-    "sort_key": 1797815095.0,
-    "excerpt": "(서울=연합뉴스) 김태종 기자 = NH투자증권[005940]은 전사 AI 전환(AX)을 가속화하고 디지털 경쟁력을 강화하기 위해 신설한 AX본부...",
-    "matched": []
-   },
-   {
-    "id": "bad67d3e6f",
-    "title": "피지컬AI, 실험실 넘어 공장으로…정부, 내년 상용화 본격 지원",
-    "url": "https://www.yna.co.kr/view/AKR20261221029000017",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 10:00",
-    "published_iso": "2026-12-21T10:00:05+09:00",
-    "sort_key": 1797814805.0,
-    "excerpt": "(서울=연합뉴스) 권하영 기자 = 정부가 내년부터 피지컬 인공지능(AI) 기술개발 성과를 산업 현장 실증과 투자, 상용화로 연결하는 데 정책 역...",
-    "matched": []
-   },
-   {
-    "id": "144b4f53b4",
-    "title": "오세훈 \"한미동맹 마지막 골든타임 놓쳐…대통령 직접 설명해야\"",
-    "url": "https://www.yna.co.kr/view/AKR20261221041800004",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 09:58",
-    "published_iso": "2026-12-21T09:58:58+09:00",
-    "sort_key": 1797814738.0,
-    "excerpt": "(서울=연합뉴스) 김동규 기자 = 오세훈 서울시장은 21일 한미정상회담 결과와 관련해 &quot;한미동맹의 마지막 골든타임마저 흘려보냈다는 생각에 등골이...",
-    "matched": []
-   },
-   {
-    "id": "f6ecd60bc2",
-    "title": "소진공 \"올해 소상공인 기술개발 참여 412개사 매출 1천758억원\"",
-    "url": "https://www.yna.co.kr/view/AKR20261221018700030",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 09:55",
-    "published_iso": "2026-12-21T09:55:39+09:00",
-    "sort_key": 1797814539.0,
-    "excerpt": "(서울=연합뉴스) 구정모 기자 = 소상공인시장진흥공단은 올해 처음 시행한 소상공인 전용 기술 개발 지원 사업에 참여한 412개사가 약 1천758...",
-    "matched": []
-   },
-   {
-    "id": "c5c2a883fa",
-    "title": "한은 노조 \"이익금 출연은 독립성 위협\"…지방 이전 땐 파업투표",
-    "url": "https://www.yna.co.kr/view/AKR20261221038800002",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 09:54",
-    "published_iso": "2026-12-21T09:54:22+09:00",
-    "sort_key": 1797814462.0,
-    "excerpt": "(서울=연합뉴스) 채새롬 이도흔 기자 = 정부가 최근 한국은행의 이익금을 서민금융 지원 재원으로 의무 출연하도록 하는 방안을 타진한 데 대해 한...",
-    "matched": []
-   },
-   {
-    "id": "3330ba5839",
-    "title": "[특징주] 철강주 약세…알래스카 LNG 불확실성에 中 가격 하락 겹쳐",
-    "url": "https://www.yna.co.kr/view/AKR20261221040700008",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 09:53",
-    "published_iso": "2026-12-21T09:53:14+09:00",
-    "sort_key": 1797814394.0,
-    "excerpt": "(서울=연합뉴스) 김유아 기자 = 국내 증시에서 철강주가 미국 알래스카 액화천연가스(LNG) 프로젝트 불확실성에 더해 중국의 철강 가격 하락 전...",
-    "matched": []
-   },
-   {
-    "id": "62d8c6930d",
-    "title": "이게 돈이 된다고?…대기업까지 뛰어든 '6조 시장' 정체 [트렌드+]",
-    "url": "https://www.hankyung.com/article/202612211676g",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 09:25",
-    "published_iso": "2026-12-21T09:25:38+09:00",
-    "sort_key": 1797812738.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "7c67b119ca",
-    "title": "기아, 'CES 2027'서 PBV·로보틱스 등 미래 모빌리티 비전 제시",
-    "url": "https://www.hankyung.com/article/202612211966g",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 09:19",
-    "published_iso": "2026-12-21T09:19:02+09:00",
-    "sort_key": 1797812342.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "9242bb4848",
-    "title": "\"미국서 한 달 내내 매일 완판\"…뚜레쥬르 샤인머스캣",
-    "url": "https://www.hankyung.com/article/202612211851g",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 09:06",
-    "published_iso": "2026-12-21T09:06:13+09:00",
-    "sort_key": 1797811573.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "f33b172d65",
-    "title": "\"배달비 안 내서 좋았는데\"…쿠팡이츠 무료배달 뜻밖의 논란",
-    "url": "https://www.hankyung.com/article/202612201059i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 09:00",
-    "published_iso": "2026-12-21T09:00:05+09:00",
-    "sort_key": 1797811205.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "5f45e8a61a",
-    "title": "[밤 사이 해외 뉴스 영상] 올해 손실만 450억달러…오픈AI '빨간불'",
-    "url": "https://www.hankyung.com/article/202612211729i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 08:14",
-    "published_iso": "2026-12-21T08:14:47+09:00",
-    "sort_key": 1797808487.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "0ca2378fa1",
-    "title": "[밤 사이 해외 뉴스] 美 AI 20% 쥔 공룡마저 '부도 위기'",
-    "url": "https://www.hankyung.com/article/202612211674i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 08:05",
-    "published_iso": "2026-12-21T08:05:24+09:00",
-    "sort_key": 1797807924.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "e8e1396e10",
-    "title": "호텔 침대까지 싹 빼더니…SK하이닉스 면접장 대체 어떻길래",
-    "url": "https://www.hankyung.com/article/2026122116367",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 07:44",
-    "published_iso": "2026-12-21T07:44:40+09:00",
-    "sort_key": 1797806680.0,
-    "excerpt": "",
-    "matched": [
-     "000660.KS"
-    ]
-   },
-   {
-    "id": "11044b50f2",
-    "title": "중소·중견기업 AI전환 방향은…\"현업이 직접 업무 바꿔야\"",
-    "url": "https://www.yna.co.kr/view/AKR20261220036600003",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 07:30",
-    "published_iso": "2026-12-21T07:30:00+09:00",
-    "sort_key": 1797805800.0,
-    "excerpt": "(서울=연합뉴스) 조성흠 기자 = 대한상공회의소는 21일 서울 중구 상의회관에서 중견·중소기업들의 인공지능(AI) 전환 방향을 모색하고자 &apos;대한...",
-    "matched": [],
-    "analysis": {
-     "summary": "대한상의가 중소·중견기업 AI 전환 방향을 논의하는 행사를 열었다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "ed6a219dc4",
-    "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
-    "url": "https://www.yna.co.kr/view/AKR20261221008300011",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 07:30",
-    "published_iso": "2026-12-21T07:30:00+09:00",
-    "sort_key": 1797805800.0,
-    "excerpt": "■ 美국방수권법 65년만에 연내처리 사실상 무산…주한미군감축 견제 공백",
-    "matched": [],
-    "analysis": {
-     "summary": "연합뉴스 07:30 헤드라인 모음. 미 국방수권법 연내 처리 무산 등.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "afa1b9577a",
-    "title": "정부 \"통폐합 공공기관 직원에 2년간 480만원 특별수당\"",
-    "url": "https://www.yna.co.kr/view/AKR20261221009800002",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 07:25",
-    "published_iso": "2026-12-21T07:25:03+09:00",
-    "sort_key": 1797805503.0,
-    "excerpt": "(세종=연합뉴스) 이대희 기자 = 정부가 공공기관 통폐합에 속도를 내기 위해 협조하는 대상 기관 직원에게 매달 20만원의 특별수당을 주기로 했다...",
-    "matched": [],
-    "analysis": {
-     "summary": "정부가 통폐합 공공기관 직원에게 2년간 월 20만 원 특별수당을 준다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "380deebc45",
-    "title": "GMO 완전 표시제 열흘 앞으로…식품업계는 '분주'",
-    "url": "https://www.yna.co.kr/view/AKR20261218109600017",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 07:01",
-    "published_iso": "2026-12-21T07:01:01+09:00",
-    "sort_key": 1797804061.0,
-    "excerpt": "(서울=연합뉴스) 신선미 기자 = 오는 31일부터 유전자변형 재료로 만든 간장과 식용유 등에 &apos;유전자변형식품(GMO)&apos; 표시가 의무화된다.",
-    "matched": [],
-    "analysis": {
-     "summary": "31일부터 GMO 원료 간장·식용유 등에 GMO 표시가 의무화된다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "식품"
-    }
-   },
-   {
-    "id": "2417730ef7",
-    "title": "도로 건너 주차장도 사옥 부속토지…호텔신라 세금 3천만원 취소",
-    "url": "https://www.yna.co.kr/view/AKR20261218126600004",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 07:00",
-    "published_iso": "2026-12-21T07:00:05+09:00",
-    "sort_key": 1797804005.0,
-    "excerpt": "(서울=연합뉴스) 오보람 기자 = 사옥과 주차장이 도로로 분리돼 있고 소유주도 다르더라도 고객과 직원이 이용하는 주차장이라면 재산세 부과 시 사...",
-    "matched": [],
-    "analysis": {
-     "summary": "법원이 도로 건너 주차장도 사옥 부속토지로 봐 호텔신라 재산세 3천만 원 부과를 취소했다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "호텔신라"
-    }
-   },
-   {
-    "id": "d07b4abc8a",
-    "title": "[단독] 스타벅스 '서울 하늘' 사들인다…신동우 대표의 승부수",
-    "url": "https://www.hankyung.com/article/202611222645i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 07:00",
-    "published_iso": "2026-12-21T07:00:01+09:00",
-    "sort_key": 1797804001.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "스타벅스코리아가 서울 고층 공간을 사들이는 전략을 편다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "SCK컴퍼니"
-    }
-   },
-   {
-    "id": "1da1dedb25",
-    "title": "고금리·내수한파에 멍드는 자영업…대출 연체액 45% 급증",
-    "url": "https://www.yna.co.kr/view/AKR20261220046900002",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 06:36",
-    "published_iso": "2026-12-21T06:36:01+09:00",
-    "sort_key": 1797802561.0,
-    "excerpt": "(서울=연합뉴스) 채새롬 기자 = 고금리 장기화와 내수 부진으로 자영업자들의 채무 상환 부담이 커지면서 5대 은행의 개인사업자 대출 연체액이 올...",
-    "matched": [],
-    "analysis": {
-     "summary": "고금리·내수 부진으로 5대 은행 개인사업자 대출 연체액이 올해 45% 급증했다.",
-     "impact": "자영업 부실이 커지며 은행 건전성 악화 흐름(중소기업 연체율 3.5배, 부실징후기업 17년 최다)이 이어지고 있다.",
-     "affected": "은행주, 자영업, 내수",
-     "important": true,
-     "important_tag": "산업·실적",
-     "why_important": "자영업자 대출 연체액 45% 급증 — 고금리·내수 부진이 은행 건전성으로 번지는 흐름"
-    }
-   },
-   {
-    "id": "3004faa4f6",
-    "title": "젠틀몬스터 AI안경 써보니…'통역' 편리·'도보 길안내' 제한",
-    "url": "https://www.yna.co.kr/view/AKR20261220042000030",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 06:33",
-    "published_iso": "2026-12-21T06:33:00+09:00",
-    "sort_key": 1797802380.0,
-    "excerpt": "(서울=연합뉴스) 이상서 기자 = &quot;저는 중국인이고 지금 한국 여행을 왔습니다. 잠시 후 성수역에 갑니다.&quot;",
-    "matched": [],
-    "analysis": {
-     "summary": "젠틀몬스터 AI 안경 체험기: 통역은 편리하지만 길 안내는 제한적.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "4d8adcbf86",
-    "title": "'무상원조 통합' 시험대 오른 3년 차 K-ODA…코이카에 쏠리는 눈",
-    "url": "https://www.yna.co.kr/view/AKR20261220041800371",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 06:30",
-    "published_iso": "2026-12-21T06:30:01+09:00",
-    "sort_key": 1797802201.0,
-    "excerpt": "(서울=연합뉴스) 성도현 기자 = 이재명 정부가 내년 집권 3년 차를 앞두고 국익과 상생을 앞세운 한국 공적개발원조(ODA) 체질 개선에 속도를...",
-    "matched": [],
-    "analysis": {
-     "summary": "무상원조 통합 시험대에 오른 K-ODA와 코이카.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "d9a2331517",
-    "title": "\"아이유가 입어도 안 사요\"…톱스타 등산복 광고 사라지는 이유 [강윤지의 유통체크인]",
-    "url": "https://www.hankyung.com/article/202612189002i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/21 06:00",
-    "published_iso": "2026-12-21T06:00:03+09:00",
-    "sort_key": 1797800403.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "톱스타 등산복 광고가 사라지는 이유.",
-     "impact": "시장 영향은 제한적",
-     "affected": "아웃도어 의류"
-    }
-   },
-   {
-    "id": "1258c3ac48",
-    "title": "뚜레쥬르 케이크 선물했는데…\"기프티콘은 돈 더 내라고?\"",
-    "url": "https://www.hankyung.com/article/2026122014467",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/20 21:23",
-    "published_iso": "2026-12-20T21:23:14+09:00",
-    "sort_key": 1797769394.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "뚜레쥬르 기프티콘 케이크 추가 요금 논란.",
-     "impact": "시장 영향은 제한적",
-     "affected": "CJ푸드빌"
-    }
-   },
-   {
-    "id": "a5eb8f6c9d",
-    "title": "서울 여성 커트비 2만4500원…5년 새 35% 올랐다 [프라이스&]",
-    "url": "https://www.hankyung.com/article/202612201437i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/20 20:55",
-    "published_iso": "2026-12-20T20:55:22+09:00",
-    "sort_key": 1797767722.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "서울 여성 커트비가 2만 4,500원으로 5년 새 35% 올랐다.",
-     "impact": "시장 영향은 제한적. 서비스 물가 상승 사례.",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "766ddc14a7",
-    "title": "비대면진료 횟수 제한 풀고, 연 1회 '한달치 처방' 허용",
-    "url": "https://www.hankyung.com/article/2026122012341",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/20 18:30",
-    "published_iso": "2026-12-20T18:30:12+09:00",
-    "sort_key": 1797759012.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "비대면 진료 횟수 제한이 풀리고 연 1회 한 달치 처방이 허용된다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "원격의료 관련주"
-    }
-   },
-   {
-    "id": "9736a933e7",
-    "title": "\"차라리 일본 간다\"…한국행 기다리던 외국인들 '돌변' 무슨 일이",
-    "url": "https://www.hankyung.com/article/2026122012981",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/20 18:28",
-    "published_iso": "2026-12-20T18:28:25+09:00",
-    "sort_key": 1797758905.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "한국행을 기다리던 외국인 관광객들이 일본으로 발길을 돌린다는 기사.",
-     "impact": "시장 영향은 제한적",
-     "affected": "여행·면세"
-    }
-   },
-   {
-    "id": "7f58f52783",
-    "title": "이 대통령, 한은 이전 공식화…\"지방서도 독립적 업무 가능\"",
-    "url": "https://www.hankyung.com/article/2026122012991",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/20 18:27",
-    "published_iso": "2026-12-20T18:27:47+09:00",
-    "sort_key": 1797758867.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "이재명 대통령이 한은 본점 지방 이전을 공식화하며 지방에서도 독립적 업무가 가능하다고 말했다.",
-     "impact": "중앙은행 독립성 논란이 커지면 원화와 국채 시장 신뢰에 부담이 될 수 있다. 당장의 통화정책 영향은 제한적.",
-     "affected": "원화, 국고채",
-     "important": true,
-     "important_tag": "거시경제",
-     "why_important": "대통령이 한은 본점 지방 이전 공식화 — 중앙은행 독립성 논란과 원화 신뢰 변수"
-    }
-   },
-   {
-    "id": "814e494544",
-    "title": "내년 실손보험료 8~9% 뛸듯…4세대 상품은 두자릿수 전망",
-    "url": "https://www.hankyung.com/article/2026122013001",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/20 18:27",
-    "published_iso": "2026-12-20T18:27:39+09:00",
-    "sort_key": 1797758859.0,
-    "excerpt": "",
-    "matched": [],
-    "analysis": {
-     "summary": "내년 실손보험료가 8~9% 오르고 4세대 상품은 두 자릿수 인상이 예상된다(같은 내용).",
-     "impact": "시장 영향은 제한적",
-     "affected": "보험주"
-    }
-   }
   ],
-  "해외 경제언론": [
-   {
-    "id": "c177107cb5",
-    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/21 09:43",
-    "published_iso": "2026-12-21T09:43:14+09:00",
-    "sort_key": 1797813794.0,
-    "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-    "matched": []
-   },
-   {
-    "id": "6b9b56d5bf",
-    "title": "We're optimistic about the new Spanish government",
-    "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/21 09:27",
-    "published_iso": "2026-12-21T09:27:51+09:00",
-    "sort_key": 1797812871.0,
-    "excerpt": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-    "matched": []
-   },
-   {
-    "id": "1d0c9ccc9c",
-    "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-    "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/21 05:59",
-    "published_iso": "2026-12-21T05:59:44+09:00",
-    "sort_key": 1797800384.0,
-    "excerpt": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
-    "matched": [],
-    "analysis": {
-     "summary": "베네수엘라 억만장자와의 이례적 거래로 트럼프가 베네수엘라 석유에 대한 통제력에 다가섰다.",
-     "impact": "시장 영향은 제한적. 장기적으로 원유 공급 구도에 변수.",
-     "affected": "원유"
+  "watchlist": [
+    {
+      "name": "삼성전자",
+      "symbol": "005930.KS",
+      "unit": "",
+      "keywords": [
+        "삼성전자",
+        "Samsung Electronics",
+        "삼성 반도체"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 185600.0,
+      "prev_close": 175500.0,
+      "change": 10100.0,
+      "change_pct": 5.75,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1797834629,
+      "asof_date": null,
+      "news": [
+        {
+          "id": "92c5361b66",
+          "title": "\"삼성전자, 하이닉스 역전\"…1년 만에 '파격 전망' 나왔다",
+          "url": "https://www.hankyung.com/article/202612213086g",
+          "source": "한국경제",
+          "published_kst": "12/21 15:26"
+        }
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "symbol": "000660.KS",
+      "unit": "",
+      "keywords": [
+        "SK하이닉스",
+        "SK Hynix",
+        "하이닉스",
+        "HBM"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 1247000.0,
+      "prev_close": 1191000.0,
+      "change": 56000.0,
+      "change_pct": 4.7,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1797834621,
+      "asof_date": null,
+      "news": [
+        {
+          "id": "e8e1396e10",
+          "title": "호텔 침대까지 싹 빼더니…SK하이닉스 면접장 대체 어떻길래",
+          "url": "https://www.hankyung.com/article/2026122116367",
+          "source": "한국경제",
+          "published_kst": "12/21 07:44"
+        },
+        {
+          "id": "92c5361b66",
+          "title": "\"삼성전자, 하이닉스 역전\"…1년 만에 '파격 전망' 나왔다",
+          "url": "https://www.hankyung.com/article/202612213086g",
+          "source": "한국경제",
+          "published_kst": "12/21 15:26"
+        },
+        {
+          "id": "e87eab7009",
+          "title": "[단독] 삼성, 내년 HBM4E용 D램 '월 16만장' 확충한다",
+          "url": "https://www.hankyung.com/article/202612212703i",
+          "source": "한국경제",
+          "published_kst": "12/21 15:23"
+        }
+      ]
+    },
+    {
+      "name": "현대차",
+      "symbol": "005380.KS",
+      "unit": "",
+      "keywords": [
+        "현대차",
+        "현대자동차",
+        "Hyundai Motor"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 314000.0,
+      "prev_close": 271000.0,
+      "change": 43000.0,
+      "change_pct": 15.87,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1797834614,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "LG에너지솔루션",
+      "symbol": "373220.KS",
+      "unit": "",
+      "keywords": [
+        "LG에너지솔루션",
+        "LG Energy Solution",
+        "이차전지",
+        "배터리"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 352000.0,
+      "prev_close": 346000.0,
+      "change": 6000.0,
+      "change_pct": 1.73,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1797834617,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "NAVER",
+      "symbol": "035420.KS",
+      "unit": "",
+      "keywords": [
+        "네이버",
+        "NAVER"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 156600.0,
+      "prev_close": 159600.0,
+      "change": -3000.0,
+      "change_pct": -1.88,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1797834621,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "엔비디아",
+      "symbol": "NVDA",
+      "unit": "",
+      "keywords": [
+        "엔비디아",
+        "Nvidia",
+        "NVDA"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 141.22,
+      "prev_close": 127.53,
+      "change": 13.69,
+      "change_pct": 10.73,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797627601,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "애플",
+      "symbol": "AAPL",
+      "unit": "",
+      "keywords": [
+        "애플",
+        "Apple",
+        "AAPL"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 337.76,
+      "prev_close": 338.65,
+      "change": -0.89,
+      "change_pct": -0.26,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797627600,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "테슬라",
+      "symbol": "TSLA",
+      "unit": "",
+      "keywords": [
+        "테슬라",
+        "Tesla",
+        "TSLA"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 393.33,
+      "prev_close": 349.17,
+      "change": 44.16,
+      "change_pct": 12.65,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797627600,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "마이크로소프트",
+      "symbol": "MSFT",
+      "unit": "",
+      "keywords": [
+        "마이크로소프트",
+        "Microsoft",
+        "MSFT"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 452.15,
+      "prev_close": 439.91,
+      "change": 12.24,
+      "change_pct": 2.78,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1797627601,
+      "asof_date": null,
+      "news": []
     }
-   },
-   {
-    "id": "44f0f6e11a",
-    "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
-    "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/21 05:34",
-    "published_iso": "2026-12-21T05:34:37+09:00",
-    "sort_key": 1797798877.0,
-    "excerpt": "Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.",
-    "matched": [],
-    "analysis": {
-     "summary": "뉴욕 주지사가 안전 문제로 플러그인 태양광 법안에 거부권을 행사했다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "태양광"
-    }
-   },
-   {
-    "id": "4a76022e19",
-    "title": "'Dunesday' helps smash US box office record with $465m weekend",
-    "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/21 05:05",
-    "published_iso": "2026-12-21T05:05:13+09:00",
-    "sort_key": 1797797113.0,
-    "excerpt": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-    "matched": []
-   },
-   {
-    "id": "189fb95932",
-    "title": "Cancer Research Has Been Disrupted Under Trump",
-    "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/21 03:38",
-    "published_iso": "2026-12-21T03:38:26+09:00",
-    "sort_key": 1797791906.0,
-    "excerpt": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
-    "matched": [],
-    "analysis": {
-     "summary": "트럼프 정부의 과학 예산 개편으로 미국 국립암연구소 연구가 차질을 빚고 있다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "바이오"
-    }
-   },
-   {
-    "id": "3ae5f63962",
-    "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
-    "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/20 23:15",
-    "published_iso": "2026-12-20T23:15:01+09:00",
-    "sort_key": 1797776101.0,
-    "excerpt": "As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
-    "matched": [],
-    "analysis": {
-     "summary": "식품보조(SNAP) 삭감 뒤 손님을 도와 온 식료품점 주인도 어려워졌다.",
-     "impact": "시장 영향은 제한적. 저소득층 소비 위축 사례.",
-     "affected": "미국 할인 소매"
-    }
-   },
-   {
-    "id": "ff0f2c32ce",
-    "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
-    "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/20 21:13",
-    "published_iso": "2026-12-20T21:13:04+09:00",
-    "sort_key": 1797768784.0,
-    "excerpt": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
-    "matched": [],
-    "analysis": {
-     "summary": "55세 이상 조기 퇴직자의 노후 자금 타격.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "ee4c740f53",
-    "title": "Do My Colleagues Want to Ruin My Health?",
-    "url": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/20 19:01",
-    "published_iso": "2026-12-20T19:01:44+09:00",
-    "sort_key": 1797760904.0,
-    "excerpt": "Plus: Surprise days off and a co-worker who throws herself a party.",
-    "matched": [],
-    "analysis": {
-     "summary": "직장 생활 상담 칼럼.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   },
-   {
-    "id": "4c839b1315",
-    "title": "Iran bans sale of GTA 6 over violence and nudity",
-    "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/20 18:37",
-    "published_iso": "2026-12-20T18:37:08+09:00",
-    "sort_key": 1797759428.0,
-    "excerpt": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-    "matched": [],
-    "analysis": {
-     "summary": "이란이 폭력성·선정성을 이유로 GTA6 판매를 금지했다.",
-     "impact": "시장 영향은 제한적",
-     "affected": "테이크투(TTWO)"
-    }
-   },
-   {
-    "id": "75b354342b",
-    "title": "I asked an AI bot to make my phone calls. Here's what happened",
-    "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/20 09:40",
-    "published_iso": "2026-12-20T09:40:33+09:00",
-    "sort_key": 1797727233.0,
-    "excerpt": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-    "matched": [],
-    "analysis": {
-     "summary": "AI 봇에게 전화 통화를 맡겨 본 체험기.",
-     "impact": "시장 영향은 제한적",
-     "affected": "해당 없음"
-    }
-   }
   ],
-  "국내 정책당국": [
-   {
-    "id": "b47d773b01",
-    "title": "[보도참고] 양극화 완화 국민 정책제안 공모 실시중",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080278",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/21 09:00",
-    "published_iso": "2026-12-21T09:00:00+09:00",
-    "sort_key": 1797811200.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "4bb2015296",
-    "title": "디지털자산 과세 민관합동 워킹그룹 출범",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080275",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/21 09:00",
-    "published_iso": "2026-12-21T09:00:00+09:00",
-    "sort_key": 1797811200.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "4967081871",
-    "title": "제7차 범부처 EDCF 사업심의위원회 개최",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080276",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/21 09:00",
-    "published_iso": "2026-12-21T09:00:00+09:00",
-    "sort_key": 1797811200.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "c5566b825c",
-    "title": "중소기업기술마켓 도약 한마당 개최",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080292",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/21 09:00",
-    "published_iso": "2026-12-21T09:00:00+09:00",
-    "sort_key": 1797811200.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "0177531464",
-    "title": "경제현안간담회 개최",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080279",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/20 18:51",
-    "published_iso": "2026-12-20T18:51:08+09:00",
-    "sort_key": 1797760268.0,
-    "excerpt": "",
-    "matched": []
-   }
+  "news": [
+    {
+      "id": "4eb89d0245",
+      "title": "천안·아산·서산·당진 8.36㎢, 경제자유구역 됐다",
+      "url": "https://www.yna.co.kr/view/AKR20261221133200063",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 16:20",
+      "published_iso": "2026-12-21T16:20:36+09:00",
+      "sort_key": 1797837636.0,
+      "excerpt": "(홍성=연합뉴스) 정윤덕 기자 = 충남 천안·아산·서산·당진이 경제자유구역으로 지정돼, 글로벌 첨단산업 투자 유치와 미래 성장동력 확보를 위한 ...",
+      "matched": [],
+      "analysis": {
+        "summary": "충남 천안·아산·서산·당진 8.36㎢가 경제자유구역으로 지정됐다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "지역 산업단지"
+      }
+    },
+    {
+      "id": "1f8c532208",
+      "title": "천안 동천안산단, 충남경제자유구역 지정…2029년 준공 목표",
+      "url": "https://www.yna.co.kr/view/AKR20261221132800063",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 16:12",
+      "published_iso": "2026-12-21T16:12:38+09:00",
+      "sort_key": 1797837158.0,
+      "excerpt": "(천안=연합뉴스) 유의주 기자 = 충남 천안시는 동남구 수신면 해정리 일대에서 조성을 추진 중인 동천안 일반산업단지가 산업통상부로부터 충남경제자...",
+      "matched": [],
+      "analysis": {
+        "summary": "천안 동천안산단이 충남경제자유구역에 포함돼 2029년 준공을 목표로 한다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "d4196003c1",
+      "title": "양대노총 국회 '초광역특구 특위' 가동에 반발…\"입법 중단하라\"",
+      "url": "https://www.yna.co.kr/view/AKR20261221129100530",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 16:11",
+      "published_iso": "2026-12-21T16:11:31+09:00",
+      "sort_key": 1797837091.0,
+      "excerpt": "(서울=연합뉴스) 한혜원 기자 = 양대 노총은 21일 국회 초광역특구 특별위원회가 첫 회의를 예고하자 사회적 대화가 진행중인 상황에서 입법을 강...",
+      "matched": [],
+      "analysis": {
+        "summary": "양대 노총이 국회 초광역특구 특위 가동에 반발하며 입법 중단을 요구했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "3009f81e5a",
+      "title": "\"쿠팡 와우멤버십·이츠 무료배달 결합, 끼워팔기 단정 어려워\"",
+      "url": "https://www.yna.co.kr/view/AKR20261221124000030",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 16:05",
+      "published_iso": "2026-12-21T16:05:58+09:00",
+      "sort_key": 1797836758.0,
+      "excerpt": "(서울=연합뉴스) 조민정 기자 = 공정거래위원회가 쿠팡의 와우 멤버십과 쿠팡이츠 무료 배달 혜택 결합을 끼워 팔기로 보고 제재를 추진하는 가운데...",
+      "matched": [],
+      "analysis": {
+        "summary": "쿠팡 와우멤버십과 쿠팡이츠 무료배달 결합을 '끼워팔기'로 단정하기 어렵다는 의견.",
+        "impact": "시장 영향은 제한적. 공정위 제재 논란.",
+        "affected": "쿠팡(CPNG)"
+      }
+    },
+    {
+      "id": "4b0297fce2",
+      "title": "[인사] 국세청",
+      "url": "https://www.yna.co.kr/view/AKR20261221130300002",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 16:05",
+      "published_iso": "2026-12-21T16:05:33+09:00",
+      "sort_key": 1797836733.0,
+      "excerpt": "◇ 서기관 승진",
+      "matched": [],
+      "analysis": {
+        "summary": "국세청 인사.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "8b14fc9b05",
+      "title": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원",
+      "url": "https://www.yna.co.kr/view/AKR20261221130000002",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 16:04",
+      "published_iso": "2026-12-21T16:04:51+09:00",
+      "sort_key": 1797836691.0,
+      "excerpt": "(서울=연합뉴스) 이도흔 기자 = 원/달러 환율이 21일 반도체 수출 호조와 국내 증시 반등에 힘입어 3거래일 연속 하락했다.",
+      "matched": [],
+      "analysis": {
+        "summary": "반도체 수출 호조와 증시 반등으로 원/달러 환율이 3거래일 연속 내려 1,332.4원에 마감했다.",
+        "impact": "시장 영향은 제한적. 원화 약세가 조금씩 풀리는 흐름.",
+        "affected": "원/달러 환율"
+      }
+    },
+    {
+      "id": "abc42ed728",
+      "title": "춘천시 공공형 배달앱 '땡겨요' 가입자 2년새 6배 증가",
+      "url": "https://www.yna.co.kr/view/AKR20261221129800062",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 16:01",
+      "published_iso": "2026-12-21T16:01:04+09:00",
+      "sort_key": 1797836464.0,
+      "excerpt": "(춘천=연합뉴스) 이상학 기자 = 강원 춘천시가 지원하는 공공형 배달앱 &apos;땡겨요&apos;의 가입자가 2년여만에 6배로 증가한 것으로 나타났다.",
+      "matched": [],
+      "analysis": {
+        "summary": "춘천시 공공 배달앱 '땡겨요' 가입자가 2년 새 6배로 늘었다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "배달앱"
+      }
+    },
+    {
+      "id": "11de69fb84",
+      "title": "올해 중소기업협동조합 대상에 한국주물공업협동조합",
+      "url": "https://www.yna.co.kr/view/AKR20261221085000030",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 16:00",
+      "published_iso": "2026-12-21T16:00:01+09:00",
+      "sort_key": 1797836401.0,
+      "excerpt": "(서울=연합뉴스) 구정모 기자 = 중소기업중앙회는 21일 서울 영등포구 여의도동 중앙회에서 &apos;2026 중소기업협동조합 대상 시상식&apos;을 열어 한국...",
+      "matched": [],
+      "analysis": {
+        "summary": "중소기업협동조합 대상에 한국주물공업협동조합이 뽑혔다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "873a6f848b",
+      "title": "놀유니버스 \"투자·유통·해외 판로까지\"…K공연 생태계 키운다",
+      "url": "https://www.hankyung.com/article/202612213034i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 15:43",
+      "published_iso": "2026-12-21T15:43:40+09:00",
+      "sort_key": 1797835420.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "놀유니버스가 K공연 생태계 지원에 나선다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "92c5361b66",
+      "title": "\"삼성전자, 하이닉스 역전\"…1년 만에 '파격 전망' 나왔다",
+      "url": "https://www.hankyung.com/article/202612213086g",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 15:26",
+      "published_iso": "2026-12-21T15:26:08+09:00",
+      "sort_key": 1797834368.0,
+      "excerpt": "",
+      "matched": [
+        "005930.KS",
+        "000660.KS"
+      ],
+      "analysis": {
+        "summary": "1년 만에 삼성전자가 SK하이닉스를 역전할 것이라는 전망이 나왔다.",
+        "impact": "시장 영향은 제한적. 증권가 전망 기사.",
+        "affected": "삼성전자, SK하이닉스"
+      }
+    },
+    {
+      "id": "e87eab7009",
+      "title": "[단독] 삼성, 내년 HBM4E용 D램 '월 16만장' 확충한다",
+      "url": "https://www.hankyung.com/article/202612212703i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 15:23",
+      "published_iso": "2026-12-21T15:23:01+09:00",
+      "sort_key": 1797834181.0,
+      "excerpt": "",
+      "matched": [
+        "000660.KS"
+      ],
+      "analysis": {
+        "summary": "삼성이 내년 HBM4E용 D램 생산을 월 16만 장 늘린다.",
+        "impact": "HBM 경쟁에서 삼성의 생산능력 확대가 본격화. 반도체 장비 수요와 SK하이닉스와의 점유율 경쟁에 영향.",
+        "affected": "삼성전자, SK하이닉스, 반도체 장비",
+        "important": true,
+        "important_tag": "산업·실적",
+        "why_important": "삼성전자가 내년 HBM4E용 D램을 월 16만 장 확충 — HBM 경쟁 본격화"
+      }
+    },
+    {
+      "id": "1d5342d557",
+      "title": "\"신년 운세 쪽지 들어있네\"…붉은 양 그려진 '이것'",
+      "url": "https://www.hankyung.com/article/202612213119g",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 15:18",
+      "published_iso": "2026-12-21T15:18:53+09:00",
+      "sort_key": 1797833933.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "붉은 양 해를 맞아 운세 쪽지를 넣은 상품.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "10927ed4b6",
+      "title": "\"월급날에도 빚 걱정\"…홈플러스 직원들의 '절박한 호소'",
+      "url": "https://www.hankyung.com/article/2026122130297",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 15:10",
+      "published_iso": "2026-12-21T15:10:38+09:00",
+      "sort_key": 1797833438.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "월급날에도 빚 걱정을 하는 홈플러스 직원들의 호소.",
+        "impact": "시장 영향은 제한적",
+        "affected": "홈플러스"
+      }
+    },
+    {
+      "id": "28b34c1302",
+      "title": "이찬진 \"금융사 해킹사고 반복 땐 제재…단종레 지금도 후회\"",
+      "url": "https://www.hankyung.com/article/2026122129606",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 15:00",
+      "published_iso": "2026-12-21T15:00:02+09:00",
+      "sort_key": 1797832802.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "금감원장이 금융사 해킹 사고가 반복되면 제재하겠다고 밝혔다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "금융사"
+      }
+    },
+    {
+      "id": "2b9e739e31",
+      "title": "코스맥스, 뷰티 이어 건기식도 수출 확대…엔비티·바이오 'K푸드 수출탑' 수상",
+      "url": "https://www.hankyung.com/article/202612212301g",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 14:54",
+      "published_iso": "2026-12-21T14:54:59+09:00",
+      "sort_key": 1797832499.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "코스맥스 계열사들이 건강기능식품 수출을 늘려 K푸드 수출탑을 받았다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "코스맥스"
+      }
+    },
+    {
+      "id": "f56edeb92e",
+      "title": "LS전선, 美 희토류 영구자석 공장 부지 확보…\"탈중국 공급망 구축\"",
+      "url": "https://www.hankyung.com/article/202612212883i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 14:20",
+      "published_iso": "2026-12-21T14:20:37+09:00",
+      "sort_key": 1797830437.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "LS전선이 미국에 희토류 영구자석 공장 부지를 확보해 탈중국 공급망을 만든다.",
+        "impact": "시장 영향은 제한적. 희토류 공급망 재편 흐름.",
+        "affected": "LS전선, 희토류"
+      }
+    },
+    {
+      "id": "960c35079b",
+      "title": "[게시판] 삼환기업, 건설현장 한파 대비 대표이사 현장점검",
+      "url": "https://www.yna.co.kr/view/AKR20261221048100003",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 10:07",
+      "published_iso": "2026-12-21T10:07:45+09:00",
+      "sort_key": 1797815265.0,
+      "excerpt": "▲ SM그룹 건설부문 계열사 삼환기업은 지난 18일 정환오 대표이사가 충남 천안시 세종-안성 7공구 고속도로 건설현장에서 &apos;혹한기 한랭질환 예방...",
+      "matched": [],
+      "analysis": {
+        "summary": "삼환기업 대표가 혹한기 건설현장을 점검했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "087c7021fb",
+      "title": "한투증권, 연금저축 투자 일임 서비스 '개인연금 MP랩' 출시",
+      "url": "https://www.yna.co.kr/view/AKR20261221047900008",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 10:07",
+      "published_iso": "2026-12-21T10:07:16+09:00",
+      "sort_key": 1797815236.0,
+      "excerpt": "(서울=연합뉴스) 조현영 기자 = 한국투자증권은 연금저축계좌 가입자를 위한 투자일임 서비스인 &apos;한국투자 개인연금 MP(자산배분 전략) 랩&apos;을 출...",
+      "matched": [],
+      "analysis": {
+        "summary": "한국투자증권이 연금저축 투자일임 서비스를 내놨다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "한국투자증권"
+      }
+    },
+    {
+      "id": "6c93f72288",
+      "title": "NH증권, 신설 AX 전략 총괄에 카카오페이증권 출신 영입",
+      "url": "https://www.yna.co.kr/view/AKR20261221045900008",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 10:04",
+      "published_iso": "2026-12-21T10:04:55+09:00",
+      "sort_key": 1797815095.0,
+      "excerpt": "(서울=연합뉴스) 김태종 기자 = NH투자증권[005940]은 전사 AI 전환(AX)을 가속화하고 디지털 경쟁력을 강화하기 위해 신설한 AX본부...",
+      "matched": [],
+      "analysis": {
+        "summary": "NH투자증권이 AI 전환 본부장에 카카오페이증권 출신을 영입했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "NH투자증권"
+      }
+    },
+    {
+      "id": "bad67d3e6f",
+      "title": "피지컬AI, 실험실 넘어 공장으로…정부, 내년 상용화 본격 지원",
+      "url": "https://www.yna.co.kr/view/AKR20261221029000017",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 10:00",
+      "published_iso": "2026-12-21T10:00:05+09:00",
+      "sort_key": 1797814805.0,
+      "excerpt": "(서울=연합뉴스) 권하영 기자 = 정부가 내년부터 피지컬 인공지능(AI) 기술개발 성과를 산업 현장 실증과 투자, 상용화로 연결하는 데 정책 역...",
+      "matched": [],
+      "analysis": {
+        "summary": "정부가 내년부터 피지컬 AI 상용화를 본격 지원한다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "로봇·AI"
+      }
+    },
+    {
+      "id": "144b4f53b4",
+      "title": "오세훈 \"한미동맹 마지막 골든타임 놓쳐…대통령 직접 설명해야\"",
+      "url": "https://www.yna.co.kr/view/AKR20261221041800004",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 09:58",
+      "published_iso": "2026-12-21T09:58:58+09:00",
+      "sort_key": 1797814738.0,
+      "excerpt": "(서울=연합뉴스) 김동규 기자 = 오세훈 서울시장은 21일 한미정상회담 결과와 관련해 &quot;한미동맹의 마지막 골든타임마저 흘려보냈다는 생각에 등골이...",
+      "matched": [],
+      "analysis": {
+        "summary": "오세훈 시장이 한미정상회담 결과를 두고 한미동맹의 골든타임을 놓쳤다며 대통령의 직접 설명을 요구했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "f6ecd60bc2",
+      "title": "소진공 \"올해 소상공인 기술개발 참여 412개사 매출 1천758억원\"",
+      "url": "https://www.yna.co.kr/view/AKR20261221018700030",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 09:55",
+      "published_iso": "2026-12-21T09:55:39+09:00",
+      "sort_key": 1797814539.0,
+      "excerpt": "(서울=연합뉴스) 구정모 기자 = 소상공인시장진흥공단은 올해 처음 시행한 소상공인 전용 기술 개발 지원 사업에 참여한 412개사가 약 1천758...",
+      "matched": [],
+      "analysis": {
+        "summary": "소상공인 기술 개발 지원 사업 참여 412곳이 매출 1,758억 원을 올렸다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "c5c2a883fa",
+      "title": "한은 노조 \"이익금 출연은 독립성 위협\"…지방 이전 땐 파업투표",
+      "url": "https://www.yna.co.kr/view/AKR20261221038800002",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 09:54",
+      "published_iso": "2026-12-21T09:54:22+09:00",
+      "sort_key": 1797814462.0,
+      "excerpt": "(서울=연합뉴스) 채새롬 이도흔 기자 = 정부가 최근 한국은행의 이익금을 서민금융 지원 재원으로 의무 출연하도록 하는 방안을 타진한 데 대해 한...",
+      "matched": [],
+      "analysis": {
+        "summary": "한은 노조가 이익금 출연은 독립성 위협이라며 지방 이전 시 파업 투표를 예고했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "3330ba5839",
+      "title": "[특징주] 철강주 약세…알래스카 LNG 불확실성에 中 가격 하락 겹쳐",
+      "url": "https://www.yna.co.kr/view/AKR20261221040700008",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 09:53",
+      "published_iso": "2026-12-21T09:53:14+09:00",
+      "sort_key": 1797814394.0,
+      "excerpt": "(서울=연합뉴스) 김유아 기자 = 국내 증시에서 철강주가 미국 알래스카 액화천연가스(LNG) 프로젝트 불확실성에 더해 중국의 철강 가격 하락 전...",
+      "matched": [],
+      "analysis": {
+        "summary": "알래스카 LNG 불확실성과 중국 철강값 하락으로 철강주가 약세다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "POSCO홀딩스 등 철강주"
+      }
+    },
+    {
+      "id": "c177107cb5",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/21 09:43",
+      "published_iso": "2026-12-21T09:43:14+09:00",
+      "sort_key": 1797813794.0,
+      "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "matched": [],
+      "analysis": {
+        "summary": "원치 않는 크리스마스 선물을 되파는 방법.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "6b9b56d5bf",
+      "title": "We're optimistic about the new Spanish government",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/21 09:27",
+      "published_iso": "2026-12-21T09:27:51+09:00",
+      "sort_key": 1797812871.0,
+      "excerpt": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "matched": [],
+      "analysis": {
+        "summary": "스페인 새 정부에 대한 기대와 우려.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "62d8c6930d",
+      "title": "이게 돈이 된다고?…대기업까지 뛰어든 '6조 시장' 정체 [트렌드+]",
+      "url": "https://www.hankyung.com/article/202612211676g",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 09:25",
+      "published_iso": "2026-12-21T09:25:38+09:00",
+      "sort_key": 1797812738.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "대기업까지 뛰어든 6조 원 시장을 다룬 트렌드 기사.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "7c67b119ca",
+      "title": "기아, 'CES 2027'서 PBV·로보틱스 등 미래 모빌리티 비전 제시",
+      "url": "https://www.hankyung.com/article/202612211966g",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 09:19",
+      "published_iso": "2026-12-21T09:19:02+09:00",
+      "sort_key": 1797812342.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "기아가 CES 2027에서 PBV·로보틱스 미래 모빌리티 비전을 제시한다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "기아"
+      }
+    },
+    {
+      "id": "9242bb4848",
+      "title": "\"미국서 한 달 내내 매일 완판\"…뚜레쥬르 샤인머스캣",
+      "url": "https://www.hankyung.com/article/202612211851g",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 09:06",
+      "published_iso": "2026-12-21T09:06:13+09:00",
+      "sort_key": 1797811573.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "뚜레쥬르 샤인머스캣 케이크가 미국에서 한 달 내내 완판됐다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "CJ푸드빌"
+      }
+    },
+    {
+      "id": "f33b172d65",
+      "title": "\"배달비 안 내서 좋았는데\"…쿠팡이츠 무료배달 뜻밖의 논란",
+      "url": "https://www.hankyung.com/article/202612201059i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 09:00",
+      "published_iso": "2026-12-21T09:00:05+09:00",
+      "sort_key": 1797811205.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "쿠팡이츠 무료배달을 둘러싼 논란.",
+        "impact": "시장 영향은 제한적",
+        "affected": "쿠팡"
+      }
+    },
+    {
+      "id": "b47d773b01",
+      "title": "[보도참고] 양극화 완화 국민 정책제안 공모 실시중",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080278",
+      "source": "재정경제부 보도자료",
+      "group": "국내 정책당국",
+      "lang": "ko",
+      "published_kst": "12/21 09:00",
+      "published_iso": "2026-12-21T09:00:00+09:00",
+      "sort_key": 1797811200.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "양극화 완화 정책 제안 공모(보도참고).",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "4bb2015296",
+      "title": "디지털자산 과세 민관합동 워킹그룹 출범",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080275",
+      "source": "재정경제부 보도자료",
+      "group": "국내 정책당국",
+      "lang": "ko",
+      "published_kst": "12/21 09:00",
+      "published_iso": "2026-12-21T09:00:00+09:00",
+      "sort_key": 1797811200.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "디지털자산 과세 민관합동 워킹그룹이 출범했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "가상자산"
+      }
+    },
+    {
+      "id": "4967081871",
+      "title": "제7차 범부처 EDCF 사업심의위원회 개최",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080276",
+      "source": "재정경제부 보도자료",
+      "group": "국내 정책당국",
+      "lang": "ko",
+      "published_kst": "12/21 09:00",
+      "published_iso": "2026-12-21T09:00:00+09:00",
+      "sort_key": 1797811200.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "제7차 범부처 EDCF 사업심의위원회 개최(보도자료).",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "c5566b825c",
+      "title": "중소기업기술마켓 도약 한마당 개최",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080292",
+      "source": "재정경제부 보도자료",
+      "group": "국내 정책당국",
+      "lang": "ko",
+      "published_kst": "12/21 09:00",
+      "published_iso": "2026-12-21T09:00:00+09:00",
+      "sort_key": 1797811200.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "중소기업기술마켓 행사 개최(보도자료).",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "5f45e8a61a",
+      "title": "[밤 사이 해외 뉴스 영상] 올해 손실만 450억달러…오픈AI '빨간불'",
+      "url": "https://www.hankyung.com/article/202612211729i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 08:14",
+      "published_iso": "2026-12-21T08:14:47+09:00",
+      "sort_key": 1797808487.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "밤사이 해외 뉴스 영상: 올해 손실만 450억 달러, 오픈AI에 '빨간불'.",
+        "impact": "시장 영향은 제한적. 아래 AI 업체 부도 위기 기사와 같은 흐름.",
+        "affected": "AI 업종"
+      }
+    },
+    {
+      "id": "0ca2378fa1",
+      "title": "[밤 사이 해외 뉴스] 美 AI 20% 쥔 공룡마저 '부도 위기'",
+      "url": "https://www.hankyung.com/article/202612211674i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 08:05",
+      "published_iso": "2026-12-21T08:05:24+09:00",
+      "sort_key": 1797807924.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "밤사이 해외 뉴스: 미국 AI의 20%를 쥔 대형 업체가 부도 위기에 놓였다는 보도.",
+        "impact": "AI 인프라를 빚으로 키운 대형 업체의 부실 위험이 커지면 AI 투자 사이클 전체와 관련 채권·주식에 충격이 될 수 있다. 제목만 있어 업체명과 규모는 확인 필요.",
+        "affected": "AI 인프라, 엔비디아, 하이일드 채권, 데이터센터",
+        "important": true,
+        "important_tag": "산업·실적",
+        "why_important": "미국 AI 시장 20%를 가진 대형 업체 부도 위기 보도 — AI 인프라 부채 위험이 현실화되는 신호"
+      }
+    },
+    {
+      "id": "e8e1396e10",
+      "title": "호텔 침대까지 싹 빼더니…SK하이닉스 면접장 대체 어떻길래",
+      "url": "https://www.hankyung.com/article/2026122116367",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 07:44",
+      "published_iso": "2026-12-21T07:44:40+09:00",
+      "sort_key": 1797806680.0,
+      "excerpt": "",
+      "matched": [
+        "000660.KS"
+      ],
+      "analysis": {
+        "summary": "SK하이닉스 면접장 운영 방식을 다룬 기사.",
+        "impact": "시장 영향은 제한적",
+        "affected": "SK하이닉스"
+      }
+    },
+    {
+      "id": "11044b50f2",
+      "title": "중소·중견기업 AI전환 방향은…\"현업이 직접 업무 바꿔야\"",
+      "url": "https://www.yna.co.kr/view/AKR20261220036600003",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 07:30",
+      "published_iso": "2026-12-21T07:30:00+09:00",
+      "sort_key": 1797805800.0,
+      "excerpt": "(서울=연합뉴스) 조성흠 기자 = 대한상공회의소는 21일 서울 중구 상의회관에서 중견·중소기업들의 인공지능(AI) 전환 방향을 모색하고자 &apos;대한...",
+      "matched": [],
+      "analysis": {
+        "summary": "대한상의가 중소·중견기업 AI 전환 방향을 논의하는 행사를 열었다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "ed6a219dc4",
+      "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+      "url": "https://www.yna.co.kr/view/AKR20261221008300011",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 07:30",
+      "published_iso": "2026-12-21T07:30:00+09:00",
+      "sort_key": 1797805800.0,
+      "excerpt": "■ 美국방수권법 65년만에 연내처리 사실상 무산…주한미군감축 견제 공백",
+      "matched": [],
+      "analysis": {
+        "summary": "연합뉴스 07:30 헤드라인 모음. 미 국방수권법 연내 처리 무산 등.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "afa1b9577a",
+      "title": "정부 \"통폐합 공공기관 직원에 2년간 480만원 특별수당\"",
+      "url": "https://www.yna.co.kr/view/AKR20261221009800002",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 07:25",
+      "published_iso": "2026-12-21T07:25:03+09:00",
+      "sort_key": 1797805503.0,
+      "excerpt": "(세종=연합뉴스) 이대희 기자 = 정부가 공공기관 통폐합에 속도를 내기 위해 협조하는 대상 기관 직원에게 매달 20만원의 특별수당을 주기로 했다...",
+      "matched": [],
+      "analysis": {
+        "summary": "정부가 통폐합 공공기관 직원에게 2년간 월 20만 원 특별수당을 준다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "380deebc45",
+      "title": "GMO 완전 표시제 열흘 앞으로…식품업계는 '분주'",
+      "url": "https://www.yna.co.kr/view/AKR20261218109600017",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 07:01",
+      "published_iso": "2026-12-21T07:01:01+09:00",
+      "sort_key": 1797804061.0,
+      "excerpt": "(서울=연합뉴스) 신선미 기자 = 오는 31일부터 유전자변형 재료로 만든 간장과 식용유 등에 &apos;유전자변형식품(GMO)&apos; 표시가 의무화된다.",
+      "matched": [],
+      "analysis": {
+        "summary": "31일부터 GMO 원료 간장·식용유 등에 GMO 표시가 의무화된다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "식품"
+      }
+    },
+    {
+      "id": "2417730ef7",
+      "title": "도로 건너 주차장도 사옥 부속토지…호텔신라 세금 3천만원 취소",
+      "url": "https://www.yna.co.kr/view/AKR20261218126600004",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 07:00",
+      "published_iso": "2026-12-21T07:00:05+09:00",
+      "sort_key": 1797804005.0,
+      "excerpt": "(서울=연합뉴스) 오보람 기자 = 사옥과 주차장이 도로로 분리돼 있고 소유주도 다르더라도 고객과 직원이 이용하는 주차장이라면 재산세 부과 시 사...",
+      "matched": [],
+      "analysis": {
+        "summary": "법원이 도로 건너 주차장도 사옥 부속토지로 봐 호텔신라 재산세 3천만 원 부과를 취소했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "호텔신라"
+      }
+    },
+    {
+      "id": "d07b4abc8a",
+      "title": "[단독] 스타벅스 '서울 하늘' 사들인다…신동우 대표의 승부수",
+      "url": "https://www.hankyung.com/article/202611222645i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 07:00",
+      "published_iso": "2026-12-21T07:00:01+09:00",
+      "sort_key": 1797804001.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "스타벅스코리아가 서울 고층 공간을 사들이는 전략을 편다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "SCK컴퍼니"
+      }
+    },
+    {
+      "id": "1da1dedb25",
+      "title": "고금리·내수한파에 멍드는 자영업…대출 연체액 45% 급증",
+      "url": "https://www.yna.co.kr/view/AKR20261220046900002",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 06:36",
+      "published_iso": "2026-12-21T06:36:01+09:00",
+      "sort_key": 1797802561.0,
+      "excerpt": "(서울=연합뉴스) 채새롬 기자 = 고금리 장기화와 내수 부진으로 자영업자들의 채무 상환 부담이 커지면서 5대 은행의 개인사업자 대출 연체액이 올...",
+      "matched": [],
+      "analysis": {
+        "summary": "고금리·내수 부진으로 5대 은행 개인사업자 대출 연체액이 올해 45% 급증했다.",
+        "impact": "자영업 부실이 커지며 은행 건전성 악화 흐름(중소기업 연체율 3.5배, 부실징후기업 17년 최다)이 이어지고 있다.",
+        "affected": "은행주, 자영업, 내수",
+        "important": true,
+        "important_tag": "산업·실적",
+        "why_important": "자영업자 대출 연체액 45% 급증 — 고금리·내수 부진이 은행 건전성으로 번지는 흐름"
+      }
+    },
+    {
+      "id": "3004faa4f6",
+      "title": "젠틀몬스터 AI안경 써보니…'통역' 편리·'도보 길안내' 제한",
+      "url": "https://www.yna.co.kr/view/AKR20261220042000030",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 06:33",
+      "published_iso": "2026-12-21T06:33:00+09:00",
+      "sort_key": 1797802380.0,
+      "excerpt": "(서울=연합뉴스) 이상서 기자 = &quot;저는 중국인이고 지금 한국 여행을 왔습니다. 잠시 후 성수역에 갑니다.&quot;",
+      "matched": [],
+      "analysis": {
+        "summary": "젠틀몬스터 AI 안경 체험기: 통역은 편리하지만 길 안내는 제한적.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "4d8adcbf86",
+      "title": "'무상원조 통합' 시험대 오른 3년 차 K-ODA…코이카에 쏠리는 눈",
+      "url": "https://www.yna.co.kr/view/AKR20261220041800371",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 06:30",
+      "published_iso": "2026-12-21T06:30:01+09:00",
+      "sort_key": 1797802201.0,
+      "excerpt": "(서울=연합뉴스) 성도현 기자 = 이재명 정부가 내년 집권 3년 차를 앞두고 국익과 상생을 앞세운 한국 공적개발원조(ODA) 체질 개선에 속도를...",
+      "matched": [],
+      "analysis": {
+        "summary": "무상원조 통합 시험대에 오른 K-ODA와 코이카.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "d9a2331517",
+      "title": "\"아이유가 입어도 안 사요\"…톱스타 등산복 광고 사라지는 이유 [강윤지의 유통체크인]",
+      "url": "https://www.hankyung.com/article/202612189002i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/21 06:00",
+      "published_iso": "2026-12-21T06:00:03+09:00",
+      "sort_key": 1797800403.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "톱스타 등산복 광고가 사라지는 이유.",
+        "impact": "시장 영향은 제한적",
+        "affected": "아웃도어 의류"
+      }
+    },
+    {
+      "id": "1d0c9ccc9c",
+      "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+      "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/21 05:59",
+      "published_iso": "2026-12-21T05:59:44+09:00",
+      "sort_key": 1797800384.0,
+      "excerpt": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+      "matched": [],
+      "analysis": {
+        "summary": "베네수엘라 억만장자와의 이례적 거래로 트럼프가 베네수엘라 석유에 대한 통제력에 다가섰다.",
+        "impact": "시장 영향은 제한적. 장기적으로 원유 공급 구도에 변수.",
+        "affected": "원유"
+      }
+    },
+    {
+      "id": "44f0f6e11a",
+      "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
+      "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/21 05:34",
+      "published_iso": "2026-12-21T05:34:37+09:00",
+      "sort_key": 1797798877.0,
+      "excerpt": "Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.",
+      "matched": [],
+      "analysis": {
+        "summary": "뉴욕 주지사가 안전 문제로 플러그인 태양광 법안에 거부권을 행사했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "태양광"
+      }
+    },
+    {
+      "id": "4a76022e19",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/21 05:05",
+      "published_iso": "2026-12-21T05:05:13+09:00",
+      "sort_key": 1797797113.0,
+      "excerpt": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "matched": [],
+      "analysis": {
+        "summary": "'듄스데이' 효과로 미국 주말 박스오피스가 4억 6,500만 달러로 기록을 세웠다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "디즈니, 워너브러더스"
+      }
+    },
+    {
+      "id": "189fb95932",
+      "title": "Cancer Research Has Been Disrupted Under Trump",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/21 03:38",
+      "published_iso": "2026-12-21T03:38:26+09:00",
+      "sort_key": 1797791906.0,
+      "excerpt": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+      "matched": [],
+      "analysis": {
+        "summary": "트럼프 정부의 과학 예산 개편으로 미국 국립암연구소 연구가 차질을 빚고 있다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "바이오"
+      }
+    },
+    {
+      "id": "3ae5f63962",
+      "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+      "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/20 23:15",
+      "published_iso": "2026-12-20T23:15:01+09:00",
+      "sort_key": 1797776101.0,
+      "excerpt": "As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
+      "matched": [],
+      "analysis": {
+        "summary": "식품보조(SNAP) 삭감 뒤 손님을 도와 온 식료품점 주인도 어려워졌다.",
+        "impact": "시장 영향은 제한적. 저소득층 소비 위축 사례.",
+        "affected": "미국 할인 소매"
+      }
+    },
+    {
+      "id": "1258c3ac48",
+      "title": "뚜레쥬르 케이크 선물했는데…\"기프티콘은 돈 더 내라고?\"",
+      "url": "https://www.hankyung.com/article/2026122014467",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/20 21:23",
+      "published_iso": "2026-12-20T21:23:14+09:00",
+      "sort_key": 1797769394.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "뚜레쥬르 기프티콘 케이크 추가 요금 논란.",
+        "impact": "시장 영향은 제한적",
+        "affected": "CJ푸드빌"
+      }
+    },
+    {
+      "id": "ff0f2c32ce",
+      "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+      "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/20 21:13",
+      "published_iso": "2026-12-20T21:13:04+09:00",
+      "sort_key": 1797768784.0,
+      "excerpt": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
+      "matched": [],
+      "analysis": {
+        "summary": "55세 이상 조기 퇴직자의 노후 자금 타격.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "a5eb8f6c9d",
+      "title": "서울 여성 커트비 2만4500원…5년 새 35% 올랐다 [프라이스&]",
+      "url": "https://www.hankyung.com/article/202612201437i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/20 20:55",
+      "published_iso": "2026-12-20T20:55:22+09:00",
+      "sort_key": 1797767722.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "서울 여성 커트비가 2만 4,500원으로 5년 새 35% 올랐다.",
+        "impact": "시장 영향은 제한적. 서비스 물가 상승 사례.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "ee4c740f53",
+      "title": "Do My Colleagues Want to Ruin My Health?",
+      "url": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/20 19:01",
+      "published_iso": "2026-12-20T19:01:44+09:00",
+      "sort_key": 1797760904.0,
+      "excerpt": "Plus: Surprise days off and a co-worker who throws herself a party.",
+      "matched": [],
+      "analysis": {
+        "summary": "직장 생활 상담 칼럼.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "0177531464",
+      "title": "경제현안간담회 개최",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080279",
+      "source": "재정경제부 보도자료",
+      "group": "국내 정책당국",
+      "lang": "ko",
+      "published_kst": "12/20 18:51",
+      "published_iso": "2026-12-20T18:51:08+09:00",
+      "sort_key": 1797760268.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "경제현안간담회 개최(보도자료).",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "4c839b1315",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/20 18:37",
+      "published_iso": "2026-12-20T18:37:08+09:00",
+      "sort_key": 1797759428.0,
+      "excerpt": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "matched": [],
+      "analysis": {
+        "summary": "이란이 폭력성·선정성을 이유로 GTA6 판매를 금지했다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "테이크투(TTWO)"
+      }
+    },
+    {
+      "id": "766ddc14a7",
+      "title": "비대면진료 횟수 제한 풀고, 연 1회 '한달치 처방' 허용",
+      "url": "https://www.hankyung.com/article/2026122012341",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/20 18:30",
+      "published_iso": "2026-12-20T18:30:12+09:00",
+      "sort_key": 1797759012.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "비대면 진료 횟수 제한이 풀리고 연 1회 한 달치 처방이 허용된다.",
+        "impact": "시장 영향은 제한적",
+        "affected": "원격의료 관련주"
+      }
+    },
+    {
+      "id": "9736a933e7",
+      "title": "\"차라리 일본 간다\"…한국행 기다리던 외국인들 '돌변' 무슨 일이",
+      "url": "https://www.hankyung.com/article/2026122012981",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/20 18:28",
+      "published_iso": "2026-12-20T18:28:25+09:00",
+      "sort_key": 1797758905.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "한국행을 기다리던 외국인 관광객들이 일본으로 발길을 돌린다는 기사.",
+        "impact": "시장 영향은 제한적",
+        "affected": "여행·면세"
+      }
+    },
+    {
+      "id": "7f58f52783",
+      "title": "이 대통령, 한은 이전 공식화…\"지방서도 독립적 업무 가능\"",
+      "url": "https://www.hankyung.com/article/2026122012991",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/20 18:27",
+      "published_iso": "2026-12-20T18:27:47+09:00",
+      "sort_key": 1797758867.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "이재명 대통령이 한은 본점 지방 이전을 공식화하며 지방에서도 독립적 업무가 가능하다고 말했다.",
+        "impact": "중앙은행 독립성 논란이 커지면 원화와 국채 시장 신뢰에 부담이 될 수 있다. 당장의 통화정책 영향은 제한적.",
+        "affected": "원화, 국고채",
+        "important": true,
+        "important_tag": "거시경제",
+        "why_important": "대통령이 한은 본점 지방 이전 공식화 — 중앙은행 독립성 논란과 원화 신뢰 변수"
+      }
+    },
+    {
+      "id": "814e494544",
+      "title": "내년 실손보험료 8~9% 뛸듯…4세대 상품은 두자릿수 전망",
+      "url": "https://www.hankyung.com/article/2026122013001",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/20 18:27",
+      "published_iso": "2026-12-20T18:27:39+09:00",
+      "sort_key": 1797758859.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "내년 실손보험료가 8~9% 오르고 4세대 상품은 두 자릿수 인상이 예상된다(같은 내용).",
+        "impact": "시장 영향은 제한적",
+        "affected": "보험주"
+      }
+    },
+    {
+      "id": "75b354342b",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/20 09:40",
+      "published_iso": "2026-12-20T09:40:33+09:00",
+      "sort_key": 1797727233.0,
+      "excerpt": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "matched": [],
+      "analysis": {
+        "summary": "AI 봇에게 전화 통화를 맡겨 본 체험기.",
+        "impact": "시장 영향은 제한적",
+        "affected": "해당 없음"
+      }
+    }
+  ],
+  "news_groups": {
+    "국내 경제언론": [
+      {
+        "id": "4eb89d0245",
+        "title": "천안·아산·서산·당진 8.36㎢, 경제자유구역 됐다",
+        "url": "https://www.yna.co.kr/view/AKR20261221133200063",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 16:20",
+        "published_iso": "2026-12-21T16:20:36+09:00",
+        "sort_key": 1797837636.0,
+        "excerpt": "(홍성=연합뉴스) 정윤덕 기자 = 충남 천안·아산·서산·당진이 경제자유구역으로 지정돼, 글로벌 첨단산업 투자 유치와 미래 성장동력 확보를 위한 ...",
+        "matched": []
+      },
+      {
+        "id": "1f8c532208",
+        "title": "천안 동천안산단, 충남경제자유구역 지정…2029년 준공 목표",
+        "url": "https://www.yna.co.kr/view/AKR20261221132800063",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 16:12",
+        "published_iso": "2026-12-21T16:12:38+09:00",
+        "sort_key": 1797837158.0,
+        "excerpt": "(천안=연합뉴스) 유의주 기자 = 충남 천안시는 동남구 수신면 해정리 일대에서 조성을 추진 중인 동천안 일반산업단지가 산업통상부로부터 충남경제자...",
+        "matched": []
+      },
+      {
+        "id": "d4196003c1",
+        "title": "양대노총 국회 '초광역특구 특위' 가동에 반발…\"입법 중단하라\"",
+        "url": "https://www.yna.co.kr/view/AKR20261221129100530",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 16:11",
+        "published_iso": "2026-12-21T16:11:31+09:00",
+        "sort_key": 1797837091.0,
+        "excerpt": "(서울=연합뉴스) 한혜원 기자 = 양대 노총은 21일 국회 초광역특구 특별위원회가 첫 회의를 예고하자 사회적 대화가 진행중인 상황에서 입법을 강...",
+        "matched": []
+      },
+      {
+        "id": "3009f81e5a",
+        "title": "\"쿠팡 와우멤버십·이츠 무료배달 결합, 끼워팔기 단정 어려워\"",
+        "url": "https://www.yna.co.kr/view/AKR20261221124000030",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 16:05",
+        "published_iso": "2026-12-21T16:05:58+09:00",
+        "sort_key": 1797836758.0,
+        "excerpt": "(서울=연합뉴스) 조민정 기자 = 공정거래위원회가 쿠팡의 와우 멤버십과 쿠팡이츠 무료 배달 혜택 결합을 끼워 팔기로 보고 제재를 추진하는 가운데...",
+        "matched": []
+      },
+      {
+        "id": "4b0297fce2",
+        "title": "[인사] 국세청",
+        "url": "https://www.yna.co.kr/view/AKR20261221130300002",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 16:05",
+        "published_iso": "2026-12-21T16:05:33+09:00",
+        "sort_key": 1797836733.0,
+        "excerpt": "◇ 서기관 승진",
+        "matched": []
+      },
+      {
+        "id": "8b14fc9b05",
+        "title": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원",
+        "url": "https://www.yna.co.kr/view/AKR20261221130000002",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 16:04",
+        "published_iso": "2026-12-21T16:04:51+09:00",
+        "sort_key": 1797836691.0,
+        "excerpt": "(서울=연합뉴스) 이도흔 기자 = 원/달러 환율이 21일 반도체 수출 호조와 국내 증시 반등에 힘입어 3거래일 연속 하락했다.",
+        "matched": []
+      },
+      {
+        "id": "abc42ed728",
+        "title": "춘천시 공공형 배달앱 '땡겨요' 가입자 2년새 6배 증가",
+        "url": "https://www.yna.co.kr/view/AKR20261221129800062",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 16:01",
+        "published_iso": "2026-12-21T16:01:04+09:00",
+        "sort_key": 1797836464.0,
+        "excerpt": "(춘천=연합뉴스) 이상학 기자 = 강원 춘천시가 지원하는 공공형 배달앱 &apos;땡겨요&apos;의 가입자가 2년여만에 6배로 증가한 것으로 나타났다.",
+        "matched": []
+      },
+      {
+        "id": "11de69fb84",
+        "title": "올해 중소기업협동조합 대상에 한국주물공업협동조합",
+        "url": "https://www.yna.co.kr/view/AKR20261221085000030",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 16:00",
+        "published_iso": "2026-12-21T16:00:01+09:00",
+        "sort_key": 1797836401.0,
+        "excerpt": "(서울=연합뉴스) 구정모 기자 = 중소기업중앙회는 21일 서울 영등포구 여의도동 중앙회에서 &apos;2026 중소기업협동조합 대상 시상식&apos;을 열어 한국...",
+        "matched": []
+      },
+      {
+        "id": "873a6f848b",
+        "title": "놀유니버스 \"투자·유통·해외 판로까지\"…K공연 생태계 키운다",
+        "url": "https://www.hankyung.com/article/202612213034i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 15:43",
+        "published_iso": "2026-12-21T15:43:40+09:00",
+        "sort_key": 1797835420.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "92c5361b66",
+        "title": "\"삼성전자, 하이닉스 역전\"…1년 만에 '파격 전망' 나왔다",
+        "url": "https://www.hankyung.com/article/202612213086g",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 15:26",
+        "published_iso": "2026-12-21T15:26:08+09:00",
+        "sort_key": 1797834368.0,
+        "excerpt": "",
+        "matched": [
+          "005930.KS",
+          "000660.KS"
+        ]
+      },
+      {
+        "id": "e87eab7009",
+        "title": "[단독] 삼성, 내년 HBM4E용 D램 '월 16만장' 확충한다",
+        "url": "https://www.hankyung.com/article/202612212703i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 15:23",
+        "published_iso": "2026-12-21T15:23:01+09:00",
+        "sort_key": 1797834181.0,
+        "excerpt": "",
+        "matched": [
+          "000660.KS"
+        ]
+      },
+      {
+        "id": "1d5342d557",
+        "title": "\"신년 운세 쪽지 들어있네\"…붉은 양 그려진 '이것'",
+        "url": "https://www.hankyung.com/article/202612213119g",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 15:18",
+        "published_iso": "2026-12-21T15:18:53+09:00",
+        "sort_key": 1797833933.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "10927ed4b6",
+        "title": "\"월급날에도 빚 걱정\"…홈플러스 직원들의 '절박한 호소'",
+        "url": "https://www.hankyung.com/article/2026122130297",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 15:10",
+        "published_iso": "2026-12-21T15:10:38+09:00",
+        "sort_key": 1797833438.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "28b34c1302",
+        "title": "이찬진 \"금융사 해킹사고 반복 땐 제재…단종레 지금도 후회\"",
+        "url": "https://www.hankyung.com/article/2026122129606",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 15:00",
+        "published_iso": "2026-12-21T15:00:02+09:00",
+        "sort_key": 1797832802.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "2b9e739e31",
+        "title": "코스맥스, 뷰티 이어 건기식도 수출 확대…엔비티·바이오 'K푸드 수출탑' 수상",
+        "url": "https://www.hankyung.com/article/202612212301g",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 14:54",
+        "published_iso": "2026-12-21T14:54:59+09:00",
+        "sort_key": 1797832499.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "f56edeb92e",
+        "title": "LS전선, 美 희토류 영구자석 공장 부지 확보…\"탈중국 공급망 구축\"",
+        "url": "https://www.hankyung.com/article/202612212883i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 14:20",
+        "published_iso": "2026-12-21T14:20:37+09:00",
+        "sort_key": 1797830437.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "960c35079b",
+        "title": "[게시판] 삼환기업, 건설현장 한파 대비 대표이사 현장점검",
+        "url": "https://www.yna.co.kr/view/AKR20261221048100003",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 10:07",
+        "published_iso": "2026-12-21T10:07:45+09:00",
+        "sort_key": 1797815265.0,
+        "excerpt": "▲ SM그룹 건설부문 계열사 삼환기업은 지난 18일 정환오 대표이사가 충남 천안시 세종-안성 7공구 고속도로 건설현장에서 &apos;혹한기 한랭질환 예방...",
+        "matched": []
+      },
+      {
+        "id": "087c7021fb",
+        "title": "한투증권, 연금저축 투자 일임 서비스 '개인연금 MP랩' 출시",
+        "url": "https://www.yna.co.kr/view/AKR20261221047900008",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 10:07",
+        "published_iso": "2026-12-21T10:07:16+09:00",
+        "sort_key": 1797815236.0,
+        "excerpt": "(서울=연합뉴스) 조현영 기자 = 한국투자증권은 연금저축계좌 가입자를 위한 투자일임 서비스인 &apos;한국투자 개인연금 MP(자산배분 전략) 랩&apos;을 출...",
+        "matched": []
+      },
+      {
+        "id": "6c93f72288",
+        "title": "NH증권, 신설 AX 전략 총괄에 카카오페이증권 출신 영입",
+        "url": "https://www.yna.co.kr/view/AKR20261221045900008",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 10:04",
+        "published_iso": "2026-12-21T10:04:55+09:00",
+        "sort_key": 1797815095.0,
+        "excerpt": "(서울=연합뉴스) 김태종 기자 = NH투자증권[005940]은 전사 AI 전환(AX)을 가속화하고 디지털 경쟁력을 강화하기 위해 신설한 AX본부...",
+        "matched": []
+      },
+      {
+        "id": "bad67d3e6f",
+        "title": "피지컬AI, 실험실 넘어 공장으로…정부, 내년 상용화 본격 지원",
+        "url": "https://www.yna.co.kr/view/AKR20261221029000017",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 10:00",
+        "published_iso": "2026-12-21T10:00:05+09:00",
+        "sort_key": 1797814805.0,
+        "excerpt": "(서울=연합뉴스) 권하영 기자 = 정부가 내년부터 피지컬 인공지능(AI) 기술개발 성과를 산업 현장 실증과 투자, 상용화로 연결하는 데 정책 역...",
+        "matched": []
+      },
+      {
+        "id": "144b4f53b4",
+        "title": "오세훈 \"한미동맹 마지막 골든타임 놓쳐…대통령 직접 설명해야\"",
+        "url": "https://www.yna.co.kr/view/AKR20261221041800004",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 09:58",
+        "published_iso": "2026-12-21T09:58:58+09:00",
+        "sort_key": 1797814738.0,
+        "excerpt": "(서울=연합뉴스) 김동규 기자 = 오세훈 서울시장은 21일 한미정상회담 결과와 관련해 &quot;한미동맹의 마지막 골든타임마저 흘려보냈다는 생각에 등골이...",
+        "matched": []
+      },
+      {
+        "id": "f6ecd60bc2",
+        "title": "소진공 \"올해 소상공인 기술개발 참여 412개사 매출 1천758억원\"",
+        "url": "https://www.yna.co.kr/view/AKR20261221018700030",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 09:55",
+        "published_iso": "2026-12-21T09:55:39+09:00",
+        "sort_key": 1797814539.0,
+        "excerpt": "(서울=연합뉴스) 구정모 기자 = 소상공인시장진흥공단은 올해 처음 시행한 소상공인 전용 기술 개발 지원 사업에 참여한 412개사가 약 1천758...",
+        "matched": []
+      },
+      {
+        "id": "c5c2a883fa",
+        "title": "한은 노조 \"이익금 출연은 독립성 위협\"…지방 이전 땐 파업투표",
+        "url": "https://www.yna.co.kr/view/AKR20261221038800002",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 09:54",
+        "published_iso": "2026-12-21T09:54:22+09:00",
+        "sort_key": 1797814462.0,
+        "excerpt": "(서울=연합뉴스) 채새롬 이도흔 기자 = 정부가 최근 한국은행의 이익금을 서민금융 지원 재원으로 의무 출연하도록 하는 방안을 타진한 데 대해 한...",
+        "matched": []
+      },
+      {
+        "id": "3330ba5839",
+        "title": "[특징주] 철강주 약세…알래스카 LNG 불확실성에 中 가격 하락 겹쳐",
+        "url": "https://www.yna.co.kr/view/AKR20261221040700008",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 09:53",
+        "published_iso": "2026-12-21T09:53:14+09:00",
+        "sort_key": 1797814394.0,
+        "excerpt": "(서울=연합뉴스) 김유아 기자 = 국내 증시에서 철강주가 미국 알래스카 액화천연가스(LNG) 프로젝트 불확실성에 더해 중국의 철강 가격 하락 전...",
+        "matched": []
+      },
+      {
+        "id": "62d8c6930d",
+        "title": "이게 돈이 된다고?…대기업까지 뛰어든 '6조 시장' 정체 [트렌드+]",
+        "url": "https://www.hankyung.com/article/202612211676g",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 09:25",
+        "published_iso": "2026-12-21T09:25:38+09:00",
+        "sort_key": 1797812738.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "7c67b119ca",
+        "title": "기아, 'CES 2027'서 PBV·로보틱스 등 미래 모빌리티 비전 제시",
+        "url": "https://www.hankyung.com/article/202612211966g",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 09:19",
+        "published_iso": "2026-12-21T09:19:02+09:00",
+        "sort_key": 1797812342.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "9242bb4848",
+        "title": "\"미국서 한 달 내내 매일 완판\"…뚜레쥬르 샤인머스캣",
+        "url": "https://www.hankyung.com/article/202612211851g",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 09:06",
+        "published_iso": "2026-12-21T09:06:13+09:00",
+        "sort_key": 1797811573.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "f33b172d65",
+        "title": "\"배달비 안 내서 좋았는데\"…쿠팡이츠 무료배달 뜻밖의 논란",
+        "url": "https://www.hankyung.com/article/202612201059i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 09:00",
+        "published_iso": "2026-12-21T09:00:05+09:00",
+        "sort_key": 1797811205.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "5f45e8a61a",
+        "title": "[밤 사이 해외 뉴스 영상] 올해 손실만 450억달러…오픈AI '빨간불'",
+        "url": "https://www.hankyung.com/article/202612211729i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 08:14",
+        "published_iso": "2026-12-21T08:14:47+09:00",
+        "sort_key": 1797808487.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "0ca2378fa1",
+        "title": "[밤 사이 해외 뉴스] 美 AI 20% 쥔 공룡마저 '부도 위기'",
+        "url": "https://www.hankyung.com/article/202612211674i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 08:05",
+        "published_iso": "2026-12-21T08:05:24+09:00",
+        "sort_key": 1797807924.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "e8e1396e10",
+        "title": "호텔 침대까지 싹 빼더니…SK하이닉스 면접장 대체 어떻길래",
+        "url": "https://www.hankyung.com/article/2026122116367",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 07:44",
+        "published_iso": "2026-12-21T07:44:40+09:00",
+        "sort_key": 1797806680.0,
+        "excerpt": "",
+        "matched": [
+          "000660.KS"
+        ]
+      },
+      {
+        "id": "11044b50f2",
+        "title": "중소·중견기업 AI전환 방향은…\"현업이 직접 업무 바꿔야\"",
+        "url": "https://www.yna.co.kr/view/AKR20261220036600003",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 07:30",
+        "published_iso": "2026-12-21T07:30:00+09:00",
+        "sort_key": 1797805800.0,
+        "excerpt": "(서울=연합뉴스) 조성흠 기자 = 대한상공회의소는 21일 서울 중구 상의회관에서 중견·중소기업들의 인공지능(AI) 전환 방향을 모색하고자 &apos;대한...",
+        "matched": [],
+        "analysis": {
+          "summary": "대한상의가 중소·중견기업 AI 전환 방향을 논의하는 행사를 열었다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "ed6a219dc4",
+        "title": "[연합뉴스 이 시각 헤드라인] - 07:30",
+        "url": "https://www.yna.co.kr/view/AKR20261221008300011",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 07:30",
+        "published_iso": "2026-12-21T07:30:00+09:00",
+        "sort_key": 1797805800.0,
+        "excerpt": "■ 美국방수권법 65년만에 연내처리 사실상 무산…주한미군감축 견제 공백",
+        "matched": [],
+        "analysis": {
+          "summary": "연합뉴스 07:30 헤드라인 모음. 미 국방수권법 연내 처리 무산 등.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "afa1b9577a",
+        "title": "정부 \"통폐합 공공기관 직원에 2년간 480만원 특별수당\"",
+        "url": "https://www.yna.co.kr/view/AKR20261221009800002",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 07:25",
+        "published_iso": "2026-12-21T07:25:03+09:00",
+        "sort_key": 1797805503.0,
+        "excerpt": "(세종=연합뉴스) 이대희 기자 = 정부가 공공기관 통폐합에 속도를 내기 위해 협조하는 대상 기관 직원에게 매달 20만원의 특별수당을 주기로 했다...",
+        "matched": [],
+        "analysis": {
+          "summary": "정부가 통폐합 공공기관 직원에게 2년간 월 20만 원 특별수당을 준다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "380deebc45",
+        "title": "GMO 완전 표시제 열흘 앞으로…식품업계는 '분주'",
+        "url": "https://www.yna.co.kr/view/AKR20261218109600017",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 07:01",
+        "published_iso": "2026-12-21T07:01:01+09:00",
+        "sort_key": 1797804061.0,
+        "excerpt": "(서울=연합뉴스) 신선미 기자 = 오는 31일부터 유전자변형 재료로 만든 간장과 식용유 등에 &apos;유전자변형식품(GMO)&apos; 표시가 의무화된다.",
+        "matched": [],
+        "analysis": {
+          "summary": "31일부터 GMO 원료 간장·식용유 등에 GMO 표시가 의무화된다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "식품"
+        }
+      },
+      {
+        "id": "2417730ef7",
+        "title": "도로 건너 주차장도 사옥 부속토지…호텔신라 세금 3천만원 취소",
+        "url": "https://www.yna.co.kr/view/AKR20261218126600004",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 07:00",
+        "published_iso": "2026-12-21T07:00:05+09:00",
+        "sort_key": 1797804005.0,
+        "excerpt": "(서울=연합뉴스) 오보람 기자 = 사옥과 주차장이 도로로 분리돼 있고 소유주도 다르더라도 고객과 직원이 이용하는 주차장이라면 재산세 부과 시 사...",
+        "matched": [],
+        "analysis": {
+          "summary": "법원이 도로 건너 주차장도 사옥 부속토지로 봐 호텔신라 재산세 3천만 원 부과를 취소했다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "호텔신라"
+        }
+      },
+      {
+        "id": "d07b4abc8a",
+        "title": "[단독] 스타벅스 '서울 하늘' 사들인다…신동우 대표의 승부수",
+        "url": "https://www.hankyung.com/article/202611222645i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 07:00",
+        "published_iso": "2026-12-21T07:00:01+09:00",
+        "sort_key": 1797804001.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "스타벅스코리아가 서울 고층 공간을 사들이는 전략을 편다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "SCK컴퍼니"
+        }
+      },
+      {
+        "id": "1da1dedb25",
+        "title": "고금리·내수한파에 멍드는 자영업…대출 연체액 45% 급증",
+        "url": "https://www.yna.co.kr/view/AKR20261220046900002",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 06:36",
+        "published_iso": "2026-12-21T06:36:01+09:00",
+        "sort_key": 1797802561.0,
+        "excerpt": "(서울=연합뉴스) 채새롬 기자 = 고금리 장기화와 내수 부진으로 자영업자들의 채무 상환 부담이 커지면서 5대 은행의 개인사업자 대출 연체액이 올...",
+        "matched": [],
+        "analysis": {
+          "summary": "고금리·내수 부진으로 5대 은행 개인사업자 대출 연체액이 올해 45% 급증했다.",
+          "impact": "자영업 부실이 커지며 은행 건전성 악화 흐름(중소기업 연체율 3.5배, 부실징후기업 17년 최다)이 이어지고 있다.",
+          "affected": "은행주, 자영업, 내수",
+          "important": true,
+          "important_tag": "산업·실적",
+          "why_important": "자영업자 대출 연체액 45% 급증 — 고금리·내수 부진이 은행 건전성으로 번지는 흐름"
+        }
+      },
+      {
+        "id": "3004faa4f6",
+        "title": "젠틀몬스터 AI안경 써보니…'통역' 편리·'도보 길안내' 제한",
+        "url": "https://www.yna.co.kr/view/AKR20261220042000030",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 06:33",
+        "published_iso": "2026-12-21T06:33:00+09:00",
+        "sort_key": 1797802380.0,
+        "excerpt": "(서울=연합뉴스) 이상서 기자 = &quot;저는 중국인이고 지금 한국 여행을 왔습니다. 잠시 후 성수역에 갑니다.&quot;",
+        "matched": [],
+        "analysis": {
+          "summary": "젠틀몬스터 AI 안경 체험기: 통역은 편리하지만 길 안내는 제한적.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "4d8adcbf86",
+        "title": "'무상원조 통합' 시험대 오른 3년 차 K-ODA…코이카에 쏠리는 눈",
+        "url": "https://www.yna.co.kr/view/AKR20261220041800371",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 06:30",
+        "published_iso": "2026-12-21T06:30:01+09:00",
+        "sort_key": 1797802201.0,
+        "excerpt": "(서울=연합뉴스) 성도현 기자 = 이재명 정부가 내년 집권 3년 차를 앞두고 국익과 상생을 앞세운 한국 공적개발원조(ODA) 체질 개선에 속도를...",
+        "matched": [],
+        "analysis": {
+          "summary": "무상원조 통합 시험대에 오른 K-ODA와 코이카.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "d9a2331517",
+        "title": "\"아이유가 입어도 안 사요\"…톱스타 등산복 광고 사라지는 이유 [강윤지의 유통체크인]",
+        "url": "https://www.hankyung.com/article/202612189002i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/21 06:00",
+        "published_iso": "2026-12-21T06:00:03+09:00",
+        "sort_key": 1797800403.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "톱스타 등산복 광고가 사라지는 이유.",
+          "impact": "시장 영향은 제한적",
+          "affected": "아웃도어 의류"
+        }
+      },
+      {
+        "id": "1258c3ac48",
+        "title": "뚜레쥬르 케이크 선물했는데…\"기프티콘은 돈 더 내라고?\"",
+        "url": "https://www.hankyung.com/article/2026122014467",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/20 21:23",
+        "published_iso": "2026-12-20T21:23:14+09:00",
+        "sort_key": 1797769394.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "뚜레쥬르 기프티콘 케이크 추가 요금 논란.",
+          "impact": "시장 영향은 제한적",
+          "affected": "CJ푸드빌"
+        }
+      },
+      {
+        "id": "a5eb8f6c9d",
+        "title": "서울 여성 커트비 2만4500원…5년 새 35% 올랐다 [프라이스&]",
+        "url": "https://www.hankyung.com/article/202612201437i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/20 20:55",
+        "published_iso": "2026-12-20T20:55:22+09:00",
+        "sort_key": 1797767722.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "서울 여성 커트비가 2만 4,500원으로 5년 새 35% 올랐다.",
+          "impact": "시장 영향은 제한적. 서비스 물가 상승 사례.",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "766ddc14a7",
+        "title": "비대면진료 횟수 제한 풀고, 연 1회 '한달치 처방' 허용",
+        "url": "https://www.hankyung.com/article/2026122012341",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/20 18:30",
+        "published_iso": "2026-12-20T18:30:12+09:00",
+        "sort_key": 1797759012.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "비대면 진료 횟수 제한이 풀리고 연 1회 한 달치 처방이 허용된다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "원격의료 관련주"
+        }
+      },
+      {
+        "id": "9736a933e7",
+        "title": "\"차라리 일본 간다\"…한국행 기다리던 외국인들 '돌변' 무슨 일이",
+        "url": "https://www.hankyung.com/article/2026122012981",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/20 18:28",
+        "published_iso": "2026-12-20T18:28:25+09:00",
+        "sort_key": 1797758905.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "한국행을 기다리던 외국인 관광객들이 일본으로 발길을 돌린다는 기사.",
+          "impact": "시장 영향은 제한적",
+          "affected": "여행·면세"
+        }
+      },
+      {
+        "id": "7f58f52783",
+        "title": "이 대통령, 한은 이전 공식화…\"지방서도 독립적 업무 가능\"",
+        "url": "https://www.hankyung.com/article/2026122012991",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/20 18:27",
+        "published_iso": "2026-12-20T18:27:47+09:00",
+        "sort_key": 1797758867.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "이재명 대통령이 한은 본점 지방 이전을 공식화하며 지방에서도 독립적 업무가 가능하다고 말했다.",
+          "impact": "중앙은행 독립성 논란이 커지면 원화와 국채 시장 신뢰에 부담이 될 수 있다. 당장의 통화정책 영향은 제한적.",
+          "affected": "원화, 국고채",
+          "important": true,
+          "important_tag": "거시경제",
+          "why_important": "대통령이 한은 본점 지방 이전 공식화 — 중앙은행 독립성 논란과 원화 신뢰 변수"
+        }
+      },
+      {
+        "id": "814e494544",
+        "title": "내년 실손보험료 8~9% 뛸듯…4세대 상품은 두자릿수 전망",
+        "url": "https://www.hankyung.com/article/2026122013001",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/20 18:27",
+        "published_iso": "2026-12-20T18:27:39+09:00",
+        "sort_key": 1797758859.0,
+        "excerpt": "",
+        "matched": [],
+        "analysis": {
+          "summary": "내년 실손보험료가 8~9% 오르고 4세대 상품은 두 자릿수 인상이 예상된다(같은 내용).",
+          "impact": "시장 영향은 제한적",
+          "affected": "보험주"
+        }
+      }
+    ],
+    "해외 경제언론": [
+      {
+        "id": "c177107cb5",
+        "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+        "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/21 09:43",
+        "published_iso": "2026-12-21T09:43:14+09:00",
+        "sort_key": 1797813794.0,
+        "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+        "matched": []
+      },
+      {
+        "id": "6b9b56d5bf",
+        "title": "We're optimistic about the new Spanish government",
+        "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/21 09:27",
+        "published_iso": "2026-12-21T09:27:51+09:00",
+        "sort_key": 1797812871.0,
+        "excerpt": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+        "matched": []
+      },
+      {
+        "id": "1d0c9ccc9c",
+        "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+        "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/21 05:59",
+        "published_iso": "2026-12-21T05:59:44+09:00",
+        "sort_key": 1797800384.0,
+        "excerpt": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+        "matched": [],
+        "analysis": {
+          "summary": "베네수엘라 억만장자와의 이례적 거래로 트럼프가 베네수엘라 석유에 대한 통제력에 다가섰다.",
+          "impact": "시장 영향은 제한적. 장기적으로 원유 공급 구도에 변수.",
+          "affected": "원유"
+        }
+      },
+      {
+        "id": "44f0f6e11a",
+        "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
+        "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/21 05:34",
+        "published_iso": "2026-12-21T05:34:37+09:00",
+        "sort_key": 1797798877.0,
+        "excerpt": "Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.",
+        "matched": [],
+        "analysis": {
+          "summary": "뉴욕 주지사가 안전 문제로 플러그인 태양광 법안에 거부권을 행사했다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "태양광"
+        }
+      },
+      {
+        "id": "4a76022e19",
+        "title": "'Dunesday' helps smash US box office record with $465m weekend",
+        "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/21 05:05",
+        "published_iso": "2026-12-21T05:05:13+09:00",
+        "sort_key": 1797797113.0,
+        "excerpt": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+        "matched": []
+      },
+      {
+        "id": "189fb95932",
+        "title": "Cancer Research Has Been Disrupted Under Trump",
+        "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/21 03:38",
+        "published_iso": "2026-12-21T03:38:26+09:00",
+        "sort_key": 1797791906.0,
+        "excerpt": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+        "matched": [],
+        "analysis": {
+          "summary": "트럼프 정부의 과학 예산 개편으로 미국 국립암연구소 연구가 차질을 빚고 있다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "바이오"
+        }
+      },
+      {
+        "id": "3ae5f63962",
+        "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+        "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/20 23:15",
+        "published_iso": "2026-12-20T23:15:01+09:00",
+        "sort_key": 1797776101.0,
+        "excerpt": "As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
+        "matched": [],
+        "analysis": {
+          "summary": "식품보조(SNAP) 삭감 뒤 손님을 도와 온 식료품점 주인도 어려워졌다.",
+          "impact": "시장 영향은 제한적. 저소득층 소비 위축 사례.",
+          "affected": "미국 할인 소매"
+        }
+      },
+      {
+        "id": "ff0f2c32ce",
+        "title": "Forced to Take Early Retirement, and Taking a Hit to Their Savings",
+        "url": "https://www.nytimes.com/2026/12/20/business/forced-retirement-laid-off.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/20 21:13",
+        "published_iso": "2026-12-20T21:13:04+09:00",
+        "sort_key": 1797768784.0,
+        "excerpt": "Some people over 55 who lose their jobs can have difficulty finding a new role, and are sometimes forced to quit working. Their retirement savings can take a big hit.",
+        "matched": [],
+        "analysis": {
+          "summary": "55세 이상 조기 퇴직자의 노후 자금 타격.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "ee4c740f53",
+        "title": "Do My Colleagues Want to Ruin My Health?",
+        "url": "https://www.nytimes.com/2026/12/20/business/office-snacks-sugar-advice.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/20 19:01",
+        "published_iso": "2026-12-20T19:01:44+09:00",
+        "sort_key": 1797760904.0,
+        "excerpt": "Plus: Surprise days off and a co-worker who throws herself a party.",
+        "matched": [],
+        "analysis": {
+          "summary": "직장 생활 상담 칼럼.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      },
+      {
+        "id": "4c839b1315",
+        "title": "Iran bans sale of GTA 6 over violence and nudity",
+        "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/20 18:37",
+        "published_iso": "2026-12-20T18:37:08+09:00",
+        "sort_key": 1797759428.0,
+        "excerpt": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+        "matched": [],
+        "analysis": {
+          "summary": "이란이 폭력성·선정성을 이유로 GTA6 판매를 금지했다.",
+          "impact": "시장 영향은 제한적",
+          "affected": "테이크투(TTWO)"
+        }
+      },
+      {
+        "id": "75b354342b",
+        "title": "I asked an AI bot to make my phone calls. Here's what happened",
+        "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/20 09:40",
+        "published_iso": "2026-12-20T09:40:33+09:00",
+        "sort_key": 1797727233.0,
+        "excerpt": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+        "matched": [],
+        "analysis": {
+          "summary": "AI 봇에게 전화 통화를 맡겨 본 체험기.",
+          "impact": "시장 영향은 제한적",
+          "affected": "해당 없음"
+        }
+      }
+    ],
+    "국내 정책당국": [
+      {
+        "id": "b47d773b01",
+        "title": "[보도참고] 양극화 완화 국민 정책제안 공모 실시중",
+        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080278",
+        "source": "재정경제부 보도자료",
+        "group": "국내 정책당국",
+        "lang": "ko",
+        "published_kst": "12/21 09:00",
+        "published_iso": "2026-12-21T09:00:00+09:00",
+        "sort_key": 1797811200.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "4bb2015296",
+        "title": "디지털자산 과세 민관합동 워킹그룹 출범",
+        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080275",
+        "source": "재정경제부 보도자료",
+        "group": "국내 정책당국",
+        "lang": "ko",
+        "published_kst": "12/21 09:00",
+        "published_iso": "2026-12-21T09:00:00+09:00",
+        "sort_key": 1797811200.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "4967081871",
+        "title": "제7차 범부처 EDCF 사업심의위원회 개최",
+        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080276",
+        "source": "재정경제부 보도자료",
+        "group": "국내 정책당국",
+        "lang": "ko",
+        "published_kst": "12/21 09:00",
+        "published_iso": "2026-12-21T09:00:00+09:00",
+        "sort_key": 1797811200.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "c5566b825c",
+        "title": "중소기업기술마켓 도약 한마당 개최",
+        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080292",
+        "source": "재정경제부 보도자료",
+        "group": "국내 정책당국",
+        "lang": "ko",
+        "published_kst": "12/21 09:00",
+        "published_iso": "2026-12-21T09:00:00+09:00",
+        "sort_key": 1797811200.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "0177531464",
+        "title": "경제현안간담회 개최",
+        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080279",
+        "source": "재정경제부 보도자료",
+        "group": "국내 정책당국",
+        "lang": "ko",
+        "published_kst": "12/20 18:51",
+        "published_iso": "2026-12-20T18:51:08+09:00",
+        "sort_key": 1797760268.0,
+        "excerpt": "",
+        "matched": []
+      }
+    ]
+  },
+  "counts": {
+    "indices_ok": 8,
+    "indices_total": 8,
+    "stocks_ok": 9,
+    "stocks_total": 9,
+    "news": 63,
+    "news_new": 22
+  },
+  "errors": [
+    {
+      "stage": "news",
+      "target": "금융위원회 보도자료",
+      "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+    }
   ]
- },
- "counts": {
-  "indices_ok": 8,
-  "indices_total": 8,
-  "stocks_ok": 9,
-  "stocks_total": 9,
-  "news": 63,
-  "news_new": 22
- },
- "errors": [
-  {
-   "stage": "news",
-   "target": "금융위원회 보도자료",
-   "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
-  }
- ]
 }
