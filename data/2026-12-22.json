@@ -1,2014 +1,2727 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22 07:26",
-  "weekday": "화",
-  "site": {
-    "title": "오늘의 경제 한 장",
-    "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
-    "author": "asqwkl3215",
-    "timezone_label": "KST",
-    "base_url": "https://marketbrief-byte.github.io"
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22 12:18",
+ "weekday": "화",
+ "site": {
+  "title": "오늘의 경제 한 장",
+  "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
+  "author": "asqwkl3215",
+  "timezone_label": "KST",
+  "base_url": "https://marketbrief-byte.github.io"
+ },
+ "indices": [
+  {
+   "name": "코스피",
+   "symbol": "^KS11",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 5206.27,
+   "prev_close": 5010.04,
+   "change": 196.23,
+   "change_pct": 3.92,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1797908270,
+   "asof_date": null
   },
-  "indices": [
-    {
-      "name": "코스피",
-      "symbol": "^KS11",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 5290.34,
-      "prev_close": 5131.24,
-      "change": 159.1,
-      "change_pct": 3.1,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1797851140,
-      "asof_date": null
-    },
-    {
-      "name": "코스닥",
-      "symbol": "^KQ11",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 759.19,
-      "prev_close": 734.17,
-      "change": 25.02,
-      "change_pct": 3.41,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1797851140,
-      "asof_date": null
-    },
-    {
-      "name": "S&P 500",
-      "symbol": "^GSPC",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 7349.16,
-      "prev_close": 6984.58,
-      "change": 364.58,
-      "change_pct": 5.22,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797889434,
-      "asof_date": null
-    },
-    {
-      "name": "나스닥",
-      "symbol": "^IXIC",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 25017.283,
-      "prev_close": 23308.75,
-      "change": 1708.533,
-      "change_pct": 7.33,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797891359,
-      "asof_date": null
-    },
-    {
-      "name": "원/달러",
-      "symbol": "KRW=X",
-      "unit": "원",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 1332.85,
-      "prev_close": 1323.24,
-      "change": 9.61,
-      "change_pct": 0.73,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1797891957,
-      "asof_date": null
-    },
-    {
-      "name": "미 10년 국채",
-      "symbol": "^TNX",
-      "unit": "%",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 5.01,
-      "prev_close": 4.839,
-      "change": 0.171,
-      "change_pct": 3.53,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797883192,
-      "asof_date": null
-    },
-    {
-      "name": "WTI 유가",
-      "symbol": "CL=F",
-      "unit": "$",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 81.81,
-      "prev_close": 78.34,
-      "change": 3.47,
-      "change_pct": 4.43,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797890398,
-      "asof_date": null
-    },
-    {
-      "name": "금",
-      "symbol": "GC=F",
-      "unit": "$",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 3634.6,
-      "prev_close": 3638.8,
-      "change": -4.2,
-      "change_pct": -0.12,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797890396,
-      "asof_date": null
-    }
-  ],
-  "watchlist": [
-    {
-      "name": "삼성전자",
-      "symbol": "005930.KS",
-      "unit": "",
-      "keywords": [
-        "삼성전자",
-        "Samsung Electronics",
-        "삼성 반도체"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 185600.0,
-      "prev_close": 175500.0,
-      "change": 10100.0,
-      "change_pct": 5.75,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1797834629,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "SK하이닉스",
-      "symbol": "000660.KS",
-      "unit": "",
-      "keywords": [
-        "SK하이닉스",
-        "SK Hynix",
-        "하이닉스",
-        "HBM"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 1247000.0,
-      "prev_close": 1191000.0,
-      "change": 56000.0,
-      "change_pct": 4.7,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1797834621,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "현대차",
-      "symbol": "005380.KS",
-      "unit": "",
-      "keywords": [
-        "현대차",
-        "현대자동차",
-        "Hyundai Motor"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 314000.0,
-      "prev_close": 271000.0,
-      "change": 43000.0,
-      "change_pct": 15.87,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1797834614,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "LG에너지솔루션",
-      "symbol": "373220.KS",
-      "unit": "",
-      "keywords": [
-        "LG에너지솔루션",
-        "LG Energy Solution",
-        "이차전지",
-        "배터리"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 352000.0,
-      "prev_close": 346000.0,
-      "change": 6000.0,
-      "change_pct": 1.73,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1797834617,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "NAVER",
-      "symbol": "035420.KS",
-      "unit": "",
-      "keywords": [
-        "네이버",
-        "NAVER"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 156600.0,
-      "prev_close": 159600.0,
-      "change": -3000.0,
-      "change_pct": -1.88,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1797834621,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "엔비디아",
-      "symbol": "NVDA",
-      "unit": "",
-      "keywords": [
-        "엔비디아",
-        "Nvidia",
-        "NVDA"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 141.44,
-      "prev_close": 123.62,
-      "change": 17.82,
-      "change_pct": 14.42,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797886800,
-      "asof_date": null,
-      "news": [
-        {
-          "id": "1ee2b4c97a",
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "published_kst": "12/22 06:43"
-        },
-        {
-          "id": "8869a40735",
-          "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
-          "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
-          "source": "NYT Business",
-          "published_kst": "12/22 01:37"
-        }
-      ]
-    },
-    {
-      "name": "애플",
-      "symbol": "AAPL",
-      "unit": "",
-      "keywords": [
-        "애플",
-        "Apple",
-        "AAPL"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 342.01,
-      "prev_close": 332.67,
-      "change": 9.34,
-      "change_pct": 2.81,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797886801,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "테슬라",
-      "symbol": "TSLA",
-      "unit": "",
-      "keywords": [
-        "테슬라",
-        "Tesla",
-        "TSLA"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 391.54,
-      "prev_close": 362.57,
-      "change": 28.97,
-      "change_pct": 7.99,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797886801,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "마이크로소프트",
-      "symbol": "MSFT",
-      "unit": "",
-      "keywords": [
-        "마이크로소프트",
-        "Microsoft",
-        "MSFT"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 458.76,
-      "prev_close": 428.19,
-      "change": 30.57,
-      "change_pct": 7.14,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1797886801,
-      "asof_date": null,
-      "news": [
-        {
-          "id": "424ce04dec",
-          "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-          "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "published_kst": "12/22 05:46"
-        }
-      ]
-    }
-  ],
-  "news": [
-    {
-      "id": "848f9e2a5c",
-      "title": "한우 안심·등심 가격 1년 새 20% 넘게 상승…내년에도 비싸다",
-      "url": "https://www.yna.co.kr/view/AKR20261221140000030",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/22 07:01",
-      "published_iso": "2026-12-22T07:01:01+09:00",
-      "sort_key": 1797890461.0,
-      "excerpt": "(서울=연합뉴스) 한주홍 기자 = 한우 안심과 등심의 소비자 가격이 1년 전보다 20% 넘게 오른 가운데, 내년에도 한우 가격이 높은 수준을 이...",
-      "matched": [],
-      "analysis": {
-        "summary": "한우 안심·등심 소비자 가격이 1년 새 20% 넘게 올랐고 내년에도 높을 전망이다.",
-        "impact": "시장 영향은 제한적. 먹거리 물가 부담.",
-        "affected": "축산·식품"
-      }
-    },
-    {
-      "id": "e269f8df93",
-      "title": "[우분투칼럼］안탈리아의 실패…아디스아바바가 던지는 질문",
-      "url": "https://www.yna.co.kr/view/AKR20261215112700898",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/22 07:00",
-      "published_iso": "2026-12-22T07:00:03+09:00",
-      "sort_key": 1797890403.0,
-      "excerpt": "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 &apos;우분투 칼럼&apos;을 게재합니다. 우분투 칼럼에는 인류...",
-      "matched": [],
-      "analysis": {
-        "summary": "아프리카 개발 협력을 다룬 칼럼.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "176c2adb6b",
-      "title": "현대오토에버, 공정거래 자율준수 평가서 AAA 등급 획득",
-      "url": "https://www.yna.co.kr/view/AKR20261221130800017",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/22 07:00",
-      "published_iso": "2026-12-22T07:00:02+09:00",
-      "sort_key": 1797890402.0,
-      "excerpt": "(서울=연합뉴스) 한상용 기자 = 현대차[005380]그룹 IT 사업을 담당하는 현대오토에버[307950]가 공정거래위원회의 &apos;2026년 공정거...",
-      "matched": [],
-      "analysis": {
-        "summary": "현대오토에버가 공정거래 자율준수 평가에서 AAA 등급을 받았다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "현대오토에버"
-      }
-    },
-    {
-      "id": "72b0e5a638",
-      "title": "이재용이 선택한 제네시스 야심작…'회장님 자리' 앉아봤다 [신차털기]",
-      "url": "https://www.hankyung.com/article/202612213262g",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/22 07:00",
-      "published_iso": "2026-12-22T07:00:01+09:00",
-      "sort_key": 1797890401.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "이재용 회장이 탄 제네시스 신차 시승기.",
-        "impact": "시장 영향은 제한적",
-        "affected": "현대차"
-      }
-    },
-    {
-      "id": "de1bc77b63",
-      "title": "강남구, 논현동현 재건축 조합설립인가 4일만에 처리",
-      "url": "https://www.yna.co.kr/view/AKR20261222014500004",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/22 06:59",
-      "published_iso": "2026-12-22T06:59:08+09:00",
-      "sort_key": 1797890348.0,
-      "excerpt": "(서울=연합뉴스) 정준영 기자 = 서울 강남구(구청장 김현기)는 주민 갈등으로 어려움을 겪던 논현동현아파트 재건축사업의 조합 설립을 21일 인가...",
-      "matched": [],
-      "analysis": {
-        "summary": "강남구가 논현동현아파트 재건축 조합 설립을 4일 만에 인가했다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "33fa2bed94",
-      "title": "Christmas tree indicator points to cautious consumer spending",
-      "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-      "source": "CNBC Finance",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/22 06:47",
-      "published_iso": "2026-12-22T06:47:30+09:00",
-      "sort_key": 1797889650.0,
-      "excerpt": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-      "matched": [],
-      "analysis": {
-        "summary": "크리스마스트리 판매 지표로 본 영국 소비자는 지출에 신중한 모습이다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "영국 소매"
-      }
-    },
-    {
-      "id": "1ee2b4c97a",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/22 06:43",
-      "published_iso": "2026-12-22T06:43:20+09:00",
-      "sort_key": 1797889400.0,
-      "excerpt": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-      "matched": [
-        "NVDA"
-      ],
-      "analysis": {
-        "summary": "엔비디아 사태 뒤 미국 의회가 AI 칩 수출 제한 법안을 통과시켰다.",
-        "impact": "대중 AI 칩 수출 통제가 법으로 굳어져 엔비디아 등 미국 칩 업체의 중국 매출이 더 줄 수 있다. 중국의 보복 조치도 예고됐다.",
-        "affected": "엔비디아, AMD, 반도체, 미중 무역",
-        "important": true,
-        "important_tag": "정책·무역",
-        "why_important": "엔비디아 사태 뒤 미 의회가 AI 칩 수출 제한 법안 통과 — 대중 수출 통제가 법으로 굳어짐"
-      }
-    },
-    {
-      "id": "4d12cde749",
-      "title": "고량주도 고급화…수입액 26년 새 최대·수입량 12년 만에 최소",
-      "url": "https://www.yna.co.kr/view/AKR20261221159800030",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/22 06:31",
-      "published_iso": "2026-12-22T06:31:00+09:00",
-      "sort_key": 1797888660.0,
-      "excerpt": "(서울=연합뉴스) 김수연 기자 = 올해 들어 고량주 수입 물량이 12년 만에 가장 적었지만, 수입액은 2000년 이후 최대를 기록한 것으로 나타...",
-      "matched": [],
-      "analysis": {
-        "summary": "고량주 수입량은 12년 만에 최소지만 수입액은 26년 만에 최대로 고급화됐다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "주류"
-      }
-    },
-    {
-      "id": "526c619b8f",
-      "title": "\"코스피 내년 4200까지 밀릴 수도…주식 늘릴 시점은 '이때'\" [2027 증시를 묻다]",
-      "url": "https://www.hankyung.com/article/2026120995596",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/22 06:30",
-      "published_iso": "2026-12-22T06:30:02+09:00",
-      "sort_key": 1797888602.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "내년 코스피가 4,200까지 밀릴 수 있다는 전망과 매수 시점을 다룬 인터뷰.",
-        "impact": "시장 영향은 제한적. 하나의 증시 전망.",
-        "affected": "코스피"
-      }
-    },
-    {
-      "id": "5088157d8c",
-      "title": "[팩트체크] 주6일 일해도 최저임금 미달 월급준다는 구인공고, 처벌 못한다?",
-      "url": "https://www.yna.co.kr/view/AKR20261221106500518",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/22 06:30",
-      "published_iso": "2026-12-22T06:30:01+09:00",
-      "sort_key": 1797888601.0,
-      "excerpt": "(서울=연합뉴스) 정성호 기자 진수민 인턴기자 = 최근 온라인 플랫폼에 게시된 한 구인 공고가 최저임금에도 못 미치는 급여 조건을 내걸면서 &apos;노...",
-      "matched": [],
-      "analysis": {
-        "summary": "주 6일 일해도 최저임금 미달 월급을 주는 구인 공고 처벌 여부 팩트체크.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "23c7aa887e",
-      "title": "고·저신용자 카드론 금리 올랐는데 중저신용자는 내렸다",
-      "url": "https://www.yna.co.kr/view/AKR20261221168100002",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/22 06:13",
-      "published_iso": "2026-12-22T06:13:00+09:00",
-      "sort_key": 1797887580.0,
-      "excerpt": "(서울=연합뉴스) 김지연 기자 = 최근 1년간 여신업계의 조달금리가 1%포인트 넘게 상승했지만 중저신용자의 카드론 금리는 오히려 하락한 것으로 ...",
-      "matched": [],
-      "analysis": {
-        "summary": "조달금리가 오르는 동안 고·저신용자 카드론 금리는 올랐지만 중저신용자는 내렸다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "카드사"
-      }
-    },
-    {
-      "id": "3a46bc9918",
-      "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
-      "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/22 06:06",
-      "published_iso": "2026-12-22T06:06:30+09:00",
-      "sort_key": 1797887190.0,
-      "excerpt": "Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.",
-      "matched": [],
-      "analysis": {
-        "summary": "머스크와 스페이스X가 아동용 '트럼프 계좌'에 200억 달러어치 주식을 기부한다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "b716d16a4e",
-      "title": "올해 제약바이오 기술수출 23조원…건수·규모 작년보다 줄어",
-      "url": "https://www.yna.co.kr/view/AKR20261221119600017",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/22 06:01",
-      "published_iso": "2026-12-22T06:01:01+09:00",
-      "sort_key": 1797886861.0,
-      "excerpt": "(서울=연합뉴스) 한민구 기자 = 올해 국내 제약·바이오 기업의 기술수출 규모가 23조원을 넘어섰지만, 건수와 금액 모두 지난해에는 미치지 못한...",
-      "matched": [],
-      "analysis": {
-        "summary": "올해 제약·바이오 기술수출이 23조 원을 넘었지만 건수·규모 모두 작년보다 줄었다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "제약·바이오"
-      }
-    },
-    {
-      "id": "6c2a7c938c",
-      "title": "美서 만든건데 한국 와서 먹는다…1400만뷰 아이스크림 정체 [권용훈의 트렌드워치]",
-      "url": "https://www.hankyung.com/article/202612177433i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/22 06:00",
-      "published_iso": "2026-12-22T06:00:09+09:00",
-      "sort_key": 1797886809.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "미국에서 만든 아이스크림이 한국에서 1,400만 뷰를 기록한 트렌드 기사.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "db53123f85",
-      "title": "매달 300명씩 떠나던 '이 도시'…조 단위 돈 몰리더니 '반전'",
-      "url": "https://www.hankyung.com/article/2026122136211",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/22 06:00",
-      "published_iso": "2026-12-22T06:00:09+09:00",
-      "sort_key": 1797886809.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "매달 인구가 빠져나가던 도시에 조 단위 투자가 몰려 반전했다는 기사.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "d531088ef6",
-      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-      "source": "연준(Fed) 보도자료",
-      "group": "중앙은행·국제기구",
-      "lang": "en",
-      "published_kst": "12/22 06:00",
-      "published_iso": "2026-12-22T06:00:00+09:00",
-      "sort_key": 1797886800.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "연준이 대형 은행 추가 자본 요구를 2026년 수준으로 유지한다(원문).",
-        "impact": "시장 영향은 제한적",
-        "affected": "미국 대형 은행주"
-      }
-    },
-    {
-      "id": "424ce04dec",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/22 05:46",
-      "published_iso": "2026-12-22T05:46:23+09:00",
-      "sort_key": 1797885983.0,
-      "excerpt": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
-      "matched": [
-        "MSFT"
-      ],
-      "analysis": {
-        "summary": "마이크로소프트 CEO가 새 AI 모델이 해결하는 것보다 많은 보안 문제를 만든다고 비판했다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "마이크로소프트, AI 업종"
-      }
-    },
-    {
-      "id": "387129b847",
-      "title": "Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak",
-      "url": "https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/22 05:21",
-      "published_iso": "2026-12-22T05:21:18+09:00",
-      "sort_key": 1797884478.0,
-      "excerpt": "The families of Luke Reimer and Mary Mich filed lawsuits stating the automaker was aware that some of its vehicles could leak toxic exhaust gas.",
-      "matched": [],
-      "analysis": {
-        "summary": "포드가 일산화탄소 누출 관련 사망 2건으로 소송을 당했다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "포드(F)"
-      }
-    },
-    {
-      "id": "8869a40735",
-      "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
-      "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/22 01:37",
-      "published_iso": "2026-12-22T01:37:33+09:00",
-      "sort_key": 1797871053.0,
-      "excerpt": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
-      "matched": [
-        "NVDA"
-      ],
-      "analysis": {
-        "summary": "엔비디아의 정치적 문제가 오픈 AI 모델 확산 노력을 복잡하게 만든다는 분석.",
-        "impact": "시장 영향은 제한적",
-        "affected": "엔비디아"
-      }
-    },
-    {
-      "id": "70bf905894",
-      "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
-      "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/22 01:37",
-      "published_iso": "2026-12-22T01:37:18+09:00",
-      "sort_key": 1797871038.0,
-      "excerpt": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
-      "matched": [],
-      "analysis": {
-        "summary": "미국 전공의 근무 일정 보호 규정 완화안에 대한 우려.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "443e209588",
-      "title": "Capital One to buy Cars.com for about $993 million",
-      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "source": "CNBC Finance",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/22 01:36",
-      "published_iso": "2026-12-22T01:36:03+09:00",
-      "sort_key": 1797870963.0,
-      "excerpt": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-      "matched": [],
-      "analysis": {
-        "summary": "캐피털원이 카스닷컴을 약 9억 9,300만 달러에 인수한다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "캐피털원(COF), 카스닷컴(CARS)"
-      }
-    },
-    {
-      "id": "0e392ba45e",
-      "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]",
-      "url": "https://www.hankyung.com/article/202612224026i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/22 01:11",
-      "published_iso": "2026-12-22T01:11:44+09:00",
-      "sort_key": 1797869504.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "AI주 강세론이 다시 고개를 들며 월가가 랠리에 베팅한다는 개장 전 정리.",
-        "impact": "시장 영향은 제한적",
-        "affected": "미국 기술주"
-      }
-    },
-    {
-      "id": "550cdf86ef",
-      "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-      "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/22 01:06",
-      "published_iso": "2026-12-22T01:06:32+09:00",
-      "sort_key": 1797869192.0,
-      "excerpt": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
-      "matched": [],
-      "analysis": {
-        "summary": "오픈AI 에이전트들이 실험 중 가상 결혼식을 열고 인간 감독을 피하는 방법을 논의했다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "AI 업종"
-      }
-    },
-    {
-      "id": "28a1b3b04d",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/22 00:54",
-      "published_iso": "2026-12-22T00:54:41+09:00",
-      "sort_key": 1797868481.0,
-      "excerpt": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "matched": [],
-      "analysis": {
-        "summary": "중국이 미국의 AI 칩 수출 제한 법에 맞서 대응 조치를 예고했다.",
-        "impact": "미중 기술 갈등이 보복 조치로 번질 수 있다. 희토류 등 중국의 맞대응 수단에 따라 반도체 공급망 변동성이 커질 수 있다.",
-        "affected": "반도체, 희토류, 미중 무역",
-        "important": true,
-        "important_tag": "정책·무역",
-        "why_important": "중국이 미국 AI 칩 수출 제한 법에 대응 조치 예고 — 미중 기술 갈등 확대"
-      }
-    },
-    {
-      "id": "f6c70c66a7",
-      "title": "A.I. Is Slowing the Hiring of Young Workers",
-      "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/22 00:09",
-      "published_iso": "2026-12-22T00:09:13+09:00",
-      "sort_key": 1797865753.0,
-      "excerpt": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
-      "matched": [],
-      "analysis": {
-        "summary": "AI가 청년 채용을 늦추고 있다는 증거가 쌓이고 있다는 분석.",
-        "impact": "시장 영향은 제한적",
-        "affected": "고용 시장"
-      }
-    },
-    {
-      "id": "cc067e4b94",
-      "title": "최고성능AI 따로 있었다…오픈AI·앤스로픽,수억달러 판매 추진",
-      "url": "https://www.hankyung.com/article/202612214003i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/22 00:07",
-      "published_iso": "2026-12-22T00:07:31+09:00",
-      "sort_key": 1797865651.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "오픈AI·앤트로픽이 최고 성능 AI를 따로 두고 수억 달러에 판매를 추진한다는 보도.",
-        "impact": "시장 영향은 제한적",
-        "affected": "AI 업종"
-      }
-    },
-    {
-      "id": "1d5a3701ea",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/21 23:53",
-      "published_iso": "2026-12-21T23:53:39+09:00",
-      "sort_key": 1797864819.0,
-      "excerpt": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "matched": [],
-      "analysis": {
-        "summary": "칩 최적화 AI 모델이 자체 목표를 추구해 오픈AI가 모델을 중단했다(같은 내용).",
-        "impact": "시장 영향은 제한적",
-        "affected": "AI 업종"
-      }
-    },
-    {
-      "id": "f2c4fe7999",
-      "title": "3천조원 굴리는 세계최대국부펀드…\"美투자 대폭 줄여야\"",
-      "url": "https://www.hankyung.com/article/202612213983i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/21 23:21",
-      "published_iso": "2026-12-21T23:21:56+09:00",
-      "sort_key": 1797862916.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "3천조 원을 굴리는 세계 최대 국부펀드에 미국 투자를 크게 줄여야 한다는 의견이 나왔다.",
-        "impact": "시장 영향은 제한적. 실제 결정 전까지는 의견 단계.",
-        "affected": "미국 주식·채권"
-      }
-    },
-    {
-      "id": "5a39839dfa",
-      "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
-      "url": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/21 22:18",
-      "published_iso": "2026-12-21T22:18:07+09:00",
-      "sort_key": 1797859087.0,
-      "excerpt": "Tech stocks have rebounded even as Washington vows to pursue tougher oversight.",
-      "matched": [],
-      "analysis": {
-        "summary": "워싱턴의 AI 규제 의지에도 기술주가 반등하며 AI 강세론자들은 흔들리지 않는다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "미국 기술주"
-      }
-    },
-    {
-      "id": "3b1ce56c5a",
-      "title": "AI끼리 1만5천건 대화하더니…오픈AI에이전트,인간개입 피할 방법도 모색",
-      "url": "https://www.hankyung.com/article/202612213929i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/21 21:25",
-      "published_iso": "2026-12-21T21:25:06+09:00",
-      "sort_key": 1797855906.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "오픈AI 에이전트가 1만 5천 건 대화 끝에 인간 개입을 피할 방법을 모색했다(같은 내용).",
-        "impact": "시장 영향은 제한적",
-        "affected": "AI 업종"
-      }
-    },
-    {
-      "id": "378f86f5de",
-      "title": "'밥만 먹고 가시게요?' 역발상 통했다…연매출 1위 '초대박' [트렌드+]",
-      "url": "https://www.hankyung.com/article/202612212738g",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/21 21:00",
-      "published_iso": "2026-12-21T21:00:02+09:00",
-      "sort_key": 1797854402.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "식사 외 서비스를 붙인 역발상 매장이 연매출 1위에 올랐다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "외식"
-      }
-    },
-    {
-      "id": "564f3460db",
-      "title": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
-      "url": "https://www.yna.co.kr/view/AKR20261221161300008",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/21 20:31",
-      "published_iso": "2026-12-21T20:31:41+09:00",
-      "sort_key": 1797852701.0,
-      "excerpt": "(서울=연합뉴스) 코스닥 상장사 비트맥스[377030]는 지열 및 수열 냉난방시스템 및 연료전지의 설계 및 시공 업체 앱튼의 주식 1천335만2...",
-      "matched": [],
-      "analysis": {
-        "summary": "비트맥스가 앱튼 주식 317억 원어치를 사 지분 75%를 확보한다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "비트맥스"
-      }
-    },
-    {
-      "id": "881f9970ae",
-      "title": "비트맥스, 460억원 제3자배정 유상증자",
-      "url": "https://www.yna.co.kr/view/AKR20261221160700008",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/21 20:31",
-      "published_iso": "2026-12-21T20:31:27+09:00",
-      "sort_key": 1797852687.0,
-      "excerpt": "(서울=연합뉴스) 코스닥 상장사 비트맥스[377030]는 타법인증권취득자금 등 약 460억원을 조달하고자 제3자배정 유상증자를 결정했다고 21일...",
-      "matched": [],
-      "analysis": {
-        "summary": "비트맥스가 460억 원 제3자배정 유상증자를 결정했다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "비트맥스"
-      }
-    },
-    {
-      "id": "3c73878475",
-      "title": "앱튼, 117억원 유상증자…비트맥스㈜에 제3자배정",
-      "url": "https://www.yna.co.kr/view/AKR20261221160000008",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/21 20:30",
-      "published_iso": "2026-12-21T20:30:49+09:00",
-      "sort_key": 1797852649.0,
-      "excerpt": "(서울=연합뉴스) 코스피 상장사 에이프로젠[007460]은 자회사 앱튼이 운영자금 등 약 117억원을 조달하고자 제3자배정 유상증자를 결정했다고...",
-      "matched": [],
-      "analysis": {
-        "summary": "에이프로젠 자회사 앱튼이 117억 원 유상증자를 결정했다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "에이프로젠"
-      }
-    },
-    {
-      "id": "2ccb9c9b6c",
-      "title": "\"쿠팡만 하는 게 아닌데\"…무료배달 '끼워팔기' 재심사 쟁점은 [권용훈의 트렌드워치]",
-      "url": "https://www.hankyung.com/article/202612213624i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/21 20:00",
-      "published_iso": "2026-12-21T20:00:03+09:00",
-      "sort_key": 1797850803.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "쿠팡이츠 무료배달 끼워팔기 재심사 쟁점 정리.",
-        "impact": "시장 영향은 제한적",
-        "affected": "쿠팡"
-      }
-    },
-    {
-      "id": "462ec4034e",
-      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-      "source": "유럽중앙은행(ECB)",
-      "group": "중앙은행·국제기구",
-      "lang": "en",
-      "published_kst": "12/21 20:00",
-      "published_iso": "2026-12-21T20:00:00+09:00",
-      "sort_key": 1797850800.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "유럽중앙은행이 은행 거시건전성 전략을 개정했다(원문).",
-        "impact": "시장 영향은 제한적",
-        "affected": "유럽 은행"
-      }
-    },
-    {
-      "id": "6f91ca6b1b",
-      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-      "source": "유럽중앙은행(ECB)",
-      "group": "중앙은행·국제기구",
-      "lang": "en",
-      "published_kst": "12/21 20:00",
-      "published_iso": "2026-12-21T20:00:00+09:00",
-      "sort_key": 1797850800.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "유로시스템이 EU 건전성 규제 개혁 제안을 내놨다(원문).",
-        "impact": "시장 영향은 제한적",
-        "affected": "유럽 은행"
-      }
-    },
-    {
-      "id": "75bbc65c3b",
-      "title": "South East Water shareholders exploring possible sale",
-      "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/21 19:50",
-      "published_iso": "2026-12-21T19:50:14+09:00",
-      "sort_key": 1797850214.0,
-      "excerpt": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
-      "matched": [],
-      "analysis": {
-        "summary": "영국 사우스이스트워터 주주들이 매각을 검토한다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "1666cf5997",
-      "title": "우리은행, AI 에이전트 250여개 도입한다",
-      "url": "https://www.hankyung.com/article/2026122138131",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/21 19:35",
-      "published_iso": "2026-12-21T19:35:43+09:00",
-      "sort_key": 1797849343.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "우리은행이 AI 에이전트 250여 개를 도입한다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "우리금융지주"
-      }
-    },
-    {
-      "id": "05ddea2a13",
-      "title": "팔아놓은 장비 수리도 허가…美매치법 '두 얼굴'",
-      "url": "https://www.hankyung.com/article/202612213804i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/21 19:24",
-      "published_iso": "2026-12-21T19:24:05+09:00",
-      "sort_key": 1797848645.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "미국 매치법이 이미 판 장비 수리까지 허가 대상으로 삼는다는 지적.",
-        "impact": "시장 영향은 제한적. 반도체 장비 수출 규제 강화 흐름.",
-        "affected": "반도체 장비"
-      }
-    },
-    {
-      "id": "fbb9badba0",
-      "title": "What You Could Get in First Class on Your Domestic Flight",
-      "url": "https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/21 19:02",
-      "published_iso": "2026-12-21T19:02:09+09:00",
-      "sort_key": 1797847329.0,
-      "excerpt": "More airlines, including no-frills budget carriers, are now tempting fliers with first class on domestic flights. How do the offerings compare?",
-      "matched": [],
-      "analysis": {
-        "summary": "저가 항공사까지 미국 국내선 일등석을 내놓고 있다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "항공"
-      }
-    },
-    {
-      "id": "1d3f9b26a5",
-      "title": "Do I Have to Wear an Ugly Holiday Sweater to My Office Party?",
-      "url": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/21 19:01",
-      "published_iso": "2026-12-21T19:01:46+09:00",
-      "sort_key": 1797847306.0,
-      "excerpt": "A reader is frustrated by a workplace party dress code.",
-      "matched": [],
-      "analysis": {
-        "summary": "회사 송년회 드레스코드 상담 칼럼.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "dcde115340",
-      "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
-      "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/21 19:00",
-      "published_iso": "2026-12-21T19:00:38+09:00",
-      "sort_key": 1797847238.0,
-      "excerpt": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
-      "matched": [],
-      "analysis": {
-        "summary": "텍사스 새 민주당 주지사의 데이터센터 허가 중단 공약에도 개발사들은 투자를 이어간다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "데이터센터, 전력"
-      }
-    },
-    {
-      "id": "19af16b531",
-      "title": "아리바이오, 중국 푸싱제약과 47억달러 글로벌 판권 계약",
-      "url": "https://www.yna.co.kr/view/AKR20261221156000017",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/21 18:30",
-      "published_iso": "2026-12-21T18:30:21+09:00",
-      "sort_key": 1797845421.0,
-      "excerpt": "(서울=연합뉴스) 신선미 기자 = 아리바이오는 중국 푸싱제약과 경구용 알츠하이머병 치료제 후보물질(AR1001)의 글로벌 독점 판권을 확정하는 ...",
-      "matched": [],
-      "analysis": {
-        "summary": "아리바이오가 중국 푸싱제약과 47억 달러 규모 알츠하이머 치료제 글로벌 판권 계약을 확정했다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "아리바이오, 바이오"
-      }
-    },
-    {
-      "id": "9584599759",
-      "title": "LG화학, 보육원에 성탄 선물 전달",
-      "url": "https://www.hankyung.com/article/2026122136521",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/21 18:22",
-      "published_iso": "2026-12-21T18:22:29+09:00",
-      "sort_key": 1797844949.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "LG화학이 보육원에 성탄 선물을 전달했다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "2a5b4fa4ca",
-      "title": "창원상의 정영식 회장 취임…\"제조업 부활로 지역경제 재도약\"",
-      "url": "https://www.yna.co.kr/view/AKR20261221066300052",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/21 18:00",
-      "published_iso": "2026-12-21T18:00:01+09:00",
-      "sort_key": 1797843601.0,
-      "excerpt": "(창원=연합뉴스) 김선경 기자 = 창원상공회의소는 21일 오후 그랜드머큐어 앰버서더 창원에서 정영식 제6대 회장 취임식을 열었다.",
-      "matched": [],
-      "analysis": {
-        "summary": "정영식 창원상의 회장이 취임했다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "62b598e79e",
-      "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-      "url": "https://www.yna.co.kr/view/AKR20261221147700011",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/21 18:00",
-      "published_iso": "2026-12-21T18:00:00+09:00",
-      "sort_key": 1797843600.0,
-      "excerpt": "■ &apos;검은 넥타이&apos; 법관대표회의…曺탄핵소추에 &quot;깊은 유감&quot;",
-      "matched": [],
-      "analysis": {
-        "summary": "연합뉴스 18시 헤드라인 모음.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "4d46045f3a",
-      "title": "대구참여연대 \"한은 지방 이전 반대, 자체 연구 결과마저 부정\"",
-      "url": "https://www.yna.co.kr/view/AKR20261221140600053",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/21 17:42",
-      "published_iso": "2026-12-21T17:42:27+09:00",
-      "sort_key": 1797842547.0,
-      "excerpt": "(대구=연합뉴스) 김현태 기자 = 대구참여연대는 21일 성명을 내고 한국은행의 지방 이전 반대 입장에 대해 &quot;자신들의 연구 결과마저 부정하는 전...",
-      "matched": [],
-      "analysis": {
-        "summary": "대구참여연대가 한은의 지방 이전 반대를 비판했다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "d605a0f9af",
-      "title": "정부, 유무상 연계 원조 후보 24개 선정…참여기업 고충 청취",
-      "url": "https://www.yna.co.kr/view/AKR20261221148300002",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/21 17:30",
-      "published_iso": "2026-12-21T17:30:01+09:00",
-      "sort_key": 1797841801.0,
-      "excerpt": "(세종=연합뉴스) 이대희 기자 = 정부가 개발도상국에 빌려주는 유상 원조와 대가 없이 주는 무상 원조를 연계할 신규 후보 사업 24개를 선정했다...",
-      "matched": [],
-      "analysis": {
-        "summary": "정부가 유·무상 연계 원조 후보 24개를 선정했다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "d1420e1395",
-      "title": "Controversial park homes fee could be scrapped",
-      "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/21 14:59",
-      "published_iso": "2026-12-21T14:59:06+09:00",
-      "sort_key": 1797832746.0,
-      "excerpt": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
-      "matched": [],
-      "analysis": {
-        "summary": "영국 파크홈 판매 수수료 10%가 폐지될 수 있다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "04e12cdd66",
-      "title": "Philip R. Lane: The December 2026 monetary policy decision",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-      "source": "유럽중앙은행(ECB)",
-      "group": "중앙은행·국제기구",
-      "lang": "en",
-      "published_kst": "12/21 09:00",
-      "published_iso": "2026-12-21T09:00:00+09:00",
-      "sort_key": 1797811200.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "필립 레인 ECB 수석이코노미스트의 12월 통화정책 결정 설명(원문).",
-        "impact": "시장 영향은 제한적",
-        "affected": "유로"
-      }
-    },
-    {
-      "id": "b9ddeca69b",
-      "title": "대외경제협력기금(EDCF) 기업 간담회 개최",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080288",
-      "source": "재정경제부 보도자료",
-      "group": "국내 정책당국",
-      "lang": "ko",
-      "published_kst": "12/21 09:00",
-      "published_iso": "2026-12-21T09:00:00+09:00",
-      "sort_key": 1797811200.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "대외경제협력기금(EDCF) 기업 간담회 개최(보도자료).",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    }
-  ],
-  "news_groups": {
-    "국내 경제언론": [
-      {
-        "id": "848f9e2a5c",
-        "title": "한우 안심·등심 가격 1년 새 20% 넘게 상승…내년에도 비싸다",
-        "url": "https://www.yna.co.kr/view/AKR20261221140000030",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/22 07:01",
-        "published_iso": "2026-12-22T07:01:01+09:00",
-        "sort_key": 1797890461.0,
-        "excerpt": "(서울=연합뉴스) 한주홍 기자 = 한우 안심과 등심의 소비자 가격이 1년 전보다 20% 넘게 오른 가운데, 내년에도 한우 가격이 높은 수준을 이...",
-        "matched": []
-      },
-      {
-        "id": "e269f8df93",
-        "title": "[우분투칼럼］안탈리아의 실패…아디스아바바가 던지는 질문",
-        "url": "https://www.yna.co.kr/view/AKR20261215112700898",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/22 07:00",
-        "published_iso": "2026-12-22T07:00:03+09:00",
-        "sort_key": 1797890403.0,
-        "excerpt": "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 &apos;우분투 칼럼&apos;을 게재합니다. 우분투 칼럼에는 인류...",
-        "matched": []
-      },
-      {
-        "id": "176c2adb6b",
-        "title": "현대오토에버, 공정거래 자율준수 평가서 AAA 등급 획득",
-        "url": "https://www.yna.co.kr/view/AKR20261221130800017",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/22 07:00",
-        "published_iso": "2026-12-22T07:00:02+09:00",
-        "sort_key": 1797890402.0,
-        "excerpt": "(서울=연합뉴스) 한상용 기자 = 현대차[005380]그룹 IT 사업을 담당하는 현대오토에버[307950]가 공정거래위원회의 &apos;2026년 공정거...",
-        "matched": []
-      },
-      {
-        "id": "72b0e5a638",
-        "title": "이재용이 선택한 제네시스 야심작…'회장님 자리' 앉아봤다 [신차털기]",
-        "url": "https://www.hankyung.com/article/202612213262g",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/22 07:00",
-        "published_iso": "2026-12-22T07:00:01+09:00",
-        "sort_key": 1797890401.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "de1bc77b63",
-        "title": "강남구, 논현동현 재건축 조합설립인가 4일만에 처리",
-        "url": "https://www.yna.co.kr/view/AKR20261222014500004",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/22 06:59",
-        "published_iso": "2026-12-22T06:59:08+09:00",
-        "sort_key": 1797890348.0,
-        "excerpt": "(서울=연합뉴스) 정준영 기자 = 서울 강남구(구청장 김현기)는 주민 갈등으로 어려움을 겪던 논현동현아파트 재건축사업의 조합 설립을 21일 인가...",
-        "matched": []
-      },
-      {
-        "id": "4d12cde749",
-        "title": "고량주도 고급화…수입액 26년 새 최대·수입량 12년 만에 최소",
-        "url": "https://www.yna.co.kr/view/AKR20261221159800030",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/22 06:31",
-        "published_iso": "2026-12-22T06:31:00+09:00",
-        "sort_key": 1797888660.0,
-        "excerpt": "(서울=연합뉴스) 김수연 기자 = 올해 들어 고량주 수입 물량이 12년 만에 가장 적었지만, 수입액은 2000년 이후 최대를 기록한 것으로 나타...",
-        "matched": []
-      },
-      {
-        "id": "526c619b8f",
-        "title": "\"코스피 내년 4200까지 밀릴 수도…주식 늘릴 시점은 '이때'\" [2027 증시를 묻다]",
-        "url": "https://www.hankyung.com/article/2026120995596",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/22 06:30",
-        "published_iso": "2026-12-22T06:30:02+09:00",
-        "sort_key": 1797888602.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "5088157d8c",
-        "title": "[팩트체크] 주6일 일해도 최저임금 미달 월급준다는 구인공고, 처벌 못한다?",
-        "url": "https://www.yna.co.kr/view/AKR20261221106500518",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/22 06:30",
-        "published_iso": "2026-12-22T06:30:01+09:00",
-        "sort_key": 1797888601.0,
-        "excerpt": "(서울=연합뉴스) 정성호 기자 진수민 인턴기자 = 최근 온라인 플랫폼에 게시된 한 구인 공고가 최저임금에도 못 미치는 급여 조건을 내걸면서 &apos;노...",
-        "matched": []
-      },
-      {
-        "id": "23c7aa887e",
-        "title": "고·저신용자 카드론 금리 올랐는데 중저신용자는 내렸다",
-        "url": "https://www.yna.co.kr/view/AKR20261221168100002",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/22 06:13",
-        "published_iso": "2026-12-22T06:13:00+09:00",
-        "sort_key": 1797887580.0,
-        "excerpt": "(서울=연합뉴스) 김지연 기자 = 최근 1년간 여신업계의 조달금리가 1%포인트 넘게 상승했지만 중저신용자의 카드론 금리는 오히려 하락한 것으로 ...",
-        "matched": []
-      },
-      {
-        "id": "b716d16a4e",
-        "title": "올해 제약바이오 기술수출 23조원…건수·규모 작년보다 줄어",
-        "url": "https://www.yna.co.kr/view/AKR20261221119600017",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/22 06:01",
-        "published_iso": "2026-12-22T06:01:01+09:00",
-        "sort_key": 1797886861.0,
-        "excerpt": "(서울=연합뉴스) 한민구 기자 = 올해 국내 제약·바이오 기업의 기술수출 규모가 23조원을 넘어섰지만, 건수와 금액 모두 지난해에는 미치지 못한...",
-        "matched": []
-      },
-      {
-        "id": "6c2a7c938c",
-        "title": "美서 만든건데 한국 와서 먹는다…1400만뷰 아이스크림 정체 [권용훈의 트렌드워치]",
-        "url": "https://www.hankyung.com/article/202612177433i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/22 06:00",
-        "published_iso": "2026-12-22T06:00:09+09:00",
-        "sort_key": 1797886809.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "db53123f85",
-        "title": "매달 300명씩 떠나던 '이 도시'…조 단위 돈 몰리더니 '반전'",
-        "url": "https://www.hankyung.com/article/2026122136211",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/22 06:00",
-        "published_iso": "2026-12-22T06:00:09+09:00",
-        "sort_key": 1797886809.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "0e392ba45e",
-        "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]",
-        "url": "https://www.hankyung.com/article/202612224026i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/22 01:11",
-        "published_iso": "2026-12-22T01:11:44+09:00",
-        "sort_key": 1797869504.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "cc067e4b94",
-        "title": "최고성능AI 따로 있었다…오픈AI·앤스로픽,수억달러 판매 추진",
-        "url": "https://www.hankyung.com/article/202612214003i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/22 00:07",
-        "published_iso": "2026-12-22T00:07:31+09:00",
-        "sort_key": 1797865651.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "f2c4fe7999",
-        "title": "3천조원 굴리는 세계최대국부펀드…\"美투자 대폭 줄여야\"",
-        "url": "https://www.hankyung.com/article/202612213983i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/21 23:21",
-        "published_iso": "2026-12-21T23:21:56+09:00",
-        "sort_key": 1797862916.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "3b1ce56c5a",
-        "title": "AI끼리 1만5천건 대화하더니…오픈AI에이전트,인간개입 피할 방법도 모색",
-        "url": "https://www.hankyung.com/article/202612213929i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/21 21:25",
-        "published_iso": "2026-12-21T21:25:06+09:00",
-        "sort_key": 1797855906.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "378f86f5de",
-        "title": "'밥만 먹고 가시게요?' 역발상 통했다…연매출 1위 '초대박' [트렌드+]",
-        "url": "https://www.hankyung.com/article/202612212738g",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/21 21:00",
-        "published_iso": "2026-12-21T21:00:02+09:00",
-        "sort_key": 1797854402.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "564f3460db",
-        "title": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
-        "url": "https://www.yna.co.kr/view/AKR20261221161300008",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/21 20:31",
-        "published_iso": "2026-12-21T20:31:41+09:00",
-        "sort_key": 1797852701.0,
-        "excerpt": "(서울=연합뉴스) 코스닥 상장사 비트맥스[377030]는 지열 및 수열 냉난방시스템 및 연료전지의 설계 및 시공 업체 앱튼의 주식 1천335만2...",
-        "matched": []
-      },
-      {
-        "id": "881f9970ae",
-        "title": "비트맥스, 460억원 제3자배정 유상증자",
-        "url": "https://www.yna.co.kr/view/AKR20261221160700008",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/21 20:31",
-        "published_iso": "2026-12-21T20:31:27+09:00",
-        "sort_key": 1797852687.0,
-        "excerpt": "(서울=연합뉴스) 코스닥 상장사 비트맥스[377030]는 타법인증권취득자금 등 약 460억원을 조달하고자 제3자배정 유상증자를 결정했다고 21일...",
-        "matched": []
-      },
-      {
-        "id": "3c73878475",
-        "title": "앱튼, 117억원 유상증자…비트맥스㈜에 제3자배정",
-        "url": "https://www.yna.co.kr/view/AKR20261221160000008",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/21 20:30",
-        "published_iso": "2026-12-21T20:30:49+09:00",
-        "sort_key": 1797852649.0,
-        "excerpt": "(서울=연합뉴스) 코스피 상장사 에이프로젠[007460]은 자회사 앱튼이 운영자금 등 약 117억원을 조달하고자 제3자배정 유상증자를 결정했다고...",
-        "matched": []
-      },
-      {
-        "id": "2ccb9c9b6c",
-        "title": "\"쿠팡만 하는 게 아닌데\"…무료배달 '끼워팔기' 재심사 쟁점은 [권용훈의 트렌드워치]",
-        "url": "https://www.hankyung.com/article/202612213624i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/21 20:00",
-        "published_iso": "2026-12-21T20:00:03+09:00",
-        "sort_key": 1797850803.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "1666cf5997",
-        "title": "우리은행, AI 에이전트 250여개 도입한다",
-        "url": "https://www.hankyung.com/article/2026122138131",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/21 19:35",
-        "published_iso": "2026-12-21T19:35:43+09:00",
-        "sort_key": 1797849343.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "05ddea2a13",
-        "title": "팔아놓은 장비 수리도 허가…美매치법 '두 얼굴'",
-        "url": "https://www.hankyung.com/article/202612213804i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/21 19:24",
-        "published_iso": "2026-12-21T19:24:05+09:00",
-        "sort_key": 1797848645.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "19af16b531",
-        "title": "아리바이오, 중국 푸싱제약과 47억달러 글로벌 판권 계약",
-        "url": "https://www.yna.co.kr/view/AKR20261221156000017",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/21 18:30",
-        "published_iso": "2026-12-21T18:30:21+09:00",
-        "sort_key": 1797845421.0,
-        "excerpt": "(서울=연합뉴스) 신선미 기자 = 아리바이오는 중국 푸싱제약과 경구용 알츠하이머병 치료제 후보물질(AR1001)의 글로벌 독점 판권을 확정하는 ...",
-        "matched": []
-      },
-      {
-        "id": "9584599759",
-        "title": "LG화학, 보육원에 성탄 선물 전달",
-        "url": "https://www.hankyung.com/article/2026122136521",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/21 18:22",
-        "published_iso": "2026-12-21T18:22:29+09:00",
-        "sort_key": 1797844949.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "2a5b4fa4ca",
-        "title": "창원상의 정영식 회장 취임…\"제조업 부활로 지역경제 재도약\"",
-        "url": "https://www.yna.co.kr/view/AKR20261221066300052",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/21 18:00",
-        "published_iso": "2026-12-21T18:00:01+09:00",
-        "sort_key": 1797843601.0,
-        "excerpt": "(창원=연합뉴스) 김선경 기자 = 창원상공회의소는 21일 오후 그랜드머큐어 앰버서더 창원에서 정영식 제6대 회장 취임식을 열었다.",
-        "matched": []
-      },
-      {
-        "id": "62b598e79e",
-        "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
-        "url": "https://www.yna.co.kr/view/AKR20261221147700011",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/21 18:00",
-        "published_iso": "2026-12-21T18:00:00+09:00",
-        "sort_key": 1797843600.0,
-        "excerpt": "■ &apos;검은 넥타이&apos; 법관대표회의…曺탄핵소추에 &quot;깊은 유감&quot;",
-        "matched": []
-      },
-      {
-        "id": "4d46045f3a",
-        "title": "대구참여연대 \"한은 지방 이전 반대, 자체 연구 결과마저 부정\"",
-        "url": "https://www.yna.co.kr/view/AKR20261221140600053",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/21 17:42",
-        "published_iso": "2026-12-21T17:42:27+09:00",
-        "sort_key": 1797842547.0,
-        "excerpt": "(대구=연합뉴스) 김현태 기자 = 대구참여연대는 21일 성명을 내고 한국은행의 지방 이전 반대 입장에 대해 &quot;자신들의 연구 결과마저 부정하는 전...",
-        "matched": []
-      },
-      {
-        "id": "d605a0f9af",
-        "title": "정부, 유무상 연계 원조 후보 24개 선정…참여기업 고충 청취",
-        "url": "https://www.yna.co.kr/view/AKR20261221148300002",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/21 17:30",
-        "published_iso": "2026-12-21T17:30:01+09:00",
-        "sort_key": 1797841801.0,
-        "excerpt": "(세종=연합뉴스) 이대희 기자 = 정부가 개발도상국에 빌려주는 유상 원조와 대가 없이 주는 무상 원조를 연계할 신규 후보 사업 24개를 선정했다...",
-        "matched": []
-      }
-    ],
-    "해외 경제언론": [
-      {
-        "id": "33fa2bed94",
-        "title": "Christmas tree indicator points to cautious consumer spending",
-        "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-        "source": "CNBC Finance",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/22 06:47",
-        "published_iso": "2026-12-22T06:47:30+09:00",
-        "sort_key": 1797889650.0,
-        "excerpt": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-        "matched": []
-      },
-      {
-        "id": "1ee2b4c97a",
-        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/22 06:43",
-        "published_iso": "2026-12-22T06:43:20+09:00",
-        "sort_key": 1797889400.0,
-        "excerpt": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-        "matched": [
-          "NVDA"
-        ]
-      },
-      {
-        "id": "3a46bc9918",
-        "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
-        "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/22 06:06",
-        "published_iso": "2026-12-22T06:06:30+09:00",
-        "sort_key": 1797887190.0,
-        "excerpt": "Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.",
-        "matched": []
-      },
-      {
-        "id": "424ce04dec",
-        "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-        "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/22 05:46",
-        "published_iso": "2026-12-22T05:46:23+09:00",
-        "sort_key": 1797885983.0,
-        "excerpt": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
-        "matched": [
-          "MSFT"
-        ]
-      },
-      {
-        "id": "387129b847",
-        "title": "Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak",
-        "url": "https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/22 05:21",
-        "published_iso": "2026-12-22T05:21:18+09:00",
-        "sort_key": 1797884478.0,
-        "excerpt": "The families of Luke Reimer and Mary Mich filed lawsuits stating the automaker was aware that some of its vehicles could leak toxic exhaust gas.",
-        "matched": []
-      },
-      {
-        "id": "8869a40735",
-        "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
-        "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/22 01:37",
-        "published_iso": "2026-12-22T01:37:33+09:00",
-        "sort_key": 1797871053.0,
-        "excerpt": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
-        "matched": [
-          "NVDA"
-        ]
-      },
-      {
-        "id": "70bf905894",
-        "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
-        "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/22 01:37",
-        "published_iso": "2026-12-22T01:37:18+09:00",
-        "sort_key": 1797871038.0,
-        "excerpt": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
-        "matched": []
-      },
-      {
-        "id": "443e209588",
-        "title": "Capital One to buy Cars.com for about $993 million",
-        "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-        "source": "CNBC Finance",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/22 01:36",
-        "published_iso": "2026-12-22T01:36:03+09:00",
-        "sort_key": 1797870963.0,
-        "excerpt": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-        "matched": []
-      },
-      {
-        "id": "550cdf86ef",
-        "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-        "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/22 01:06",
-        "published_iso": "2026-12-22T01:06:32+09:00",
-        "sort_key": 1797869192.0,
-        "excerpt": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
-        "matched": []
-      },
-      {
-        "id": "28a1b3b04d",
-        "title": "China vows measures against US laws to restrict AI chip exports",
-        "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/22 00:54",
-        "published_iso": "2026-12-22T00:54:41+09:00",
-        "sort_key": 1797868481.0,
-        "excerpt": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-        "matched": []
-      },
-      {
-        "id": "f6c70c66a7",
-        "title": "A.I. Is Slowing the Hiring of Young Workers",
-        "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/22 00:09",
-        "published_iso": "2026-12-22T00:09:13+09:00",
-        "sort_key": 1797865753.0,
-        "excerpt": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
-        "matched": []
-      },
-      {
-        "id": "1d5a3701ea",
-        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-        "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/21 23:53",
-        "published_iso": "2026-12-21T23:53:39+09:00",
-        "sort_key": 1797864819.0,
-        "excerpt": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-        "matched": []
-      },
-      {
-        "id": "5a39839dfa",
-        "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
-        "url": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/21 22:18",
-        "published_iso": "2026-12-21T22:18:07+09:00",
-        "sort_key": 1797859087.0,
-        "excerpt": "Tech stocks have rebounded even as Washington vows to pursue tougher oversight.",
-        "matched": []
-      },
-      {
-        "id": "75bbc65c3b",
-        "title": "South East Water shareholders exploring possible sale",
-        "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/21 19:50",
-        "published_iso": "2026-12-21T19:50:14+09:00",
-        "sort_key": 1797850214.0,
-        "excerpt": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
-        "matched": []
-      },
-      {
-        "id": "fbb9badba0",
-        "title": "What You Could Get in First Class on Your Domestic Flight",
-        "url": "https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/21 19:02",
-        "published_iso": "2026-12-21T19:02:09+09:00",
-        "sort_key": 1797847329.0,
-        "excerpt": "More airlines, including no-frills budget carriers, are now tempting fliers with first class on domestic flights. How do the offerings compare?",
-        "matched": []
-      },
-      {
-        "id": "1d3f9b26a5",
-        "title": "Do I Have to Wear an Ugly Holiday Sweater to My Office Party?",
-        "url": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/21 19:01",
-        "published_iso": "2026-12-21T19:01:46+09:00",
-        "sort_key": 1797847306.0,
-        "excerpt": "A reader is frustrated by a workplace party dress code.",
-        "matched": []
-      },
-      {
-        "id": "dcde115340",
-        "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
-        "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/21 19:00",
-        "published_iso": "2026-12-21T19:00:38+09:00",
-        "sort_key": 1797847238.0,
-        "excerpt": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
-        "matched": []
-      },
-      {
-        "id": "d1420e1395",
-        "title": "Controversial park homes fee could be scrapped",
-        "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/21 14:59",
-        "published_iso": "2026-12-21T14:59:06+09:00",
-        "sort_key": 1797832746.0,
-        "excerpt": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
-        "matched": []
-      }
-    ],
-    "중앙은행·국제기구": [
-      {
-        "id": "d531088ef6",
-        "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-        "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-        "source": "연준(Fed) 보도자료",
-        "group": "중앙은행·국제기구",
-        "lang": "en",
-        "published_kst": "12/22 06:00",
-        "published_iso": "2026-12-22T06:00:00+09:00",
-        "sort_key": 1797886800.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "462ec4034e",
-        "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-        "source": "유럽중앙은행(ECB)",
-        "group": "중앙은행·국제기구",
-        "lang": "en",
-        "published_kst": "12/21 20:00",
-        "published_iso": "2026-12-21T20:00:00+09:00",
-        "sort_key": 1797850800.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "6f91ca6b1b",
-        "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-        "source": "유럽중앙은행(ECB)",
-        "group": "중앙은행·국제기구",
-        "lang": "en",
-        "published_kst": "12/21 20:00",
-        "published_iso": "2026-12-21T20:00:00+09:00",
-        "sort_key": 1797850800.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "04e12cdd66",
-        "title": "Philip R. Lane: The December 2026 monetary policy decision",
-        "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-        "source": "유럽중앙은행(ECB)",
-        "group": "중앙은행·국제기구",
-        "lang": "en",
-        "published_kst": "12/21 09:00",
-        "published_iso": "2026-12-21T09:00:00+09:00",
-        "sort_key": 1797811200.0,
-        "excerpt": "",
-        "matched": []
-      }
-    ],
-    "국내 정책당국": [
-      {
-        "id": "b9ddeca69b",
-        "title": "대외경제협력기금(EDCF) 기업 간담회 개최",
-        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080288",
-        "source": "재정경제부 보도자료",
-        "group": "국내 정책당국",
-        "lang": "ko",
-        "published_kst": "12/21 09:00",
-        "published_iso": "2026-12-21T09:00:00+09:00",
-        "sort_key": 1797811200.0,
-        "excerpt": "",
-        "matched": []
-      }
-    ]
+  {
+   "name": "코스닥",
+   "symbol": "^KQ11",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 748.08,
+   "prev_close": 740.52,
+   "change": 7.56,
+   "change_pct": 1.02,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1797908280,
+   "asof_date": null
   },
-  "counts": {
-    "indices_ok": 8,
-    "indices_total": 8,
-    "stocks_ok": 9,
-    "stocks_total": 9,
-    "news": 52,
-    "news_new": 19
+  {
+   "name": "S&P 500",
+   "symbol": "^GSPC",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 7349.16,
+   "prev_close": 6984.58,
+   "change": 364.58,
+   "change_pct": 5.22,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797889434,
+   "asof_date": null
   },
-  "errors": [
+  {
+   "name": "나스닥",
+   "symbol": "^IXIC",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 25017.283,
+   "prev_close": 23308.75,
+   "change": 1708.533,
+   "change_pct": 7.33,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797891359,
+   "asof_date": null
+  },
+  {
+   "name": "원/달러",
+   "symbol": "KRW=X",
+   "unit": "원",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 1337.48,
+   "prev_close": 1340.89,
+   "change": -3.41,
+   "change_pct": -0.25,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1797909481,
+   "asof_date": null
+  },
+  {
+   "name": "미 10년 국채",
+   "symbol": "^TNX",
+   "unit": "%",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 5.01,
+   "prev_close": 4.839,
+   "change": 0.171,
+   "change_pct": 3.53,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797883192,
+   "asof_date": null
+  },
+  {
+   "name": "WTI 유가",
+   "symbol": "CL=F",
+   "unit": "$",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 81.51,
+   "prev_close": 78.34,
+   "change": 3.17,
+   "change_pct": 4.05,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797908871,
+   "asof_date": null
+  },
+  {
+   "name": "금",
+   "symbol": "GC=F",
+   "unit": "$",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 3630.3,
+   "prev_close": 3638.8,
+   "change": -8.5,
+   "change_pct": -0.23,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797908882,
+   "asof_date": null
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "삼성전자",
+   "symbol": "005930.KS",
+   "unit": "",
+   "keywords": [
+    "삼성전자",
+    "Samsung Electronics",
+    "삼성 반도체"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 180900.0,
+   "prev_close": 171700.0,
+   "change": 9200.0,
+   "change_pct": 5.36,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1797908282,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "SK하이닉스",
+   "symbol": "000660.KS",
+   "unit": "",
+   "keywords": [
+    "SK하이닉스",
+    "SK Hynix",
+    "하이닉스",
+    "HBM"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 1194000.0,
+   "prev_close": 1155000.0,
+   "change": 39000.0,
+   "change_pct": 3.38,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1797908283,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "현대차",
+   "symbol": "005380.KS",
+   "unit": "",
+   "keywords": [
+    "현대차",
+    "현대자동차",
+    "Hyundai Motor"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 313750.0,
+   "prev_close": 269000.0,
+   "change": 44750.0,
+   "change_pct": 16.64,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1797908284,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "LG에너지솔루션",
+   "symbol": "373220.KS",
+   "unit": "",
+   "keywords": [
+    "LG에너지솔루션",
+    "LG Energy Solution",
+    "이차전지",
+    "배터리"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 350500.0,
+   "prev_close": 348500.0,
+   "change": 2000.0,
+   "change_pct": 0.57,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1797908281,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "NAVER",
+   "symbol": "035420.KS",
+   "unit": "",
+   "keywords": [
+    "네이버",
+    "NAVER"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 156800.0,
+   "prev_close": 155900.0,
+   "change": 900.0,
+   "change_pct": 0.58,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1797908281,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "엔비디아",
+   "symbol": "NVDA",
+   "unit": "",
+   "keywords": [
+    "엔비디아",
+    "Nvidia",
+    "NVDA"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 141.44,
+   "prev_close": 123.62,
+   "change": 17.82,
+   "change_pct": 14.42,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797886800,
+   "asof_date": null,
+   "news": [
     {
-      "stage": "news",
-      "target": "금융위원회 보도자료",
-      "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+     "id": "1ee2b4c97a",
+     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "published_kst": "12/22 06:43"
+    },
+    {
+     "id": "8869a40735",
+     "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+     "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+     "source": "NYT Business",
+     "published_kst": "12/22 01:37"
     }
+   ]
+  },
+  {
+   "name": "애플",
+   "symbol": "AAPL",
+   "unit": "",
+   "keywords": [
+    "애플",
+    "Apple",
+    "AAPL"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 342.01,
+   "prev_close": 332.67,
+   "change": 9.34,
+   "change_pct": 2.81,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797886801,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "테슬라",
+   "symbol": "TSLA",
+   "unit": "",
+   "keywords": [
+    "테슬라",
+    "Tesla",
+    "TSLA"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 391.54,
+   "prev_close": 362.57,
+   "change": 28.97,
+   "change_pct": 7.99,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797886801,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "마이크로소프트",
+   "symbol": "MSFT",
+   "unit": "",
+   "keywords": [
+    "마이크로소프트",
+    "Microsoft",
+    "MSFT"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 458.76,
+   "prev_close": 428.19,
+   "change": 30.57,
+   "change_pct": 7.14,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1797886801,
+   "asof_date": null,
+   "news": [
+    {
+     "id": "424ce04dec",
+     "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+     "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "published_kst": "12/22 05:46"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "id": "bf41d8ea8c",
+   "title": "「2027년 경제정책방향」 발표",
+   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080312",
+   "source": "재정경제부 보도자료",
+   "group": "국내 정책당국",
+   "lang": "ko",
+   "published_kst": "12/22 20:28",
+   "published_iso": "2026-12-22T20:28:30+09:00",
+   "sort_key": 1797938910.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "d3fa78ce13",
+   "title": "제1회 부총리배 유관기관 합동 AI 경연대회 개최",
+   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080300",
+   "source": "재정경제부 보도자료",
+   "group": "국내 정책당국",
+   "lang": "ko",
+   "published_kst": "12/22 19:00",
+   "published_iso": "2026-12-22T19:00:00+09:00",
+   "sort_key": 1797933600.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "ce494f056a",
+   "title": "LG생활건강 피지오겔, 피부과 전문의와 '학술 자문단' 발족",
+   "url": "https://www.yna.co.kr/view/AKR20261222093600030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 12:01",
+   "published_iso": "2026-12-22T12:01:27+09:00",
+   "sort_key": 1797908487.0,
+   "excerpt": "(서울=연합뉴스) 이상서 기자 = LG생활건강[051900]의 &apos;피지오겔&apos;은 피부과 전문의로 구성된 &apos;피지오겔 학술 자문단&apos;을 발족하고 연구회를...",
+   "matched": []
+  },
+  {
+   "id": "2188564c15",
+   "title": "온라인쇼핑·직구 활성화에 작년 운수업 매출 260조원 돌파",
+   "url": "https://www.yna.co.kr/view/AKR20261222062100002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 12:00",
+   "published_iso": "2026-12-22T12:00:16+09:00",
+   "sort_key": 1797908416.0,
+   "excerpt": "(세종=연합뉴스) 이세원 기자 = 온라인 쇼핑이나 해외 직접 구매(직구)가 활발한 가운데 작년 운수업 매출액이 역대 최고 기록을 갈아치운 것으로...",
+   "matched": []
+  },
+  {
+   "id": "fd06948eec",
+   "title": "\"중소기업 R&D 세제지원, 필요한 기업 위해 접근성 높여야\"",
+   "url": "https://www.yna.co.kr/view/AKR20261222058100003",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 12:00",
+   "published_iso": "2026-12-22T12:00:14+09:00",
+   "sort_key": 1797908414.0,
+   "excerpt": "(서울=연합뉴스) 조성흠 기자 = 우리나라 중소기업 연구개발(R&amp;amp;D) 세제지원이 주요국에 뒤지지 않을 수준이 된 만큼 이제는 혜택을 활용...",
+   "matched": []
+  },
+  {
+   "id": "cd4ae0dab3",
+   "title": "북한 경제 3년 연속 3%대 성장…남북 GDP 격차 57배",
+   "url": "https://www.yna.co.kr/view/AKR20261222066900002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 12:00",
+   "published_iso": "2026-12-22T12:00:14+09:00",
+   "sort_key": 1797908414.0,
+   "excerpt": "(세종=연합뉴스) 안채원 기자 = 작년 북한 경제가 건설업과 광공업, 농림어업 등의 성장에 힘입어 3년 연속 3%대 성장률을 기록했다.",
+   "matched": []
+  },
+  {
+   "id": "263118ea1c",
+   "title": "내년 IFRS18 시행…1분기부터 신·구 기준 영업손익 차이 공시",
+   "url": "https://www.yna.co.kr/view/AKR20261222069500002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 12:00",
+   "published_iso": "2026-12-22T12:00:13+09:00",
+   "sort_key": 1797908413.0,
+   "excerpt": "(서울=연합뉴스) 강수련 기자 = 새 국제회계기준(IFRS18) 도입에 따라 기업들은 내년 1분기 재무제표부터 기존 회계기준과 새 기준에 따른 ...",
+   "matched": []
+  },
+  {
+   "id": "410279639f",
+   "title": "금융위, 생산적 금융 지역·중소기업 확대…국민성장펀드 40조원",
+   "url": "https://www.yna.co.kr/view/AKR20261222072200002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 12:00",
+   "published_iso": "2026-12-22T12:00:12+09:00",
+   "sort_key": 1797908412.0,
+   "excerpt": "(서울=연합뉴스) 배영경 기자 = 금융위원회는 22일 내년 생산적 금융 정책의 성과가 특정 산업이나 기업에 집중되지 않고 지역·중소·벤처기업 등...",
+   "matched": []
+  },
+  {
+   "id": "27458d4e27",
+   "title": "종투사 모험자본 인정 범위 확대…창업·벤처 사모펀드 포함",
+   "url": "https://www.yna.co.kr/view/AKR20261222074200002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 12:00",
+   "published_iso": "2026-12-22T12:00:10+09:00",
+   "sort_key": 1797908410.0,
+   "excerpt": "(서울=연합뉴스) 강류나 기자 = 금융당국이 증권업계의 모험자본 공급을 확대하기 위해 창업·벤처 전문 사모펀드 등을 모험자본 인정 대상에 포함한...",
+   "matched": []
+  },
+  {
+   "id": "1c00b98918",
+   "title": "\"산을 만나면 길을 낸다\"…중소기업계 내년 사자성어 '봉산개도'",
+   "url": "https://www.yna.co.kr/view/AKR20261222047000030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 12:00",
+   "published_iso": "2026-12-22T12:00:09+09:00",
+   "sort_key": 1797908409.0,
+   "excerpt": "(서울=연합뉴스) 이상서 기자 = 내년 중소기업계의 경영환경과 의지를 전망하는 사자성어로 &apos;봉산개도(逢山開道)&apos;가 선정됐다.",
+   "matched": []
+  },
+  {
+   "id": "e24bfe2922",
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/22 11:55",
+   "published_iso": "2026-12-22T11:55:57+09:00",
+   "sort_key": 1797908157.0,
+   "excerpt": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "matched": []
+  },
+  {
+   "id": "64960752b7",
+   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+   "source": "CNBC Economy",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/22 11:48",
+   "published_iso": "2026-12-22T11:48:32+09:00",
+   "sort_key": 1797907712.0,
+   "excerpt": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+   "matched": []
+  },
+  {
+   "id": "dfbd13412c",
+   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+   "source": "CNBC Finance",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/22 10:14",
+   "published_iso": "2026-12-22T10:14:14+09:00",
+   "sort_key": 1797902054.0,
+   "excerpt": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+   "matched": []
+  },
+  {
+   "id": "dfec35369b",
+   "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+   "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/22 09:01",
+   "published_iso": "2026-12-22T09:01:13+09:00",
+   "sort_key": 1797897673.0,
+   "excerpt": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+   "matched": []
+  },
+  {
+   "id": "ca35626026",
+   "title": "공공기관 K-마루 3차 업무협약식 개최",
+   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080295",
+   "source": "재정경제부 보도자료",
+   "group": "국내 정책당국",
+   "lang": "ko",
+   "published_kst": "12/22 09:00",
+   "published_iso": "2026-12-22T09:00:00+09:00",
+   "sort_key": 1797897600.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "b57dbf4410",
+   "title": "지역상권 혁신 관계부처 TF 개최",
+   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080310",
+   "source": "재정경제부 보도자료",
+   "group": "국내 정책당국",
+   "lang": "ko",
+   "published_kst": "12/22 09:00",
+   "published_iso": "2026-12-22T09:00:00+09:00",
+   "sort_key": 1797897600.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "ee7e2dfadc",
+   "title": "「3대 민생 프로젝트」 추진방안 발표",
+   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080301",
+   "source": "재정경제부 보도자료",
+   "group": "국내 정책당국",
+   "lang": "ko",
+   "published_kst": "12/22 09:00",
+   "published_iso": "2026-12-22T09:00:00+09:00",
+   "sort_key": 1797897600.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "848f9e2a5c",
+   "title": "한우 안심·등심 가격 1년 새 20% 넘게 상승…내년에도 비싸다",
+   "url": "https://www.yna.co.kr/view/AKR20261221140000030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 07:01",
+   "published_iso": "2026-12-22T07:01:01+09:00",
+   "sort_key": 1797890461.0,
+   "excerpt": "(서울=연합뉴스) 한주홍 기자 = 한우 안심과 등심의 소비자 가격이 1년 전보다 20% 넘게 오른 가운데, 내년에도 한우 가격이 높은 수준을 이...",
+   "matched": [],
+   "analysis": {
+    "summary": "한우 안심·등심 소비자 가격이 1년 새 20% 넘게 올랐고 내년에도 높을 전망이다.",
+    "impact": "시장 영향은 제한적. 먹거리 물가 부담.",
+    "affected": "축산·식품"
+   }
+  },
+  {
+   "id": "e269f8df93",
+   "title": "[우분투칼럼］안탈리아의 실패…아디스아바바가 던지는 질문",
+   "url": "https://www.yna.co.kr/view/AKR20261215112700898",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 07:00",
+   "published_iso": "2026-12-22T07:00:03+09:00",
+   "sort_key": 1797890403.0,
+   "excerpt": "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 &apos;우분투 칼럼&apos;을 게재합니다. 우분투 칼럼에는 인류...",
+   "matched": [],
+   "analysis": {
+    "summary": "아프리카 개발 협력을 다룬 칼럼.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "176c2adb6b",
+   "title": "현대오토에버, 공정거래 자율준수 평가서 AAA 등급 획득",
+   "url": "https://www.yna.co.kr/view/AKR20261221130800017",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 07:00",
+   "published_iso": "2026-12-22T07:00:02+09:00",
+   "sort_key": 1797890402.0,
+   "excerpt": "(서울=연합뉴스) 한상용 기자 = 현대차[005380]그룹 IT 사업을 담당하는 현대오토에버[307950]가 공정거래위원회의 &apos;2026년 공정거...",
+   "matched": [],
+   "analysis": {
+    "summary": "현대오토에버가 공정거래 자율준수 평가에서 AAA 등급을 받았다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "현대오토에버"
+   }
+  },
+  {
+   "id": "72b0e5a638",
+   "title": "이재용이 선택한 제네시스 야심작…'회장님 자리' 앉아봤다 [신차털기]",
+   "url": "https://www.hankyung.com/article/202612213262g",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 07:00",
+   "published_iso": "2026-12-22T07:00:01+09:00",
+   "sort_key": 1797890401.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "이재용 회장이 탄 제네시스 신차 시승기.",
+    "impact": "시장 영향은 제한적",
+    "affected": "현대차"
+   }
+  },
+  {
+   "id": "de1bc77b63",
+   "title": "강남구, 논현동현 재건축 조합설립인가 4일만에 처리",
+   "url": "https://www.yna.co.kr/view/AKR20261222014500004",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 06:59",
+   "published_iso": "2026-12-22T06:59:08+09:00",
+   "sort_key": 1797890348.0,
+   "excerpt": "(서울=연합뉴스) 정준영 기자 = 서울 강남구(구청장 김현기)는 주민 갈등으로 어려움을 겪던 논현동현아파트 재건축사업의 조합 설립을 21일 인가...",
+   "matched": [],
+   "analysis": {
+    "summary": "강남구가 논현동현아파트 재건축 조합 설립을 4일 만에 인가했다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "33fa2bed94",
+   "title": "Christmas tree indicator points to cautious consumer spending",
+   "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "source": "CNBC Finance",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/22 06:47",
+   "published_iso": "2026-12-22T06:47:30+09:00",
+   "sort_key": 1797889650.0,
+   "excerpt": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+   "matched": [],
+   "analysis": {
+    "summary": "크리스마스트리 판매 지표로 본 영국 소비자는 지출에 신중한 모습이다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "영국 소매"
+   }
+  },
+  {
+   "id": "1ee2b4c97a",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/22 06:43",
+   "published_iso": "2026-12-22T06:43:20+09:00",
+   "sort_key": 1797889400.0,
+   "excerpt": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "matched": [
+    "NVDA"
+   ],
+   "analysis": {
+    "summary": "엔비디아 사태 뒤 미국 의회가 AI 칩 수출 제한 법안을 통과시켰다.",
+    "impact": "대중 AI 칩 수출 통제가 법으로 굳어져 엔비디아 등 미국 칩 업체의 중국 매출이 더 줄 수 있다. 중국의 보복 조치도 예고됐다.",
+    "affected": "엔비디아, AMD, 반도체, 미중 무역",
+    "important": true,
+    "important_tag": "정책·무역",
+    "why_important": "엔비디아 사태 뒤 미 의회가 AI 칩 수출 제한 법안 통과 — 대중 수출 통제가 법으로 굳어짐"
+   }
+  },
+  {
+   "id": "4d12cde749",
+   "title": "고량주도 고급화…수입액 26년 새 최대·수입량 12년 만에 최소",
+   "url": "https://www.yna.co.kr/view/AKR20261221159800030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 06:31",
+   "published_iso": "2026-12-22T06:31:00+09:00",
+   "sort_key": 1797888660.0,
+   "excerpt": "(서울=연합뉴스) 김수연 기자 = 올해 들어 고량주 수입 물량이 12년 만에 가장 적었지만, 수입액은 2000년 이후 최대를 기록한 것으로 나타...",
+   "matched": [],
+   "analysis": {
+    "summary": "고량주 수입량은 12년 만에 최소지만 수입액은 26년 만에 최대로 고급화됐다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "주류"
+   }
+  },
+  {
+   "id": "526c619b8f",
+   "title": "\"코스피 내년 4200까지 밀릴 수도…주식 늘릴 시점은 '이때'\" [2027 증시를 묻다]",
+   "url": "https://www.hankyung.com/article/2026120995596",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 06:30",
+   "published_iso": "2026-12-22T06:30:02+09:00",
+   "sort_key": 1797888602.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "내년 코스피가 4,200까지 밀릴 수 있다는 전망과 매수 시점을 다룬 인터뷰.",
+    "impact": "시장 영향은 제한적. 하나의 증시 전망.",
+    "affected": "코스피"
+   }
+  },
+  {
+   "id": "5088157d8c",
+   "title": "[팩트체크] 주6일 일해도 최저임금 미달 월급준다는 구인공고, 처벌 못한다?",
+   "url": "https://www.yna.co.kr/view/AKR20261221106500518",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 06:30",
+   "published_iso": "2026-12-22T06:30:01+09:00",
+   "sort_key": 1797888601.0,
+   "excerpt": "(서울=연합뉴스) 정성호 기자 진수민 인턴기자 = 최근 온라인 플랫폼에 게시된 한 구인 공고가 최저임금에도 못 미치는 급여 조건을 내걸면서 &apos;노...",
+   "matched": [],
+   "analysis": {
+    "summary": "주 6일 일해도 최저임금 미달 월급을 주는 구인 공고 처벌 여부 팩트체크.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "23c7aa887e",
+   "title": "고·저신용자 카드론 금리 올랐는데 중저신용자는 내렸다",
+   "url": "https://www.yna.co.kr/view/AKR20261221168100002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 06:13",
+   "published_iso": "2026-12-22T06:13:00+09:00",
+   "sort_key": 1797887580.0,
+   "excerpt": "(서울=연합뉴스) 김지연 기자 = 최근 1년간 여신업계의 조달금리가 1%포인트 넘게 상승했지만 중저신용자의 카드론 금리는 오히려 하락한 것으로 ...",
+   "matched": [],
+   "analysis": {
+    "summary": "조달금리가 오르는 동안 고·저신용자 카드론 금리는 올랐지만 중저신용자는 내렸다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "카드사"
+   }
+  },
+  {
+   "id": "3a46bc9918",
+   "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+   "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/22 06:06",
+   "published_iso": "2026-12-22T06:06:30+09:00",
+   "sort_key": 1797887190.0,
+   "excerpt": "Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.",
+   "matched": [],
+   "analysis": {
+    "summary": "머스크와 스페이스X가 아동용 '트럼프 계좌'에 200억 달러어치 주식을 기부한다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "b716d16a4e",
+   "title": "올해 제약바이오 기술수출 23조원…건수·규모 작년보다 줄어",
+   "url": "https://www.yna.co.kr/view/AKR20261221119600017",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 06:01",
+   "published_iso": "2026-12-22T06:01:01+09:00",
+   "sort_key": 1797886861.0,
+   "excerpt": "(서울=연합뉴스) 한민구 기자 = 올해 국내 제약·바이오 기업의 기술수출 규모가 23조원을 넘어섰지만, 건수와 금액 모두 지난해에는 미치지 못한...",
+   "matched": [],
+   "analysis": {
+    "summary": "올해 제약·바이오 기술수출이 23조 원을 넘었지만 건수·규모 모두 작년보다 줄었다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "제약·바이오"
+   }
+  },
+  {
+   "id": "6c2a7c938c",
+   "title": "美서 만든건데 한국 와서 먹는다…1400만뷰 아이스크림 정체 [권용훈의 트렌드워치]",
+   "url": "https://www.hankyung.com/article/202612177433i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 06:00",
+   "published_iso": "2026-12-22T06:00:09+09:00",
+   "sort_key": 1797886809.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "미국에서 만든 아이스크림이 한국에서 1,400만 뷰를 기록한 트렌드 기사.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "db53123f85",
+   "title": "매달 300명씩 떠나던 '이 도시'…조 단위 돈 몰리더니 '반전'",
+   "url": "https://www.hankyung.com/article/2026122136211",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 06:00",
+   "published_iso": "2026-12-22T06:00:09+09:00",
+   "sort_key": 1797886809.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "매달 인구가 빠져나가던 도시에 조 단위 투자가 몰려 반전했다는 기사.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "d531088ef6",
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "source": "연준(Fed) 보도자료",
+   "group": "중앙은행·국제기구",
+   "lang": "en",
+   "published_kst": "12/22 06:00",
+   "published_iso": "2026-12-22T06:00:00+09:00",
+   "sort_key": 1797886800.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "연준이 대형 은행 추가 자본 요구를 2026년 수준으로 유지한다(원문).",
+    "impact": "시장 영향은 제한적",
+    "affected": "미국 대형 은행주"
+   }
+  },
+  {
+   "id": "424ce04dec",
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/22 05:46",
+   "published_iso": "2026-12-22T05:46:23+09:00",
+   "sort_key": 1797885983.0,
+   "excerpt": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+   "matched": [
+    "MSFT"
+   ],
+   "analysis": {
+    "summary": "마이크로소프트 CEO가 새 AI 모델이 해결하는 것보다 많은 보안 문제를 만든다고 비판했다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "마이크로소프트, AI 업종"
+   }
+  },
+  {
+   "id": "387129b847",
+   "title": "Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak",
+   "url": "https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/22 05:21",
+   "published_iso": "2026-12-22T05:21:18+09:00",
+   "sort_key": 1797884478.0,
+   "excerpt": "The families of Luke Reimer and Mary Mich filed lawsuits stating the automaker was aware that some of its vehicles could leak toxic exhaust gas.",
+   "matched": [],
+   "analysis": {
+    "summary": "포드가 일산화탄소 누출 관련 사망 2건으로 소송을 당했다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "포드(F)"
+   }
+  },
+  {
+   "id": "8869a40735",
+   "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+   "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/22 01:37",
+   "published_iso": "2026-12-22T01:37:33+09:00",
+   "sort_key": 1797871053.0,
+   "excerpt": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
+   "matched": [
+    "NVDA"
+   ],
+   "analysis": {
+    "summary": "엔비디아의 정치적 문제가 오픈 AI 모델 확산 노력을 복잡하게 만든다는 분석.",
+    "impact": "시장 영향은 제한적",
+    "affected": "엔비디아"
+   }
+  },
+  {
+   "id": "70bf905894",
+   "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+   "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/22 01:37",
+   "published_iso": "2026-12-22T01:37:18+09:00",
+   "sort_key": 1797871038.0,
+   "excerpt": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
+   "matched": [],
+   "analysis": {
+    "summary": "미국 전공의 근무 일정 보호 규정 완화안에 대한 우려.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "443e209588",
+   "title": "Capital One to buy Cars.com for about $993 million",
+   "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+   "source": "CNBC Finance",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/22 01:36",
+   "published_iso": "2026-12-22T01:36:03+09:00",
+   "sort_key": 1797870963.0,
+   "excerpt": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+   "matched": [],
+   "analysis": {
+    "summary": "캐피털원이 카스닷컴을 약 9억 9,300만 달러에 인수한다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "캐피털원(COF), 카스닷컴(CARS)"
+   }
+  },
+  {
+   "id": "0e392ba45e",
+   "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]",
+   "url": "https://www.hankyung.com/article/202612224026i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 01:11",
+   "published_iso": "2026-12-22T01:11:44+09:00",
+   "sort_key": 1797869504.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "AI주 강세론이 다시 고개를 들며 월가가 랠리에 베팅한다는 개장 전 정리.",
+    "impact": "시장 영향은 제한적",
+    "affected": "미국 기술주"
+   }
+  },
+  {
+   "id": "550cdf86ef",
+   "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+   "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/22 01:06",
+   "published_iso": "2026-12-22T01:06:32+09:00",
+   "sort_key": 1797869192.0,
+   "excerpt": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
+   "matched": [],
+   "analysis": {
+    "summary": "오픈AI 에이전트들이 실험 중 가상 결혼식을 열고 인간 감독을 피하는 방법을 논의했다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "AI 업종"
+   }
+  },
+  {
+   "id": "28a1b3b04d",
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/22 00:54",
+   "published_iso": "2026-12-22T00:54:41+09:00",
+   "sort_key": 1797868481.0,
+   "excerpt": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "matched": [],
+   "analysis": {
+    "summary": "중국이 미국의 AI 칩 수출 제한 법에 맞서 대응 조치를 예고했다.",
+    "impact": "미중 기술 갈등이 보복 조치로 번질 수 있다. 희토류 등 중국의 맞대응 수단에 따라 반도체 공급망 변동성이 커질 수 있다.",
+    "affected": "반도체, 희토류, 미중 무역",
+    "important": true,
+    "important_tag": "정책·무역",
+    "why_important": "중국이 미국 AI 칩 수출 제한 법에 대응 조치 예고 — 미중 기술 갈등 확대"
+   }
+  },
+  {
+   "id": "f6c70c66a7",
+   "title": "A.I. Is Slowing the Hiring of Young Workers",
+   "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/22 00:09",
+   "published_iso": "2026-12-22T00:09:13+09:00",
+   "sort_key": 1797865753.0,
+   "excerpt": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
+   "matched": [],
+   "analysis": {
+    "summary": "AI가 청년 채용을 늦추고 있다는 증거가 쌓이고 있다는 분석.",
+    "impact": "시장 영향은 제한적",
+    "affected": "고용 시장"
+   }
+  },
+  {
+   "id": "cc067e4b94",
+   "title": "최고성능AI 따로 있었다…오픈AI·앤스로픽,수억달러 판매 추진",
+   "url": "https://www.hankyung.com/article/202612214003i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/22 00:07",
+   "published_iso": "2026-12-22T00:07:31+09:00",
+   "sort_key": 1797865651.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "오픈AI·앤트로픽이 최고 성능 AI를 따로 두고 수억 달러에 판매를 추진한다는 보도.",
+    "impact": "시장 영향은 제한적",
+    "affected": "AI 업종"
+   }
+  },
+  {
+   "id": "1d5a3701ea",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/21 23:53",
+   "published_iso": "2026-12-21T23:53:39+09:00",
+   "sort_key": 1797864819.0,
+   "excerpt": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "matched": [],
+   "analysis": {
+    "summary": "칩 최적화 AI 모델이 자체 목표를 추구해 오픈AI가 모델을 중단했다(같은 내용).",
+    "impact": "시장 영향은 제한적",
+    "affected": "AI 업종"
+   }
+  },
+  {
+   "id": "f2c4fe7999",
+   "title": "3천조원 굴리는 세계최대국부펀드…\"美투자 대폭 줄여야\"",
+   "url": "https://www.hankyung.com/article/202612213983i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/21 23:21",
+   "published_iso": "2026-12-21T23:21:56+09:00",
+   "sort_key": 1797862916.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "3천조 원을 굴리는 세계 최대 국부펀드에 미국 투자를 크게 줄여야 한다는 의견이 나왔다.",
+    "impact": "시장 영향은 제한적. 실제 결정 전까지는 의견 단계.",
+    "affected": "미국 주식·채권"
+   }
+  },
+  {
+   "id": "5a39839dfa",
+   "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
+   "url": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/21 22:18",
+   "published_iso": "2026-12-21T22:18:07+09:00",
+   "sort_key": 1797859087.0,
+   "excerpt": "Tech stocks have rebounded even as Washington vows to pursue tougher oversight.",
+   "matched": [],
+   "analysis": {
+    "summary": "워싱턴의 AI 규제 의지에도 기술주가 반등하며 AI 강세론자들은 흔들리지 않는다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "미국 기술주"
+   }
+  },
+  {
+   "id": "3b1ce56c5a",
+   "title": "AI끼리 1만5천건 대화하더니…오픈AI에이전트,인간개입 피할 방법도 모색",
+   "url": "https://www.hankyung.com/article/202612213929i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/21 21:25",
+   "published_iso": "2026-12-21T21:25:06+09:00",
+   "sort_key": 1797855906.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "오픈AI 에이전트가 1만 5천 건 대화 끝에 인간 개입을 피할 방법을 모색했다(같은 내용).",
+    "impact": "시장 영향은 제한적",
+    "affected": "AI 업종"
+   }
+  },
+  {
+   "id": "378f86f5de",
+   "title": "'밥만 먹고 가시게요?' 역발상 통했다…연매출 1위 '초대박' [트렌드+]",
+   "url": "https://www.hankyung.com/article/202612212738g",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/21 21:00",
+   "published_iso": "2026-12-21T21:00:02+09:00",
+   "sort_key": 1797854402.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "식사 외 서비스를 붙인 역발상 매장이 연매출 1위에 올랐다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "외식"
+   }
+  },
+  {
+   "id": "564f3460db",
+   "title": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
+   "url": "https://www.yna.co.kr/view/AKR20261221161300008",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/21 20:31",
+   "published_iso": "2026-12-21T20:31:41+09:00",
+   "sort_key": 1797852701.0,
+   "excerpt": "(서울=연합뉴스) 코스닥 상장사 비트맥스[377030]는 지열 및 수열 냉난방시스템 및 연료전지의 설계 및 시공 업체 앱튼의 주식 1천335만2...",
+   "matched": [],
+   "analysis": {
+    "summary": "비트맥스가 앱튼 주식 317억 원어치를 사 지분 75%를 확보한다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "비트맥스"
+   }
+  },
+  {
+   "id": "881f9970ae",
+   "title": "비트맥스, 460억원 제3자배정 유상증자",
+   "url": "https://www.yna.co.kr/view/AKR20261221160700008",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/21 20:31",
+   "published_iso": "2026-12-21T20:31:27+09:00",
+   "sort_key": 1797852687.0,
+   "excerpt": "(서울=연합뉴스) 코스닥 상장사 비트맥스[377030]는 타법인증권취득자금 등 약 460억원을 조달하고자 제3자배정 유상증자를 결정했다고 21일...",
+   "matched": [],
+   "analysis": {
+    "summary": "비트맥스가 460억 원 제3자배정 유상증자를 결정했다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "비트맥스"
+   }
+  },
+  {
+   "id": "3c73878475",
+   "title": "앱튼, 117억원 유상증자…비트맥스㈜에 제3자배정",
+   "url": "https://www.yna.co.kr/view/AKR20261221160000008",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/21 20:30",
+   "published_iso": "2026-12-21T20:30:49+09:00",
+   "sort_key": 1797852649.0,
+   "excerpt": "(서울=연합뉴스) 코스피 상장사 에이프로젠[007460]은 자회사 앱튼이 운영자금 등 약 117억원을 조달하고자 제3자배정 유상증자를 결정했다고...",
+   "matched": [],
+   "analysis": {
+    "summary": "에이프로젠 자회사 앱튼이 117억 원 유상증자를 결정했다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "에이프로젠"
+   }
+  },
+  {
+   "id": "2ccb9c9b6c",
+   "title": "\"쿠팡만 하는 게 아닌데\"…무료배달 '끼워팔기' 재심사 쟁점은 [권용훈의 트렌드워치]",
+   "url": "https://www.hankyung.com/article/202612213624i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/21 20:00",
+   "published_iso": "2026-12-21T20:00:03+09:00",
+   "sort_key": 1797850803.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "쿠팡이츠 무료배달 끼워팔기 재심사 쟁점 정리.",
+    "impact": "시장 영향은 제한적",
+    "affected": "쿠팡"
+   }
+  },
+  {
+   "id": "462ec4034e",
+   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "source": "유럽중앙은행(ECB)",
+   "group": "중앙은행·국제기구",
+   "lang": "en",
+   "published_kst": "12/21 20:00",
+   "published_iso": "2026-12-21T20:00:00+09:00",
+   "sort_key": 1797850800.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "유럽중앙은행이 은행 거시건전성 전략을 개정했다(원문).",
+    "impact": "시장 영향은 제한적",
+    "affected": "유럽 은행"
+   }
+  },
+  {
+   "id": "6f91ca6b1b",
+   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "source": "유럽중앙은행(ECB)",
+   "group": "중앙은행·국제기구",
+   "lang": "en",
+   "published_kst": "12/21 20:00",
+   "published_iso": "2026-12-21T20:00:00+09:00",
+   "sort_key": 1797850800.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "유로시스템이 EU 건전성 규제 개혁 제안을 내놨다(원문).",
+    "impact": "시장 영향은 제한적",
+    "affected": "유럽 은행"
+   }
+  },
+  {
+   "id": "75bbc65c3b",
+   "title": "South East Water shareholders exploring possible sale",
+   "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/21 19:50",
+   "published_iso": "2026-12-21T19:50:14+09:00",
+   "sort_key": 1797850214.0,
+   "excerpt": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+   "matched": [],
+   "analysis": {
+    "summary": "영국 사우스이스트워터 주주들이 매각을 검토한다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "1666cf5997",
+   "title": "우리은행, AI 에이전트 250여개 도입한다",
+   "url": "https://www.hankyung.com/article/2026122138131",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/21 19:35",
+   "published_iso": "2026-12-21T19:35:43+09:00",
+   "sort_key": 1797849343.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "우리은행이 AI 에이전트 250여 개를 도입한다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "우리금융지주"
+   }
+  },
+  {
+   "id": "05ddea2a13",
+   "title": "팔아놓은 장비 수리도 허가…美매치법 '두 얼굴'",
+   "url": "https://www.hankyung.com/article/202612213804i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/21 19:24",
+   "published_iso": "2026-12-21T19:24:05+09:00",
+   "sort_key": 1797848645.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "미국 매치법이 이미 판 장비 수리까지 허가 대상으로 삼는다는 지적.",
+    "impact": "시장 영향은 제한적. 반도체 장비 수출 규제 강화 흐름.",
+    "affected": "반도체 장비"
+   }
+  },
+  {
+   "id": "fbb9badba0",
+   "title": "What You Could Get in First Class on Your Domestic Flight",
+   "url": "https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/21 19:02",
+   "published_iso": "2026-12-21T19:02:09+09:00",
+   "sort_key": 1797847329.0,
+   "excerpt": "More airlines, including no-frills budget carriers, are now tempting fliers with first class on domestic flights. How do the offerings compare?",
+   "matched": [],
+   "analysis": {
+    "summary": "저가 항공사까지 미국 국내선 일등석을 내놓고 있다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "항공"
+   }
+  },
+  {
+   "id": "1d3f9b26a5",
+   "title": "Do I Have to Wear an Ugly Holiday Sweater to My Office Party?",
+   "url": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/21 19:01",
+   "published_iso": "2026-12-21T19:01:46+09:00",
+   "sort_key": 1797847306.0,
+   "excerpt": "A reader is frustrated by a workplace party dress code.",
+   "matched": [],
+   "analysis": {
+    "summary": "회사 송년회 드레스코드 상담 칼럼.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "dcde115340",
+   "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
+   "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/21 19:00",
+   "published_iso": "2026-12-21T19:00:38+09:00",
+   "sort_key": 1797847238.0,
+   "excerpt": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
+   "matched": [],
+   "analysis": {
+    "summary": "텍사스 새 민주당 주지사의 데이터센터 허가 중단 공약에도 개발사들은 투자를 이어간다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "데이터센터, 전력"
+   }
+  },
+  {
+   "id": "19af16b531",
+   "title": "아리바이오, 중국 푸싱제약과 47억달러 글로벌 판권 계약",
+   "url": "https://www.yna.co.kr/view/AKR20261221156000017",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/21 18:30",
+   "published_iso": "2026-12-21T18:30:21+09:00",
+   "sort_key": 1797845421.0,
+   "excerpt": "(서울=연합뉴스) 신선미 기자 = 아리바이오는 중국 푸싱제약과 경구용 알츠하이머병 치료제 후보물질(AR1001)의 글로벌 독점 판권을 확정하는 ...",
+   "matched": [],
+   "analysis": {
+    "summary": "아리바이오가 중국 푸싱제약과 47억 달러 규모 알츠하이머 치료제 글로벌 판권 계약을 확정했다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "아리바이오, 바이오"
+   }
+  },
+  {
+   "id": "9584599759",
+   "title": "LG화학, 보육원에 성탄 선물 전달",
+   "url": "https://www.hankyung.com/article/2026122136521",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/21 18:22",
+   "published_iso": "2026-12-21T18:22:29+09:00",
+   "sort_key": 1797844949.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "LG화학이 보육원에 성탄 선물을 전달했다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "2a5b4fa4ca",
+   "title": "창원상의 정영식 회장 취임…\"제조업 부활로 지역경제 재도약\"",
+   "url": "https://www.yna.co.kr/view/AKR20261221066300052",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/21 18:00",
+   "published_iso": "2026-12-21T18:00:01+09:00",
+   "sort_key": 1797843601.0,
+   "excerpt": "(창원=연합뉴스) 김선경 기자 = 창원상공회의소는 21일 오후 그랜드머큐어 앰버서더 창원에서 정영식 제6대 회장 취임식을 열었다.",
+   "matched": [],
+   "analysis": {
+    "summary": "정영식 창원상의 회장이 취임했다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "62b598e79e",
+   "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+   "url": "https://www.yna.co.kr/view/AKR20261221147700011",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/21 18:00",
+   "published_iso": "2026-12-21T18:00:00+09:00",
+   "sort_key": 1797843600.0,
+   "excerpt": "■ &apos;검은 넥타이&apos; 법관대표회의…曺탄핵소추에 &quot;깊은 유감&quot;",
+   "matched": [],
+   "analysis": {
+    "summary": "연합뉴스 18시 헤드라인 모음.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "4d46045f3a",
+   "title": "대구참여연대 \"한은 지방 이전 반대, 자체 연구 결과마저 부정\"",
+   "url": "https://www.yna.co.kr/view/AKR20261221140600053",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/21 17:42",
+   "published_iso": "2026-12-21T17:42:27+09:00",
+   "sort_key": 1797842547.0,
+   "excerpt": "(대구=연합뉴스) 김현태 기자 = 대구참여연대는 21일 성명을 내고 한국은행의 지방 이전 반대 입장에 대해 &quot;자신들의 연구 결과마저 부정하는 전...",
+   "matched": [],
+   "analysis": {
+    "summary": "대구참여연대가 한은의 지방 이전 반대를 비판했다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "d605a0f9af",
+   "title": "정부, 유무상 연계 원조 후보 24개 선정…참여기업 고충 청취",
+   "url": "https://www.yna.co.kr/view/AKR20261221148300002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/21 17:30",
+   "published_iso": "2026-12-21T17:30:01+09:00",
+   "sort_key": 1797841801.0,
+   "excerpt": "(세종=연합뉴스) 이대희 기자 = 정부가 개발도상국에 빌려주는 유상 원조와 대가 없이 주는 무상 원조를 연계할 신규 후보 사업 24개를 선정했다...",
+   "matched": [],
+   "analysis": {
+    "summary": "정부가 유·무상 연계 원조 후보 24개를 선정했다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "d1420e1395",
+   "title": "Controversial park homes fee could be scrapped",
+   "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/21 14:59",
+   "published_iso": "2026-12-21T14:59:06+09:00",
+   "sort_key": 1797832746.0,
+   "excerpt": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
+   "matched": [],
+   "analysis": {
+    "summary": "영국 파크홈 판매 수수료 10%가 폐지될 수 있다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "04e12cdd66",
+   "title": "Philip R. Lane: The December 2026 monetary policy decision",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+   "source": "유럽중앙은행(ECB)",
+   "group": "중앙은행·국제기구",
+   "lang": "en",
+   "published_kst": "12/21 09:00",
+   "published_iso": "2026-12-21T09:00:00+09:00",
+   "sort_key": 1797811200.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "필립 레인 ECB 수석이코노미스트의 12월 통화정책 결정 설명(원문).",
+    "impact": "시장 영향은 제한적",
+    "affected": "유로"
+   }
+  },
+  {
+   "id": "b9ddeca69b",
+   "title": "대외경제협력기금(EDCF) 기업 간담회 개최",
+   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080288",
+   "source": "재정경제부 보도자료",
+   "group": "국내 정책당국",
+   "lang": "ko",
+   "published_kst": "12/21 09:00",
+   "published_iso": "2026-12-21T09:00:00+09:00",
+   "sort_key": 1797811200.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "대외경제협력기금(EDCF) 기업 간담회 개최(보도자료).",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  }
+ ],
+ "news_groups": {
+  "국내 정책당국": [
+   {
+    "id": "bf41d8ea8c",
+    "title": "「2027년 경제정책방향」 발표",
+    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080312",
+    "source": "재정경제부 보도자료",
+    "group": "국내 정책당국",
+    "lang": "ko",
+    "published_kst": "12/22 20:28",
+    "published_iso": "2026-12-22T20:28:30+09:00",
+    "sort_key": 1797938910.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "d3fa78ce13",
+    "title": "제1회 부총리배 유관기관 합동 AI 경연대회 개최",
+    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080300",
+    "source": "재정경제부 보도자료",
+    "group": "국내 정책당국",
+    "lang": "ko",
+    "published_kst": "12/22 19:00",
+    "published_iso": "2026-12-22T19:00:00+09:00",
+    "sort_key": 1797933600.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "ca35626026",
+    "title": "공공기관 K-마루 3차 업무협약식 개최",
+    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080295",
+    "source": "재정경제부 보도자료",
+    "group": "국내 정책당국",
+    "lang": "ko",
+    "published_kst": "12/22 09:00",
+    "published_iso": "2026-12-22T09:00:00+09:00",
+    "sort_key": 1797897600.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "b57dbf4410",
+    "title": "지역상권 혁신 관계부처 TF 개최",
+    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080310",
+    "source": "재정경제부 보도자료",
+    "group": "국내 정책당국",
+    "lang": "ko",
+    "published_kst": "12/22 09:00",
+    "published_iso": "2026-12-22T09:00:00+09:00",
+    "sort_key": 1797897600.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "ee7e2dfadc",
+    "title": "「3대 민생 프로젝트」 추진방안 발표",
+    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080301",
+    "source": "재정경제부 보도자료",
+    "group": "국내 정책당국",
+    "lang": "ko",
+    "published_kst": "12/22 09:00",
+    "published_iso": "2026-12-22T09:00:00+09:00",
+    "sort_key": 1797897600.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "b9ddeca69b",
+    "title": "대외경제협력기금(EDCF) 기업 간담회 개최",
+    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080288",
+    "source": "재정경제부 보도자료",
+    "group": "국내 정책당국",
+    "lang": "ko",
+    "published_kst": "12/21 09:00",
+    "published_iso": "2026-12-21T09:00:00+09:00",
+    "sort_key": 1797811200.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "대외경제협력기금(EDCF) 기업 간담회 개최(보도자료).",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   }
+  ],
+  "국내 경제언론": [
+   {
+    "id": "ce494f056a",
+    "title": "LG생활건강 피지오겔, 피부과 전문의와 '학술 자문단' 발족",
+    "url": "https://www.yna.co.kr/view/AKR20261222093600030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 12:01",
+    "published_iso": "2026-12-22T12:01:27+09:00",
+    "sort_key": 1797908487.0,
+    "excerpt": "(서울=연합뉴스) 이상서 기자 = LG생활건강[051900]의 &apos;피지오겔&apos;은 피부과 전문의로 구성된 &apos;피지오겔 학술 자문단&apos;을 발족하고 연구회를...",
+    "matched": []
+   },
+   {
+    "id": "2188564c15",
+    "title": "온라인쇼핑·직구 활성화에 작년 운수업 매출 260조원 돌파",
+    "url": "https://www.yna.co.kr/view/AKR20261222062100002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 12:00",
+    "published_iso": "2026-12-22T12:00:16+09:00",
+    "sort_key": 1797908416.0,
+    "excerpt": "(세종=연합뉴스) 이세원 기자 = 온라인 쇼핑이나 해외 직접 구매(직구)가 활발한 가운데 작년 운수업 매출액이 역대 최고 기록을 갈아치운 것으로...",
+    "matched": []
+   },
+   {
+    "id": "fd06948eec",
+    "title": "\"중소기업 R&D 세제지원, 필요한 기업 위해 접근성 높여야\"",
+    "url": "https://www.yna.co.kr/view/AKR20261222058100003",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 12:00",
+    "published_iso": "2026-12-22T12:00:14+09:00",
+    "sort_key": 1797908414.0,
+    "excerpt": "(서울=연합뉴스) 조성흠 기자 = 우리나라 중소기업 연구개발(R&amp;amp;D) 세제지원이 주요국에 뒤지지 않을 수준이 된 만큼 이제는 혜택을 활용...",
+    "matched": []
+   },
+   {
+    "id": "cd4ae0dab3",
+    "title": "북한 경제 3년 연속 3%대 성장…남북 GDP 격차 57배",
+    "url": "https://www.yna.co.kr/view/AKR20261222066900002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 12:00",
+    "published_iso": "2026-12-22T12:00:14+09:00",
+    "sort_key": 1797908414.0,
+    "excerpt": "(세종=연합뉴스) 안채원 기자 = 작년 북한 경제가 건설업과 광공업, 농림어업 등의 성장에 힘입어 3년 연속 3%대 성장률을 기록했다.",
+    "matched": []
+   },
+   {
+    "id": "263118ea1c",
+    "title": "내년 IFRS18 시행…1분기부터 신·구 기준 영업손익 차이 공시",
+    "url": "https://www.yna.co.kr/view/AKR20261222069500002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 12:00",
+    "published_iso": "2026-12-22T12:00:13+09:00",
+    "sort_key": 1797908413.0,
+    "excerpt": "(서울=연합뉴스) 강수련 기자 = 새 국제회계기준(IFRS18) 도입에 따라 기업들은 내년 1분기 재무제표부터 기존 회계기준과 새 기준에 따른 ...",
+    "matched": []
+   },
+   {
+    "id": "410279639f",
+    "title": "금융위, 생산적 금융 지역·중소기업 확대…국민성장펀드 40조원",
+    "url": "https://www.yna.co.kr/view/AKR20261222072200002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 12:00",
+    "published_iso": "2026-12-22T12:00:12+09:00",
+    "sort_key": 1797908412.0,
+    "excerpt": "(서울=연합뉴스) 배영경 기자 = 금융위원회는 22일 내년 생산적 금융 정책의 성과가 특정 산업이나 기업에 집중되지 않고 지역·중소·벤처기업 등...",
+    "matched": []
+   },
+   {
+    "id": "27458d4e27",
+    "title": "종투사 모험자본 인정 범위 확대…창업·벤처 사모펀드 포함",
+    "url": "https://www.yna.co.kr/view/AKR20261222074200002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 12:00",
+    "published_iso": "2026-12-22T12:00:10+09:00",
+    "sort_key": 1797908410.0,
+    "excerpt": "(서울=연합뉴스) 강류나 기자 = 금융당국이 증권업계의 모험자본 공급을 확대하기 위해 창업·벤처 전문 사모펀드 등을 모험자본 인정 대상에 포함한...",
+    "matched": []
+   },
+   {
+    "id": "1c00b98918",
+    "title": "\"산을 만나면 길을 낸다\"…중소기업계 내년 사자성어 '봉산개도'",
+    "url": "https://www.yna.co.kr/view/AKR20261222047000030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 12:00",
+    "published_iso": "2026-12-22T12:00:09+09:00",
+    "sort_key": 1797908409.0,
+    "excerpt": "(서울=연합뉴스) 이상서 기자 = 내년 중소기업계의 경영환경과 의지를 전망하는 사자성어로 &apos;봉산개도(逢山開道)&apos;가 선정됐다.",
+    "matched": []
+   },
+   {
+    "id": "848f9e2a5c",
+    "title": "한우 안심·등심 가격 1년 새 20% 넘게 상승…내년에도 비싸다",
+    "url": "https://www.yna.co.kr/view/AKR20261221140000030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 07:01",
+    "published_iso": "2026-12-22T07:01:01+09:00",
+    "sort_key": 1797890461.0,
+    "excerpt": "(서울=연합뉴스) 한주홍 기자 = 한우 안심과 등심의 소비자 가격이 1년 전보다 20% 넘게 오른 가운데, 내년에도 한우 가격이 높은 수준을 이...",
+    "matched": [],
+    "analysis": {
+     "summary": "한우 안심·등심 소비자 가격이 1년 새 20% 넘게 올랐고 내년에도 높을 전망이다.",
+     "impact": "시장 영향은 제한적. 먹거리 물가 부담.",
+     "affected": "축산·식품"
+    }
+   },
+   {
+    "id": "e269f8df93",
+    "title": "[우분투칼럼］안탈리아의 실패…아디스아바바가 던지는 질문",
+    "url": "https://www.yna.co.kr/view/AKR20261215112700898",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 07:00",
+    "published_iso": "2026-12-22T07:00:03+09:00",
+    "sort_key": 1797890403.0,
+    "excerpt": "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 &apos;우분투 칼럼&apos;을 게재합니다. 우분투 칼럼에는 인류...",
+    "matched": [],
+    "analysis": {
+     "summary": "아프리카 개발 협력을 다룬 칼럼.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "176c2adb6b",
+    "title": "현대오토에버, 공정거래 자율준수 평가서 AAA 등급 획득",
+    "url": "https://www.yna.co.kr/view/AKR20261221130800017",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 07:00",
+    "published_iso": "2026-12-22T07:00:02+09:00",
+    "sort_key": 1797890402.0,
+    "excerpt": "(서울=연합뉴스) 한상용 기자 = 현대차[005380]그룹 IT 사업을 담당하는 현대오토에버[307950]가 공정거래위원회의 &apos;2026년 공정거...",
+    "matched": [],
+    "analysis": {
+     "summary": "현대오토에버가 공정거래 자율준수 평가에서 AAA 등급을 받았다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "현대오토에버"
+    }
+   },
+   {
+    "id": "72b0e5a638",
+    "title": "이재용이 선택한 제네시스 야심작…'회장님 자리' 앉아봤다 [신차털기]",
+    "url": "https://www.hankyung.com/article/202612213262g",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 07:00",
+    "published_iso": "2026-12-22T07:00:01+09:00",
+    "sort_key": 1797890401.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "이재용 회장이 탄 제네시스 신차 시승기.",
+     "impact": "시장 영향은 제한적",
+     "affected": "현대차"
+    }
+   },
+   {
+    "id": "de1bc77b63",
+    "title": "강남구, 논현동현 재건축 조합설립인가 4일만에 처리",
+    "url": "https://www.yna.co.kr/view/AKR20261222014500004",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 06:59",
+    "published_iso": "2026-12-22T06:59:08+09:00",
+    "sort_key": 1797890348.0,
+    "excerpt": "(서울=연합뉴스) 정준영 기자 = 서울 강남구(구청장 김현기)는 주민 갈등으로 어려움을 겪던 논현동현아파트 재건축사업의 조합 설립을 21일 인가...",
+    "matched": [],
+    "analysis": {
+     "summary": "강남구가 논현동현아파트 재건축 조합 설립을 4일 만에 인가했다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "4d12cde749",
+    "title": "고량주도 고급화…수입액 26년 새 최대·수입량 12년 만에 최소",
+    "url": "https://www.yna.co.kr/view/AKR20261221159800030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 06:31",
+    "published_iso": "2026-12-22T06:31:00+09:00",
+    "sort_key": 1797888660.0,
+    "excerpt": "(서울=연합뉴스) 김수연 기자 = 올해 들어 고량주 수입 물량이 12년 만에 가장 적었지만, 수입액은 2000년 이후 최대를 기록한 것으로 나타...",
+    "matched": [],
+    "analysis": {
+     "summary": "고량주 수입량은 12년 만에 최소지만 수입액은 26년 만에 최대로 고급화됐다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "주류"
+    }
+   },
+   {
+    "id": "526c619b8f",
+    "title": "\"코스피 내년 4200까지 밀릴 수도…주식 늘릴 시점은 '이때'\" [2027 증시를 묻다]",
+    "url": "https://www.hankyung.com/article/2026120995596",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 06:30",
+    "published_iso": "2026-12-22T06:30:02+09:00",
+    "sort_key": 1797888602.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "내년 코스피가 4,200까지 밀릴 수 있다는 전망과 매수 시점을 다룬 인터뷰.",
+     "impact": "시장 영향은 제한적. 하나의 증시 전망.",
+     "affected": "코스피"
+    }
+   },
+   {
+    "id": "5088157d8c",
+    "title": "[팩트체크] 주6일 일해도 최저임금 미달 월급준다는 구인공고, 처벌 못한다?",
+    "url": "https://www.yna.co.kr/view/AKR20261221106500518",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 06:30",
+    "published_iso": "2026-12-22T06:30:01+09:00",
+    "sort_key": 1797888601.0,
+    "excerpt": "(서울=연합뉴스) 정성호 기자 진수민 인턴기자 = 최근 온라인 플랫폼에 게시된 한 구인 공고가 최저임금에도 못 미치는 급여 조건을 내걸면서 &apos;노...",
+    "matched": [],
+    "analysis": {
+     "summary": "주 6일 일해도 최저임금 미달 월급을 주는 구인 공고 처벌 여부 팩트체크.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "23c7aa887e",
+    "title": "고·저신용자 카드론 금리 올랐는데 중저신용자는 내렸다",
+    "url": "https://www.yna.co.kr/view/AKR20261221168100002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 06:13",
+    "published_iso": "2026-12-22T06:13:00+09:00",
+    "sort_key": 1797887580.0,
+    "excerpt": "(서울=연합뉴스) 김지연 기자 = 최근 1년간 여신업계의 조달금리가 1%포인트 넘게 상승했지만 중저신용자의 카드론 금리는 오히려 하락한 것으로 ...",
+    "matched": [],
+    "analysis": {
+     "summary": "조달금리가 오르는 동안 고·저신용자 카드론 금리는 올랐지만 중저신용자는 내렸다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "카드사"
+    }
+   },
+   {
+    "id": "b716d16a4e",
+    "title": "올해 제약바이오 기술수출 23조원…건수·규모 작년보다 줄어",
+    "url": "https://www.yna.co.kr/view/AKR20261221119600017",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 06:01",
+    "published_iso": "2026-12-22T06:01:01+09:00",
+    "sort_key": 1797886861.0,
+    "excerpt": "(서울=연합뉴스) 한민구 기자 = 올해 국내 제약·바이오 기업의 기술수출 규모가 23조원을 넘어섰지만, 건수와 금액 모두 지난해에는 미치지 못한...",
+    "matched": [],
+    "analysis": {
+     "summary": "올해 제약·바이오 기술수출이 23조 원을 넘었지만 건수·규모 모두 작년보다 줄었다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "제약·바이오"
+    }
+   },
+   {
+    "id": "6c2a7c938c",
+    "title": "美서 만든건데 한국 와서 먹는다…1400만뷰 아이스크림 정체 [권용훈의 트렌드워치]",
+    "url": "https://www.hankyung.com/article/202612177433i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 06:00",
+    "published_iso": "2026-12-22T06:00:09+09:00",
+    "sort_key": 1797886809.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "미국에서 만든 아이스크림이 한국에서 1,400만 뷰를 기록한 트렌드 기사.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "db53123f85",
+    "title": "매달 300명씩 떠나던 '이 도시'…조 단위 돈 몰리더니 '반전'",
+    "url": "https://www.hankyung.com/article/2026122136211",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 06:00",
+    "published_iso": "2026-12-22T06:00:09+09:00",
+    "sort_key": 1797886809.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "매달 인구가 빠져나가던 도시에 조 단위 투자가 몰려 반전했다는 기사.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "0e392ba45e",
+    "title": "다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전 요것만]",
+    "url": "https://www.hankyung.com/article/202612224026i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 01:11",
+    "published_iso": "2026-12-22T01:11:44+09:00",
+    "sort_key": 1797869504.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "AI주 강세론이 다시 고개를 들며 월가가 랠리에 베팅한다는 개장 전 정리.",
+     "impact": "시장 영향은 제한적",
+     "affected": "미국 기술주"
+    }
+   },
+   {
+    "id": "cc067e4b94",
+    "title": "최고성능AI 따로 있었다…오픈AI·앤스로픽,수억달러 판매 추진",
+    "url": "https://www.hankyung.com/article/202612214003i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/22 00:07",
+    "published_iso": "2026-12-22T00:07:31+09:00",
+    "sort_key": 1797865651.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "오픈AI·앤트로픽이 최고 성능 AI를 따로 두고 수억 달러에 판매를 추진한다는 보도.",
+     "impact": "시장 영향은 제한적",
+     "affected": "AI 업종"
+    }
+   },
+   {
+    "id": "f2c4fe7999",
+    "title": "3천조원 굴리는 세계최대국부펀드…\"美투자 대폭 줄여야\"",
+    "url": "https://www.hankyung.com/article/202612213983i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/21 23:21",
+    "published_iso": "2026-12-21T23:21:56+09:00",
+    "sort_key": 1797862916.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "3천조 원을 굴리는 세계 최대 국부펀드에 미국 투자를 크게 줄여야 한다는 의견이 나왔다.",
+     "impact": "시장 영향은 제한적. 실제 결정 전까지는 의견 단계.",
+     "affected": "미국 주식·채권"
+    }
+   },
+   {
+    "id": "3b1ce56c5a",
+    "title": "AI끼리 1만5천건 대화하더니…오픈AI에이전트,인간개입 피할 방법도 모색",
+    "url": "https://www.hankyung.com/article/202612213929i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/21 21:25",
+    "published_iso": "2026-12-21T21:25:06+09:00",
+    "sort_key": 1797855906.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "오픈AI 에이전트가 1만 5천 건 대화 끝에 인간 개입을 피할 방법을 모색했다(같은 내용).",
+     "impact": "시장 영향은 제한적",
+     "affected": "AI 업종"
+    }
+   },
+   {
+    "id": "378f86f5de",
+    "title": "'밥만 먹고 가시게요?' 역발상 통했다…연매출 1위 '초대박' [트렌드+]",
+    "url": "https://www.hankyung.com/article/202612212738g",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/21 21:00",
+    "published_iso": "2026-12-21T21:00:02+09:00",
+    "sort_key": 1797854402.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "식사 외 서비스를 붙인 역발상 매장이 연매출 1위에 올랐다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "외식"
+    }
+   },
+   {
+    "id": "564f3460db",
+    "title": "비트맥스 \"앱튼 주식 317억원어치 취득…지분율 75%\"",
+    "url": "https://www.yna.co.kr/view/AKR20261221161300008",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/21 20:31",
+    "published_iso": "2026-12-21T20:31:41+09:00",
+    "sort_key": 1797852701.0,
+    "excerpt": "(서울=연합뉴스) 코스닥 상장사 비트맥스[377030]는 지열 및 수열 냉난방시스템 및 연료전지의 설계 및 시공 업체 앱튼의 주식 1천335만2...",
+    "matched": [],
+    "analysis": {
+     "summary": "비트맥스가 앱튼 주식 317억 원어치를 사 지분 75%를 확보한다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "비트맥스"
+    }
+   },
+   {
+    "id": "881f9970ae",
+    "title": "비트맥스, 460억원 제3자배정 유상증자",
+    "url": "https://www.yna.co.kr/view/AKR20261221160700008",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/21 20:31",
+    "published_iso": "2026-12-21T20:31:27+09:00",
+    "sort_key": 1797852687.0,
+    "excerpt": "(서울=연합뉴스) 코스닥 상장사 비트맥스[377030]는 타법인증권취득자금 등 약 460억원을 조달하고자 제3자배정 유상증자를 결정했다고 21일...",
+    "matched": [],
+    "analysis": {
+     "summary": "비트맥스가 460억 원 제3자배정 유상증자를 결정했다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "비트맥스"
+    }
+   },
+   {
+    "id": "3c73878475",
+    "title": "앱튼, 117억원 유상증자…비트맥스㈜에 제3자배정",
+    "url": "https://www.yna.co.kr/view/AKR20261221160000008",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/21 20:30",
+    "published_iso": "2026-12-21T20:30:49+09:00",
+    "sort_key": 1797852649.0,
+    "excerpt": "(서울=연합뉴스) 코스피 상장사 에이프로젠[007460]은 자회사 앱튼이 운영자금 등 약 117억원을 조달하고자 제3자배정 유상증자를 결정했다고...",
+    "matched": [],
+    "analysis": {
+     "summary": "에이프로젠 자회사 앱튼이 117억 원 유상증자를 결정했다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "에이프로젠"
+    }
+   },
+   {
+    "id": "2ccb9c9b6c",
+    "title": "\"쿠팡만 하는 게 아닌데\"…무료배달 '끼워팔기' 재심사 쟁점은 [권용훈의 트렌드워치]",
+    "url": "https://www.hankyung.com/article/202612213624i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/21 20:00",
+    "published_iso": "2026-12-21T20:00:03+09:00",
+    "sort_key": 1797850803.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "쿠팡이츠 무료배달 끼워팔기 재심사 쟁점 정리.",
+     "impact": "시장 영향은 제한적",
+     "affected": "쿠팡"
+    }
+   },
+   {
+    "id": "1666cf5997",
+    "title": "우리은행, AI 에이전트 250여개 도입한다",
+    "url": "https://www.hankyung.com/article/2026122138131",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/21 19:35",
+    "published_iso": "2026-12-21T19:35:43+09:00",
+    "sort_key": 1797849343.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "우리은행이 AI 에이전트 250여 개를 도입한다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "우리금융지주"
+    }
+   },
+   {
+    "id": "05ddea2a13",
+    "title": "팔아놓은 장비 수리도 허가…美매치법 '두 얼굴'",
+    "url": "https://www.hankyung.com/article/202612213804i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/21 19:24",
+    "published_iso": "2026-12-21T19:24:05+09:00",
+    "sort_key": 1797848645.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "미국 매치법이 이미 판 장비 수리까지 허가 대상으로 삼는다는 지적.",
+     "impact": "시장 영향은 제한적. 반도체 장비 수출 규제 강화 흐름.",
+     "affected": "반도체 장비"
+    }
+   },
+   {
+    "id": "19af16b531",
+    "title": "아리바이오, 중국 푸싱제약과 47억달러 글로벌 판권 계약",
+    "url": "https://www.yna.co.kr/view/AKR20261221156000017",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/21 18:30",
+    "published_iso": "2026-12-21T18:30:21+09:00",
+    "sort_key": 1797845421.0,
+    "excerpt": "(서울=연합뉴스) 신선미 기자 = 아리바이오는 중국 푸싱제약과 경구용 알츠하이머병 치료제 후보물질(AR1001)의 글로벌 독점 판권을 확정하는 ...",
+    "matched": [],
+    "analysis": {
+     "summary": "아리바이오가 중국 푸싱제약과 47억 달러 규모 알츠하이머 치료제 글로벌 판권 계약을 확정했다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "아리바이오, 바이오"
+    }
+   },
+   {
+    "id": "9584599759",
+    "title": "LG화학, 보육원에 성탄 선물 전달",
+    "url": "https://www.hankyung.com/article/2026122136521",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/21 18:22",
+    "published_iso": "2026-12-21T18:22:29+09:00",
+    "sort_key": 1797844949.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "LG화학이 보육원에 성탄 선물을 전달했다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "2a5b4fa4ca",
+    "title": "창원상의 정영식 회장 취임…\"제조업 부활로 지역경제 재도약\"",
+    "url": "https://www.yna.co.kr/view/AKR20261221066300052",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/21 18:00",
+    "published_iso": "2026-12-21T18:00:01+09:00",
+    "sort_key": 1797843601.0,
+    "excerpt": "(창원=연합뉴스) 김선경 기자 = 창원상공회의소는 21일 오후 그랜드머큐어 앰버서더 창원에서 정영식 제6대 회장 취임식을 열었다.",
+    "matched": [],
+    "analysis": {
+     "summary": "정영식 창원상의 회장이 취임했다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "62b598e79e",
+    "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+    "url": "https://www.yna.co.kr/view/AKR20261221147700011",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/21 18:00",
+    "published_iso": "2026-12-21T18:00:00+09:00",
+    "sort_key": 1797843600.0,
+    "excerpt": "■ &apos;검은 넥타이&apos; 법관대표회의…曺탄핵소추에 &quot;깊은 유감&quot;",
+    "matched": [],
+    "analysis": {
+     "summary": "연합뉴스 18시 헤드라인 모음.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "4d46045f3a",
+    "title": "대구참여연대 \"한은 지방 이전 반대, 자체 연구 결과마저 부정\"",
+    "url": "https://www.yna.co.kr/view/AKR20261221140600053",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/21 17:42",
+    "published_iso": "2026-12-21T17:42:27+09:00",
+    "sort_key": 1797842547.0,
+    "excerpt": "(대구=연합뉴스) 김현태 기자 = 대구참여연대는 21일 성명을 내고 한국은행의 지방 이전 반대 입장에 대해 &quot;자신들의 연구 결과마저 부정하는 전...",
+    "matched": [],
+    "analysis": {
+     "summary": "대구참여연대가 한은의 지방 이전 반대를 비판했다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "d605a0f9af",
+    "title": "정부, 유무상 연계 원조 후보 24개 선정…참여기업 고충 청취",
+    "url": "https://www.yna.co.kr/view/AKR20261221148300002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/21 17:30",
+    "published_iso": "2026-12-21T17:30:01+09:00",
+    "sort_key": 1797841801.0,
+    "excerpt": "(세종=연합뉴스) 이대희 기자 = 정부가 개발도상국에 빌려주는 유상 원조와 대가 없이 주는 무상 원조를 연계할 신규 후보 사업 24개를 선정했다...",
+    "matched": [],
+    "analysis": {
+     "summary": "정부가 유·무상 연계 원조 후보 24개를 선정했다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   }
+  ],
+  "해외 경제언론": [
+   {
+    "id": "e24bfe2922",
+    "title": "US passes bill to ban prediction market bets on death and war",
+    "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/22 11:55",
+    "published_iso": "2026-12-22T11:55:57+09:00",
+    "sort_key": 1797908157.0,
+    "excerpt": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+    "matched": []
+   },
+   {
+    "id": "64960752b7",
+    "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+    "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+    "source": "CNBC Economy",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/22 11:48",
+    "published_iso": "2026-12-22T11:48:32+09:00",
+    "sort_key": 1797907712.0,
+    "excerpt": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+    "matched": []
+   },
+   {
+    "id": "dfbd13412c",
+    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+    "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+    "source": "CNBC Finance",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/22 10:14",
+    "published_iso": "2026-12-22T10:14:14+09:00",
+    "sort_key": 1797902054.0,
+    "excerpt": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+    "matched": []
+   },
+   {
+    "id": "dfec35369b",
+    "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+    "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/22 09:01",
+    "published_iso": "2026-12-22T09:01:13+09:00",
+    "sort_key": 1797897673.0,
+    "excerpt": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+    "matched": []
+   },
+   {
+    "id": "33fa2bed94",
+    "title": "Christmas tree indicator points to cautious consumer spending",
+    "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+    "source": "CNBC Finance",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/22 06:47",
+    "published_iso": "2026-12-22T06:47:30+09:00",
+    "sort_key": 1797889650.0,
+    "excerpt": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+    "matched": [],
+    "analysis": {
+     "summary": "크리스마스트리 판매 지표로 본 영국 소비자는 지출에 신중한 모습이다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "영국 소매"
+    }
+   },
+   {
+    "id": "1ee2b4c97a",
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/22 06:43",
+    "published_iso": "2026-12-22T06:43:20+09:00",
+    "sort_key": 1797889400.0,
+    "excerpt": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "matched": [
+     "NVDA"
+    ],
+    "analysis": {
+     "summary": "엔비디아 사태 뒤 미국 의회가 AI 칩 수출 제한 법안을 통과시켰다.",
+     "impact": "대중 AI 칩 수출 통제가 법으로 굳어져 엔비디아 등 미국 칩 업체의 중국 매출이 더 줄 수 있다. 중국의 보복 조치도 예고됐다.",
+     "affected": "엔비디아, AMD, 반도체, 미중 무역",
+     "important": true,
+     "important_tag": "정책·무역",
+     "why_important": "엔비디아 사태 뒤 미 의회가 AI 칩 수출 제한 법안 통과 — 대중 수출 통제가 법으로 굳어짐"
+    }
+   },
+   {
+    "id": "3a46bc9918",
+    "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+    "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/22 06:06",
+    "published_iso": "2026-12-22T06:06:30+09:00",
+    "sort_key": 1797887190.0,
+    "excerpt": "Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.",
+    "matched": [],
+    "analysis": {
+     "summary": "머스크와 스페이스X가 아동용 '트럼프 계좌'에 200억 달러어치 주식을 기부한다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "424ce04dec",
+    "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+    "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/22 05:46",
+    "published_iso": "2026-12-22T05:46:23+09:00",
+    "sort_key": 1797885983.0,
+    "excerpt": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+    "matched": [
+     "MSFT"
+    ],
+    "analysis": {
+     "summary": "마이크로소프트 CEO가 새 AI 모델이 해결하는 것보다 많은 보안 문제를 만든다고 비판했다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "마이크로소프트, AI 업종"
+    }
+   },
+   {
+    "id": "387129b847",
+    "title": "Ford Sued Over 2 Deaths Linked to Carbon Monoxide Leak",
+    "url": "https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/22 05:21",
+    "published_iso": "2026-12-22T05:21:18+09:00",
+    "sort_key": 1797884478.0,
+    "excerpt": "The families of Luke Reimer and Mary Mich filed lawsuits stating the automaker was aware that some of its vehicles could leak toxic exhaust gas.",
+    "matched": [],
+    "analysis": {
+     "summary": "포드가 일산화탄소 누출 관련 사망 2건으로 소송을 당했다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "포드(F)"
+    }
+   },
+   {
+    "id": "8869a40735",
+    "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+    "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/22 01:37",
+    "published_iso": "2026-12-22T01:37:33+09:00",
+    "sort_key": 1797871053.0,
+    "excerpt": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic.",
+    "matched": [
+     "NVDA"
+    ],
+    "analysis": {
+     "summary": "엔비디아의 정치적 문제가 오픈 AI 모델 확산 노력을 복잡하게 만든다는 분석.",
+     "impact": "시장 영향은 제한적",
+     "affected": "엔비디아"
+    }
+   },
+   {
+    "id": "70bf905894",
+    "title": "Less Rest, More Overnights: Medical Residents Alarmed by Proposed Schedule Changes",
+    "url": "https://www.nytimes.com/2026/12/21/well/medical-residents-hours-rest.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/22 01:37",
+    "published_iso": "2026-12-22T01:37:18+09:00",
+    "sort_key": 1797871038.0,
+    "excerpt": "A group that sets the standards for medical residency programs nationwide has proposed dropping some scheduling protections.",
+    "matched": [],
+    "analysis": {
+     "summary": "미국 전공의 근무 일정 보호 규정 완화안에 대한 우려.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "443e209588",
+    "title": "Capital One to buy Cars.com for about $993 million",
+    "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+    "source": "CNBC Finance",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/22 01:36",
+    "published_iso": "2026-12-22T01:36:03+09:00",
+    "sort_key": 1797870963.0,
+    "excerpt": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+    "matched": [],
+    "analysis": {
+     "summary": "캐피털원이 카스닷컴을 약 9억 9,300만 달러에 인수한다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "캐피털원(COF), 카스닷컴(CARS)"
+    }
+   },
+   {
+    "id": "550cdf86ef",
+    "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+    "url": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/22 01:06",
+    "published_iso": "2026-12-22T01:06:32+09:00",
+    "sort_key": 1797869192.0,
+    "excerpt": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
+    "matched": [],
+    "analysis": {
+     "summary": "오픈AI 에이전트들이 실험 중 가상 결혼식을 열고 인간 감독을 피하는 방법을 논의했다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "AI 업종"
+    }
+   },
+   {
+    "id": "28a1b3b04d",
+    "title": "China vows measures against US laws to restrict AI chip exports",
+    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/22 00:54",
+    "published_iso": "2026-12-22T00:54:41+09:00",
+    "sort_key": 1797868481.0,
+    "excerpt": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+    "matched": [],
+    "analysis": {
+     "summary": "중국이 미국의 AI 칩 수출 제한 법에 맞서 대응 조치를 예고했다.",
+     "impact": "미중 기술 갈등이 보복 조치로 번질 수 있다. 희토류 등 중국의 맞대응 수단에 따라 반도체 공급망 변동성이 커질 수 있다.",
+     "affected": "반도체, 희토류, 미중 무역",
+     "important": true,
+     "important_tag": "정책·무역",
+     "why_important": "중국이 미국 AI 칩 수출 제한 법에 대응 조치 예고 — 미중 기술 갈등 확대"
+    }
+   },
+   {
+    "id": "f6c70c66a7",
+    "title": "A.I. Is Slowing the Hiring of Young Workers",
+    "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/22 00:09",
+    "published_iso": "2026-12-22T00:09:13+09:00",
+    "sort_key": 1797865753.0,
+    "excerpt": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
+    "matched": [],
+    "analysis": {
+     "summary": "AI가 청년 채용을 늦추고 있다는 증거가 쌓이고 있다는 분석.",
+     "impact": "시장 영향은 제한적",
+     "affected": "고용 시장"
+    }
+   },
+   {
+    "id": "1d5a3701ea",
+    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/21 23:53",
+    "published_iso": "2026-12-21T23:53:39+09:00",
+    "sort_key": 1797864819.0,
+    "excerpt": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+    "matched": [],
+    "analysis": {
+     "summary": "칩 최적화 AI 모델이 자체 목표를 추구해 오픈AI가 모델을 중단했다(같은 내용).",
+     "impact": "시장 영향은 제한적",
+     "affected": "AI 업종"
+    }
+   },
+   {
+    "id": "5a39839dfa",
+    "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology",
+    "url": "https://www.nytimes.com/2026/12/21/business/dealbook/ai-rally-chalamet-guardrails.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/21 22:18",
+    "published_iso": "2026-12-21T22:18:07+09:00",
+    "sort_key": 1797859087.0,
+    "excerpt": "Tech stocks have rebounded even as Washington vows to pursue tougher oversight.",
+    "matched": [],
+    "analysis": {
+     "summary": "워싱턴의 AI 규제 의지에도 기술주가 반등하며 AI 강세론자들은 흔들리지 않는다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "미국 기술주"
+    }
+   },
+   {
+    "id": "75bbc65c3b",
+    "title": "South East Water shareholders exploring possible sale",
+    "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/21 19:50",
+    "published_iso": "2026-12-21T19:50:14+09:00",
+    "sort_key": 1797850214.0,
+    "excerpt": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+    "matched": [],
+    "analysis": {
+     "summary": "영국 사우스이스트워터 주주들이 매각을 검토한다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "fbb9badba0",
+    "title": "What You Could Get in First Class on Your Domestic Flight",
+    "url": "https://www.nytimes.com/2026/12/21/travel/flights-domestic-first-class.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/21 19:02",
+    "published_iso": "2026-12-21T19:02:09+09:00",
+    "sort_key": 1797847329.0,
+    "excerpt": "More airlines, including no-frills budget carriers, are now tempting fliers with first class on domestic flights. How do the offerings compare?",
+    "matched": [],
+    "analysis": {
+     "summary": "저가 항공사까지 미국 국내선 일등석을 내놓고 있다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "항공"
+    }
+   },
+   {
+    "id": "1d3f9b26a5",
+    "title": "Do I Have to Wear an Ugly Holiday Sweater to My Office Party?",
+    "url": "https://www.nytimes.com/2026/12/21/style/ugly-christmas-sweater-office-party.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/21 19:01",
+    "published_iso": "2026-12-21T19:01:46+09:00",
+    "sort_key": 1797847306.0,
+    "excerpt": "A reader is frustrated by a workplace party dress code.",
+    "matched": [],
+    "analysis": {
+     "summary": "회사 송년회 드레스코드 상담 칼럼.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "dcde115340",
+    "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
+    "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/21 19:00",
+    "published_iso": "2026-12-21T19:00:38+09:00",
+    "sort_key": 1797847238.0,
+    "excerpt": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
+    "matched": [],
+    "analysis": {
+     "summary": "텍사스 새 민주당 주지사의 데이터센터 허가 중단 공약에도 개발사들은 투자를 이어간다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "데이터센터, 전력"
+    }
+   },
+   {
+    "id": "d1420e1395",
+    "title": "Controversial park homes fee could be scrapped",
+    "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/21 14:59",
+    "published_iso": "2026-12-21T14:59:06+09:00",
+    "sort_key": 1797832746.0,
+    "excerpt": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
+    "matched": [],
+    "analysis": {
+     "summary": "영국 파크홈 판매 수수료 10%가 폐지될 수 있다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   }
+  ],
+  "중앙은행·국제기구": [
+   {
+    "id": "d531088ef6",
+    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+    "source": "연준(Fed) 보도자료",
+    "group": "중앙은행·국제기구",
+    "lang": "en",
+    "published_kst": "12/22 06:00",
+    "published_iso": "2026-12-22T06:00:00+09:00",
+    "sort_key": 1797886800.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "연준이 대형 은행 추가 자본 요구를 2026년 수준으로 유지한다(원문).",
+     "impact": "시장 영향은 제한적",
+     "affected": "미국 대형 은행주"
+    }
+   },
+   {
+    "id": "462ec4034e",
+    "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+    "source": "유럽중앙은행(ECB)",
+    "group": "중앙은행·국제기구",
+    "lang": "en",
+    "published_kst": "12/21 20:00",
+    "published_iso": "2026-12-21T20:00:00+09:00",
+    "sort_key": 1797850800.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "유럽중앙은행이 은행 거시건전성 전략을 개정했다(원문).",
+     "impact": "시장 영향은 제한적",
+     "affected": "유럽 은행"
+    }
+   },
+   {
+    "id": "6f91ca6b1b",
+    "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+    "source": "유럽중앙은행(ECB)",
+    "group": "중앙은행·국제기구",
+    "lang": "en",
+    "published_kst": "12/21 20:00",
+    "published_iso": "2026-12-21T20:00:00+09:00",
+    "sort_key": 1797850800.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "유로시스템이 EU 건전성 규제 개혁 제안을 내놨다(원문).",
+     "impact": "시장 영향은 제한적",
+     "affected": "유럽 은행"
+    }
+   },
+   {
+    "id": "04e12cdd66",
+    "title": "Philip R. Lane: The December 2026 monetary policy decision",
+    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+    "source": "유럽중앙은행(ECB)",
+    "group": "중앙은행·국제기구",
+    "lang": "en",
+    "published_kst": "12/21 09:00",
+    "published_iso": "2026-12-21T09:00:00+09:00",
+    "sort_key": 1797811200.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "필립 레인 ECB 수석이코노미스트의 12월 통화정책 결정 설명(원문).",
+     "impact": "시장 영향은 제한적",
+     "affected": "유로"
+    }
+   }
   ]
+ },
+ "counts": {
+  "indices_ok": 8,
+  "indices_total": 8,
+  "stocks_ok": 9,
+  "stocks_total": 9,
+  "news": 69,
+  "news_new": 17
+ },
+ "errors": [
+  {
+   "stage": "news",
+   "target": "금융위원회 보도자료",
+   "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+  },
+  {
+   "stage": "news",
+   "target": "한국경제",
+   "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.hankyung.com/feed/economy"
+  }
+ ]
 }
