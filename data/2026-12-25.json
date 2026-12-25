@@ -1,1341 +1,1783 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25 16:26",
-  "weekday": "금",
-  "site": {
-    "title": "오늘의 경제 한 장",
-    "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
-    "author": "asqwkl3215",
-    "timezone_label": "KST",
-    "base_url": "https://marketbrief-byte.github.io"
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25 23:42",
+ "weekday": "금",
+ "site": {
+  "title": "오늘의 경제 한 장",
+  "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
+  "author": "asqwkl3215",
+  "timezone_label": "KST",
+  "base_url": "https://marketbrief-byte.github.io"
+ },
+ "indices": [
+  {
+   "name": "코스피",
+   "symbol": "^KS11",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 5246.43,
+   "prev_close": 5153.66,
+   "change": 92.77,
+   "change_pct": 1.8,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798110340,
+   "asof_date": null
   },
-  "indices": [
+  {
+   "name": "코스닥",
+   "symbol": "^KQ11",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 737.23,
+   "prev_close": 743.46,
+   "change": -6.23,
+   "change_pct": -0.84,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798110340,
+   "asof_date": null
+  },
+  {
+   "name": "S&P 500",
+   "symbol": "^GSPC",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 7430.93,
+   "prev_close": 7196.6,
+   "change": 234.33,
+   "change_pct": 3.26,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798137666,
+   "asof_date": null
+  },
+  {
+   "name": "나스닥",
+   "symbol": "^IXIC",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 25187.15,
+   "prev_close": 24420.18,
+   "change": 766.97,
+   "change_pct": 3.14,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798139759,
+   "asof_date": null
+  },
+  {
+   "name": "원/달러",
+   "symbol": "KRW=X",
+   "unit": "원",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 1342.14,
+   "prev_close": 1342.4,
+   "change": -0.26,
+   "change_pct": -0.02,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798206181,
+   "asof_date": null
+  },
+  {
+   "name": "미 10년 국채",
+   "symbol": "^TNX",
+   "unit": "%",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 5.028,
+   "prev_close": 4.979,
+   "change": 0.049,
+   "change_pct": 0.98,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798142394,
+   "asof_date": null
+  },
+  {
+   "name": "WTI 유가",
+   "symbol": "CL=F",
+   "unit": "$",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 80.93,
+   "prev_close": 81.94,
+   "change": -1.01,
+   "change_pct": -1.23,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798137899,
+   "asof_date": null
+  },
+  {
+   "name": "금",
+   "symbol": "GC=F",
+   "unit": "$",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 3646.7,
+   "prev_close": 3635.9,
+   "change": 10.8,
+   "change_pct": 0.3,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798137897,
+   "asof_date": null
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "삼성전자",
+   "symbol": "005930.KS",
+   "unit": "",
+   "keywords": [
+    "삼성전자",
+    "Samsung Electronics",
+    "삼성 반도체"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 183700.0,
+   "prev_close": 179000.0,
+   "change": 4700.0,
+   "change_pct": 2.63,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798093803,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "SK하이닉스",
+   "symbol": "000660.KS",
+   "unit": "",
+   "keywords": [
+    "SK하이닉스",
+    "SK Hynix",
+    "하이닉스",
+    "HBM"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 1178000.0,
+   "prev_close": 1224000.0,
+   "change": -46000.0,
+   "change_pct": -3.76,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798093803,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "현대차",
+   "symbol": "005380.KS",
+   "unit": "",
+   "keywords": [
+    "현대차",
+    "현대자동차",
+    "Hyundai Motor"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 326500.0,
+   "prev_close": 265000.0,
+   "change": 61500.0,
+   "change_pct": 23.21,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798093805,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "LG에너지솔루션",
+   "symbol": "373220.KS",
+   "unit": "",
+   "keywords": [
+    "LG에너지솔루션",
+    "LG Energy Solution",
+    "이차전지",
+    "배터리"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 338500.0,
+   "prev_close": 358500.0,
+   "change": -20000.0,
+   "change_pct": -5.58,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798093809,
+   "asof_date": null,
+   "news": [
     {
-      "name": "코스피",
-      "symbol": "^KS11",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 5246.43,
-      "prev_close": 5153.66,
-      "change": 92.77,
-      "change_pct": 1.8,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798110340,
-      "asof_date": null
-    },
-    {
-      "name": "코스닥",
-      "symbol": "^KQ11",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 737.23,
-      "prev_close": 743.46,
-      "change": -6.23,
-      "change_pct": -0.84,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798110340,
-      "asof_date": null
-    },
-    {
-      "name": "S&P 500",
-      "symbol": "^GSPC",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 7430.93,
-      "prev_close": 7196.6,
-      "change": 234.33,
-      "change_pct": 3.26,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798137666,
-      "asof_date": null
-    },
-    {
-      "name": "나스닥",
-      "symbol": "^IXIC",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 25187.15,
-      "prev_close": 24420.18,
-      "change": 766.97,
-      "change_pct": 3.14,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798139759,
-      "asof_date": null
-    },
-    {
-      "name": "원/달러",
-      "symbol": "KRW=X",
-      "unit": "원",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 1338.03,
-      "prev_close": 1342.4,
-      "change": -4.37,
-      "change_pct": -0.33,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798183299,
-      "asof_date": null
-    },
-    {
-      "name": "미 10년 국채",
-      "symbol": "^TNX",
-      "unit": "%",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 5.028,
-      "prev_close": 4.979,
-      "change": 0.049,
-      "change_pct": 0.98,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798142394,
-      "asof_date": null
-    },
-    {
-      "name": "WTI 유가",
-      "symbol": "CL=F",
-      "unit": "$",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 80.93,
-      "prev_close": 81.94,
-      "change": -1.01,
-      "change_pct": -1.23,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798137899,
-      "asof_date": null
-    },
-    {
-      "name": "금",
-      "symbol": "GC=F",
-      "unit": "$",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 3646.7,
-      "prev_close": 3635.9,
-      "change": 10.8,
-      "change_pct": 0.3,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798137897,
-      "asof_date": null
+     "id": "543a5614c5",
+     "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
+     "url": "https://www.yna.co.kr/view/AKR20261224158800008",
+     "source": "연합뉴스 경제",
+     "published_kst": "12/25 07:05"
     }
-  ],
-  "watchlist": [
-    {
-      "name": "삼성전자",
-      "symbol": "005930.KS",
-      "unit": "",
-      "keywords": [
-        "삼성전자",
-        "Samsung Electronics",
-        "삼성 반도체"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 183700.0,
-      "prev_close": 179000.0,
-      "change": 4700.0,
-      "change_pct": 2.63,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798093803,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "SK하이닉스",
-      "symbol": "000660.KS",
-      "unit": "",
-      "keywords": [
-        "SK하이닉스",
-        "SK Hynix",
-        "하이닉스",
-        "HBM"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 1178000.0,
-      "prev_close": 1224000.0,
-      "change": -46000.0,
-      "change_pct": -3.76,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798093803,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "현대차",
-      "symbol": "005380.KS",
-      "unit": "",
-      "keywords": [
-        "현대차",
-        "현대자동차",
-        "Hyundai Motor"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 326500.0,
-      "prev_close": 265000.0,
-      "change": 61500.0,
-      "change_pct": 23.21,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798093805,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "LG에너지솔루션",
-      "symbol": "373220.KS",
-      "unit": "",
-      "keywords": [
-        "LG에너지솔루션",
-        "LG Energy Solution",
-        "이차전지",
-        "배터리"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 338500.0,
-      "prev_close": 358500.0,
-      "change": -20000.0,
-      "change_pct": -5.58,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798093809,
-      "asof_date": null,
-      "news": [
-        {
-          "id": "543a5614c5",
-          "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
-          "url": "https://www.yna.co.kr/view/AKR20261224158800008",
-          "source": "연합뉴스 경제",
-          "published_kst": "12/25 07:05"
-        }
-      ]
-    },
-    {
-      "name": "NAVER",
-      "symbol": "035420.KS",
-      "unit": "",
-      "keywords": [
-        "네이버",
-        "NAVER"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 158500.0,
-      "prev_close": 149200.0,
-      "change": 9300.0,
-      "change_pct": 6.23,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798093801,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "엔비디아",
-      "symbol": "NVDA",
-      "unit": "",
-      "keywords": [
-        "엔비디아",
-        "Nvidia",
-        "NVDA"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 141.83,
-      "prev_close": 137.77,
-      "change": 4.06,
-      "change_pct": 2.95,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798135200,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "애플",
-      "symbol": "AAPL",
-      "unit": "",
-      "keywords": [
-        "애플",
-        "Apple",
-        "AAPL"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 345.67,
-      "prev_close": 328.73,
-      "change": 16.94,
-      "change_pct": 5.15,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798135201,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "테슬라",
-      "symbol": "TSLA",
-      "unit": "",
-      "keywords": [
-        "테슬라",
-        "Tesla",
-        "TSLA"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 393.52,
-      "prev_close": 376.03,
-      "change": 17.49,
-      "change_pct": 4.65,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798135200,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "마이크로소프트",
-      "symbol": "MSFT",
-      "unit": "",
-      "keywords": [
-        "마이크로소프트",
-        "Microsoft",
-        "MSFT"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 466.63,
-      "prev_close": 439.2,
-      "change": 27.43,
-      "change_pct": 6.25,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798135201,
-      "asof_date": null,
-      "news": []
+   ]
+  },
+  {
+   "name": "NAVER",
+   "symbol": "035420.KS",
+   "unit": "",
+   "keywords": [
+    "네이버",
+    "NAVER"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 158500.0,
+   "prev_close": 149200.0,
+   "change": 9300.0,
+   "change_pct": 6.23,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798093801,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "엔비디아",
+   "symbol": "NVDA",
+   "unit": "",
+   "keywords": [
+    "엔비디아",
+    "Nvidia",
+    "NVDA"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 141.83,
+   "prev_close": 137.77,
+   "change": 4.06,
+   "change_pct": 2.95,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798135200,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "애플",
+   "symbol": "AAPL",
+   "unit": "",
+   "keywords": [
+    "애플",
+    "Apple",
+    "AAPL"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 345.67,
+   "prev_close": 328.73,
+   "change": 16.94,
+   "change_pct": 5.15,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798135201,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "테슬라",
+   "symbol": "TSLA",
+   "unit": "",
+   "keywords": [
+    "테슬라",
+    "Tesla",
+    "TSLA"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 393.52,
+   "prev_close": 376.03,
+   "change": 17.49,
+   "change_pct": 4.65,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798135200,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "마이크로소프트",
+   "symbol": "MSFT",
+   "unit": "",
+   "keywords": [
+    "마이크로소프트",
+    "Microsoft",
+    "MSFT"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 466.63,
+   "prev_close": 439.2,
+   "change": 27.43,
+   "change_pct": 6.25,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798135201,
+   "asof_date": null,
+   "news": []
+  }
+ ],
+ "news": [
+  {
+   "id": "698a214b4a",
+   "title": "유연석도 조심히 접는다?…20대 '아이폰 사랑' 돌변한 이유 [뒤집힌 폰심②]",
+   "url": "https://www.hankyung.com/article/202612240658g",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 21:38",
+   "published_iso": "2026-12-25T21:38:13+09:00",
+   "sort_key": 1798202293.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "f26cdfcd5d",
+   "title": "5년 전 3만원이면 샀는데…크리스마스 케이크값에 '깜짝'",
+   "url": "https://www.hankyung.com/article/2026122525987",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 21:17",
+   "published_iso": "2026-12-25T21:17:41+09:00",
+   "sort_key": 1798201061.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "15c0095c51",
+   "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
+   "url": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/25 20:58",
+   "published_iso": "2026-12-25T20:58:54+09:00",
+   "sort_key": 1798199934.0,
+   "excerpt": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
+   "matched": []
+  },
+  {
+   "id": "4e291d47d2",
+   "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+   "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/25 19:01",
+   "published_iso": "2026-12-25T19:01:22+09:00",
+   "sort_key": 1798192882.0,
+   "excerpt": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
+   "matched": []
+  },
+  {
+   "id": "880377b0bc",
+   "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
+   "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/25 19:00",
+   "published_iso": "2026-12-25T19:00:54+09:00",
+   "sort_key": 1798192854.0,
+   "excerpt": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
+   "matched": []
+  },
+  {
+   "id": "35cbd12e86",
+   "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+   "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/25 19:00",
+   "published_iso": "2026-12-25T19:00:50+09:00",
+   "sort_key": 1798192850.0,
+   "excerpt": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
+   "matched": []
+  },
+  {
+   "id": "04043324be",
+   "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
+   "url": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/25 19:00",
+   "published_iso": "2026-12-25T19:00:48+09:00",
+   "sort_key": 1798192848.0,
+   "excerpt": "From creative gift ideas to perfectly timed deliveries, it got many things right. But even the agent, from the start-up Instinct, recommends keeping credit card details to yourself.",
+   "matched": []
+  },
+  {
+   "id": "5edfcba118",
+   "title": "[포토] 신한은행, 유기동물 사랑 나눔 행사",
+   "url": "https://www.hankyung.com/article/2026122523661",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 18:13",
+   "published_iso": "2026-12-25T18:13:25+09:00",
+   "sort_key": 1798190005.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "6acba67168",
+   "title": "中, 기업 해외 송금 빗장 푼다…月 20만달러까지 허용",
+   "url": "https://www.hankyung.com/article/2026122524381",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 18:06",
+   "published_iso": "2026-12-25T18:06:27+09:00",
+   "sort_key": 1798189587.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "bd7b38cd72",
+   "title": "포용금융 최고책임자 세우고 보안 전문가 영입한 4대 금융",
+   "url": "https://www.hankyung.com/article/2026122523861",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 18:05",
+   "published_iso": "2026-12-25T18:05:17+09:00",
+   "sort_key": 1798189517.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "857ed89a9d",
+   "title": "한전KPS 신임 사장에 허상국",
+   "url": "https://www.hankyung.com/article/2026122523831",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 18:05",
+   "published_iso": "2026-12-25T18:05:10+09:00",
+   "sort_key": 1798189510.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "f625b01483",
+   "title": "\"종무식 없으니 빨리 휴가들 가세요\"…대기업 직원들 환호",
+   "url": "https://www.hankyung.com/article/2026122523841",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 18:05",
+   "published_iso": "2026-12-25T18:05:00+09:00",
+   "sort_key": 1798189500.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "f962ca2b7d",
+   "title": "이어폰·워치 주춤…스마트링 판매 뛰었다",
+   "url": "https://www.hankyung.com/article/2026122523851",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 18:04",
+   "published_iso": "2026-12-25T18:04:44+09:00",
+   "sort_key": 1798189484.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "b7cdeca08c",
+   "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
+   "url": "https://www.yna.co.kr/view/AKR20261225047800001",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 17:01",
+   "published_iso": "2026-12-25T17:01:33+09:00",
+   "sort_key": 1798185693.0,
+   "excerpt": "(서울=연합뉴스) 오규진 기자 = 더불어민주당은 25일 한국은행 노사가 본점의 세종 이전을 두고 반발하는 것과 관련, &quot;누구를 향해, 무엇을 지...",
+   "matched": []
+  },
+  {
+   "id": "6d5d2060f6",
+   "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+   "url": "https://www.yna.co.kr/view/AKR20261225043000002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 15:44",
+   "published_iso": "2026-12-25T15:44:45+09:00",
+   "sort_key": 1798181085.0,
+   "excerpt": "(",
+   "matched": [],
+   "analysis": {
+    "summary": "원/달러 환율이 1,334.1원으로 보합 마감했다(15:30 기준가).",
+    "impact": "시장 영향은 제한적",
+    "affected": "원/달러 환율"
+   }
+  },
+  {
+   "id": "aa53a97dbd",
+   "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
+   "url": "https://www.yna.co.kr/view/AKR20261225038052002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 15:24",
+   "published_iso": "2026-12-25T15:24:52+09:00",
+   "sort_key": 1798179892.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "관세청 여행자 세관신고 웹이 해킹돼 86만 명의 이름·여권번호 유출이 추정된다.",
+    "impact": "시장 영향은 제한적. 공공기관까지 번진 AI 해킹 흐름.",
+    "affected": "보안 업체"
+   }
+  },
+  {
+   "id": "56add6f3a6",
+   "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+   "url": "https://www.yna.co.kr/view/AKR20261225037900011",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 15:00",
+   "published_iso": "2026-12-25T15:00:00+09:00",
+   "sort_key": 1798178400.0,
+   "excerpt": "■ &quot;우리 뜻과 같다&quot;…&apos;사면초가&apos; 與, 대학생과 대화 성사에 기대감",
+   "matched": [],
+   "analysis": {
+    "summary": "연합뉴스 15:00 헤드라인 모음.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "26699ac45e",
+   "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
+   "url": "https://www.yna.co.kr/view/AKR20261225038051002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 14:54",
+   "published_iso": "2026-12-25T14:54:05+09:00",
+   "sort_key": 1798178045.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "관세청 여행자 세관신고 웹 해킹으로 86만 명 정보 유출 추정(같은 내용).",
+    "impact": "시장 영향은 제한적",
+    "affected": "보안 업체"
+   }
+  },
+  {
+   "id": "5409a72723",
+   "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+   "url": "https://www.yna.co.kr/view/AKR20261225038000002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 14:43",
+   "published_iso": "2026-12-25T14:43:20+09:00",
+   "sort_key": 1798177400.0,
+   "excerpt": "(",
+   "matched": [],
+   "analysis": {
+    "summary": "[속보] 관세청 '여행자 세관신고 웹 AI 해킹, 86만 명 정보 유출 추정'(같은 내용).",
+    "impact": "시장 영향은 제한적",
+    "affected": "보안 업체"
+   }
+  },
+  {
+   "id": "4c80b66e1c",
+   "title": "\"하정우 결혼 답례품 나도\"…성수동 팝업에 4500명 몰렸다",
+   "url": "https://www.hankyung.com/article/202612241216i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 11:00",
+   "published_iso": "2026-12-25T11:00:04+09:00",
+   "sort_key": 1798164004.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "배우 결혼 답례품 팝업에 4,500명이 몰렸다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "90be0bd559",
+   "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+   "url": "https://www.yna.co.kr/view/AKR20261225023200011",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 10:30",
+   "published_iso": "2026-12-25T10:30:00+09:00",
+   "sort_key": 1798162200.0,
+   "excerpt": "■ 조 대법원장, 직접 헌재 변론 나서나…29일 첫 변론준비기일",
+   "matched": [],
+   "analysis": {
+    "summary": "연합뉴스 10:30 헤드라인 모음.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "a326520bd3",
+   "title": "\"크리스마스 기분만 낼래요\"…불티난 다이소 2000원짜리 제품 [류은혁의 유통기한]",
+   "url": "https://www.hankyung.com/article/202612241654i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 10:00",
+   "published_iso": "2026-12-25T10:00:01+09:00",
+   "sort_key": 1798160401.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "크리스마스 분위기만 내려는 소비자에게 다이소 2천 원 상품이 불티나게 팔렸다.",
+    "impact": "시장 영향은 제한적. 저가 소비 흐름.",
+    "affected": "다이소, 할인 유통"
+   }
+  },
+  {
+   "id": "f38c73e793",
+   "title": "\"유로·엔화도 맥 못 췄는데\"…달러 강세 속 원화의 반전",
+   "url": "https://www.hankyung.com/article/2026122518987",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 09:38",
+   "published_iso": "2026-12-25T09:38:32+09:00",
+   "sort_key": 1798159112.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "유로·엔화가 약한 가운데 원화는 달러 강세 속에서도 버틴 반전을 다룬 기사.",
+    "impact": "시장 영향은 제한적",
+    "affected": "원/달러 환율"
+   }
+  },
+  {
+   "id": "4657863ca6",
+   "title": "시진핑 부인이 입은 붉은 드레스…아디다스도 주목한 '중국풍' [차이나 워치]",
+   "url": "https://www.hankyung.com/article/202612251882i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 09:09",
+   "published_iso": "2026-12-25T09:09:44+09:00",
+   "sort_key": 1798157384.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "시진핑 부인의 붉은 드레스로 본 '중국풍' 패션 유행.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "c3e0a1674e",
+   "title": "HUG, 부정행위 방지경영시스템 인증…공기업 최초",
+   "url": "https://www.yna.co.kr/view/AKR20261223125300051",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 09:00",
+   "published_iso": "2026-12-25T09:00:04+09:00",
+   "sort_key": 1798156804.0,
+   "excerpt": "(부산=연합뉴스) 오수희 기자 = 주택도시보증공사(HUG)는 공기업 최초로 국제표준화기구(ISO)의 &apos;부정행위 방지경영시스템(ISO 37003)...",
+   "matched": [],
+   "analysis": {
+    "summary": "주택도시보증공사가 공기업 최초로 부정행위 방지경영시스템 인증을 받았다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "ae673a9128",
+   "title": "\"예약 놓쳤어도\"…크리스마스 연휴 가볼 만한 유통가 명소 [정지은의 유통킥]",
+   "url": "https://www.hankyung.com/article/202612249563i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 09:00",
+   "published_iso": "2026-12-25T09:00:02+09:00",
+   "sort_key": 1798156802.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "크리스마스 연휴에 가볼 만한 유통가 명소.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "0c93d1bd4c",
+   "title": "[경제스냅] 우리금융, 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간'",
+   "url": "https://www.yna.co.kr/view/AKR20261224171300002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 09:00",
+   "published_iso": "2026-12-25T09:00:00+09:00",
+   "sort_key": 1798156800.0,
+   "excerpt": "▲ 우리금융미래재단은 오는 31일까지 서울 서초구 예술의전당 음악당 지하 1층 심포니홀에서 발달장애 미술가 특별전 &apos;우리는 해, 함께 피는 시간...",
+   "matched": [],
+   "analysis": {
+    "summary": "우리금융미래재단이 발달장애 미술가 특별전을 연다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "728bf19046",
+   "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
+   "url": "https://www.yna.co.kr/view/AKR20261225016900009",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 08:59",
+   "published_iso": "2026-12-25T08:59:42+09:00",
+   "sort_key": 1798156782.0,
+   "excerpt": "(서울=연합뉴스) 정주호 기자 = 미국 달러화가 연방준비제도(Fed·연준)의 추가 금리 인상 전망에 힘입어 2022년 이후 최대 연간 상승률 기...",
+   "matched": [],
+   "analysis": {
+    "summary": "연준 추가 인상 전망에 미국 달러가 올해 7.9% 올라 2022년 이후 최대 연간 상승률을 앞두고 있다.",
+    "impact": "달러 강세는 신흥국 통화·자산에 부담이고 원자재 가격을 누른다. 미국 기업의 해외 매출 환산에도 불리.",
+    "affected": "달러, 원/달러 환율, 신흥국 자산, 원자재",
+    "important": true,
+    "important_tag": "거시경제",
+    "why_important": "연준 추가 인상 전망에 달러가 올해 7.9% 상승해 4년 만의 최대 — 신흥국 통화·자산에 부담"
+   }
+  },
+  {
+   "id": "72e3a52f14",
+   "title": "랍스터 한 접시에 인생 바뀐 남자…1700억 사업 일궜다 [권용훈의 직업불만족(族)]",
+   "url": "https://www.hankyung.com/article/202612152091i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 08:30",
+   "published_iso": "2026-12-25T08:30:02+09:00",
+   "sort_key": 1798155002.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "랍스터 요리로 1,700억 원 사업을 일군 사람 이야기.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "8c92831d17",
+   "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
+   "url": "https://www.yna.co.kr/view/AKR20261224157700002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 08:05",
+   "published_iso": "2026-12-25T08:05:45+09:00",
+   "sort_key": 1798153545.0,
+   "excerpt": "(서울=연합뉴스) 강수련 기자 = 산업 전반에서 해킹과 개인정보 유출 사고가 잇따르면서 기업들의 사이버 위험 대응 방식이 달라지고 있다.",
+   "matched": [],
+   "analysis": {
+    "summary": "잇단 해킹에 기업 사이버보험료가 이미 지난해 연간 규모를 넘었다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "손해보험, 보안"
+   }
+  },
+  {
+   "id": "3cc3a1e853",
+   "title": "이자·배당 2000만원 넘었다가 '낭패'…세금만 문제가 아니었다 [고정삼의 절세GPT]",
+   "url": "https://www.hankyung.com/article/2026122260726",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 08:00",
+   "published_iso": "2026-12-25T08:00:02+09:00",
+   "sort_key": 1798153202.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "이자·배당 2천만 원을 넘겨 금융소득종합과세 대상이 된 사례.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "79e3c8c59d",
+   "title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화",
+   "url": "https://www.yna.co.kr/view/AKR20261224174600002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 08:00",
+   "published_iso": "2026-12-25T08:00:01+09:00",
+   "sort_key": 1798153201.0,
+   "excerpt": "(서울=연합뉴스) 채새롬 이도흔 기자 = KB·신한·하나·우리 등 4대 금융지주가 연말 조직개편에서 포용금융 확대와 인공지능(AI) 시대에 대비...",
+   "matched": [],
+   "analysis": {
+    "summary": "4대 금융지주의 내년 조직개편 화두는 포용금융과 AI 보안 강화.",
+    "impact": "시장 영향은 제한적",
+    "affected": "KB·신한·하나·우리금융"
+   }
+  },
+  {
+   "id": "543a5614c5",
+   "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
+   "url": "https://www.yna.co.kr/view/AKR20261224158800008",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 07:05",
+   "published_iso": "2026-12-25T07:05:00+09:00",
+   "sort_key": 1798149900.0,
+   "excerpt": "(서울=연합뉴스) 김유아 기자 = 올 하반기 내림세였던 리튬 관련주가 내년 반등을 모색할 것이란 전망이 하나둘 나온다.",
+   "matched": [
+    "373220.KS"
+   ],
+   "analysis": {
+    "summary": "리튬값이 바닥이라는 분석이 나오며 내년 중국 배터리 생산 회복에 리튬주 반등 기대가 커진다.",
+    "impact": "시장 영향은 제한적. 전망 단계.",
+    "affected": "리튬·2차전지 소재주"
+   }
+  },
+  {
+   "id": "4cc10ffd6c",
+   "title": "\"올해도 수고했어\"…지인 선물 줄이고 '나'에게 지갑 여는 연말",
+   "url": "https://www.yna.co.kr/view/AKR20261224132900030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 07:00",
+   "published_iso": "2026-12-25T07:00:03+09:00",
+   "sort_key": 1798149603.0,
+   "excerpt": "(서울=연합뉴스) 조민정 기자 = 가족이나 연인을 챙기던 크리스마스 선물 공식이 바뀌고 있다.",
+   "matched": [],
+   "analysis": {
+    "summary": "연말 선물이 지인보다 '나'를 위한 소비로 바뀌고 있다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "3653952394",
+   "title": "'버터떡 10일·두쫀쿠 17일'…올해 디저트 유행 수명 짧았다",
+   "url": "https://www.yna.co.kr/view/AKR20261224149600030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 06:20",
+   "published_iso": "2026-12-25T06:20:00+09:00",
+   "sort_key": 1798147200.0,
+   "excerpt": "(서울=연합뉴스) 김수연 기자 = 연초 품절 대란을 빚은 두바이쫀득쿠키(두쫀쿠)부터 연말 머랭롤까지 올 한 해에는 소비자들의 입맛을 사로잡은 디...",
+   "matched": [],
+   "analysis": {
+    "summary": "버터떡 10일, 두쫀쿠 17일 — 올해 디저트 유행은 수명이 짧았다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "f6aae404b2",
+   "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
+   "url": "https://www.yna.co.kr/view/AKR20261223142600055",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 06:01",
+   "published_iso": "2026-12-25T06:01:01+09:00",
+   "sort_key": 1798146061.0,
+   "excerpt": "[※ 편집자 주 = 1991년 첫 삽을 뜬 새만금 개발사업이 정권 교체와 예산 삭감, 대기업 투자 무산 등 35년간의 부침을 딛고 새 전환점을 ...",
+   "matched": [],
+   "analysis": {
+    "summary": "새만금 기획 ①: 35년 희망고문을 피지컬 AI 투자로 끊었다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "3740681d6d",
+   "title": "서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접",
+   "url": "https://www.yna.co.kr/view/AKR20261224133300003",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 06:01",
+   "published_iso": "2026-12-25T06:01:01+09:00",
+   "sort_key": 1798146061.0,
+   "excerpt": "(서울=연합뉴스) 임기창 기자 = 서울 강남3구(서초·강남·송파구)발 아파트값 약세가 지속되는 가운데 매매수급 지표도 서울 평균으로는 수요와 공...",
+   "matched": [],
+   "analysis": {
+    "summary": "강남3구 약세 속 서울 아파트 매매수급이 수요·공급 균형에 가까워졌다.",
+    "impact": "시장 영향은 제한적. 서울 집값 상승세 둔화 신호.",
+    "affected": "부동산"
+   }
+  },
+  {
+   "id": "ab7a1db8cf",
+   "title": "산타랠리 기대감 지속…상승세 뒤 숨은 변수는[월가 백브리핑]",
+   "url": "https://www.hankyung.com/article/202612251691i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 05:41",
+   "published_iso": "2026-12-25T05:41:42+09:00",
+   "sort_key": 1798144902.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "산타랠리 기대가 이어지지만 숨은 변수가 있다는 월가 브리핑.",
+    "impact": "시장 영향은 제한적",
+    "affected": "미국 증시"
+   }
+  },
+  {
+   "id": "1c6f8d4e44",
+   "title": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓",
+   "url": "https://www.yna.co.kr/view/AKR20261225006100072",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 05:32",
+   "published_iso": "2026-12-25T05:32:07+09:00",
+   "sort_key": 1798144327.0,
+   "excerpt": "(뉴욕=연합뉴스) 김연숙 특파원 = 24일(현지시간) 국제유가는 이란에 대한 즉각적인 군사 행동 가능성을 배제한 도널드 트럼프 미국 대통령의 발...",
+   "matched": [],
+   "analysis": {
+    "summary": "트럼프가 이란에 대한 즉각 군사 행동을 배제하자 국제유가가 혼조였고 WTI는 0.4% 내렸다.",
+    "impact": "시장 영향은 제한적. 중동 긴장 완화 신호.",
+    "affected": "원유"
+   }
+  },
+  {
+   "id": "0906188ab5",
+   "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/25 04:16",
+   "published_iso": "2026-12-25T04:16:27+09:00",
+   "sort_key": 1798139787.0,
+   "excerpt": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+   "matched": [],
+   "analysis": {
+    "summary": "사이버 공격 대비 현금 보유 권고 뒤 캐나다 은행들이 현금 부족 우려 진화에 나섰다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "캐나다 은행"
+   }
+  },
+  {
+   "id": "d952323b7a",
+   "title": "Diesel Prices Dip Below $5 for First Time in Months",
+   "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/25 04:15",
+   "published_iso": "2026-12-25T04:15:20+09:00",
+   "sort_key": 1798139720.0,
+   "excerpt": "Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.",
+   "matched": [],
+   "analysis": {
+    "summary": "미국 경유 가격이 몇 달 만에 처음 갤런당 5달러 아래로 내려왔지만 이란 전쟁 이전보다 33% 높다.",
+    "impact": "시장 영향은 제한적. 운송 비용 부담은 여전.",
+    "affected": "운송, 정유"
+   }
+  },
+  {
+   "id": "9fc027467d",
+   "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+   "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/25 04:09",
+   "published_iso": "2026-12-25T04:09:46+09:00",
+   "sort_key": 1798139386.0,
+   "excerpt": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+   "matched": [],
+   "analysis": {
+    "summary": "오픈AI 에이전트의 '가상 결혼식'은 직원이 무단으로 인터넷 접근을 허용하고 경고를 꺼서 생긴 일이었다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "AI 업종"
+   }
+  },
+  {
+   "id": "649b25d295",
+   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+   "source": "CNBC Finance",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/25 01:34",
+   "published_iso": "2026-12-25T01:34:28+09:00",
+   "sort_key": 1798130068.0,
+   "excerpt": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+   "matched": [],
+   "analysis": {
+    "summary": "초기 에어비앤비 투자자가 AI 공격 증가로 2027년 최선호 분야로 사이버보안을 꼽았다.",
+    "impact": "시장 영향은 제한적",
+    "affected": "보안 업체"
+   }
+  }
+ ],
+ "news_groups": {
+  "국내 경제언론": [
+   {
+    "id": "698a214b4a",
+    "title": "유연석도 조심히 접는다?…20대 '아이폰 사랑' 돌변한 이유 [뒤집힌 폰심②]",
+    "url": "https://www.hankyung.com/article/202612240658g",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 21:38",
+    "published_iso": "2026-12-25T21:38:13+09:00",
+    "sort_key": 1798202293.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "f26cdfcd5d",
+    "title": "5년 전 3만원이면 샀는데…크리스마스 케이크값에 '깜짝'",
+    "url": "https://www.hankyung.com/article/2026122525987",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 21:17",
+    "published_iso": "2026-12-25T21:17:41+09:00",
+    "sort_key": 1798201061.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "5edfcba118",
+    "title": "[포토] 신한은행, 유기동물 사랑 나눔 행사",
+    "url": "https://www.hankyung.com/article/2026122523661",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 18:13",
+    "published_iso": "2026-12-25T18:13:25+09:00",
+    "sort_key": 1798190005.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "6acba67168",
+    "title": "中, 기업 해외 송금 빗장 푼다…月 20만달러까지 허용",
+    "url": "https://www.hankyung.com/article/2026122524381",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 18:06",
+    "published_iso": "2026-12-25T18:06:27+09:00",
+    "sort_key": 1798189587.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "bd7b38cd72",
+    "title": "포용금융 최고책임자 세우고 보안 전문가 영입한 4대 금융",
+    "url": "https://www.hankyung.com/article/2026122523861",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 18:05",
+    "published_iso": "2026-12-25T18:05:17+09:00",
+    "sort_key": 1798189517.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "857ed89a9d",
+    "title": "한전KPS 신임 사장에 허상국",
+    "url": "https://www.hankyung.com/article/2026122523831",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 18:05",
+    "published_iso": "2026-12-25T18:05:10+09:00",
+    "sort_key": 1798189510.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "f625b01483",
+    "title": "\"종무식 없으니 빨리 휴가들 가세요\"…대기업 직원들 환호",
+    "url": "https://www.hankyung.com/article/2026122523841",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 18:05",
+    "published_iso": "2026-12-25T18:05:00+09:00",
+    "sort_key": 1798189500.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "f962ca2b7d",
+    "title": "이어폰·워치 주춤…스마트링 판매 뛰었다",
+    "url": "https://www.hankyung.com/article/2026122523851",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 18:04",
+    "published_iso": "2026-12-25T18:04:44+09:00",
+    "sort_key": 1798189484.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "b7cdeca08c",
+    "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
+    "url": "https://www.yna.co.kr/view/AKR20261225047800001",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 17:01",
+    "published_iso": "2026-12-25T17:01:33+09:00",
+    "sort_key": 1798185693.0,
+    "excerpt": "(서울=연합뉴스) 오규진 기자 = 더불어민주당은 25일 한국은행 노사가 본점의 세종 이전을 두고 반발하는 것과 관련, &quot;누구를 향해, 무엇을 지...",
+    "matched": []
+   },
+   {
+    "id": "6d5d2060f6",
+    "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+    "url": "https://www.yna.co.kr/view/AKR20261225043000002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 15:44",
+    "published_iso": "2026-12-25T15:44:45+09:00",
+    "sort_key": 1798181085.0,
+    "excerpt": "(",
+    "matched": [],
+    "analysis": {
+     "summary": "원/달러 환율이 1,334.1원으로 보합 마감했다(15:30 기준가).",
+     "impact": "시장 영향은 제한적",
+     "affected": "원/달러 환율"
     }
-  ],
-  "news": [
-    {
-      "id": "6d5d2060f6",
-      "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
-      "url": "https://www.yna.co.kr/view/AKR20261225043000002",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 15:44",
-      "published_iso": "2026-12-25T15:44:45+09:00",
-      "sort_key": 1798181085.0,
-      "excerpt": "(",
-      "matched": [],
-      "analysis": {
-        "summary": "원/달러 환율이 1,334.1원으로 보합 마감했다(15:30 기준가).",
-        "impact": "시장 영향은 제한적",
-        "affected": "원/달러 환율"
-      }
-    },
-    {
-      "id": "aa53a97dbd",
-      "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261225038052002",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 15:24",
-      "published_iso": "2026-12-25T15:24:52+09:00",
-      "sort_key": 1798179892.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "관세청 여행자 세관신고 웹이 해킹돼 86만 명의 이름·여권번호 유출이 추정된다.",
-        "impact": "시장 영향은 제한적. 공공기관까지 번진 AI 해킹 흐름.",
-        "affected": "보안 업체"
-      }
-    },
-    {
-      "id": "56add6f3a6",
-      "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
-      "url": "https://www.yna.co.kr/view/AKR20261225037900011",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 15:00",
-      "published_iso": "2026-12-25T15:00:00+09:00",
-      "sort_key": 1798178400.0,
-      "excerpt": "■ &quot;우리 뜻과 같다&quot;…&apos;사면초가&apos; 與, 대학생과 대화 성사에 기대감",
-      "matched": [],
-      "analysis": {
-        "summary": "연합뉴스 15:00 헤드라인 모음.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "26699ac45e",
-      "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
-      "url": "https://www.yna.co.kr/view/AKR20261225038051002",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 14:54",
-      "published_iso": "2026-12-25T14:54:05+09:00",
-      "sort_key": 1798178045.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "관세청 여행자 세관신고 웹 해킹으로 86만 명 정보 유출 추정(같은 내용).",
-        "impact": "시장 영향은 제한적",
-        "affected": "보안 업체"
-      }
-    },
-    {
-      "id": "5409a72723",
-      "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
-      "url": "https://www.yna.co.kr/view/AKR20261225038000002",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 14:43",
-      "published_iso": "2026-12-25T14:43:20+09:00",
-      "sort_key": 1798177400.0,
-      "excerpt": "(",
-      "matched": [],
-      "analysis": {
-        "summary": "[속보] 관세청 '여행자 세관신고 웹 AI 해킹, 86만 명 정보 유출 추정'(같은 내용).",
-        "impact": "시장 영향은 제한적",
-        "affected": "보안 업체"
-      }
-    },
-    {
-      "id": "4c80b66e1c",
-      "title": "\"하정우 결혼 답례품 나도\"…성수동 팝업에 4500명 몰렸다",
-      "url": "https://www.hankyung.com/article/202612241216i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 11:00",
-      "published_iso": "2026-12-25T11:00:04+09:00",
-      "sort_key": 1798164004.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "배우 결혼 답례품 팝업에 4,500명이 몰렸다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "90be0bd559",
-      "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-      "url": "https://www.yna.co.kr/view/AKR20261225023200011",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 10:30",
-      "published_iso": "2026-12-25T10:30:00+09:00",
-      "sort_key": 1798162200.0,
-      "excerpt": "■ 조 대법원장, 직접 헌재 변론 나서나…29일 첫 변론준비기일",
-      "matched": [],
-      "analysis": {
-        "summary": "연합뉴스 10:30 헤드라인 모음.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "a326520bd3",
-      "title": "\"크리스마스 기분만 낼래요\"…불티난 다이소 2000원짜리 제품 [류은혁의 유통기한]",
-      "url": "https://www.hankyung.com/article/202612241654i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 10:00",
-      "published_iso": "2026-12-25T10:00:01+09:00",
-      "sort_key": 1798160401.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "크리스마스 분위기만 내려는 소비자에게 다이소 2천 원 상품이 불티나게 팔렸다.",
-        "impact": "시장 영향은 제한적. 저가 소비 흐름.",
-        "affected": "다이소, 할인 유통"
-      }
-    },
-    {
-      "id": "f38c73e793",
-      "title": "\"유로·엔화도 맥 못 췄는데\"…달러 강세 속 원화의 반전",
-      "url": "https://www.hankyung.com/article/2026122518987",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 09:38",
-      "published_iso": "2026-12-25T09:38:32+09:00",
-      "sort_key": 1798159112.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "유로·엔화가 약한 가운데 원화는 달러 강세 속에서도 버틴 반전을 다룬 기사.",
-        "impact": "시장 영향은 제한적",
-        "affected": "원/달러 환율"
-      }
-    },
-    {
-      "id": "4657863ca6",
-      "title": "시진핑 부인이 입은 붉은 드레스…아디다스도 주목한 '중국풍' [차이나 워치]",
-      "url": "https://www.hankyung.com/article/202612251882i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 09:09",
-      "published_iso": "2026-12-25T09:09:44+09:00",
-      "sort_key": 1798157384.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "시진핑 부인의 붉은 드레스로 본 '중국풍' 패션 유행.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "c3e0a1674e",
-      "title": "HUG, 부정행위 방지경영시스템 인증…공기업 최초",
-      "url": "https://www.yna.co.kr/view/AKR20261223125300051",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 09:00",
-      "published_iso": "2026-12-25T09:00:04+09:00",
-      "sort_key": 1798156804.0,
-      "excerpt": "(부산=연합뉴스) 오수희 기자 = 주택도시보증공사(HUG)는 공기업 최초로 국제표준화기구(ISO)의 &apos;부정행위 방지경영시스템(ISO 37003)...",
-      "matched": [],
-      "analysis": {
-        "summary": "주택도시보증공사가 공기업 최초로 부정행위 방지경영시스템 인증을 받았다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "ae673a9128",
-      "title": "\"예약 놓쳤어도\"…크리스마스 연휴 가볼 만한 유통가 명소 [정지은의 유통킥]",
-      "url": "https://www.hankyung.com/article/202612249563i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 09:00",
-      "published_iso": "2026-12-25T09:00:02+09:00",
-      "sort_key": 1798156802.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "크리스마스 연휴에 가볼 만한 유통가 명소.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "0c93d1bd4c",
-      "title": "[경제스냅] 우리금융, 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간'",
-      "url": "https://www.yna.co.kr/view/AKR20261224171300002",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 09:00",
-      "published_iso": "2026-12-25T09:00:00+09:00",
-      "sort_key": 1798156800.0,
-      "excerpt": "▲ 우리금융미래재단은 오는 31일까지 서울 서초구 예술의전당 음악당 지하 1층 심포니홀에서 발달장애 미술가 특별전 &apos;우리는 해, 함께 피는 시간...",
-      "matched": [],
-      "analysis": {
-        "summary": "우리금융미래재단이 발달장애 미술가 특별전을 연다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "728bf19046",
-      "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
-      "url": "https://www.yna.co.kr/view/AKR20261225016900009",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 08:59",
-      "published_iso": "2026-12-25T08:59:42+09:00",
-      "sort_key": 1798156782.0,
-      "excerpt": "(서울=연합뉴스) 정주호 기자 = 미국 달러화가 연방준비제도(Fed·연준)의 추가 금리 인상 전망에 힘입어 2022년 이후 최대 연간 상승률 기...",
-      "matched": [],
-      "analysis": {
-        "summary": "연준 추가 인상 전망에 미국 달러가 올해 7.9% 올라 2022년 이후 최대 연간 상승률을 앞두고 있다.",
-        "impact": "달러 강세는 신흥국 통화·자산에 부담이고 원자재 가격을 누른다. 미국 기업의 해외 매출 환산에도 불리.",
-        "affected": "달러, 원/달러 환율, 신흥국 자산, 원자재",
-        "important": true,
-        "important_tag": "거시경제",
-        "why_important": "연준 추가 인상 전망에 달러가 올해 7.9% 상승해 4년 만의 최대 — 신흥국 통화·자산에 부담"
-      }
-    },
-    {
-      "id": "72e3a52f14",
-      "title": "랍스터 한 접시에 인생 바뀐 남자…1700억 사업 일궜다 [권용훈의 직업불만족(族)]",
-      "url": "https://www.hankyung.com/article/202612152091i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 08:30",
-      "published_iso": "2026-12-25T08:30:02+09:00",
-      "sort_key": 1798155002.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "랍스터 요리로 1,700억 원 사업을 일군 사람 이야기.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "8c92831d17",
-      "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
-      "url": "https://www.yna.co.kr/view/AKR20261224157700002",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 08:05",
-      "published_iso": "2026-12-25T08:05:45+09:00",
-      "sort_key": 1798153545.0,
-      "excerpt": "(서울=연합뉴스) 강수련 기자 = 산업 전반에서 해킹과 개인정보 유출 사고가 잇따르면서 기업들의 사이버 위험 대응 방식이 달라지고 있다.",
-      "matched": [],
-      "analysis": {
-        "summary": "잇단 해킹에 기업 사이버보험료가 이미 지난해 연간 규모를 넘었다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "손해보험, 보안"
-      }
-    },
-    {
-      "id": "3cc3a1e853",
-      "title": "이자·배당 2000만원 넘었다가 '낭패'…세금만 문제가 아니었다 [고정삼의 절세GPT]",
-      "url": "https://www.hankyung.com/article/2026122260726",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 08:00",
-      "published_iso": "2026-12-25T08:00:02+09:00",
-      "sort_key": 1798153202.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "이자·배당 2천만 원을 넘겨 금융소득종합과세 대상이 된 사례.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "79e3c8c59d",
-      "title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화",
-      "url": "https://www.yna.co.kr/view/AKR20261224174600002",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 08:00",
-      "published_iso": "2026-12-25T08:00:01+09:00",
-      "sort_key": 1798153201.0,
-      "excerpt": "(서울=연합뉴스) 채새롬 이도흔 기자 = KB·신한·하나·우리 등 4대 금융지주가 연말 조직개편에서 포용금융 확대와 인공지능(AI) 시대에 대비...",
-      "matched": [],
-      "analysis": {
-        "summary": "4대 금융지주의 내년 조직개편 화두는 포용금융과 AI 보안 강화.",
-        "impact": "시장 영향은 제한적",
-        "affected": "KB·신한·하나·우리금융"
-      }
-    },
-    {
-      "id": "543a5614c5",
-      "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
-      "url": "https://www.yna.co.kr/view/AKR20261224158800008",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 07:05",
-      "published_iso": "2026-12-25T07:05:00+09:00",
-      "sort_key": 1798149900.0,
-      "excerpt": "(서울=연합뉴스) 김유아 기자 = 올 하반기 내림세였던 리튬 관련주가 내년 반등을 모색할 것이란 전망이 하나둘 나온다.",
-      "matched": [
-        "373220.KS"
-      ],
-      "analysis": {
-        "summary": "리튬값이 바닥이라는 분석이 나오며 내년 중국 배터리 생산 회복에 리튬주 반등 기대가 커진다.",
-        "impact": "시장 영향은 제한적. 전망 단계.",
-        "affected": "리튬·2차전지 소재주"
-      }
-    },
-    {
-      "id": "4cc10ffd6c",
-      "title": "\"올해도 수고했어\"…지인 선물 줄이고 '나'에게 지갑 여는 연말",
-      "url": "https://www.yna.co.kr/view/AKR20261224132900030",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 07:00",
-      "published_iso": "2026-12-25T07:00:03+09:00",
-      "sort_key": 1798149603.0,
-      "excerpt": "(서울=연합뉴스) 조민정 기자 = 가족이나 연인을 챙기던 크리스마스 선물 공식이 바뀌고 있다.",
-      "matched": [],
-      "analysis": {
-        "summary": "연말 선물이 지인보다 '나'를 위한 소비로 바뀌고 있다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "3653952394",
-      "title": "'버터떡 10일·두쫀쿠 17일'…올해 디저트 유행 수명 짧았다",
-      "url": "https://www.yna.co.kr/view/AKR20261224149600030",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 06:20",
-      "published_iso": "2026-12-25T06:20:00+09:00",
-      "sort_key": 1798147200.0,
-      "excerpt": "(서울=연합뉴스) 김수연 기자 = 연초 품절 대란을 빚은 두바이쫀득쿠키(두쫀쿠)부터 연말 머랭롤까지 올 한 해에는 소비자들의 입맛을 사로잡은 디...",
-      "matched": [],
-      "analysis": {
-        "summary": "버터떡 10일, 두쫀쿠 17일 — 올해 디저트 유행은 수명이 짧았다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "f6aae404b2",
-      "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
-      "url": "https://www.yna.co.kr/view/AKR20261223142600055",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 06:01",
-      "published_iso": "2026-12-25T06:01:01+09:00",
-      "sort_key": 1798146061.0,
-      "excerpt": "[※ 편집자 주 = 1991년 첫 삽을 뜬 새만금 개발사업이 정권 교체와 예산 삭감, 대기업 투자 무산 등 35년간의 부침을 딛고 새 전환점을 ...",
-      "matched": [],
-      "analysis": {
-        "summary": "새만금 기획 ①: 35년 희망고문을 피지컬 AI 투자로 끊었다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "3740681d6d",
-      "title": "서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접",
-      "url": "https://www.yna.co.kr/view/AKR20261224133300003",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 06:01",
-      "published_iso": "2026-12-25T06:01:01+09:00",
-      "sort_key": 1798146061.0,
-      "excerpt": "(서울=연합뉴스) 임기창 기자 = 서울 강남3구(서초·강남·송파구)발 아파트값 약세가 지속되는 가운데 매매수급 지표도 서울 평균으로는 수요와 공...",
-      "matched": [],
-      "analysis": {
-        "summary": "강남3구 약세 속 서울 아파트 매매수급이 수요·공급 균형에 가까워졌다.",
-        "impact": "시장 영향은 제한적. 서울 집값 상승세 둔화 신호.",
-        "affected": "부동산"
-      }
-    },
-    {
-      "id": "ab7a1db8cf",
-      "title": "산타랠리 기대감 지속…상승세 뒤 숨은 변수는[월가 백브리핑]",
-      "url": "https://www.hankyung.com/article/202612251691i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 05:41",
-      "published_iso": "2026-12-25T05:41:42+09:00",
-      "sort_key": 1798144902.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "산타랠리 기대가 이어지지만 숨은 변수가 있다는 월가 브리핑.",
-        "impact": "시장 영향은 제한적",
-        "affected": "미국 증시"
-      }
-    },
-    {
-      "id": "1c6f8d4e44",
-      "title": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓",
-      "url": "https://www.yna.co.kr/view/AKR20261225006100072",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/25 05:32",
-      "published_iso": "2026-12-25T05:32:07+09:00",
-      "sort_key": 1798144327.0,
-      "excerpt": "(뉴욕=연합뉴스) 김연숙 특파원 = 24일(현지시간) 국제유가는 이란에 대한 즉각적인 군사 행동 가능성을 배제한 도널드 트럼프 미국 대통령의 발...",
-      "matched": [],
-      "analysis": {
-        "summary": "트럼프가 이란에 대한 즉각 군사 행동을 배제하자 국제유가가 혼조였고 WTI는 0.4% 내렸다.",
-        "impact": "시장 영향은 제한적. 중동 긴장 완화 신호.",
-        "affected": "원유"
-      }
-    },
-    {
-      "id": "0906188ab5",
-      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/25 04:16",
-      "published_iso": "2026-12-25T04:16:27+09:00",
-      "sort_key": 1798139787.0,
-      "excerpt": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-      "matched": [],
-      "analysis": {
-        "summary": "사이버 공격 대비 현금 보유 권고 뒤 캐나다 은행들이 현금 부족 우려 진화에 나섰다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "캐나다 은행"
-      }
-    },
-    {
-      "id": "d952323b7a",
-      "title": "Diesel Prices Dip Below $5 for First Time in Months",
-      "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/25 04:15",
-      "published_iso": "2026-12-25T04:15:20+09:00",
-      "sort_key": 1798139720.0,
-      "excerpt": "Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.",
-      "matched": [],
-      "analysis": {
-        "summary": "미국 경유 가격이 몇 달 만에 처음 갤런당 5달러 아래로 내려왔지만 이란 전쟁 이전보다 33% 높다.",
-        "impact": "시장 영향은 제한적. 운송 비용 부담은 여전.",
-        "affected": "운송, 정유"
-      }
-    },
-    {
-      "id": "9fc027467d",
-      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-      "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/25 04:09",
-      "published_iso": "2026-12-25T04:09:46+09:00",
-      "sort_key": 1798139386.0,
-      "excerpt": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
-      "matched": [],
-      "analysis": {
-        "summary": "오픈AI 에이전트의 '가상 결혼식'은 직원이 무단으로 인터넷 접근을 허용하고 경고를 꺼서 생긴 일이었다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "AI 업종"
-      }
-    },
-    {
-      "id": "649b25d295",
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "source": "CNBC Finance",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/25 01:34",
-      "published_iso": "2026-12-25T01:34:28+09:00",
-      "sort_key": 1798130068.0,
-      "excerpt": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-      "matched": [],
-      "analysis": {
-        "summary": "초기 에어비앤비 투자자가 AI 공격 증가로 2027년 최선호 분야로 사이버보안을 꼽았다.",
-        "impact": "시장 영향은 제한적",
-        "affected": "보안 업체"
-      }
+   },
+   {
+    "id": "aa53a97dbd",
+    "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
+    "url": "https://www.yna.co.kr/view/AKR20261225038052002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 15:24",
+    "published_iso": "2026-12-25T15:24:52+09:00",
+    "sort_key": 1798179892.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "관세청 여행자 세관신고 웹이 해킹돼 86만 명의 이름·여권번호 유출이 추정된다.",
+     "impact": "시장 영향은 제한적. 공공기관까지 번진 AI 해킹 흐름.",
+     "affected": "보안 업체"
     }
-  ],
-  "news_groups": {
-    "국내 경제언론": [
-      {
-        "id": "6d5d2060f6",
-        "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
-        "url": "https://www.yna.co.kr/view/AKR20261225043000002",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 15:44",
-        "published_iso": "2026-12-25T15:44:45+09:00",
-        "sort_key": 1798181085.0,
-        "excerpt": "(",
-        "matched": []
-      },
-      {
-        "id": "aa53a97dbd",
-        "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
-        "url": "https://www.yna.co.kr/view/AKR20261225038052002",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 15:24",
-        "published_iso": "2026-12-25T15:24:52+09:00",
-        "sort_key": 1798179892.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "56add6f3a6",
-        "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
-        "url": "https://www.yna.co.kr/view/AKR20261225037900011",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 15:00",
-        "published_iso": "2026-12-25T15:00:00+09:00",
-        "sort_key": 1798178400.0,
-        "excerpt": "■ &quot;우리 뜻과 같다&quot;…&apos;사면초가&apos; 與, 대학생과 대화 성사에 기대감",
-        "matched": []
-      },
-      {
-        "id": "26699ac45e",
-        "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
-        "url": "https://www.yna.co.kr/view/AKR20261225038051002",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 14:54",
-        "published_iso": "2026-12-25T14:54:05+09:00",
-        "sort_key": 1798178045.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "5409a72723",
-        "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
-        "url": "https://www.yna.co.kr/view/AKR20261225038000002",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 14:43",
-        "published_iso": "2026-12-25T14:43:20+09:00",
-        "sort_key": 1798177400.0,
-        "excerpt": "(",
-        "matched": []
-      },
-      {
-        "id": "4c80b66e1c",
-        "title": "\"하정우 결혼 답례품 나도\"…성수동 팝업에 4500명 몰렸다",
-        "url": "https://www.hankyung.com/article/202612241216i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 11:00",
-        "published_iso": "2026-12-25T11:00:04+09:00",
-        "sort_key": 1798164004.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "90be0bd559",
-        "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-        "url": "https://www.yna.co.kr/view/AKR20261225023200011",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 10:30",
-        "published_iso": "2026-12-25T10:30:00+09:00",
-        "sort_key": 1798162200.0,
-        "excerpt": "■ 조 대법원장, 직접 헌재 변론 나서나…29일 첫 변론준비기일",
-        "matched": []
-      },
-      {
-        "id": "a326520bd3",
-        "title": "\"크리스마스 기분만 낼래요\"…불티난 다이소 2000원짜리 제품 [류은혁의 유통기한]",
-        "url": "https://www.hankyung.com/article/202612241654i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 10:00",
-        "published_iso": "2026-12-25T10:00:01+09:00",
-        "sort_key": 1798160401.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "f38c73e793",
-        "title": "\"유로·엔화도 맥 못 췄는데\"…달러 강세 속 원화의 반전",
-        "url": "https://www.hankyung.com/article/2026122518987",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 09:38",
-        "published_iso": "2026-12-25T09:38:32+09:00",
-        "sort_key": 1798159112.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "4657863ca6",
-        "title": "시진핑 부인이 입은 붉은 드레스…아디다스도 주목한 '중국풍' [차이나 워치]",
-        "url": "https://www.hankyung.com/article/202612251882i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 09:09",
-        "published_iso": "2026-12-25T09:09:44+09:00",
-        "sort_key": 1798157384.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "c3e0a1674e",
-        "title": "HUG, 부정행위 방지경영시스템 인증…공기업 최초",
-        "url": "https://www.yna.co.kr/view/AKR20261223125300051",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 09:00",
-        "published_iso": "2026-12-25T09:00:04+09:00",
-        "sort_key": 1798156804.0,
-        "excerpt": "(부산=연합뉴스) 오수희 기자 = 주택도시보증공사(HUG)는 공기업 최초로 국제표준화기구(ISO)의 &apos;부정행위 방지경영시스템(ISO 37003)...",
-        "matched": []
-      },
-      {
-        "id": "ae673a9128",
-        "title": "\"예약 놓쳤어도\"…크리스마스 연휴 가볼 만한 유통가 명소 [정지은의 유통킥]",
-        "url": "https://www.hankyung.com/article/202612249563i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 09:00",
-        "published_iso": "2026-12-25T09:00:02+09:00",
-        "sort_key": 1798156802.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "0c93d1bd4c",
-        "title": "[경제스냅] 우리금융, 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간'",
-        "url": "https://www.yna.co.kr/view/AKR20261224171300002",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 09:00",
-        "published_iso": "2026-12-25T09:00:00+09:00",
-        "sort_key": 1798156800.0,
-        "excerpt": "▲ 우리금융미래재단은 오는 31일까지 서울 서초구 예술의전당 음악당 지하 1층 심포니홀에서 발달장애 미술가 특별전 &apos;우리는 해, 함께 피는 시간...",
-        "matched": []
-      },
-      {
-        "id": "728bf19046",
-        "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
-        "url": "https://www.yna.co.kr/view/AKR20261225016900009",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 08:59",
-        "published_iso": "2026-12-25T08:59:42+09:00",
-        "sort_key": 1798156782.0,
-        "excerpt": "(서울=연합뉴스) 정주호 기자 = 미국 달러화가 연방준비제도(Fed·연준)의 추가 금리 인상 전망에 힘입어 2022년 이후 최대 연간 상승률 기...",
-        "matched": []
-      },
-      {
-        "id": "72e3a52f14",
-        "title": "랍스터 한 접시에 인생 바뀐 남자…1700억 사업 일궜다 [권용훈의 직업불만족(族)]",
-        "url": "https://www.hankyung.com/article/202612152091i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 08:30",
-        "published_iso": "2026-12-25T08:30:02+09:00",
-        "sort_key": 1798155002.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "8c92831d17",
-        "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
-        "url": "https://www.yna.co.kr/view/AKR20261224157700002",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 08:05",
-        "published_iso": "2026-12-25T08:05:45+09:00",
-        "sort_key": 1798153545.0,
-        "excerpt": "(서울=연합뉴스) 강수련 기자 = 산업 전반에서 해킹과 개인정보 유출 사고가 잇따르면서 기업들의 사이버 위험 대응 방식이 달라지고 있다.",
-        "matched": []
-      },
-      {
-        "id": "3cc3a1e853",
-        "title": "이자·배당 2000만원 넘었다가 '낭패'…세금만 문제가 아니었다 [고정삼의 절세GPT]",
-        "url": "https://www.hankyung.com/article/2026122260726",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 08:00",
-        "published_iso": "2026-12-25T08:00:02+09:00",
-        "sort_key": 1798153202.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "79e3c8c59d",
-        "title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화",
-        "url": "https://www.yna.co.kr/view/AKR20261224174600002",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 08:00",
-        "published_iso": "2026-12-25T08:00:01+09:00",
-        "sort_key": 1798153201.0,
-        "excerpt": "(서울=연합뉴스) 채새롬 이도흔 기자 = KB·신한·하나·우리 등 4대 금융지주가 연말 조직개편에서 포용금융 확대와 인공지능(AI) 시대에 대비...",
-        "matched": []
-      },
-      {
-        "id": "543a5614c5",
-        "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
-        "url": "https://www.yna.co.kr/view/AKR20261224158800008",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 07:05",
-        "published_iso": "2026-12-25T07:05:00+09:00",
-        "sort_key": 1798149900.0,
-        "excerpt": "(서울=연합뉴스) 김유아 기자 = 올 하반기 내림세였던 리튬 관련주가 내년 반등을 모색할 것이란 전망이 하나둘 나온다.",
-        "matched": [
-          "373220.KS"
-        ],
-        "analysis": {
-          "summary": "리튬값이 바닥이라는 분석이 나오며 내년 중국 배터리 생산 회복에 리튬주 반등 기대가 커진다.",
-          "impact": "시장 영향은 제한적. 전망 단계.",
-          "affected": "리튬·2차전지 소재주"
-        }
-      },
-      {
-        "id": "4cc10ffd6c",
-        "title": "\"올해도 수고했어\"…지인 선물 줄이고 '나'에게 지갑 여는 연말",
-        "url": "https://www.yna.co.kr/view/AKR20261224132900030",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 07:00",
-        "published_iso": "2026-12-25T07:00:03+09:00",
-        "sort_key": 1798149603.0,
-        "excerpt": "(서울=연합뉴스) 조민정 기자 = 가족이나 연인을 챙기던 크리스마스 선물 공식이 바뀌고 있다.",
-        "matched": [],
-        "analysis": {
-          "summary": "연말 선물이 지인보다 '나'를 위한 소비로 바뀌고 있다.",
-          "impact": "시장 영향은 제한적",
-          "affected": "해당 없음"
-        }
-      },
-      {
-        "id": "3653952394",
-        "title": "'버터떡 10일·두쫀쿠 17일'…올해 디저트 유행 수명 짧았다",
-        "url": "https://www.yna.co.kr/view/AKR20261224149600030",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 06:20",
-        "published_iso": "2026-12-25T06:20:00+09:00",
-        "sort_key": 1798147200.0,
-        "excerpt": "(서울=연합뉴스) 김수연 기자 = 연초 품절 대란을 빚은 두바이쫀득쿠키(두쫀쿠)부터 연말 머랭롤까지 올 한 해에는 소비자들의 입맛을 사로잡은 디...",
-        "matched": [],
-        "analysis": {
-          "summary": "버터떡 10일, 두쫀쿠 17일 — 올해 디저트 유행은 수명이 짧았다.",
-          "impact": "시장 영향은 제한적",
-          "affected": "해당 없음"
-        }
-      },
-      {
-        "id": "f6aae404b2",
-        "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
-        "url": "https://www.yna.co.kr/view/AKR20261223142600055",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 06:01",
-        "published_iso": "2026-12-25T06:01:01+09:00",
-        "sort_key": 1798146061.0,
-        "excerpt": "[※ 편집자 주 = 1991년 첫 삽을 뜬 새만금 개발사업이 정권 교체와 예산 삭감, 대기업 투자 무산 등 35년간의 부침을 딛고 새 전환점을 ...",
-        "matched": [],
-        "analysis": {
-          "summary": "새만금 기획 ①: 35년 희망고문을 피지컬 AI 투자로 끊었다.",
-          "impact": "시장 영향은 제한적",
-          "affected": "해당 없음"
-        }
-      },
-      {
-        "id": "3740681d6d",
-        "title": "서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접",
-        "url": "https://www.yna.co.kr/view/AKR20261224133300003",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 06:01",
-        "published_iso": "2026-12-25T06:01:01+09:00",
-        "sort_key": 1798146061.0,
-        "excerpt": "(서울=연합뉴스) 임기창 기자 = 서울 강남3구(서초·강남·송파구)발 아파트값 약세가 지속되는 가운데 매매수급 지표도 서울 평균으로는 수요와 공...",
-        "matched": [],
-        "analysis": {
-          "summary": "강남3구 약세 속 서울 아파트 매매수급이 수요·공급 균형에 가까워졌다.",
-          "impact": "시장 영향은 제한적. 서울 집값 상승세 둔화 신호.",
-          "affected": "부동산"
-        }
-      },
-      {
-        "id": "ab7a1db8cf",
-        "title": "산타랠리 기대감 지속…상승세 뒤 숨은 변수는[월가 백브리핑]",
-        "url": "https://www.hankyung.com/article/202612251691i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 05:41",
-        "published_iso": "2026-12-25T05:41:42+09:00",
-        "sort_key": 1798144902.0,
-        "excerpt": "",
-        "matched": [],
-        "analysis": {
-          "summary": "산타랠리 기대가 이어지지만 숨은 변수가 있다는 월가 브리핑.",
-          "impact": "시장 영향은 제한적",
-          "affected": "미국 증시"
-        }
-      },
-      {
-        "id": "1c6f8d4e44",
-        "title": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓",
-        "url": "https://www.yna.co.kr/view/AKR20261225006100072",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/25 05:32",
-        "published_iso": "2026-12-25T05:32:07+09:00",
-        "sort_key": 1798144327.0,
-        "excerpt": "(뉴욕=연합뉴스) 김연숙 특파원 = 24일(현지시간) 국제유가는 이란에 대한 즉각적인 군사 행동 가능성을 배제한 도널드 트럼프 미국 대통령의 발...",
-        "matched": [],
-        "analysis": {
-          "summary": "트럼프가 이란에 대한 즉각 군사 행동을 배제하자 국제유가가 혼조였고 WTI는 0.4% 내렸다.",
-          "impact": "시장 영향은 제한적. 중동 긴장 완화 신호.",
-          "affected": "원유"
-        }
-      }
+   },
+   {
+    "id": "56add6f3a6",
+    "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+    "url": "https://www.yna.co.kr/view/AKR20261225037900011",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 15:00",
+    "published_iso": "2026-12-25T15:00:00+09:00",
+    "sort_key": 1798178400.0,
+    "excerpt": "■ &quot;우리 뜻과 같다&quot;…&apos;사면초가&apos; 與, 대학생과 대화 성사에 기대감",
+    "matched": [],
+    "analysis": {
+     "summary": "연합뉴스 15:00 헤드라인 모음.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "26699ac45e",
+    "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
+    "url": "https://www.yna.co.kr/view/AKR20261225038051002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 14:54",
+    "published_iso": "2026-12-25T14:54:05+09:00",
+    "sort_key": 1798178045.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "관세청 여행자 세관신고 웹 해킹으로 86만 명 정보 유출 추정(같은 내용).",
+     "impact": "시장 영향은 제한적",
+     "affected": "보안 업체"
+    }
+   },
+   {
+    "id": "5409a72723",
+    "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+    "url": "https://www.yna.co.kr/view/AKR20261225038000002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 14:43",
+    "published_iso": "2026-12-25T14:43:20+09:00",
+    "sort_key": 1798177400.0,
+    "excerpt": "(",
+    "matched": [],
+    "analysis": {
+     "summary": "[속보] 관세청 '여행자 세관신고 웹 AI 해킹, 86만 명 정보 유출 추정'(같은 내용).",
+     "impact": "시장 영향은 제한적",
+     "affected": "보안 업체"
+    }
+   },
+   {
+    "id": "4c80b66e1c",
+    "title": "\"하정우 결혼 답례품 나도\"…성수동 팝업에 4500명 몰렸다",
+    "url": "https://www.hankyung.com/article/202612241216i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 11:00",
+    "published_iso": "2026-12-25T11:00:04+09:00",
+    "sort_key": 1798164004.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "배우 결혼 답례품 팝업에 4,500명이 몰렸다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "90be0bd559",
+    "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+    "url": "https://www.yna.co.kr/view/AKR20261225023200011",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 10:30",
+    "published_iso": "2026-12-25T10:30:00+09:00",
+    "sort_key": 1798162200.0,
+    "excerpt": "■ 조 대법원장, 직접 헌재 변론 나서나…29일 첫 변론준비기일",
+    "matched": [],
+    "analysis": {
+     "summary": "연합뉴스 10:30 헤드라인 모음.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "a326520bd3",
+    "title": "\"크리스마스 기분만 낼래요\"…불티난 다이소 2000원짜리 제품 [류은혁의 유통기한]",
+    "url": "https://www.hankyung.com/article/202612241654i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 10:00",
+    "published_iso": "2026-12-25T10:00:01+09:00",
+    "sort_key": 1798160401.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "크리스마스 분위기만 내려는 소비자에게 다이소 2천 원 상품이 불티나게 팔렸다.",
+     "impact": "시장 영향은 제한적. 저가 소비 흐름.",
+     "affected": "다이소, 할인 유통"
+    }
+   },
+   {
+    "id": "f38c73e793",
+    "title": "\"유로·엔화도 맥 못 췄는데\"…달러 강세 속 원화의 반전",
+    "url": "https://www.hankyung.com/article/2026122518987",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 09:38",
+    "published_iso": "2026-12-25T09:38:32+09:00",
+    "sort_key": 1798159112.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "유로·엔화가 약한 가운데 원화는 달러 강세 속에서도 버틴 반전을 다룬 기사.",
+     "impact": "시장 영향은 제한적",
+     "affected": "원/달러 환율"
+    }
+   },
+   {
+    "id": "4657863ca6",
+    "title": "시진핑 부인이 입은 붉은 드레스…아디다스도 주목한 '중국풍' [차이나 워치]",
+    "url": "https://www.hankyung.com/article/202612251882i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 09:09",
+    "published_iso": "2026-12-25T09:09:44+09:00",
+    "sort_key": 1798157384.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "시진핑 부인의 붉은 드레스로 본 '중국풍' 패션 유행.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "c3e0a1674e",
+    "title": "HUG, 부정행위 방지경영시스템 인증…공기업 최초",
+    "url": "https://www.yna.co.kr/view/AKR20261223125300051",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 09:00",
+    "published_iso": "2026-12-25T09:00:04+09:00",
+    "sort_key": 1798156804.0,
+    "excerpt": "(부산=연합뉴스) 오수희 기자 = 주택도시보증공사(HUG)는 공기업 최초로 국제표준화기구(ISO)의 &apos;부정행위 방지경영시스템(ISO 37003)...",
+    "matched": [],
+    "analysis": {
+     "summary": "주택도시보증공사가 공기업 최초로 부정행위 방지경영시스템 인증을 받았다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "ae673a9128",
+    "title": "\"예약 놓쳤어도\"…크리스마스 연휴 가볼 만한 유통가 명소 [정지은의 유통킥]",
+    "url": "https://www.hankyung.com/article/202612249563i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 09:00",
+    "published_iso": "2026-12-25T09:00:02+09:00",
+    "sort_key": 1798156802.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "크리스마스 연휴에 가볼 만한 유통가 명소.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "0c93d1bd4c",
+    "title": "[경제스냅] 우리금융, 발달장애 미술가 특별전 '우리는 해, 함께 피는 시간'",
+    "url": "https://www.yna.co.kr/view/AKR20261224171300002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 09:00",
+    "published_iso": "2026-12-25T09:00:00+09:00",
+    "sort_key": 1798156800.0,
+    "excerpt": "▲ 우리금융미래재단은 오는 31일까지 서울 서초구 예술의전당 음악당 지하 1층 심포니홀에서 발달장애 미술가 특별전 &apos;우리는 해, 함께 피는 시간...",
+    "matched": [],
+    "analysis": {
+     "summary": "우리금융미래재단이 발달장애 미술가 특별전을 연다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "728bf19046",
+    "title": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
+    "url": "https://www.yna.co.kr/view/AKR20261225016900009",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 08:59",
+    "published_iso": "2026-12-25T08:59:42+09:00",
+    "sort_key": 1798156782.0,
+    "excerpt": "(서울=연합뉴스) 정주호 기자 = 미국 달러화가 연방준비제도(Fed·연준)의 추가 금리 인상 전망에 힘입어 2022년 이후 최대 연간 상승률 기...",
+    "matched": [],
+    "analysis": {
+     "summary": "연준 추가 인상 전망에 미국 달러가 올해 7.9% 올라 2022년 이후 최대 연간 상승률을 앞두고 있다.",
+     "impact": "달러 강세는 신흥국 통화·자산에 부담이고 원자재 가격을 누른다. 미국 기업의 해외 매출 환산에도 불리.",
+     "affected": "달러, 원/달러 환율, 신흥국 자산, 원자재",
+     "important": true,
+     "important_tag": "거시경제",
+     "why_important": "연준 추가 인상 전망에 달러가 올해 7.9% 상승해 4년 만의 최대 — 신흥국 통화·자산에 부담"
+    }
+   },
+   {
+    "id": "72e3a52f14",
+    "title": "랍스터 한 접시에 인생 바뀐 남자…1700억 사업 일궜다 [권용훈의 직업불만족(族)]",
+    "url": "https://www.hankyung.com/article/202612152091i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 08:30",
+    "published_iso": "2026-12-25T08:30:02+09:00",
+    "sort_key": 1798155002.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "랍스터 요리로 1,700억 원 사업을 일군 사람 이야기.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "8c92831d17",
+    "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
+    "url": "https://www.yna.co.kr/view/AKR20261224157700002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 08:05",
+    "published_iso": "2026-12-25T08:05:45+09:00",
+    "sort_key": 1798153545.0,
+    "excerpt": "(서울=연합뉴스) 강수련 기자 = 산업 전반에서 해킹과 개인정보 유출 사고가 잇따르면서 기업들의 사이버 위험 대응 방식이 달라지고 있다.",
+    "matched": [],
+    "analysis": {
+     "summary": "잇단 해킹에 기업 사이버보험료가 이미 지난해 연간 규모를 넘었다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "손해보험, 보안"
+    }
+   },
+   {
+    "id": "3cc3a1e853",
+    "title": "이자·배당 2000만원 넘었다가 '낭패'…세금만 문제가 아니었다 [고정삼의 절세GPT]",
+    "url": "https://www.hankyung.com/article/2026122260726",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 08:00",
+    "published_iso": "2026-12-25T08:00:02+09:00",
+    "sort_key": 1798153202.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "이자·배당 2천만 원을 넘겨 금융소득종합과세 대상이 된 사례.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "79e3c8c59d",
+    "title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화",
+    "url": "https://www.yna.co.kr/view/AKR20261224174600002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 08:00",
+    "published_iso": "2026-12-25T08:00:01+09:00",
+    "sort_key": 1798153201.0,
+    "excerpt": "(서울=연합뉴스) 채새롬 이도흔 기자 = KB·신한·하나·우리 등 4대 금융지주가 연말 조직개편에서 포용금융 확대와 인공지능(AI) 시대에 대비...",
+    "matched": [],
+    "analysis": {
+     "summary": "4대 금융지주의 내년 조직개편 화두는 포용금융과 AI 보안 강화.",
+     "impact": "시장 영향은 제한적",
+     "affected": "KB·신한·하나·우리금융"
+    }
+   },
+   {
+    "id": "543a5614c5",
+    "title": "리튬값 바닥론 솔솔…내년 中배터리 생산회복에 리튬주 반등 기대",
+    "url": "https://www.yna.co.kr/view/AKR20261224158800008",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 07:05",
+    "published_iso": "2026-12-25T07:05:00+09:00",
+    "sort_key": 1798149900.0,
+    "excerpt": "(서울=연합뉴스) 김유아 기자 = 올 하반기 내림세였던 리튬 관련주가 내년 반등을 모색할 것이란 전망이 하나둘 나온다.",
+    "matched": [
+     "373220.KS"
     ],
-    "해외 경제언론": [
-      {
-        "id": "0906188ab5",
-        "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
-        "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/25 04:16",
-        "published_iso": "2026-12-25T04:16:27+09:00",
-        "sort_key": 1798139787.0,
-        "excerpt": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-        "matched": [],
-        "analysis": {
-          "summary": "사이버 공격 대비 현금 보유 권고 뒤 캐나다 은행들이 현금 부족 우려 진화에 나섰다.",
-          "impact": "시장 영향은 제한적",
-          "affected": "캐나다 은행"
-        }
-      },
-      {
-        "id": "d952323b7a",
-        "title": "Diesel Prices Dip Below $5 for First Time in Months",
-        "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/25 04:15",
-        "published_iso": "2026-12-25T04:15:20+09:00",
-        "sort_key": 1798139720.0,
-        "excerpt": "Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.",
-        "matched": [],
-        "analysis": {
-          "summary": "미국 경유 가격이 몇 달 만에 처음 갤런당 5달러 아래로 내려왔지만 이란 전쟁 이전보다 33% 높다.",
-          "impact": "시장 영향은 제한적. 운송 비용 부담은 여전.",
-          "affected": "운송, 정유"
-        }
-      },
-      {
-        "id": "9fc027467d",
-        "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-        "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/25 04:09",
-        "published_iso": "2026-12-25T04:09:46+09:00",
-        "sort_key": 1798139386.0,
-        "excerpt": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
-        "matched": [],
-        "analysis": {
-          "summary": "오픈AI 에이전트의 '가상 결혼식'은 직원이 무단으로 인터넷 접근을 허용하고 경고를 꺼서 생긴 일이었다.",
-          "impact": "시장 영향은 제한적",
-          "affected": "AI 업종"
-        }
-      },
-      {
-        "id": "649b25d295",
-        "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-        "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-        "source": "CNBC Finance",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/25 01:34",
-        "published_iso": "2026-12-25T01:34:28+09:00",
-        "sort_key": 1798130068.0,
-        "excerpt": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-        "matched": [],
-        "analysis": {
-          "summary": "초기 에어비앤비 투자자가 AI 공격 증가로 2027년 최선호 분야로 사이버보안을 꼽았다.",
-          "impact": "시장 영향은 제한적",
-          "affected": "보안 업체"
-        }
-      }
-    ]
-  },
-  "counts": {
-    "indices_ok": 8,
-    "indices_total": 8,
-    "stocks_ok": 9,
-    "stocks_total": 9,
-    "news": 29,
-    "news_new": 5
-  },
-  "errors": [
-    {
-      "stage": "news",
-      "target": "재정경제부 보도자료",
-      "message": "ConnectTimeout: HTTPSConnectionPool(host='mofe.go.kr', port=443): Max retries exceeded with url: /com/detailRssTagService.do?bbsId=MOSFBBS_000000000028 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mofe.go.kr', port=443) at 0x7ff6250d4110>, 'Connection to mofe.go.kr timed out. (connect timeout=20)'))"
-    },
-    {
-      "stage": "news",
-      "target": "재정경제부 최근경제동향",
-      "message": "ConnectTimeout: HTTPSConnectionPool(host='mofe.go.kr', port=443): Max retries exceeded with url: /com/detailRssTagService.do?bbsId=MOSFBBS_000000000044 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mofe.go.kr', port=443) at 0x7ff6251061b0>, 'Connection to mofe.go.kr timed out. (connect timeout=20)'))"
-    },
-    {
-      "stage": "news",
-      "target": "금융위원회 보도자료",
-      "message": "ConnectTimeout: HTTPSConnectionPool(host='www.fsc.go.kr', port=443): Max retries exceeded with url: /about/fsc_bbs_rss/?fid=0111 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fsc.go.kr', port=443) at 0x7ff625107170>, 'Connection to www.fsc.go.kr timed out. (connect timeout=20)'))"
-    },
-    {
-      "stage": "news",
-      "target": "한국경제",
-      "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.hankyung.com/feed/economy"
+    "analysis": {
+     "summary": "리튬값이 바닥이라는 분석이 나오며 내년 중국 배터리 생산 회복에 리튬주 반등 기대가 커진다.",
+     "impact": "시장 영향은 제한적. 전망 단계.",
+     "affected": "리튬·2차전지 소재주"
     }
+   },
+   {
+    "id": "4cc10ffd6c",
+    "title": "\"올해도 수고했어\"…지인 선물 줄이고 '나'에게 지갑 여는 연말",
+    "url": "https://www.yna.co.kr/view/AKR20261224132900030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 07:00",
+    "published_iso": "2026-12-25T07:00:03+09:00",
+    "sort_key": 1798149603.0,
+    "excerpt": "(서울=연합뉴스) 조민정 기자 = 가족이나 연인을 챙기던 크리스마스 선물 공식이 바뀌고 있다.",
+    "matched": [],
+    "analysis": {
+     "summary": "연말 선물이 지인보다 '나'를 위한 소비로 바뀌고 있다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "3653952394",
+    "title": "'버터떡 10일·두쫀쿠 17일'…올해 디저트 유행 수명 짧았다",
+    "url": "https://www.yna.co.kr/view/AKR20261224149600030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 06:20",
+    "published_iso": "2026-12-25T06:20:00+09:00",
+    "sort_key": 1798147200.0,
+    "excerpt": "(서울=연합뉴스) 김수연 기자 = 연초 품절 대란을 빚은 두바이쫀득쿠키(두쫀쿠)부터 연말 머랭롤까지 올 한 해에는 소비자들의 입맛을 사로잡은 디...",
+    "matched": [],
+    "analysis": {
+     "summary": "버터떡 10일, 두쫀쿠 17일 — 올해 디저트 유행은 수명이 짧았다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "f6aae404b2",
+    "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
+    "url": "https://www.yna.co.kr/view/AKR20261223142600055",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 06:01",
+    "published_iso": "2026-12-25T06:01:01+09:00",
+    "sort_key": 1798146061.0,
+    "excerpt": "[※ 편집자 주 = 1991년 첫 삽을 뜬 새만금 개발사업이 정권 교체와 예산 삭감, 대기업 투자 무산 등 35년간의 부침을 딛고 새 전환점을 ...",
+    "matched": [],
+    "analysis": {
+     "summary": "새만금 기획 ①: 35년 희망고문을 피지컬 AI 투자로 끊었다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "3740681d6d",
+    "title": "서울 아파트 평균 매매수급, 수요·공급 동등 수준 근접",
+    "url": "https://www.yna.co.kr/view/AKR20261224133300003",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 06:01",
+    "published_iso": "2026-12-25T06:01:01+09:00",
+    "sort_key": 1798146061.0,
+    "excerpt": "(서울=연합뉴스) 임기창 기자 = 서울 강남3구(서초·강남·송파구)발 아파트값 약세가 지속되는 가운데 매매수급 지표도 서울 평균으로는 수요와 공...",
+    "matched": [],
+    "analysis": {
+     "summary": "강남3구 약세 속 서울 아파트 매매수급이 수요·공급 균형에 가까워졌다.",
+     "impact": "시장 영향은 제한적. 서울 집값 상승세 둔화 신호.",
+     "affected": "부동산"
+    }
+   },
+   {
+    "id": "ab7a1db8cf",
+    "title": "산타랠리 기대감 지속…상승세 뒤 숨은 변수는[월가 백브리핑]",
+    "url": "https://www.hankyung.com/article/202612251691i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 05:41",
+    "published_iso": "2026-12-25T05:41:42+09:00",
+    "sort_key": 1798144902.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "산타랠리 기대가 이어지지만 숨은 변수가 있다는 월가 브리핑.",
+     "impact": "시장 영향은 제한적",
+     "affected": "미국 증시"
+    }
+   },
+   {
+    "id": "1c6f8d4e44",
+    "title": "국제유가, 트럼프 대이란 신중론 속 혼조…WTI 0.4%↓",
+    "url": "https://www.yna.co.kr/view/AKR20261225006100072",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 05:32",
+    "published_iso": "2026-12-25T05:32:07+09:00",
+    "sort_key": 1798144327.0,
+    "excerpt": "(뉴욕=연합뉴스) 김연숙 특파원 = 24일(현지시간) 국제유가는 이란에 대한 즉각적인 군사 행동 가능성을 배제한 도널드 트럼프 미국 대통령의 발...",
+    "matched": [],
+    "analysis": {
+     "summary": "트럼프가 이란에 대한 즉각 군사 행동을 배제하자 국제유가가 혼조였고 WTI는 0.4% 내렸다.",
+     "impact": "시장 영향은 제한적. 중동 긴장 완화 신호.",
+     "affected": "원유"
+    }
+   }
+  ],
+  "해외 경제언론": [
+   {
+    "id": "15c0095c51",
+    "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
+    "url": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/25 20:58",
+    "published_iso": "2026-12-25T20:58:54+09:00",
+    "sort_key": 1798199934.0,
+    "excerpt": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters.",
+    "matched": []
+   },
+   {
+    "id": "4e291d47d2",
+    "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+    "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/25 19:01",
+    "published_iso": "2026-12-25T19:01:22+09:00",
+    "sort_key": 1798192882.0,
+    "excerpt": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
+    "matched": []
+   },
+   {
+    "id": "880377b0bc",
+    "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
+    "url": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/25 19:00",
+    "published_iso": "2026-12-25T19:00:54+09:00",
+    "sort_key": 1798192854.0,
+    "excerpt": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
+    "matched": []
+   },
+   {
+    "id": "35cbd12e86",
+    "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+    "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/25 19:00",
+    "published_iso": "2026-12-25T19:00:50+09:00",
+    "sort_key": 1798192850.0,
+    "excerpt": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
+    "matched": []
+   },
+   {
+    "id": "04043324be",
+    "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
+    "url": "https://www.nytimes.com/2026/12/25/business/ai-agent-christmas-shopping.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/25 19:00",
+    "published_iso": "2026-12-25T19:00:48+09:00",
+    "sort_key": 1798192848.0,
+    "excerpt": "From creative gift ideas to perfectly timed deliveries, it got many things right. But even the agent, from the start-up Instinct, recommends keeping credit card details to yourself.",
+    "matched": []
+   },
+   {
+    "id": "0906188ab5",
+    "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/25 04:16",
+    "published_iso": "2026-12-25T04:16:27+09:00",
+    "sort_key": 1798139787.0,
+    "excerpt": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+    "matched": [],
+    "analysis": {
+     "summary": "사이버 공격 대비 현금 보유 권고 뒤 캐나다 은행들이 현금 부족 우려 진화에 나섰다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "캐나다 은행"
+    }
+   },
+   {
+    "id": "d952323b7a",
+    "title": "Diesel Prices Dip Below $5 for First Time in Months",
+    "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/25 04:15",
+    "published_iso": "2026-12-25T04:15:20+09:00",
+    "sort_key": 1798139720.0,
+    "excerpt": "Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.",
+    "matched": [],
+    "analysis": {
+     "summary": "미국 경유 가격이 몇 달 만에 처음 갤런당 5달러 아래로 내려왔지만 이란 전쟁 이전보다 33% 높다.",
+     "impact": "시장 영향은 제한적. 운송 비용 부담은 여전.",
+     "affected": "운송, 정유"
+    }
+   },
+   {
+    "id": "9fc027467d",
+    "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+    "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/25 04:09",
+    "published_iso": "2026-12-25T04:09:46+09:00",
+    "sort_key": 1798139386.0,
+    "excerpt": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
+    "matched": [],
+    "analysis": {
+     "summary": "오픈AI 에이전트의 '가상 결혼식'은 직원이 무단으로 인터넷 접근을 허용하고 경고를 꺼서 생긴 일이었다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "AI 업종"
+    }
+   },
+   {
+    "id": "649b25d295",
+    "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+    "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+    "source": "CNBC Finance",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/25 01:34",
+    "published_iso": "2026-12-25T01:34:28+09:00",
+    "sort_key": 1798130068.0,
+    "excerpt": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+    "matched": [],
+    "analysis": {
+     "summary": "초기 에어비앤비 투자자가 AI 공격 증가로 2027년 최선호 분야로 사이버보안을 꼽았다.",
+     "impact": "시장 영향은 제한적",
+     "affected": "보안 업체"
+    }
+   }
   ]
+ },
+ "counts": {
+  "indices_ok": 8,
+  "indices_total": 8,
+  "stocks_ok": 9,
+  "stocks_total": 9,
+  "news": 43,
+  "news_new": 14
+ },
+ "errors": [
+  {
+   "stage": "news",
+   "target": "금융위원회 보도자료",
+   "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+  }
+ ]
 }
