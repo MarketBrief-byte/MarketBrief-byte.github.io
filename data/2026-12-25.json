@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25 11:29",
+ "generated_at": "2026-12-25 16:26",
  "weekday": "금",
  "site": {
   "title": "오늘의 경제 한 장",
@@ -81,13 +81,13 @@
    "keywords": [],
    "ok": true,
    "attempts": [],
-   "price": 1333.04,
+   "price": 1338.03,
    "prev_close": 1342.4,
-   "change": -9.36,
-   "change_pct": -0.7,
+   "change": -4.37,
+   "change_pct": -0.33,
    "currency": "KRW",
    "source": "yahoo",
-   "asof_epoch": 1798165222,
+   "asof_epoch": 1798183299,
    "asof_date": null
   },
   {
@@ -340,6 +340,71 @@
   }
  ],
  "news": [
+  {
+   "id": "6d5d2060f6",
+   "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+   "url": "https://www.yna.co.kr/view/AKR20261225043000002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 15:44",
+   "published_iso": "2026-12-25T15:44:45+09:00",
+   "sort_key": 1798181085.0,
+   "excerpt": "(",
+   "matched": []
+  },
+  {
+   "id": "aa53a97dbd",
+   "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
+   "url": "https://www.yna.co.kr/view/AKR20261225038052002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 15:24",
+   "published_iso": "2026-12-25T15:24:52+09:00",
+   "sort_key": 1798179892.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "56add6f3a6",
+   "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+   "url": "https://www.yna.co.kr/view/AKR20261225037900011",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 15:00",
+   "published_iso": "2026-12-25T15:00:00+09:00",
+   "sort_key": 1798178400.0,
+   "excerpt": "■ &quot;우리 뜻과 같다&quot;…&apos;사면초가&apos; 與, 대학생과 대화 성사에 기대감",
+   "matched": []
+  },
+  {
+   "id": "26699ac45e",
+   "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
+   "url": "https://www.yna.co.kr/view/AKR20261225038051002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 14:54",
+   "published_iso": "2026-12-25T14:54:05+09:00",
+   "sort_key": 1798178045.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "5409a72723",
+   "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+   "url": "https://www.yna.co.kr/view/AKR20261225038000002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/25 14:43",
+   "published_iso": "2026-12-25T14:43:20+09:00",
+   "sort_key": 1798177400.0,
+   "excerpt": "(",
+   "matched": []
+  },
   {
    "id": "4c80b66e1c",
    "title": "\"하정우 결혼 답례품 나도\"…성수동 팝업에 4500명 몰렸다",
@@ -712,6 +777,71 @@
  ],
  "news_groups": {
   "국내 경제언론": [
+   {
+    "id": "6d5d2060f6",
+    "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+    "url": "https://www.yna.co.kr/view/AKR20261225043000002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 15:44",
+    "published_iso": "2026-12-25T15:44:45+09:00",
+    "sort_key": 1798181085.0,
+    "excerpt": "(",
+    "matched": []
+   },
+   {
+    "id": "aa53a97dbd",
+    "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
+    "url": "https://www.yna.co.kr/view/AKR20261225038052002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 15:24",
+    "published_iso": "2026-12-25T15:24:52+09:00",
+    "sort_key": 1798179892.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "56add6f3a6",
+    "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
+    "url": "https://www.yna.co.kr/view/AKR20261225037900011",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 15:00",
+    "published_iso": "2026-12-25T15:00:00+09:00",
+    "sort_key": 1798178400.0,
+    "excerpt": "■ &quot;우리 뜻과 같다&quot;…&apos;사면초가&apos; 與, 대학생과 대화 성사에 기대감",
+    "matched": []
+   },
+   {
+    "id": "26699ac45e",
+    "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
+    "url": "https://www.yna.co.kr/view/AKR20261225038051002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 14:54",
+    "published_iso": "2026-12-25T14:54:05+09:00",
+    "sort_key": 1798178045.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "5409a72723",
+    "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+    "url": "https://www.yna.co.kr/view/AKR20261225038000002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/25 14:43",
+    "published_iso": "2026-12-25T14:43:20+09:00",
+    "sort_key": 1798177400.0,
+    "excerpt": "(",
+    "matched": []
+   },
    {
     "id": "4c80b66e1c",
     "title": "\"하정우 결혼 답례품 나도\"…성수동 팝업에 4500명 몰렸다",
@@ -1090,24 +1220,29 @@
   "indices_total": 8,
   "stocks_ok": 9,
   "stocks_total": 9,
-  "news": 24,
-  "news_new": 13
+  "news": 29,
+  "news_new": 5
  },
  "errors": [
   {
    "stage": "news",
-   "target": "연준(Fed) 보도자료",
-   "message": "HTTPError: 404 Client Error: Not Found for url: https://www.federalreserve.gov/feeds/press_all.xml"
+   "target": "재정경제부 보도자료",
+   "message": "ConnectTimeout: HTTPSConnectionPool(host='mofe.go.kr', port=443): Max retries exceeded with url: /com/detailRssTagService.do?bbsId=MOSFBBS_000000000028 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mofe.go.kr', port=443) at 0x7ff6250d4110>, 'Connection to mofe.go.kr timed out. (connect timeout=20)'))"
   },
   {
    "stage": "news",
-   "target": "재정경제부 보도자료",
-   "message": "기사 0건 (주소가 RSS가 아니거나 차단됨)"
+   "target": "재정경제부 최근경제동향",
+   "message": "ConnectTimeout: HTTPSConnectionPool(host='mofe.go.kr', port=443): Max retries exceeded with url: /com/detailRssTagService.do?bbsId=MOSFBBS_000000000044 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mofe.go.kr', port=443) at 0x7ff6251061b0>, 'Connection to mofe.go.kr timed out. (connect timeout=20)'))"
   },
   {
    "stage": "news",
    "target": "금융위원회 보도자료",
-   "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+   "message": "ConnectTimeout: HTTPSConnectionPool(host='www.fsc.go.kr', port=443): Max retries exceeded with url: /about/fsc_bbs_rss/?fid=0111 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fsc.go.kr', port=443) at 0x7ff625107170>, 'Connection to www.fsc.go.kr timed out. (connect timeout=20)'))"
+  },
+  {
+   "stage": "news",
+   "target": "한국경제",
+   "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.hankyung.com/feed/economy"
   }
  ]
 }
