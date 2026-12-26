@@ -1,766 +1,1034 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26 07:26",
-  "weekday": "토",
-  "site": {
-    "title": "오늘의 경제 한 장",
-    "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
-    "author": "asqwkl3215",
-    "timezone_label": "KST",
-    "base_url": "https://marketbrief-byte.github.io"
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26 11:16",
+ "weekday": "토",
+ "site": {
+  "title": "오늘의 경제 한 장",
+  "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
+  "author": "asqwkl3215",
+  "timezone_label": "KST",
+  "base_url": "https://marketbrief-byte.github.io"
+ },
+ "indices": [
+  {
+   "name": "코스피",
+   "symbol": "^KS11",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 5246.43,
+   "prev_close": 5153.66,
+   "change": 92.77,
+   "change_pct": 1.8,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798110340,
+   "asof_date": null
   },
-  "indices": [
-    {
-      "name": "코스피",
-      "symbol": "^KS11",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 5246.43,
-      "prev_close": 5153.66,
-      "change": 92.77,
-      "change_pct": 1.8,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798110340,
-      "asof_date": null
-    },
-    {
-      "name": "코스닥",
-      "symbol": "^KQ11",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 737.23,
-      "prev_close": 743.46,
-      "change": -6.23,
-      "change_pct": -0.84,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798110340,
-      "asof_date": null
-    },
-    {
-      "name": "S&P 500",
-      "symbol": "^GSPC",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 7430.93,
-      "prev_close": 7196.6,
-      "change": 234.33,
-      "change_pct": 3.26,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798137666,
-      "asof_date": null
-    },
-    {
-      "name": "나스닥",
-      "symbol": "^IXIC",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 25187.15,
-      "prev_close": 24420.18,
-      "change": 766.97,
-      "change_pct": 3.14,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798139759,
-      "asof_date": null
-    },
-    {
-      "name": "원/달러",
-      "symbol": "KRW=X",
-      "unit": "원",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 1332.78,
-      "prev_close": 1342.4,
-      "change": -9.62,
-      "change_pct": -0.72,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798235745,
-      "asof_date": null
-    },
-    {
-      "name": "미 10년 국채",
-      "symbol": "^TNX",
-      "unit": "%",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 5.028,
-      "prev_close": 4.979,
-      "change": 0.049,
-      "change_pct": 0.98,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798142394,
-      "asof_date": null
-    },
-    {
-      "name": "WTI 유가",
-      "symbol": "CL=F",
-      "unit": "$",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 80.93,
-      "prev_close": 81.94,
-      "change": -1.01,
-      "change_pct": -1.23,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798137899,
-      "asof_date": null
-    },
-    {
-      "name": "금",
-      "symbol": "GC=F",
-      "unit": "$",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 3646.7,
-      "prev_close": 3635.9,
-      "change": 10.8,
-      "change_pct": 0.3,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798137897,
-      "asof_date": null
-    }
-  ],
-  "watchlist": [
-    {
-      "name": "삼성전자",
-      "symbol": "005930.KS",
-      "unit": "",
-      "keywords": [
-        "삼성전자",
-        "Samsung Electronics",
-        "삼성 반도체"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 183700.0,
-      "prev_close": 179000.0,
-      "change": 4700.0,
-      "change_pct": 2.63,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798093803,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "SK하이닉스",
-      "symbol": "000660.KS",
-      "unit": "",
-      "keywords": [
-        "SK하이닉스",
-        "SK Hynix",
-        "하이닉스",
-        "HBM"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 1178000.0,
-      "prev_close": 1224000.0,
-      "change": -46000.0,
-      "change_pct": -3.76,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798093803,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "현대차",
-      "symbol": "005380.KS",
-      "unit": "",
-      "keywords": [
-        "현대차",
-        "현대자동차",
-        "Hyundai Motor"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 326500.0,
-      "prev_close": 265000.0,
-      "change": 61500.0,
-      "change_pct": 23.21,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798093805,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "LG에너지솔루션",
-      "symbol": "373220.KS",
-      "unit": "",
-      "keywords": [
-        "LG에너지솔루션",
-        "LG Energy Solution",
-        "이차전지",
-        "배터리"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 338500.0,
-      "prev_close": 358500.0,
-      "change": -20000.0,
-      "change_pct": -5.58,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798093809,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "NAVER",
-      "symbol": "035420.KS",
-      "unit": "",
-      "keywords": [
-        "네이버",
-        "NAVER"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 158500.0,
-      "prev_close": 149200.0,
-      "change": 9300.0,
-      "change_pct": 6.23,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798093801,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "엔비디아",
-      "symbol": "NVDA",
-      "unit": "",
-      "keywords": [
-        "엔비디아",
-        "Nvidia",
-        "NVDA"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 141.83,
-      "prev_close": 137.77,
-      "change": 4.06,
-      "change_pct": 2.95,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798135200,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "애플",
-      "symbol": "AAPL",
-      "unit": "",
-      "keywords": [
-        "애플",
-        "Apple",
-        "AAPL"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 345.67,
-      "prev_close": 328.73,
-      "change": 16.94,
-      "change_pct": 5.15,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798135201,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "테슬라",
-      "symbol": "TSLA",
-      "unit": "",
-      "keywords": [
-        "테슬라",
-        "Tesla",
-        "TSLA"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 393.52,
-      "prev_close": 376.03,
-      "change": 17.49,
-      "change_pct": 4.65,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798135200,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "마이크로소프트",
-      "symbol": "MSFT",
-      "unit": "",
-      "keywords": [
-        "마이크로소프트",
-        "Microsoft",
-        "MSFT"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 466.63,
-      "prev_close": 439.2,
-      "change": 27.43,
-      "change_pct": 6.25,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798135201,
-      "asof_date": null,
-      "news": []
-    }
-  ],
-  "news": [
-    {
-      "id": "dc76185461",
-      "title": "호떡·핫도그·고구마 가격 일제히 상승…겨울 간식 줄줄이 들썩",
-      "url": "https://www.yna.co.kr/view/AKR20261224109200030",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 07:19",
-      "published_iso": "2026-12-26T07:19:00+09:00",
-      "sort_key": 1798237140.0,
-      "excerpt": "(서울=연합뉴스) 정수연 기자 = 호떡, 핫도그, 고구마 등 겨울철 인기 간식 가격이 1년 전이나 연초보다 크게 오른 것으로 나타났다.",
-      "matched": [],
-      "analysis": {
-        "summary": "겨울 간식인 호떡·핫도그·고구마 가격이 1년 전보다 크게 올랐다는 소식.",
-        "impact": "생활 물가 체감도는 높지만 시장 영향은 제한적.",
-        "affected": "식품·외식"
-      }
-    },
-    {
-      "id": "85c95c674b",
-      "title": "올해 신용등급 상향 우위에도 곳곳서 '경고음'…기업 신용도 희비",
-      "url": "https://www.yna.co.kr/view/AKR20261225032800008",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 07:10",
-      "published_iso": "2026-12-26T07:10:00+09:00",
-      "sort_key": 1798236600.0,
-      "excerpt": "(서울=연합뉴스) 정회인 기자 = 올해 국내 기업의 신용도는 상향이 하향을 웃돌았으나 업종과 기업별로 신용도의 희비가 엇갈렸다.",
-      "matched": [],
-      "analysis": {
-        "summary": "올해 국내 기업 신용등급은 상향이 하향보다 많았지만 업종별로 희비가 엇갈렸다는 정리.",
-        "impact": "석유화학·건설 등 하향 업종은 회사채 조달 비용이 오를 수 있음. 전체 시장 영향은 제한적.",
-        "affected": "회사채, 석유화학·건설"
-      }
-    },
-    {
-      "id": "8f48c6e13e",
-      "title": "[분양캘린더] 올해 마지막주 인천 영종 등 전국 3천432가구 공급",
-      "url": "https://www.yna.co.kr/view/AKR20261224137000003",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 07:05",
-      "published_iso": "2026-12-26T07:05:00+09:00",
-      "sort_key": 1798236300.0,
-      "excerpt": "(서울=연합뉴스) 오예진 기자 = 올해 마지막 주에는 전국 10개 단지에서 총 3천432가구가 공급된다.",
-      "matched": [],
-      "analysis": {
-        "summary": "올해 마지막 주 전국 10개 단지에서 3,432가구가 분양된다는 소식.",
-        "impact": "연말 비수기라 물량이 적어 시장 영향은 제한적.",
-        "affected": "건설·부동산"
-      }
-    },
-    {
-      "id": "d3b59aa94c",
-      "title": "대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑",
-      "url": "https://www.yna.co.kr/view/AKR20261224171500003",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 07:01",
-      "published_iso": "2026-12-26T07:01:01+09:00",
-      "sort_key": 1798236061.0,
-      "excerpt": "(서울=연합뉴스) 장하나 기자 = 통합 대한항공 출범으로 항공업계 지형이 달라지면서 소비자의 체감도 점차 가시화되고 있다.",
-      "matched": [],
-      "analysis": {
-        "summary": "통합 대한항공이 29% 싼 운임등급을 새로 만들고 노선을 조정한다는 소식.",
-        "impact": "저비용항공사와의 가격 경쟁이 세질 수 있음. 시장 영향은 제한적.",
-        "affected": "항공(대한항공, 저비용항공사)"
-      }
-    },
-    {
-      "id": "491e013782",
-      "title": "순환매 장세속 다시 '빚투'?…신용융자잔고 15거래일 연속 증가",
-      "url": "https://www.yna.co.kr/view/AKR20261225017700008",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 07:00",
-      "published_iso": "2026-12-26T07:00:05+09:00",
-      "sort_key": 1798236005.0,
-      "excerpt": "(서울=연합뉴스) 이지헌 기자 = 인공지능(AI) 관련주 투자심리 위축으로 외국인의 주식 &apos;팔자&apos;가 지속되는 속에 반도체 이외 업종으로 순환매가...",
-      "matched": [],
-      "analysis": {
-        "summary": "AI주 심리 위축과 외국인 매도 속에 신용융자 잔고가 15거래일 연속 늘었다는 소식.",
-        "impact": "빚내서 투자하는 돈이 계속 늘면 급락 때 반대매매로 하락 폭이 커질 수 있음.",
-        "affected": "국내 증시, 증권업",
-        "important": true,
-        "important_tag": "거시경제",
-        "why_important": "신용융자 15일 연속 증가 — 외국인 매도 속 개인 빚투 확대는 급락 시 반대매매 위험"
-      }
-    },
-    {
-      "id": "2eaa6949eb",
-      "title": "[신상잇슈] 해태제과 '저당 한입 연양갱'·메가커피 '라 크레페 인페르노'",
-      "url": "https://www.yna.co.kr/view/AKR20261224078200030",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 07:00",
-      "published_iso": "2026-12-26T07:00:04+09:00",
-      "sort_key": 1798236004.0,
-      "excerpt": "▲ 해태제과는 저당 브랜드 &apos;로슈&apos;의 두 번째 신제품 &apos;로슈 저당 한입 연양갱&apos;을 출시했다. 팥맛·흑임자맛 두 가지로, 한 개(17ｇ)에 당 0...",
-      "matched": [],
-      "analysis": {
-        "summary": "해태제과 저당 연양갱, 메가커피 신메뉴 등 신제품 소개.",
-        "impact": "시장 영향은 제한적.",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "c0a44f6a64",
-      "title": "[금주핫템] 탑텐 '에어테크 볼륨파카'·레고 '테크닉 페라리 F80 자동차'",
-      "url": "https://www.yna.co.kr/view/AKR20261224048700030",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 07:00",
-      "published_iso": "2026-12-26T07:00:03+09:00",
-      "sort_key": 1798236003.0,
-      "excerpt": "▲ 신성통상의 제조·유통 일괄형(SPA) 브랜드 탑텐은 자체 개발한 기능성 충전재를 적용한 &apos;에어테크 볼륨 파카&apos;를 앞세워 한겨울 방한 의류 수...",
-      "matched": [],
-      "analysis": {
-        "summary": "탑텐 패딩, 레고 페라리 세트 등 이번 주 인기 상품 소개.",
-        "impact": "시장 영향은 제한적.",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "864055fbd4",
-      "title": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장",
-      "url": "https://www.yna.co.kr/view/AKR20261225023400030",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 07:00",
-      "published_iso": "2026-12-26T07:00:00+09:00",
-      "sort_key": 1798236000.0,
-      "excerpt": "(서울=연합뉴스) 한주홍 기자 = 우아한형제들이 운영하는 배달의민족(배민)이 음식 배달을 넘어 장보기와 화장품, 패션 등으로 배송 품목을 넓히며...",
-      "matched": [],
-      "analysis": {
-        "summary": "배달의민족이 음식을 넘어 화장품·패션까지 1시간 배송을 넓힌다는 소식.",
-        "impact": "쿠팡 등 빠른 배송 경쟁이 세질 수 있음. 시장 영향은 제한적.",
-        "affected": "유통·이커머스"
-      }
-    },
-    {
-      "id": "f36cdfbe54",
-      "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
-      "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/26 06:05",
-      "published_iso": "2026-12-26T06:05:57+09:00",
-      "sort_key": 1798232757.0,
-      "excerpt": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
-      "matched": [],
-      "analysis": {
-        "summary": "미국에서 집값 부담 때문에 여러 세대가 함께 사는 집이 늘고 있다는 기사.",
-        "impact": "주택 구매 수요가 줄어드는 신호일 수 있지만 시장 영향은 제한적.",
-        "affected": "미국 주택·건설"
-      }
-    },
-    {
-      "id": "754f8d8976",
-      "title": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
-      "url": "https://www.hankyung.com/article/202612241095i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 06:00",
-      "published_iso": "2026-12-26T06:00:03+09:00",
-      "sort_key": 1798232403.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "연 8% 같은 예·적금 광고의 실제 금리 조건을 한 번에 비교하는 방법 소개.",
-        "impact": "시장 영향은 제한적.",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "f3709f9ce1",
-      "title": "\"먹고 환불, 공짜로 받고 되팔고\"…세계로 번진 '거지 소비' [권용훈의 트렌드워치]",
-      "url": "https://www.hankyung.com/article/202612239164i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 06:00",
-      "published_iso": "2026-12-26T06:00:01+09:00",
-      "sort_key": 1798232401.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "환불을 악용하거나 공짜로 받아 되파는 '거지 소비'가 세계로 번진다는 트렌드 기사.",
-        "impact": "시장 영향은 제한적.",
-        "affected": "유통"
-      }
-    },
-    {
-      "id": "9e17032bf9",
-      "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
-      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/26 00:34",
-      "published_iso": "2026-12-26T00:34:32+09:00",
-      "sort_key": 1798212872.0,
-      "excerpt": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
-      "matched": [],
-      "analysis": {
-        "summary": "이란 드론 위협과 미국 정치 변화가 중동 국가들의 AI 데이터센터 계획을 흔들고 있다는 기사.",
-        "impact": "중동 AI 인프라 투자가 늦어지면 관련 반도체·서버 수요 전망에 부담.",
-        "affected": "AI 인프라, 반도체·서버"
-      }
-    },
-    {
-      "id": "90aff02431",
-      "title": "China warns of global economic chaos over US chip law",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/25 23:01",
-      "published_iso": "2026-12-25T23:01:20+09:00",
-      "sort_key": 1798207280.0,
-      "excerpt": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "matched": [],
-      "analysis": {
-        "summary": "중국이 미국의 새 반도체 법이 세계 경제 혼란을 부를 것이라고 경고. 트럼프도 '대규모 무역전쟁' 가능성을 인정.",
-        "impact": "미중 반도체 갈등이 다시 커지면 반도체주와 수출주 변동성이 커질 수 있음.",
-        "affected": "반도체(삼성전자·SK하이닉스·엔비디아), 수출주",
-        "important": true,
-        "important_tag": "정책·무역",
-        "why_important": "미중 반도체 갈등 재점화 — 트럼프 스스로 무역전쟁 가능성을 인정해 반도체·수출주 변동성 요인"
-      }
-    }
-  ],
-  "news_groups": {
-    "국내 경제언론": [
-      {
-        "id": "dc76185461",
-        "title": "호떡·핫도그·고구마 가격 일제히 상승…겨울 간식 줄줄이 들썩",
-        "url": "https://www.yna.co.kr/view/AKR20261224109200030",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 07:19",
-        "published_iso": "2026-12-26T07:19:00+09:00",
-        "sort_key": 1798237140.0,
-        "excerpt": "(서울=연합뉴스) 정수연 기자 = 호떡, 핫도그, 고구마 등 겨울철 인기 간식 가격이 1년 전이나 연초보다 크게 오른 것으로 나타났다.",
-        "matched": []
-      },
-      {
-        "id": "85c95c674b",
-        "title": "올해 신용등급 상향 우위에도 곳곳서 '경고음'…기업 신용도 희비",
-        "url": "https://www.yna.co.kr/view/AKR20261225032800008",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 07:10",
-        "published_iso": "2026-12-26T07:10:00+09:00",
-        "sort_key": 1798236600.0,
-        "excerpt": "(서울=연합뉴스) 정회인 기자 = 올해 국내 기업의 신용도는 상향이 하향을 웃돌았으나 업종과 기업별로 신용도의 희비가 엇갈렸다.",
-        "matched": []
-      },
-      {
-        "id": "8f48c6e13e",
-        "title": "[분양캘린더] 올해 마지막주 인천 영종 등 전국 3천432가구 공급",
-        "url": "https://www.yna.co.kr/view/AKR20261224137000003",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 07:05",
-        "published_iso": "2026-12-26T07:05:00+09:00",
-        "sort_key": 1798236300.0,
-        "excerpt": "(서울=연합뉴스) 오예진 기자 = 올해 마지막 주에는 전국 10개 단지에서 총 3천432가구가 공급된다.",
-        "matched": []
-      },
-      {
-        "id": "d3b59aa94c",
-        "title": "대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑",
-        "url": "https://www.yna.co.kr/view/AKR20261224171500003",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 07:01",
-        "published_iso": "2026-12-26T07:01:01+09:00",
-        "sort_key": 1798236061.0,
-        "excerpt": "(서울=연합뉴스) 장하나 기자 = 통합 대한항공 출범으로 항공업계 지형이 달라지면서 소비자의 체감도 점차 가시화되고 있다.",
-        "matched": []
-      },
-      {
-        "id": "491e013782",
-        "title": "순환매 장세속 다시 '빚투'?…신용융자잔고 15거래일 연속 증가",
-        "url": "https://www.yna.co.kr/view/AKR20261225017700008",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 07:00",
-        "published_iso": "2026-12-26T07:00:05+09:00",
-        "sort_key": 1798236005.0,
-        "excerpt": "(서울=연합뉴스) 이지헌 기자 = 인공지능(AI) 관련주 투자심리 위축으로 외국인의 주식 &apos;팔자&apos;가 지속되는 속에 반도체 이외 업종으로 순환매가...",
-        "matched": []
-      },
-      {
-        "id": "2eaa6949eb",
-        "title": "[신상잇슈] 해태제과 '저당 한입 연양갱'·메가커피 '라 크레페 인페르노'",
-        "url": "https://www.yna.co.kr/view/AKR20261224078200030",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 07:00",
-        "published_iso": "2026-12-26T07:00:04+09:00",
-        "sort_key": 1798236004.0,
-        "excerpt": "▲ 해태제과는 저당 브랜드 &apos;로슈&apos;의 두 번째 신제품 &apos;로슈 저당 한입 연양갱&apos;을 출시했다. 팥맛·흑임자맛 두 가지로, 한 개(17ｇ)에 당 0...",
-        "matched": []
-      },
-      {
-        "id": "c0a44f6a64",
-        "title": "[금주핫템] 탑텐 '에어테크 볼륨파카'·레고 '테크닉 페라리 F80 자동차'",
-        "url": "https://www.yna.co.kr/view/AKR20261224048700030",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 07:00",
-        "published_iso": "2026-12-26T07:00:03+09:00",
-        "sort_key": 1798236003.0,
-        "excerpt": "▲ 신성통상의 제조·유통 일괄형(SPA) 브랜드 탑텐은 자체 개발한 기능성 충전재를 적용한 &apos;에어테크 볼륨 파카&apos;를 앞세워 한겨울 방한 의류 수...",
-        "matched": []
-      },
-      {
-        "id": "864055fbd4",
-        "title": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장",
-        "url": "https://www.yna.co.kr/view/AKR20261225023400030",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 07:00",
-        "published_iso": "2026-12-26T07:00:00+09:00",
-        "sort_key": 1798236000.0,
-        "excerpt": "(서울=연합뉴스) 한주홍 기자 = 우아한형제들이 운영하는 배달의민족(배민)이 음식 배달을 넘어 장보기와 화장품, 패션 등으로 배송 품목을 넓히며...",
-        "matched": []
-      },
-      {
-        "id": "754f8d8976",
-        "title": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
-        "url": "https://www.hankyung.com/article/202612241095i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 06:00",
-        "published_iso": "2026-12-26T06:00:03+09:00",
-        "sort_key": 1798232403.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "f3709f9ce1",
-        "title": "\"먹고 환불, 공짜로 받고 되팔고\"…세계로 번진 '거지 소비' [권용훈의 트렌드워치]",
-        "url": "https://www.hankyung.com/article/202612239164i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 06:00",
-        "published_iso": "2026-12-26T06:00:01+09:00",
-        "sort_key": 1798232401.0,
-        "excerpt": "",
-        "matched": []
-      }
-    ],
-    "해외 경제언론": [
-      {
-        "id": "f36cdfbe54",
-        "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
-        "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/26 06:05",
-        "published_iso": "2026-12-26T06:05:57+09:00",
-        "sort_key": 1798232757.0,
-        "excerpt": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
-        "matched": []
-      },
-      {
-        "id": "9e17032bf9",
-        "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
-        "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/26 00:34",
-        "published_iso": "2026-12-26T00:34:32+09:00",
-        "sort_key": 1798212872.0,
-        "excerpt": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
-        "matched": []
-      },
-      {
-        "id": "90aff02431",
-        "title": "China warns of global economic chaos over US chip law",
-        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/25 23:01",
-        "published_iso": "2026-12-25T23:01:20+09:00",
-        "sort_key": 1798207280.0,
-        "excerpt": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-        "matched": []
-      }
-    ]
+  {
+   "name": "코스닥",
+   "symbol": "^KQ11",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 737.23,
+   "prev_close": 743.46,
+   "change": -6.23,
+   "change_pct": -0.84,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798110340,
+   "asof_date": null
   },
-  "counts": {
-    "indices_ok": 8,
-    "indices_total": 8,
-    "stocks_ok": 9,
-    "stocks_total": 9,
-    "news": 13,
-    "news_new": 13
+  {
+   "name": "S&P 500",
+   "symbol": "^GSPC",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 7430.93,
+   "prev_close": 7196.6,
+   "change": 234.33,
+   "change_pct": 3.26,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798137666,
+   "asof_date": null
   },
-  "errors": [
-    {
-      "stage": "news",
-      "target": "금융위원회 보도자료",
-      "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+  {
+   "name": "나스닥",
+   "symbol": "^IXIC",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 25187.15,
+   "prev_close": 24420.18,
+   "change": 766.97,
+   "change_pct": 3.14,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798139759,
+   "asof_date": null
+  },
+  {
+   "name": "원/달러",
+   "symbol": "KRW=X",
+   "unit": "원",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 1332.78,
+   "prev_close": 1342.4,
+   "change": -9.62,
+   "change_pct": -0.72,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798235745,
+   "asof_date": null
+  },
+  {
+   "name": "미 10년 국채",
+   "symbol": "^TNX",
+   "unit": "%",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 5.028,
+   "prev_close": 4.979,
+   "change": 0.049,
+   "change_pct": 0.98,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798142394,
+   "asof_date": null
+  },
+  {
+   "name": "WTI 유가",
+   "symbol": "CL=F",
+   "unit": "$",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 80.93,
+   "prev_close": 81.94,
+   "change": -1.01,
+   "change_pct": -1.23,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798137899,
+   "asof_date": null
+  },
+  {
+   "name": "금",
+   "symbol": "GC=F",
+   "unit": "$",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 3646.7,
+   "prev_close": 3635.9,
+   "change": 10.8,
+   "change_pct": 0.3,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798137897,
+   "asof_date": null
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "삼성전자",
+   "symbol": "005930.KS",
+   "unit": "",
+   "keywords": [
+    "삼성전자",
+    "Samsung Electronics",
+    "삼성 반도체"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 183700.0,
+   "prev_close": 179000.0,
+   "change": 4700.0,
+   "change_pct": 2.63,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798093803,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "SK하이닉스",
+   "symbol": "000660.KS",
+   "unit": "",
+   "keywords": [
+    "SK하이닉스",
+    "SK Hynix",
+    "하이닉스",
+    "HBM"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 1178000.0,
+   "prev_close": 1224000.0,
+   "change": -46000.0,
+   "change_pct": -3.76,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798093803,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "현대차",
+   "symbol": "005380.KS",
+   "unit": "",
+   "keywords": [
+    "현대차",
+    "현대자동차",
+    "Hyundai Motor"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 326500.0,
+   "prev_close": 265000.0,
+   "change": 61500.0,
+   "change_pct": 23.21,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798093805,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "LG에너지솔루션",
+   "symbol": "373220.KS",
+   "unit": "",
+   "keywords": [
+    "LG에너지솔루션",
+    "LG Energy Solution",
+    "이차전지",
+    "배터리"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 338500.0,
+   "prev_close": 358500.0,
+   "change": -20000.0,
+   "change_pct": -5.58,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798093809,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "NAVER",
+   "symbol": "035420.KS",
+   "unit": "",
+   "keywords": [
+    "네이버",
+    "NAVER"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 158500.0,
+   "prev_close": 149200.0,
+   "change": 9300.0,
+   "change_pct": 6.23,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798093801,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "엔비디아",
+   "symbol": "NVDA",
+   "unit": "",
+   "keywords": [
+    "엔비디아",
+    "Nvidia",
+    "NVDA"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 141.83,
+   "prev_close": 137.77,
+   "change": 4.06,
+   "change_pct": 2.95,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798135200,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "애플",
+   "symbol": "AAPL",
+   "unit": "",
+   "keywords": [
+    "애플",
+    "Apple",
+    "AAPL"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 345.67,
+   "prev_close": 328.73,
+   "change": 16.94,
+   "change_pct": 5.15,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798135201,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "테슬라",
+   "symbol": "TSLA",
+   "unit": "",
+   "keywords": [
+    "테슬라",
+    "Tesla",
+    "TSLA"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 393.52,
+   "prev_close": 376.03,
+   "change": 17.49,
+   "change_pct": 4.65,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798135200,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "마이크로소프트",
+   "symbol": "MSFT",
+   "unit": "",
+   "keywords": [
+    "마이크로소프트",
+    "Microsoft",
+    "MSFT"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 466.63,
+   "prev_close": 439.2,
+   "change": 27.43,
+   "change_pct": 6.25,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798135201,
+   "asof_date": null,
+   "news": []
+  }
+ ],
+ "news": [
+  {
+   "id": "770301420a",
+   "title": "원룸·오피스텔 거주자 절반, 배달비 무료…수수료 상한제 딜레마",
+   "url": "https://www.yna.co.kr/view/AKR20261225062800030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 11:08",
+   "published_iso": "2026-12-26T11:08:01+09:00",
+   "sort_key": 1798250881.0,
+   "excerpt": "(서울=연합뉴스) 홍국기 기자 = 원룸·오피스텔 거주자 절반 이상이 배달 음식 주문 시 무료 배달을 이용해 끼니를 해결한다는 조사 결과가 나왔다...",
+   "matched": []
+  },
+  {
+   "id": "c7c01a688d",
+   "title": "안산 대부도 공립형 국제학교, 행정절차 지연으로 개교 2년 연기",
+   "url": "https://www.yna.co.kr/view/AKR20261224121800061",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 09:09",
+   "published_iso": "2026-12-26T09:09:00+09:00",
+   "sort_key": 1798243740.0,
+   "excerpt": "(안산=연합뉴스) 최해민 기자 = 경기도교육청이 안산 대부도에 설립하기로 한 공립형 국제학교의 개교 시기가 행정절차 지연 등으로 2년가량 연기될...",
+   "matched": []
+  },
+  {
+   "id": "9d1cf21be5",
+   "title": "[코인인사이트] 비트코인 팔자 연이틀 상한가…DAT 기업의 딜레마",
+   "url": "https://www.yna.co.kr/view/AKR20261225000500002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 09:00",
+   "published_iso": "2026-12-26T09:00:01+09:00",
+   "sort_key": 1798243201.0,
+   "excerpt": "(서울=연합뉴스) 박수현 기자 = &apos;한국판 스트래티지&apos;를 표방하던 코스닥 상장사 비트맥스[377030]가 비트코인 전량 매각 계획을 발표한 뒤 ...",
+   "matched": []
+  },
+  {
+   "id": "1797fc00be",
+   "title": "[다음주 경제] 생산·소비·투자 반등할까…올해 물가도 공개",
+   "url": "https://www.yna.co.kr/view/AKR20261226016600002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 08:54",
+   "published_iso": "2026-12-26T08:54:16+09:00",
+   "sort_key": 1798242856.0,
+   "excerpt": "(서울=연합뉴스) 이세원 배영경 이도흔 기자 = 다음 주(12월 28일∼1월 1일)에는 한국 경제의 흐름을 나타내는 지난달 생산, 소비, 투자 ...",
+   "matched": []
+  },
+  {
+   "id": "ba75147301",
+   "title": "의령군, 농촌유학 임대주택 '동천재' 입주 모집…월세 25만원",
+   "url": "https://www.yna.co.kr/view/AKR20261224115800052",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 08:13",
+   "published_iso": "2026-12-26T08:13:00+09:00",
+   "sort_key": 1798240380.0,
+   "excerpt": "(의령=연합뉴스) 박영민 기자 = 경남 의령군은 오는 28일부터 내년 1월 8일까지 농촌유학 가정을 위한 임대주택 &apos;동천재&apos; 입주 가구를 모집한...",
+   "matched": []
+  },
+  {
+   "id": "1882541074",
+   "title": "주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입",
+   "url": "https://www.yna.co.kr/view/AKR20261225041800003",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 08:05",
+   "published_iso": "2026-12-26T08:05:00+09:00",
+   "sort_key": 1798239900.0,
+   "excerpt": "(서울=연합뉴스) 김민지 기자 = 전국 주유소 기름값이 32주 연속 하락했다. 서울 휘발유 평균 가격은 1천850원대에 진입했다.",
+   "matched": []
+  },
+  {
+   "id": "7856615a1d",
+   "title": "기보·부산시, 중소기업 자금 지원 '버드 프로그램' 도입",
+   "url": "https://www.yna.co.kr/view/AKR20261224028200051",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 08:00",
+   "published_iso": "2026-12-26T08:00:20+09:00",
+   "sort_key": 1798239620.0,
+   "excerpt": "(부산=연합뉴스) 오수희 기자 = 기술보증기금과 부산시가 지역 중소기업의 기술개발과 사업화를 뒷받침하기 위해 동남권 처음으로 지방자치단체형 &apos;버...",
+   "matched": []
+  },
+  {
+   "id": "dc76185461",
+   "title": "호떡·핫도그·고구마 가격 일제히 상승…겨울 간식 줄줄이 들썩",
+   "url": "https://www.yna.co.kr/view/AKR20261224109200030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 07:19",
+   "published_iso": "2026-12-26T07:19:00+09:00",
+   "sort_key": 1798237140.0,
+   "excerpt": "(서울=연합뉴스) 정수연 기자 = 호떡, 핫도그, 고구마 등 겨울철 인기 간식 가격이 1년 전이나 연초보다 크게 오른 것으로 나타났다.",
+   "matched": [],
+   "analysis": {
+    "summary": "겨울 간식인 호떡·핫도그·고구마 가격이 1년 전보다 크게 올랐다는 소식.",
+    "impact": "생활 물가 체감도는 높지만 시장 영향은 제한적.",
+    "affected": "식품·외식"
+   }
+  },
+  {
+   "id": "85c95c674b",
+   "title": "올해 신용등급 상향 우위에도 곳곳서 '경고음'…기업 신용도 희비",
+   "url": "https://www.yna.co.kr/view/AKR20261225032800008",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 07:10",
+   "published_iso": "2026-12-26T07:10:00+09:00",
+   "sort_key": 1798236600.0,
+   "excerpt": "(서울=연합뉴스) 정회인 기자 = 올해 국내 기업의 신용도는 상향이 하향을 웃돌았으나 업종과 기업별로 신용도의 희비가 엇갈렸다.",
+   "matched": [],
+   "analysis": {
+    "summary": "올해 국내 기업 신용등급은 상향이 하향보다 많았지만 업종별로 희비가 엇갈렸다는 정리.",
+    "impact": "석유화학·건설 등 하향 업종은 회사채 조달 비용이 오를 수 있음. 전체 시장 영향은 제한적.",
+    "affected": "회사채, 석유화학·건설"
+   }
+  },
+  {
+   "id": "8f48c6e13e",
+   "title": "[분양캘린더] 올해 마지막주 인천 영종 등 전국 3천432가구 공급",
+   "url": "https://www.yna.co.kr/view/AKR20261224137000003",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 07:05",
+   "published_iso": "2026-12-26T07:05:00+09:00",
+   "sort_key": 1798236300.0,
+   "excerpt": "(서울=연합뉴스) 오예진 기자 = 올해 마지막 주에는 전국 10개 단지에서 총 3천432가구가 공급된다.",
+   "matched": [],
+   "analysis": {
+    "summary": "올해 마지막 주 전국 10개 단지에서 3,432가구가 분양된다는 소식.",
+    "impact": "연말 비수기라 물량이 적어 시장 영향은 제한적.",
+    "affected": "건설·부동산"
+   }
+  },
+  {
+   "id": "d3b59aa94c",
+   "title": "대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑",
+   "url": "https://www.yna.co.kr/view/AKR20261224171500003",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 07:01",
+   "published_iso": "2026-12-26T07:01:01+09:00",
+   "sort_key": 1798236061.0,
+   "excerpt": "(서울=연합뉴스) 장하나 기자 = 통합 대한항공 출범으로 항공업계 지형이 달라지면서 소비자의 체감도 점차 가시화되고 있다.",
+   "matched": [],
+   "analysis": {
+    "summary": "통합 대한항공이 29% 싼 운임등급을 새로 만들고 노선을 조정한다는 소식.",
+    "impact": "저비용항공사와의 가격 경쟁이 세질 수 있음. 시장 영향은 제한적.",
+    "affected": "항공(대한항공, 저비용항공사)"
+   }
+  },
+  {
+   "id": "491e013782",
+   "title": "순환매 장세속 다시 '빚투'?…신용융자잔고 15거래일 연속 증가",
+   "url": "https://www.yna.co.kr/view/AKR20261225017700008",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 07:00",
+   "published_iso": "2026-12-26T07:00:05+09:00",
+   "sort_key": 1798236005.0,
+   "excerpt": "(서울=연합뉴스) 이지헌 기자 = 인공지능(AI) 관련주 투자심리 위축으로 외국인의 주식 &apos;팔자&apos;가 지속되는 속에 반도체 이외 업종으로 순환매가...",
+   "matched": [],
+   "analysis": {
+    "summary": "AI주 심리 위축과 외국인 매도 속에 신용융자 잔고가 15거래일 연속 늘었다는 소식.",
+    "impact": "빚내서 투자하는 돈이 계속 늘면 급락 때 반대매매로 하락 폭이 커질 수 있음.",
+    "affected": "국내 증시, 증권업",
+    "important": true,
+    "important_tag": "거시경제",
+    "why_important": "신용융자 15일 연속 증가 — 외국인 매도 속 개인 빚투 확대는 급락 시 반대매매 위험"
+   }
+  },
+  {
+   "id": "2eaa6949eb",
+   "title": "[신상잇슈] 해태제과 '저당 한입 연양갱'·메가커피 '라 크레페 인페르노'",
+   "url": "https://www.yna.co.kr/view/AKR20261224078200030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 07:00",
+   "published_iso": "2026-12-26T07:00:04+09:00",
+   "sort_key": 1798236004.0,
+   "excerpt": "▲ 해태제과는 저당 브랜드 &apos;로슈&apos;의 두 번째 신제품 &apos;로슈 저당 한입 연양갱&apos;을 출시했다. 팥맛·흑임자맛 두 가지로, 한 개(17ｇ)에 당 0...",
+   "matched": [],
+   "analysis": {
+    "summary": "해태제과 저당 연양갱, 메가커피 신메뉴 등 신제품 소개.",
+    "impact": "시장 영향은 제한적.",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "c0a44f6a64",
+   "title": "[금주핫템] 탑텐 '에어테크 볼륨파카'·레고 '테크닉 페라리 F80 자동차'",
+   "url": "https://www.yna.co.kr/view/AKR20261224048700030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 07:00",
+   "published_iso": "2026-12-26T07:00:03+09:00",
+   "sort_key": 1798236003.0,
+   "excerpt": "▲ 신성통상의 제조·유통 일괄형(SPA) 브랜드 탑텐은 자체 개발한 기능성 충전재를 적용한 &apos;에어테크 볼륨 파카&apos;를 앞세워 한겨울 방한 의류 수...",
+   "matched": [],
+   "analysis": {
+    "summary": "탑텐 패딩, 레고 페라리 세트 등 이번 주 인기 상품 소개.",
+    "impact": "시장 영향은 제한적.",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "864055fbd4",
+   "title": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장",
+   "url": "https://www.yna.co.kr/view/AKR20261225023400030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 07:00",
+   "published_iso": "2026-12-26T07:00:00+09:00",
+   "sort_key": 1798236000.0,
+   "excerpt": "(서울=연합뉴스) 한주홍 기자 = 우아한형제들이 운영하는 배달의민족(배민)이 음식 배달을 넘어 장보기와 화장품, 패션 등으로 배송 품목을 넓히며...",
+   "matched": [],
+   "analysis": {
+    "summary": "배달의민족이 음식을 넘어 화장품·패션까지 1시간 배송을 넓힌다는 소식.",
+    "impact": "쿠팡 등 빠른 배송 경쟁이 세질 수 있음. 시장 영향은 제한적.",
+    "affected": "유통·이커머스"
+   }
+  },
+  {
+   "id": "f36cdfbe54",
+   "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+   "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/26 06:05",
+   "published_iso": "2026-12-26T06:05:57+09:00",
+   "sort_key": 1798232757.0,
+   "excerpt": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
+   "matched": [],
+   "analysis": {
+    "summary": "미국에서 집값 부담 때문에 여러 세대가 함께 사는 집이 늘고 있다는 기사.",
+    "impact": "주택 구매 수요가 줄어드는 신호일 수 있지만 시장 영향은 제한적.",
+    "affected": "미국 주택·건설"
+   }
+  },
+  {
+   "id": "754f8d8976",
+   "title": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
+   "url": "https://www.hankyung.com/article/202612241095i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 06:00",
+   "published_iso": "2026-12-26T06:00:03+09:00",
+   "sort_key": 1798232403.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "연 8% 같은 예·적금 광고의 실제 금리 조건을 한 번에 비교하는 방법 소개.",
+    "impact": "시장 영향은 제한적.",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "f3709f9ce1",
+   "title": "\"먹고 환불, 공짜로 받고 되팔고\"…세계로 번진 '거지 소비' [권용훈의 트렌드워치]",
+   "url": "https://www.hankyung.com/article/202612239164i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 06:00",
+   "published_iso": "2026-12-26T06:00:01+09:00",
+   "sort_key": 1798232401.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "환불을 악용하거나 공짜로 받아 되파는 '거지 소비'가 세계로 번진다는 트렌드 기사.",
+    "impact": "시장 영향은 제한적.",
+    "affected": "유통"
+   }
+  },
+  {
+   "id": "9e17032bf9",
+   "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+   "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/26 00:34",
+   "published_iso": "2026-12-26T00:34:32+09:00",
+   "sort_key": 1798212872.0,
+   "excerpt": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
+   "matched": [],
+   "analysis": {
+    "summary": "이란 드론 위협과 미국 정치 변화가 중동 국가들의 AI 데이터센터 계획을 흔들고 있다는 기사.",
+    "impact": "중동 AI 인프라 투자가 늦어지면 관련 반도체·서버 수요 전망에 부담.",
+    "affected": "AI 인프라, 반도체·서버"
+   }
+  },
+  {
+   "id": "90aff02431",
+   "title": "China warns of global economic chaos over US chip law",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/25 23:01",
+   "published_iso": "2026-12-25T23:01:20+09:00",
+   "sort_key": 1798207280.0,
+   "excerpt": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "matched": [],
+   "analysis": {
+    "summary": "중국이 미국의 새 반도체 법이 세계 경제 혼란을 부를 것이라고 경고. 트럼프도 '대규모 무역전쟁' 가능성을 인정.",
+    "impact": "미중 반도체 갈등이 다시 커지면 반도체주와 수출주 변동성이 커질 수 있음.",
+    "affected": "반도체(삼성전자·SK하이닉스·엔비디아), 수출주",
+    "important": true,
+    "important_tag": "정책·무역",
+    "why_important": "미중 반도체 갈등 재점화 — 트럼프 스스로 무역전쟁 가능성을 인정해 반도체·수출주 변동성 요인"
+   }
+  }
+ ],
+ "news_groups": {
+  "국내 경제언론": [
+   {
+    "id": "770301420a",
+    "title": "원룸·오피스텔 거주자 절반, 배달비 무료…수수료 상한제 딜레마",
+    "url": "https://www.yna.co.kr/view/AKR20261225062800030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 11:08",
+    "published_iso": "2026-12-26T11:08:01+09:00",
+    "sort_key": 1798250881.0,
+    "excerpt": "(서울=연합뉴스) 홍국기 기자 = 원룸·오피스텔 거주자 절반 이상이 배달 음식 주문 시 무료 배달을 이용해 끼니를 해결한다는 조사 결과가 나왔다...",
+    "matched": []
+   },
+   {
+    "id": "c7c01a688d",
+    "title": "안산 대부도 공립형 국제학교, 행정절차 지연으로 개교 2년 연기",
+    "url": "https://www.yna.co.kr/view/AKR20261224121800061",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 09:09",
+    "published_iso": "2026-12-26T09:09:00+09:00",
+    "sort_key": 1798243740.0,
+    "excerpt": "(안산=연합뉴스) 최해민 기자 = 경기도교육청이 안산 대부도에 설립하기로 한 공립형 국제학교의 개교 시기가 행정절차 지연 등으로 2년가량 연기될...",
+    "matched": []
+   },
+   {
+    "id": "9d1cf21be5",
+    "title": "[코인인사이트] 비트코인 팔자 연이틀 상한가…DAT 기업의 딜레마",
+    "url": "https://www.yna.co.kr/view/AKR20261225000500002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 09:00",
+    "published_iso": "2026-12-26T09:00:01+09:00",
+    "sort_key": 1798243201.0,
+    "excerpt": "(서울=연합뉴스) 박수현 기자 = &apos;한국판 스트래티지&apos;를 표방하던 코스닥 상장사 비트맥스[377030]가 비트코인 전량 매각 계획을 발표한 뒤 ...",
+    "matched": []
+   },
+   {
+    "id": "1797fc00be",
+    "title": "[다음주 경제] 생산·소비·투자 반등할까…올해 물가도 공개",
+    "url": "https://www.yna.co.kr/view/AKR20261226016600002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 08:54",
+    "published_iso": "2026-12-26T08:54:16+09:00",
+    "sort_key": 1798242856.0,
+    "excerpt": "(서울=연합뉴스) 이세원 배영경 이도흔 기자 = 다음 주(12월 28일∼1월 1일)에는 한국 경제의 흐름을 나타내는 지난달 생산, 소비, 투자 ...",
+    "matched": []
+   },
+   {
+    "id": "ba75147301",
+    "title": "의령군, 농촌유학 임대주택 '동천재' 입주 모집…월세 25만원",
+    "url": "https://www.yna.co.kr/view/AKR20261224115800052",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 08:13",
+    "published_iso": "2026-12-26T08:13:00+09:00",
+    "sort_key": 1798240380.0,
+    "excerpt": "(의령=연합뉴스) 박영민 기자 = 경남 의령군은 오는 28일부터 내년 1월 8일까지 농촌유학 가정을 위한 임대주택 &apos;동천재&apos; 입주 가구를 모집한...",
+    "matched": []
+   },
+   {
+    "id": "1882541074",
+    "title": "주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입",
+    "url": "https://www.yna.co.kr/view/AKR20261225041800003",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 08:05",
+    "published_iso": "2026-12-26T08:05:00+09:00",
+    "sort_key": 1798239900.0,
+    "excerpt": "(서울=연합뉴스) 김민지 기자 = 전국 주유소 기름값이 32주 연속 하락했다. 서울 휘발유 평균 가격은 1천850원대에 진입했다.",
+    "matched": []
+   },
+   {
+    "id": "7856615a1d",
+    "title": "기보·부산시, 중소기업 자금 지원 '버드 프로그램' 도입",
+    "url": "https://www.yna.co.kr/view/AKR20261224028200051",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 08:00",
+    "published_iso": "2026-12-26T08:00:20+09:00",
+    "sort_key": 1798239620.0,
+    "excerpt": "(부산=연합뉴스) 오수희 기자 = 기술보증기금과 부산시가 지역 중소기업의 기술개발과 사업화를 뒷받침하기 위해 동남권 처음으로 지방자치단체형 &apos;버...",
+    "matched": []
+   },
+   {
+    "id": "dc76185461",
+    "title": "호떡·핫도그·고구마 가격 일제히 상승…겨울 간식 줄줄이 들썩",
+    "url": "https://www.yna.co.kr/view/AKR20261224109200030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 07:19",
+    "published_iso": "2026-12-26T07:19:00+09:00",
+    "sort_key": 1798237140.0,
+    "excerpt": "(서울=연합뉴스) 정수연 기자 = 호떡, 핫도그, 고구마 등 겨울철 인기 간식 가격이 1년 전이나 연초보다 크게 오른 것으로 나타났다.",
+    "matched": [],
+    "analysis": {
+     "summary": "겨울 간식인 호떡·핫도그·고구마 가격이 1년 전보다 크게 올랐다는 소식.",
+     "impact": "생활 물가 체감도는 높지만 시장 영향은 제한적.",
+     "affected": "식품·외식"
     }
+   },
+   {
+    "id": "85c95c674b",
+    "title": "올해 신용등급 상향 우위에도 곳곳서 '경고음'…기업 신용도 희비",
+    "url": "https://www.yna.co.kr/view/AKR20261225032800008",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 07:10",
+    "published_iso": "2026-12-26T07:10:00+09:00",
+    "sort_key": 1798236600.0,
+    "excerpt": "(서울=연합뉴스) 정회인 기자 = 올해 국내 기업의 신용도는 상향이 하향을 웃돌았으나 업종과 기업별로 신용도의 희비가 엇갈렸다.",
+    "matched": [],
+    "analysis": {
+     "summary": "올해 국내 기업 신용등급은 상향이 하향보다 많았지만 업종별로 희비가 엇갈렸다는 정리.",
+     "impact": "석유화학·건설 등 하향 업종은 회사채 조달 비용이 오를 수 있음. 전체 시장 영향은 제한적.",
+     "affected": "회사채, 석유화학·건설"
+    }
+   },
+   {
+    "id": "8f48c6e13e",
+    "title": "[분양캘린더] 올해 마지막주 인천 영종 등 전국 3천432가구 공급",
+    "url": "https://www.yna.co.kr/view/AKR20261224137000003",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 07:05",
+    "published_iso": "2026-12-26T07:05:00+09:00",
+    "sort_key": 1798236300.0,
+    "excerpt": "(서울=연합뉴스) 오예진 기자 = 올해 마지막 주에는 전국 10개 단지에서 총 3천432가구가 공급된다.",
+    "matched": [],
+    "analysis": {
+     "summary": "올해 마지막 주 전국 10개 단지에서 3,432가구가 분양된다는 소식.",
+     "impact": "연말 비수기라 물량이 적어 시장 영향은 제한적.",
+     "affected": "건설·부동산"
+    }
+   },
+   {
+    "id": "d3b59aa94c",
+    "title": "대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑",
+    "url": "https://www.yna.co.kr/view/AKR20261224171500003",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 07:01",
+    "published_iso": "2026-12-26T07:01:01+09:00",
+    "sort_key": 1798236061.0,
+    "excerpt": "(서울=연합뉴스) 장하나 기자 = 통합 대한항공 출범으로 항공업계 지형이 달라지면서 소비자의 체감도 점차 가시화되고 있다.",
+    "matched": [],
+    "analysis": {
+     "summary": "통합 대한항공이 29% 싼 운임등급을 새로 만들고 노선을 조정한다는 소식.",
+     "impact": "저비용항공사와의 가격 경쟁이 세질 수 있음. 시장 영향은 제한적.",
+     "affected": "항공(대한항공, 저비용항공사)"
+    }
+   },
+   {
+    "id": "491e013782",
+    "title": "순환매 장세속 다시 '빚투'?…신용융자잔고 15거래일 연속 증가",
+    "url": "https://www.yna.co.kr/view/AKR20261225017700008",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 07:00",
+    "published_iso": "2026-12-26T07:00:05+09:00",
+    "sort_key": 1798236005.0,
+    "excerpt": "(서울=연합뉴스) 이지헌 기자 = 인공지능(AI) 관련주 투자심리 위축으로 외국인의 주식 &apos;팔자&apos;가 지속되는 속에 반도체 이외 업종으로 순환매가...",
+    "matched": [],
+    "analysis": {
+     "summary": "AI주 심리 위축과 외국인 매도 속에 신용융자 잔고가 15거래일 연속 늘었다는 소식.",
+     "impact": "빚내서 투자하는 돈이 계속 늘면 급락 때 반대매매로 하락 폭이 커질 수 있음.",
+     "affected": "국내 증시, 증권업",
+     "important": true,
+     "important_tag": "거시경제",
+     "why_important": "신용융자 15일 연속 증가 — 외국인 매도 속 개인 빚투 확대는 급락 시 반대매매 위험"
+    }
+   },
+   {
+    "id": "2eaa6949eb",
+    "title": "[신상잇슈] 해태제과 '저당 한입 연양갱'·메가커피 '라 크레페 인페르노'",
+    "url": "https://www.yna.co.kr/view/AKR20261224078200030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 07:00",
+    "published_iso": "2026-12-26T07:00:04+09:00",
+    "sort_key": 1798236004.0,
+    "excerpt": "▲ 해태제과는 저당 브랜드 &apos;로슈&apos;의 두 번째 신제품 &apos;로슈 저당 한입 연양갱&apos;을 출시했다. 팥맛·흑임자맛 두 가지로, 한 개(17ｇ)에 당 0...",
+    "matched": [],
+    "analysis": {
+     "summary": "해태제과 저당 연양갱, 메가커피 신메뉴 등 신제품 소개.",
+     "impact": "시장 영향은 제한적.",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "c0a44f6a64",
+    "title": "[금주핫템] 탑텐 '에어테크 볼륨파카'·레고 '테크닉 페라리 F80 자동차'",
+    "url": "https://www.yna.co.kr/view/AKR20261224048700030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 07:00",
+    "published_iso": "2026-12-26T07:00:03+09:00",
+    "sort_key": 1798236003.0,
+    "excerpt": "▲ 신성통상의 제조·유통 일괄형(SPA) 브랜드 탑텐은 자체 개발한 기능성 충전재를 적용한 &apos;에어테크 볼륨 파카&apos;를 앞세워 한겨울 방한 의류 수...",
+    "matched": [],
+    "analysis": {
+     "summary": "탑텐 패딩, 레고 페라리 세트 등 이번 주 인기 상품 소개.",
+     "impact": "시장 영향은 제한적.",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "864055fbd4",
+    "title": "음식 넘어 뷰티·패션까지 '1시간컷'…배민, 퀵커머스 영역 확장",
+    "url": "https://www.yna.co.kr/view/AKR20261225023400030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 07:00",
+    "published_iso": "2026-12-26T07:00:00+09:00",
+    "sort_key": 1798236000.0,
+    "excerpt": "(서울=연합뉴스) 한주홍 기자 = 우아한형제들이 운영하는 배달의민족(배민)이 음식 배달을 넘어 장보기와 화장품, 패션 등으로 배송 품목을 넓히며...",
+    "matched": [],
+    "analysis": {
+     "summary": "배달의민족이 음식을 넘어 화장품·패션까지 1시간 배송을 넓힌다는 소식.",
+     "impact": "쿠팡 등 빠른 배송 경쟁이 세질 수 있음. 시장 영향은 제한적.",
+     "affected": "유통·이커머스"
+    }
+   },
+   {
+    "id": "754f8d8976",
+    "title": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
+    "url": "https://www.hankyung.com/article/202612241095i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 06:00",
+    "published_iso": "2026-12-26T06:00:03+09:00",
+    "sort_key": 1798232403.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "연 8% 같은 예·적금 광고의 실제 금리 조건을 한 번에 비교하는 방법 소개.",
+     "impact": "시장 영향은 제한적.",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "f3709f9ce1",
+    "title": "\"먹고 환불, 공짜로 받고 되팔고\"…세계로 번진 '거지 소비' [권용훈의 트렌드워치]",
+    "url": "https://www.hankyung.com/article/202612239164i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 06:00",
+    "published_iso": "2026-12-26T06:00:01+09:00",
+    "sort_key": 1798232401.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "환불을 악용하거나 공짜로 받아 되파는 '거지 소비'가 세계로 번진다는 트렌드 기사.",
+     "impact": "시장 영향은 제한적.",
+     "affected": "유통"
+    }
+   }
+  ],
+  "해외 경제언론": [
+   {
+    "id": "f36cdfbe54",
+    "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+    "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/26 06:05",
+    "published_iso": "2026-12-26T06:05:57+09:00",
+    "sort_key": 1798232757.0,
+    "excerpt": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
+    "matched": [],
+    "analysis": {
+     "summary": "미국에서 집값 부담 때문에 여러 세대가 함께 사는 집이 늘고 있다는 기사.",
+     "impact": "주택 구매 수요가 줄어드는 신호일 수 있지만 시장 영향은 제한적.",
+     "affected": "미국 주택·건설"
+    }
+   },
+   {
+    "id": "9e17032bf9",
+    "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+    "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/26 00:34",
+    "published_iso": "2026-12-26T00:34:32+09:00",
+    "sort_key": 1798212872.0,
+    "excerpt": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
+    "matched": [],
+    "analysis": {
+     "summary": "이란 드론 위협과 미국 정치 변화가 중동 국가들의 AI 데이터센터 계획을 흔들고 있다는 기사.",
+     "impact": "중동 AI 인프라 투자가 늦어지면 관련 반도체·서버 수요 전망에 부담.",
+     "affected": "AI 인프라, 반도체·서버"
+    }
+   },
+   {
+    "id": "90aff02431",
+    "title": "China warns of global economic chaos over US chip law",
+    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/25 23:01",
+    "published_iso": "2026-12-25T23:01:20+09:00",
+    "sort_key": 1798207280.0,
+    "excerpt": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+    "matched": [],
+    "analysis": {
+     "summary": "중국이 미국의 새 반도체 법이 세계 경제 혼란을 부를 것이라고 경고. 트럼프도 '대규모 무역전쟁' 가능성을 인정.",
+     "impact": "미중 반도체 갈등이 다시 커지면 반도체주와 수출주 변동성이 커질 수 있음.",
+     "affected": "반도체(삼성전자·SK하이닉스·엔비디아), 수출주",
+     "important": true,
+     "important_tag": "정책·무역",
+     "why_important": "미중 반도체 갈등 재점화 — 트럼프 스스로 무역전쟁 가능성을 인정해 반도체·수출주 변동성 요인"
+    }
+   }
   ]
+ },
+ "counts": {
+  "indices_ok": 8,
+  "indices_total": 8,
+  "stocks_ok": 9,
+  "stocks_total": 9,
+  "news": 20,
+  "news_new": 7
+ },
+ "errors": [
+  {
+   "stage": "news",
+   "target": "재정경제부 보도자료",
+   "message": "ConnectTimeout: HTTPSConnectionPool(host='mofe.go.kr', port=443): Max retries exceeded with url: /com/detailRssTagService.do?bbsId=MOSFBBS_000000000028 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mofe.go.kr', port=443) at 0x7fc4a9a5ef00>, 'Connection to mofe.go.kr timed out. (connect timeout=20)'))"
+  },
+  {
+   "stage": "news",
+   "target": "재정경제부 최근경제동향",
+   "message": "ConnectTimeout: HTTPSConnectionPool(host='mofe.go.kr', port=443): Max retries exceeded with url: /com/detailRssTagService.do?bbsId=MOSFBBS_000000000044 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mofe.go.kr', port=443) at 0x7fc4a9a8ce30>, 'Connection to mofe.go.kr timed out. (connect timeout=20)'))"
+  },
+  {
+   "stage": "news",
+   "target": "금융위원회 보도자료",
+   "message": "ConnectTimeout: HTTPSConnectionPool(host='www.fsc.go.kr', port=443): Max retries exceeded with url: /about/fsc_bbs_rss/?fid=0111 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fsc.go.kr', port=443) at 0x7fc4a9a8e0c0>, 'Connection to www.fsc.go.kr timed out. (connect timeout=20)'))"
+  },
+  {
+   "stage": "news",
+   "target": "한국경제",
+   "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.hankyung.com/feed/economy"
+  }
+ ]
 }
