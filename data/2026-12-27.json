@@ -1,1020 +1,1515 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27 07:25",
-  "weekday": "일",
-  "site": {
-    "title": "오늘의 경제 한 장",
-    "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
-    "author": "asqwkl3215",
-    "timezone_label": "KST",
-    "base_url": "https://marketbrief-byte.github.io"
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27 10:26",
+ "weekday": "일",
+ "site": {
+  "title": "오늘의 경제 한 장",
+  "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
+  "author": "asqwkl3215",
+  "timezone_label": "KST",
+  "base_url": "https://marketbrief-byte.github.io"
+ },
+ "indices": [
+  {
+   "name": "코스피",
+   "symbol": "^KS11",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 5246.43,
+   "prev_close": 5153.66,
+   "change": 92.77,
+   "change_pct": 1.8,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798110340,
+   "asof_date": null
   },
-  "indices": [
+  {
+   "name": "코스닥",
+   "symbol": "^KQ11",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 737.23,
+   "prev_close": 743.46,
+   "change": -6.23,
+   "change_pct": -0.84,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798110340,
+   "asof_date": null
+  },
+  {
+   "name": "S&P 500",
+   "symbol": "^GSPC",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 7430.93,
+   "prev_close": 7196.6,
+   "change": 234.33,
+   "change_pct": 3.26,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798137666,
+   "asof_date": null
+  },
+  {
+   "name": "나스닥",
+   "symbol": "^IXIC",
+   "unit": "pt",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 25187.15,
+   "prev_close": 24420.18,
+   "change": 766.97,
+   "change_pct": 3.14,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798139759,
+   "asof_date": null
+  },
+  {
+   "name": "원/달러",
+   "symbol": "KRW=X",
+   "unit": "원",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 1332.78,
+   "prev_close": 1342.4,
+   "change": -9.62,
+   "change_pct": -0.72,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798259478,
+   "asof_date": null
+  },
+  {
+   "name": "미 10년 국채",
+   "symbol": "^TNX",
+   "unit": "%",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 5.028,
+   "prev_close": 4.979,
+   "change": 0.049,
+   "change_pct": 0.98,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798142394,
+   "asof_date": null
+  },
+  {
+   "name": "WTI 유가",
+   "symbol": "CL=F",
+   "unit": "$",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 80.63,
+   "prev_close": 81.94,
+   "change": -1.31,
+   "change_pct": -1.6,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798137899,
+   "asof_date": null
+  },
+  {
+   "name": "금",
+   "symbol": "GC=F",
+   "unit": "$",
+   "keywords": [],
+   "ok": true,
+   "attempts": [],
+   "price": 3646.7,
+   "prev_close": 3635.9,
+   "change": 10.8,
+   "change_pct": 0.3,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798137897,
+   "asof_date": null
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "삼성전자",
+   "symbol": "005930.KS",
+   "unit": "",
+   "keywords": [
+    "삼성전자",
+    "Samsung Electronics",
+    "삼성 반도체"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 183700.0,
+   "prev_close": 179000.0,
+   "change": 4700.0,
+   "change_pct": 2.63,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798093803,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "SK하이닉스",
+   "symbol": "000660.KS",
+   "unit": "",
+   "keywords": [
+    "SK하이닉스",
+    "SK Hynix",
+    "하이닉스",
+    "HBM"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 1178000.0,
+   "prev_close": 1224000.0,
+   "change": -46000.0,
+   "change_pct": -3.76,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798093803,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "현대차",
+   "symbol": "005380.KS",
+   "unit": "",
+   "keywords": [
+    "현대차",
+    "현대자동차",
+    "Hyundai Motor"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 326500.0,
+   "prev_close": 265000.0,
+   "change": 61500.0,
+   "change_pct": 23.21,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798093805,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "LG에너지솔루션",
+   "symbol": "373220.KS",
+   "unit": "",
+   "keywords": [
+    "LG에너지솔루션",
+    "LG Energy Solution",
+    "이차전지",
+    "배터리"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 338500.0,
+   "prev_close": 358500.0,
+   "change": -20000.0,
+   "change_pct": -5.58,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798093809,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "NAVER",
+   "symbol": "035420.KS",
+   "unit": "",
+   "keywords": [
+    "네이버",
+    "NAVER"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 158500.0,
+   "prev_close": 149200.0,
+   "change": 9300.0,
+   "change_pct": 6.23,
+   "currency": "KRW",
+   "source": "yahoo",
+   "asof_epoch": 1798093801,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "엔비디아",
+   "symbol": "NVDA",
+   "unit": "",
+   "keywords": [
+    "엔비디아",
+    "Nvidia",
+    "NVDA"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 141.83,
+   "prev_close": 137.77,
+   "change": 4.06,
+   "change_pct": 2.95,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798135200,
+   "asof_date": null,
+   "news": [
     {
-      "name": "코스피",
-      "symbol": "^KS11",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 5246.43,
-      "prev_close": 5153.66,
-      "change": 92.77,
-      "change_pct": 1.8,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798110340,
-      "asof_date": null
-    },
-    {
-      "name": "코스닥",
-      "symbol": "^KQ11",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 737.23,
-      "prev_close": 743.46,
-      "change": -6.23,
-      "change_pct": -0.84,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798110340,
-      "asof_date": null
-    },
-    {
-      "name": "S&P 500",
-      "symbol": "^GSPC",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 7430.93,
-      "prev_close": 7196.6,
-      "change": 234.33,
-      "change_pct": 3.26,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798137666,
-      "asof_date": null
-    },
-    {
-      "name": "나스닥",
-      "symbol": "^IXIC",
-      "unit": "pt",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 25187.15,
-      "prev_close": 24420.18,
-      "change": 766.97,
-      "change_pct": 3.14,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798139759,
-      "asof_date": null
-    },
-    {
-      "name": "원/달러",
-      "symbol": "KRW=X",
-      "unit": "원",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 1332.78,
-      "prev_close": 1342.4,
-      "change": -9.62,
-      "change_pct": -0.72,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798259478,
-      "asof_date": null
-    },
-    {
-      "name": "미 10년 국채",
-      "symbol": "^TNX",
-      "unit": "%",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 5.028,
-      "prev_close": 4.979,
-      "change": 0.049,
-      "change_pct": 0.98,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798142394,
-      "asof_date": null
-    },
-    {
-      "name": "WTI 유가",
-      "symbol": "CL=F",
-      "unit": "$",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 80.63,
-      "prev_close": 81.94,
-      "change": -1.31,
-      "change_pct": -1.6,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798137899,
-      "asof_date": null
-    },
-    {
-      "name": "금",
-      "symbol": "GC=F",
-      "unit": "$",
-      "keywords": [],
-      "ok": true,
-      "attempts": [],
-      "price": 3646.7,
-      "prev_close": 3635.9,
-      "change": 10.8,
-      "change_pct": 0.3,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798137897,
-      "asof_date": null
+     "id": "25da9cc9b8",
+     "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
+     "url": "https://www.hankyung.com/article/202612262983i",
+     "source": "한국경제",
+     "published_kst": "12/26 14:38"
     }
-  ],
-  "watchlist": [
-    {
-      "name": "삼성전자",
-      "symbol": "005930.KS",
-      "unit": "",
-      "keywords": [
-        "삼성전자",
-        "Samsung Electronics",
-        "삼성 반도체"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 183700.0,
-      "prev_close": 179000.0,
-      "change": 4700.0,
-      "change_pct": 2.63,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798093803,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "SK하이닉스",
-      "symbol": "000660.KS",
-      "unit": "",
-      "keywords": [
-        "SK하이닉스",
-        "SK Hynix",
-        "하이닉스",
-        "HBM"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 1178000.0,
-      "prev_close": 1224000.0,
-      "change": -46000.0,
-      "change_pct": -3.76,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798093803,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "현대차",
-      "symbol": "005380.KS",
-      "unit": "",
-      "keywords": [
-        "현대차",
-        "현대자동차",
-        "Hyundai Motor"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 326500.0,
-      "prev_close": 265000.0,
-      "change": 61500.0,
-      "change_pct": 23.21,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798093805,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "LG에너지솔루션",
-      "symbol": "373220.KS",
-      "unit": "",
-      "keywords": [
-        "LG에너지솔루션",
-        "LG Energy Solution",
-        "이차전지",
-        "배터리"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 338500.0,
-      "prev_close": 358500.0,
-      "change": -20000.0,
-      "change_pct": -5.58,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798093809,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "NAVER",
-      "symbol": "035420.KS",
-      "unit": "",
-      "keywords": [
-        "네이버",
-        "NAVER"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 158500.0,
-      "prev_close": 149200.0,
-      "change": 9300.0,
-      "change_pct": 6.23,
-      "currency": "KRW",
-      "source": "yahoo",
-      "asof_epoch": 1798093801,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "엔비디아",
-      "symbol": "NVDA",
-      "unit": "",
-      "keywords": [
-        "엔비디아",
-        "Nvidia",
-        "NVDA"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 141.83,
-      "prev_close": 137.77,
-      "change": 4.06,
-      "change_pct": 2.95,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798135200,
-      "asof_date": null,
-      "news": [
-        {
-          "id": "25da9cc9b8",
-          "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
-          "url": "https://www.hankyung.com/article/202612262983i",
-          "source": "한국경제",
-          "published_kst": "12/26 14:38"
-        }
-      ]
-    },
-    {
-      "name": "애플",
-      "symbol": "AAPL",
-      "unit": "",
-      "keywords": [
-        "애플",
-        "Apple",
-        "AAPL"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 345.67,
-      "prev_close": 328.73,
-      "change": 16.94,
-      "change_pct": 5.15,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798135201,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "테슬라",
-      "symbol": "TSLA",
-      "unit": "",
-      "keywords": [
-        "테슬라",
-        "Tesla",
-        "TSLA"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 393.52,
-      "prev_close": 376.03,
-      "change": 17.49,
-      "change_pct": 4.65,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798135200,
-      "asof_date": null,
-      "news": []
-    },
-    {
-      "name": "마이크로소프트",
-      "symbol": "MSFT",
-      "unit": "",
-      "keywords": [
-        "마이크로소프트",
-        "Microsoft",
-        "MSFT"
-      ],
-      "ok": true,
-      "attempts": [],
-      "price": 466.63,
-      "prev_close": 439.2,
-      "change": 27.43,
-      "change_pct": 6.25,
-      "currency": "USD",
-      "source": "yahoo",
-      "asof_epoch": 1798135201,
-      "asof_date": null,
-      "news": []
+   ]
+  },
+  {
+   "name": "애플",
+   "symbol": "AAPL",
+   "unit": "",
+   "keywords": [
+    "애플",
+    "Apple",
+    "AAPL"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 345.67,
+   "prev_close": 328.73,
+   "change": 16.94,
+   "change_pct": 5.15,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798135201,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "테슬라",
+   "symbol": "TSLA",
+   "unit": "",
+   "keywords": [
+    "테슬라",
+    "Tesla",
+    "TSLA"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 393.52,
+   "prev_close": 376.03,
+   "change": 17.49,
+   "change_pct": 4.65,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798135200,
+   "asof_date": null,
+   "news": []
+  },
+  {
+   "name": "마이크로소프트",
+   "symbol": "MSFT",
+   "unit": "",
+   "keywords": [
+    "마이크로소프트",
+    "Microsoft",
+    "MSFT"
+   ],
+   "ok": true,
+   "attempts": [],
+   "price": 466.63,
+   "prev_close": 439.2,
+   "change": 27.43,
+   "change_pct": 6.25,
+   "currency": "USD",
+   "source": "yahoo",
+   "asof_epoch": 1798135201,
+   "asof_date": null,
+   "news": []
+  }
+ ],
+ "news": [
+  {
+   "id": "239a69c956",
+   "title": "진안 안천에 LH 임대주택 30가구 공급 추진…2028년 준공",
+   "url": "https://www.yna.co.kr/view/AKR20261227021200055",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 10:19",
+   "published_iso": "2026-12-27T10:19:19+09:00",
+   "sort_key": 1798334359.0,
+   "excerpt": "(진안=연합뉴스) 홍인철 기자 = 전북 진안군은 안천면의 주택난 해소와 지역 교육 기반강화를 위해 임대주택 30가구를 공급할 계획이라고 27일 ...",
+   "matched": []
+  },
+  {
+   "id": "ec22582bf2",
+   "title": "LG생활건강, 비욘드·유시몰 '해리포터' 협업 한정판 출시",
+   "url": "https://www.yna.co.kr/view/AKR20261227018800030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 10:13",
+   "published_iso": "2026-12-27T10:13:11+09:00",
+   "sort_key": 1798333991.0,
+   "excerpt": "(서울=연합뉴스) 김세린 기자 = LG생활건강[051900]은 오는 31일 올리브영 온오프라인 매장에서 비욘드와 유시몰의 &apos;해리포터&apos; 협업 한정...",
+   "matched": []
+  },
+  {
+   "id": "9ebf15c640",
+   "title": "춘천시 2029년 인구 30만명 목표…인구전략위원회 출범",
+   "url": "https://www.yna.co.kr/view/AKR20261224155200062",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 10:10",
+   "published_iso": "2026-12-27T10:10:01+09:00",
+   "sort_key": 1798333801.0,
+   "excerpt": "(춘천=연합뉴스) 이상학 기자 = 강원 춘천시가 2029년 인구 30만명 달성을 목표로 출산·돌봄부터 일자리·주거까지 아우르는 종합적인 인구정책...",
+   "matched": []
+  },
+  {
+   "id": "36dde66eed",
+   "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+   "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/27 09:43",
+   "published_iso": "2026-12-27T09:43:01+09:00",
+   "sort_key": 1798332181.0,
+   "excerpt": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
+   "matched": []
+  },
+  {
+   "id": "05eabc07d5",
+   "title": "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출",
+   "url": "https://www.yna.co.kr/view/AKR20261227016300030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 09:31",
+   "published_iso": "2026-12-27T09:31:55+09:00",
+   "sort_key": 1798331515.0,
+   "excerpt": "(서울=연합뉴스) 김세린 기자 = 오리온[271560]은 지난 23∼24일 협력사와의 소통에 사용하는 &apos;상생협력포털시스템&apos;과 내부 시스템 일부가...",
+   "matched": []
+  },
+  {
+   "id": "23a372aa21",
+   "title": "송파구 재개발 신속행정…마천2구역 조합설립인가 사흘만에 처리",
+   "url": "https://www.yna.co.kr/view/AKR20261227016100004",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 09:30",
+   "published_iso": "2026-12-27T09:30:01+09:00",
+   "sort_key": 1798331401.0,
+   "excerpt": "(서울=연합뉴스) 김준태 기자 = 송파구가 마천2구역 재개발사업의 조합설립인가를 신청 3일 만에 처리했다고 27일 밝혔다.",
+   "matched": []
+  },
+  {
+   "id": "d7259e89b5",
+   "title": "KB금융, 11월까지 생산적금융 25조원 공급…연간목표 153% 달성",
+   "url": "https://www.yna.co.kr/view/AKR20261226044700002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 09:00",
+   "published_iso": "2026-12-27T09:00:02+09:00",
+   "sort_key": 1798329602.0,
+   "excerpt": "(서울=연합뉴스) 채새롬 기자 = KB금융그룹이 올해 11월까지 약 25조원 규모의 생산적 금융을 공급했다.",
+   "matched": []
+  },
+  {
+   "id": "ca0f5648d3",
+   "title": "춘천시, 민생경제 정책 평가 '우수'…특교세 3억5천만원 확보",
+   "url": "https://www.yna.co.kr/view/AKR20261227013300062",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 08:52",
+   "published_iso": "2026-12-27T08:52:12+09:00",
+   "sort_key": 1798329132.0,
+   "excerpt": "(춘천=연합뉴스) 양지웅 기자 = 강원 춘천시는 시민 생활 안정과 골목상권 활성화를 위해 추진한 민생경제 정책이 정부 평가에서 성과를 인정받아 ...",
+   "matched": []
+  },
+  {
+   "id": "285d54a112",
+   "title": "CU, 챗GPT·클로드 등 AI 연동…상품 추천부터 재고 조회까지",
+   "url": "https://www.yna.co.kr/view/AKR20261227012000030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 08:35",
+   "published_iso": "2026-12-27T08:35:52+09:00",
+   "sort_key": 1798328152.0,
+   "excerpt": "(서울=연합뉴스) 김세린 기자 = 편의점 CU는 챗GPT와 클로드, 카카오툴즈 등 인공지능(AI) 플랫폼에서 상품 추천과 할인 행사 안내, 점포...",
+   "matched": []
+  },
+  {
+   "id": "51bac824a9",
+   "title": "\"일본 대신 한국 간다\"…韓·中 하늘길 30% 늘어 세계 1위",
+   "url": "https://www.hankyung.com/article/202612251894i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 08:00",
+   "published_iso": "2026-12-27T08:00:03+09:00",
+   "sort_key": 1798326003.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "5e9b0706a4",
+   "title": "'주고 싶지만 쥐고도 싶은' 재산, 해법은 신탁",
+   "url": "https://www.hankyung.com/article/202612241044i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 07:54",
+   "published_iso": "2026-12-27T07:54:01+09:00",
+   "sort_key": 1798325641.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "7f28a5ce5b",
+   "title": "인천경제청 올해 외국인투자 목표 달성 불발…\"산업용지 부족\"",
+   "url": "https://www.yna.co.kr/view/AKR20261224045100065",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 07:17",
+   "published_iso": "2026-12-27T07:17:00+09:00",
+   "sort_key": 1798323420.0,
+   "excerpt": "(인천=연합뉴스) 홍현기 기자 = 올해 인천경제자유구역의 외국인직접투자(FDI) 실적이 급감해 연간 목표치를 달성하지 못했다.",
+   "matched": [],
+   "analysis": {
+    "summary": "인천경제자유구역의 올해 외국인직접투자가 크게 줄어 연간 목표를 못 채웠다는 소식. 산업용지 부족이 이유.",
+    "impact": "지역 개발 이슈로 시장 영향은 제한적.",
+    "affected": "인천 지역 개발·부동산"
+   }
+  },
+  {
+   "id": "cf30492780",
+   "title": "밥은 110g, 고기는 120g…'한 끼만큼' 줄이는 식품업계",
+   "url": "https://www.hankyung.com/article/2026122734697",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 07:15",
+   "published_iso": "2026-12-27T07:15:40+09:00",
+   "sort_key": 1798323340.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "4070a5fe31",
+   "title": "킴 카다시안의 '스킴스' 온다…패션계, 새해 해외 브랜드 승부수",
+   "url": "https://www.yna.co.kr/view/AKR20261225062500030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 07:15",
+   "published_iso": "2026-12-27T07:15:00+09:00",
+   "sort_key": 1798323300.0,
+   "excerpt": "(서울=연합뉴스) 박예나 기자 = 킴 카다시안의 브랜드 &apos;스킴스&apos;가 국내에 정식 진출하고 폴란드·호주 등 다양한 국가의 브랜드 발굴이 추진되는 ...",
+   "matched": [],
+   "analysis": {
+    "summary": "킴 카다시안의 속옷 브랜드 '스킴스' 등 해외 브랜드가 내년 국내에 들어온다는 소식.",
+    "impact": "패션 유통사 간 브랜드 확보 경쟁. 시장 영향은 제한적.",
+    "affected": "패션·백화점"
+   }
+  },
+  {
+   "id": "80c963bafb",
+   "title": "한은, 지방이전 대응 TF 가동…부총재 중심 입법 대응 총력",
+   "url": "https://www.yna.co.kr/view/AKR20261226044300002",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 07:13",
+   "published_iso": "2026-12-27T07:13:00+09:00",
+   "sort_key": 1798323180.0,
+   "excerpt": "(서울=연합뉴스) 채새롬 이도흔 기자 = 한국은행이 정부의 본점 지방 이전 추진에 대응하기 위해 부총재를 단장으로 하는 태스크포스(TF)를 구성...",
+   "matched": [],
+   "analysis": {
+    "summary": "한국은행이 정부의 본점 지방 이전 추진에 맞서 부총재 중심 대응팀을 꾸렸다는 소식.",
+    "impact": "통화정책 자체와는 무관해 시장 영향은 제한적.",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "19b8511b32",
+   "title": "초단기로 바뀌는 편의점 트렌드…'메가히트' 아니면 '조기퇴장'",
+   "url": "https://www.yna.co.kr/view/AKR20261225024800030",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 07:11",
+   "published_iso": "2026-12-27T07:11:10+09:00",
+   "sort_key": 1798323070.0,
+   "excerpt": "(서울=연합뉴스) 정수연 기자 = 두바이쫀득쿠키(두쫀쿠)로 출발한 편의점 트렌드가 버터떡, 우베, 마늘종, 찹쌀떡, 머랭롤로 빠르게 바뀐 한 해...",
+   "matched": [],
+   "analysis": {
+    "summary": "편의점 인기 상품이 몇 달 만에 바뀌는 초단기 유행이 됐다는 정리.",
+    "impact": "시장 영향은 제한적.",
+    "affected": "편의점(BGF리테일·GS리테일)"
+   }
+  },
+  {
+   "id": "39b736eb93",
+   "title": "[신년인터뷰] ⑬ 이원택 전북지사 \"압축성장 기회 잡도록 전심전력 뛰겠다\"",
+   "url": "https://www.yna.co.kr/view/AKR20261224033600055",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 07:10",
+   "published_iso": "2026-12-27T07:10:34+09:00",
+   "sort_key": 1798323034.0,
+   "excerpt": "(전주=연합뉴스) 정경재 기자 = 이원택 전북특별자치도지사는 27일 &quot;내년 도정 목표는 압축성장을 통해 도민이 체감하는 변화를 만드는 것&quot;이라며...",
+   "matched": [],
+   "analysis": {
+    "summary": "전북지사 신년 인터뷰 — 압축성장 목표.",
+    "impact": "시장 영향은 제한적.",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "42fcf2d5c4",
+   "title": "[신년인터뷰] ⑩ 우상호 강원지사 \"강원을 AI 데이터센터 특구로 육성\"",
+   "url": "https://www.yna.co.kr/view/AKR20261224157500062",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 07:10",
+   "published_iso": "2026-12-27T07:10:29+09:00",
+   "sort_key": 1798323029.0,
+   "excerpt": "(춘천=연합뉴스) 이재현 기자 = 우상호 강원특별자치도지사는 27일 &quot;역대 도지사들이 염원했던 대기업 유치가 실제 착공으로 이어지면서 강원 대전...",
+   "matched": [],
+   "analysis": {
+    "summary": "강원지사 신년 인터뷰 — 강원을 AI 데이터센터 특구로 키우겠다는 계획.",
+    "impact": "데이터센터 유치가 구체화되면 전력·건설 수요가 생기지만 지금은 시장 영향은 제한적.",
+    "affected": "데이터센터·전력 인프라"
+   }
+  },
+  {
+   "id": "2936d02b5c",
+   "title": "[신년인터뷰] ⑧ 조상호 세종시장 \"행정수도 완성 큰 진전…특별법 아쉬워\"",
+   "url": "https://www.yna.co.kr/view/AKR20261224111400063",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 07:10",
+   "published_iso": "2026-12-27T07:10:24+09:00",
+   "sort_key": 1798323024.0,
+   "excerpt": "(세종=연합뉴스) 양영석 기자 = 조상호 세종시장은 29일 &quot;국가 중추 시설의 세종시 이전이 발표되면서 행정수도 완성에 큰 진전을 보였다&quot;고 말...",
+   "matched": [],
+   "analysis": {
+    "summary": "세종시장 신년 인터뷰 — 국가 시설 이전으로 행정수도 완성에 진전.",
+    "impact": "시장 영향은 제한적.",
+    "affected": "세종 지역 부동산"
+   }
+  },
+  {
+   "id": "1f2dd8d5ee",
+   "title": "[신년인터뷰] ⑤ 박찬대 인천시장 \"인천 '제값 찾기' 본격 추진\"",
+   "url": "https://www.yna.co.kr/view/AKR20261216025100065",
+   "source": "연합뉴스 경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 07:10",
+   "published_iso": "2026-12-27T07:10:19+09:00",
+   "sort_key": 1798323019.0,
+   "excerpt": "(인천=연합뉴스) 신민재 기자 = 박찬대 인천시장은 27일 &quot;새해에는 민생·안정·도약에 중점을 두고 시민들이 체감할 수 있는 변화를 만들겠다&quot;고...",
+   "matched": [],
+   "analysis": {
+    "summary": "인천시장 신년 인터뷰 — 민생·안정·도약 중심 시정.",
+    "impact": "시장 영향은 제한적.",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "43fccec3bc",
+   "title": "직원 3명 무단결근에 문 닫은 사장님…\"5000만원 물어내\" [사장님 고충백서]",
+   "url": "https://www.hankyung.com/article/202612238402i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 07:00",
+   "published_iso": "2026-12-27T07:00:03+09:00",
+   "sort_key": 1798322403.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "0f7d7a4e2c",
+   "title": "똑같이 5000만원 넣었는데…만기일에 퇴직금 계좌 보고 '깜짝' [김연지의 연금빌드업]",
+   "url": "https://www.hankyung.com/article/2026122411176",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 07:00",
+   "published_iso": "2026-12-27T07:00:02+09:00",
+   "sort_key": 1798322402.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "b810254a39",
+   "title": "데이트통장 같이 썼는데 공제 혜택은 한 쪽만?…금액 크면 공동 명의가 해법",
+   "url": "https://www.hankyung.com/article/202612241456i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 07:00",
+   "published_iso": "2026-12-27T07:00:01+09:00",
+   "sort_key": 1798322401.0,
+   "excerpt": "",
+   "matched": []
+  },
+  {
+   "id": "e08783241c",
+   "title": "헬스장 대신 병원으로…'마운자로 돌풍'에 흔들리는 다이어트 산업 [권용훈의 트렌드워치]",
+   "url": "https://www.hankyung.com/article/202612249815i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/27 06:00",
+   "published_iso": "2026-12-27T06:00:03+09:00",
+   "sort_key": 1798318803.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "비만약 마운자로가 인기를 끌며 헬스장 등 기존 다이어트 산업이 흔들린다는 기사.",
+    "impact": "비만약 수요 확대는 일라이릴리 같은 제약사에 우호적, 다이어트 식품·헬스장엔 부담.",
+    "affected": "제약(일라이릴리·노보노디스크), 다이어트 산업"
+   }
+  },
+  {
+   "id": "0c258764dd",
+   "title": "Boxing Day sales footfall down 11% year on year",
+   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/27 03:08",
+   "published_iso": "2026-12-27T03:08:04+09:00",
+   "sort_key": 1798308484.0,
+   "excerpt": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+   "matched": [],
+   "analysis": {
+    "summary": "영국 박싱데이 쇼핑객 방문이 지난해보다 11% 줄었다는 집계.",
+    "impact": "영국 소비 심리 둔화 신호. 영국 유통주에 부담, 국내 영향은 제한적.",
+    "affected": "영국 유통업"
+   }
+  },
+  {
+   "id": "4bbc154aab",
+   "title": "밤 9시면 캐리어 끄는 한국인들이…中 동네 마트서 진풍경",
+   "url": "https://www.hankyung.com/article/202612251904i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 22:00",
+   "published_iso": "2026-12-26T22:00:01+09:00",
+   "sort_key": 1798290001.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "밤 9시면 한국인 여행객이 중국 동네 마트에 몰린다는 현지 풍경 기사.",
+    "impact": "중국 여행 수요 증가 정도로 시장 영향은 제한적.",
+    "affected": "여행·항공"
+   }
+  },
+  {
+   "id": "1a66303dc1",
+   "title": "명품 들여오던 백화점의 반전…이젠 K패션 들고 해외로 [류은혁의 유통기한]",
+   "url": "https://www.hankyung.com/article/202612241656i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 20:00",
+   "published_iso": "2026-12-26T20:00:02+09:00",
+   "sort_key": 1798282802.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "명품을 들여오던 백화점이 이제 K패션 브랜드를 들고 해외로 나간다는 기사.",
+    "impact": "시장 영향은 제한적.",
+    "affected": "백화점·패션"
+   }
+  },
+  {
+   "id": "19e42b3a6c",
+   "title": "Do We Really Need All Those Pickleball Courts?",
+   "url": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/26 19:01",
+   "published_iso": "2026-12-26T19:01:08+09:00",
+   "sort_key": 1798279268.0,
+   "excerpt": "A major franchiser of pickleball facilities has filed for bankruptcy. Clubs have closed and consolidated across the country. The shakeout comes after a breathless expansion that left some places flooded with courts.",
+   "matched": [],
+   "analysis": {
+    "summary": "미국 피클볼 시설 대형 가맹사업자가 파산하며 업계 정리가 시작됐다는 기사.",
+    "impact": "급성장한 유행 산업의 거품이 꺼지는 사례. 시장 영향은 제한적.",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "53810ddbff",
+   "title": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
+   "url": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/26 19:00",
+   "published_iso": "2026-12-26T19:00:09+09:00",
+   "sort_key": 1798279209.0,
+   "excerpt": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
+   "matched": [],
+   "analysis": {
+    "summary": "수동변속기 차를 고집하는 미국 아버지와 아들의 이야기.",
+    "impact": "시장 영향은 제한적.",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "c177107cb5",
+   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/26 18:50",
+   "published_iso": "2026-12-26T18:50:53+09:00",
+   "sort_key": 1798278653.0,
+   "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+   "matched": [],
+   "analysis": {
+    "summary": "원치 않는 크리스마스 선물을 되팔아 돈을 버는 요령.",
+    "impact": "시장 영향은 제한적.",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "ab39ea3cbd",
+   "title": "\"1인당 3만원, 룸은 필수\"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고사①]",
+   "url": "https://www.hankyung.com/article/202612236634g",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 18:49",
+   "published_iso": "2026-12-26T18:49:35+09:00",
+   "sort_key": 1798278575.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "AI 비서에게 회식 준비를 통째로 맡겨본 체험 기사.",
+    "impact": "시장 영향은 제한적.",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "881f002b2b",
+   "title": "술 가져오는 손님 '대환영'…진짜 노리는 건 따로 있었다 [권용훈의 트렌드워치]",
+   "url": "https://www.hankyung.com/article/202612262914i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 18:00",
+   "published_iso": "2026-12-26T18:00:03+09:00",
+   "sort_key": 1798275603.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "술을 가져오는 손님을 반기는 식당이 늘어난 이유를 다룬 트렌드 기사.",
+    "impact": "시장 영향은 제한적.",
+    "affected": "해당 없음"
+   }
+  },
+  {
+   "id": "4e2b72490a",
+   "title": "\"새벽시장 이제 안 가요\"…전국 식당 사장님들 몰렸다",
+   "url": "https://www.hankyung.com/article/202612241208i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 18:00",
+   "published_iso": "2026-12-26T18:00:03+09:00",
+   "sort_key": 1798275603.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "식당 사장님들이 새벽시장 대신 식자재 온라인 주문으로 몰린다는 기사.",
+    "impact": "식자재 유통 온라인화 흐름. 시장 영향은 제한적.",
+    "affected": "식자재 유통"
+   }
+  },
+  {
+   "id": "6797edacf0",
+   "title": "눈 뜨자마자 커튼만 걷으면 끝…예약 폭주한 '해돋이 명당'",
+   "url": "https://www.hankyung.com/article/202612240704g",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 16:00",
+   "published_iso": "2026-12-26T16:00:02+09:00",
+   "sort_key": 1798268402.0,
+   "excerpt": "",
+   "matched": [],
+   "analysis": {
+    "summary": "커튼만 걷으면 해돋이가 보이는 숙소 예약이 몰린다는 기사.",
+    "impact": "시장 영향은 제한적.",
+    "affected": "숙박·여행"
+   }
+  },
+  {
+   "id": "25da9cc9b8",
+   "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
+   "url": "https://www.hankyung.com/article/202612262983i",
+   "source": "한국경제",
+   "group": "국내 경제언론",
+   "lang": "ko",
+   "published_kst": "12/26 14:38",
+   "published_iso": "2026-12-26T14:38:01+09:00",
+   "sort_key": 1798263481.0,
+   "excerpt": "",
+   "matched": [
+    "NVDA"
+   ],
+   "analysis": {
+    "summary": "영화 '빅쇼트'의 실제 인물이 엔비디아 독주가 끝나고 다른 승자가 나올 것이라고 봤다는 기사.",
+    "impact": "유명 투자자의 견해일 뿐 새 사실은 아님. AI주 심리에 약간 영향 가능.",
+    "affected": "엔비디아 등 AI 반도체"
+   }
+  },
+  {
+   "id": "e1f2bdef4a",
+   "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
+   "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
+   "source": "NYT Business",
+   "group": "해외 경제언론",
+   "lang": "en",
+   "published_kst": "12/26 14:01",
+   "published_iso": "2026-12-26T14:01:09+09:00",
+   "sort_key": 1798261269.0,
+   "excerpt": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
+   "matched": [],
+   "analysis": {
+    "summary": "프랑스 시골 마을 술집이 20년간 2만 곳 가까이 문 닫았고, 한 마을이 다시 열려 한다는 기사.",
+    "impact": "시장 영향은 제한적.",
+    "affected": "해당 없음"
+   }
+  }
+ ],
+ "news_groups": {
+  "국내 경제언론": [
+   {
+    "id": "239a69c956",
+    "title": "진안 안천에 LH 임대주택 30가구 공급 추진…2028년 준공",
+    "url": "https://www.yna.co.kr/view/AKR20261227021200055",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 10:19",
+    "published_iso": "2026-12-27T10:19:19+09:00",
+    "sort_key": 1798334359.0,
+    "excerpt": "(진안=연합뉴스) 홍인철 기자 = 전북 진안군은 안천면의 주택난 해소와 지역 교육 기반강화를 위해 임대주택 30가구를 공급할 계획이라고 27일 ...",
+    "matched": []
+   },
+   {
+    "id": "ec22582bf2",
+    "title": "LG생활건강, 비욘드·유시몰 '해리포터' 협업 한정판 출시",
+    "url": "https://www.yna.co.kr/view/AKR20261227018800030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 10:13",
+    "published_iso": "2026-12-27T10:13:11+09:00",
+    "sort_key": 1798333991.0,
+    "excerpt": "(서울=연합뉴스) 김세린 기자 = LG생활건강[051900]은 오는 31일 올리브영 온오프라인 매장에서 비욘드와 유시몰의 &apos;해리포터&apos; 협업 한정...",
+    "matched": []
+   },
+   {
+    "id": "9ebf15c640",
+    "title": "춘천시 2029년 인구 30만명 목표…인구전략위원회 출범",
+    "url": "https://www.yna.co.kr/view/AKR20261224155200062",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 10:10",
+    "published_iso": "2026-12-27T10:10:01+09:00",
+    "sort_key": 1798333801.0,
+    "excerpt": "(춘천=연합뉴스) 이상학 기자 = 강원 춘천시가 2029년 인구 30만명 달성을 목표로 출산·돌봄부터 일자리·주거까지 아우르는 종합적인 인구정책...",
+    "matched": []
+   },
+   {
+    "id": "05eabc07d5",
+    "title": "오리온 협력사 포털·내부 시스템 해킹…개인정보 2천440건 유출",
+    "url": "https://www.yna.co.kr/view/AKR20261227016300030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 09:31",
+    "published_iso": "2026-12-27T09:31:55+09:00",
+    "sort_key": 1798331515.0,
+    "excerpt": "(서울=연합뉴스) 김세린 기자 = 오리온[271560]은 지난 23∼24일 협력사와의 소통에 사용하는 &apos;상생협력포털시스템&apos;과 내부 시스템 일부가...",
+    "matched": []
+   },
+   {
+    "id": "23a372aa21",
+    "title": "송파구 재개발 신속행정…마천2구역 조합설립인가 사흘만에 처리",
+    "url": "https://www.yna.co.kr/view/AKR20261227016100004",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 09:30",
+    "published_iso": "2026-12-27T09:30:01+09:00",
+    "sort_key": 1798331401.0,
+    "excerpt": "(서울=연합뉴스) 김준태 기자 = 송파구가 마천2구역 재개발사업의 조합설립인가를 신청 3일 만에 처리했다고 27일 밝혔다.",
+    "matched": []
+   },
+   {
+    "id": "d7259e89b5",
+    "title": "KB금융, 11월까지 생산적금융 25조원 공급…연간목표 153% 달성",
+    "url": "https://www.yna.co.kr/view/AKR20261226044700002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 09:00",
+    "published_iso": "2026-12-27T09:00:02+09:00",
+    "sort_key": 1798329602.0,
+    "excerpt": "(서울=연합뉴스) 채새롬 기자 = KB금융그룹이 올해 11월까지 약 25조원 규모의 생산적 금융을 공급했다.",
+    "matched": []
+   },
+   {
+    "id": "ca0f5648d3",
+    "title": "춘천시, 민생경제 정책 평가 '우수'…특교세 3억5천만원 확보",
+    "url": "https://www.yna.co.kr/view/AKR20261227013300062",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 08:52",
+    "published_iso": "2026-12-27T08:52:12+09:00",
+    "sort_key": 1798329132.0,
+    "excerpt": "(춘천=연합뉴스) 양지웅 기자 = 강원 춘천시는 시민 생활 안정과 골목상권 활성화를 위해 추진한 민생경제 정책이 정부 평가에서 성과를 인정받아 ...",
+    "matched": []
+   },
+   {
+    "id": "285d54a112",
+    "title": "CU, 챗GPT·클로드 등 AI 연동…상품 추천부터 재고 조회까지",
+    "url": "https://www.yna.co.kr/view/AKR20261227012000030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 08:35",
+    "published_iso": "2026-12-27T08:35:52+09:00",
+    "sort_key": 1798328152.0,
+    "excerpt": "(서울=연합뉴스) 김세린 기자 = 편의점 CU는 챗GPT와 클로드, 카카오툴즈 등 인공지능(AI) 플랫폼에서 상품 추천과 할인 행사 안내, 점포...",
+    "matched": []
+   },
+   {
+    "id": "51bac824a9",
+    "title": "\"일본 대신 한국 간다\"…韓·中 하늘길 30% 늘어 세계 1위",
+    "url": "https://www.hankyung.com/article/202612251894i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 08:00",
+    "published_iso": "2026-12-27T08:00:03+09:00",
+    "sort_key": 1798326003.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "5e9b0706a4",
+    "title": "'주고 싶지만 쥐고도 싶은' 재산, 해법은 신탁",
+    "url": "https://www.hankyung.com/article/202612241044i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 07:54",
+    "published_iso": "2026-12-27T07:54:01+09:00",
+    "sort_key": 1798325641.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "7f28a5ce5b",
+    "title": "인천경제청 올해 외국인투자 목표 달성 불발…\"산업용지 부족\"",
+    "url": "https://www.yna.co.kr/view/AKR20261224045100065",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 07:17",
+    "published_iso": "2026-12-27T07:17:00+09:00",
+    "sort_key": 1798323420.0,
+    "excerpt": "(인천=연합뉴스) 홍현기 기자 = 올해 인천경제자유구역의 외국인직접투자(FDI) 실적이 급감해 연간 목표치를 달성하지 못했다.",
+    "matched": [],
+    "analysis": {
+     "summary": "인천경제자유구역의 올해 외국인직접투자가 크게 줄어 연간 목표를 못 채웠다는 소식. 산업용지 부족이 이유.",
+     "impact": "지역 개발 이슈로 시장 영향은 제한적.",
+     "affected": "인천 지역 개발·부동산"
     }
-  ],
-  "news": [
-    {
-      "id": "7f28a5ce5b",
-      "title": "인천경제청 올해 외국인투자 목표 달성 불발…\"산업용지 부족\"",
-      "url": "https://www.yna.co.kr/view/AKR20261224045100065",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/27 07:17",
-      "published_iso": "2026-12-27T07:17:00+09:00",
-      "sort_key": 1798323420.0,
-      "excerpt": "(인천=연합뉴스) 홍현기 기자 = 올해 인천경제자유구역의 외국인직접투자(FDI) 실적이 급감해 연간 목표치를 달성하지 못했다.",
-      "matched": [],
-      "analysis": {
-        "summary": "인천경제자유구역의 올해 외국인직접투자가 크게 줄어 연간 목표를 못 채웠다는 소식. 산업용지 부족이 이유.",
-        "impact": "지역 개발 이슈로 시장 영향은 제한적.",
-        "affected": "인천 지역 개발·부동산"
-      }
-    },
-    {
-      "id": "4070a5fe31",
-      "title": "킴 카다시안의 '스킴스' 온다…패션계, 새해 해외 브랜드 승부수",
-      "url": "https://www.yna.co.kr/view/AKR20261225062500030",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/27 07:15",
-      "published_iso": "2026-12-27T07:15:00+09:00",
-      "sort_key": 1798323300.0,
-      "excerpt": "(서울=연합뉴스) 박예나 기자 = 킴 카다시안의 브랜드 &apos;스킴스&apos;가 국내에 정식 진출하고 폴란드·호주 등 다양한 국가의 브랜드 발굴이 추진되는 ...",
-      "matched": [],
-      "analysis": {
-        "summary": "킴 카다시안의 속옷 브랜드 '스킴스' 등 해외 브랜드가 내년 국내에 들어온다는 소식.",
-        "impact": "패션 유통사 간 브랜드 확보 경쟁. 시장 영향은 제한적.",
-        "affected": "패션·백화점"
-      }
-    },
-    {
-      "id": "80c963bafb",
-      "title": "한은, 지방이전 대응 TF 가동…부총재 중심 입법 대응 총력",
-      "url": "https://www.yna.co.kr/view/AKR20261226044300002",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/27 07:13",
-      "published_iso": "2026-12-27T07:13:00+09:00",
-      "sort_key": 1798323180.0,
-      "excerpt": "(서울=연합뉴스) 채새롬 이도흔 기자 = 한국은행이 정부의 본점 지방 이전 추진에 대응하기 위해 부총재를 단장으로 하는 태스크포스(TF)를 구성...",
-      "matched": [],
-      "analysis": {
-        "summary": "한국은행이 정부의 본점 지방 이전 추진에 맞서 부총재 중심 대응팀을 꾸렸다는 소식.",
-        "impact": "통화정책 자체와는 무관해 시장 영향은 제한적.",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "19b8511b32",
-      "title": "초단기로 바뀌는 편의점 트렌드…'메가히트' 아니면 '조기퇴장'",
-      "url": "https://www.yna.co.kr/view/AKR20261225024800030",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/27 07:11",
-      "published_iso": "2026-12-27T07:11:10+09:00",
-      "sort_key": 1798323070.0,
-      "excerpt": "(서울=연합뉴스) 정수연 기자 = 두바이쫀득쿠키(두쫀쿠)로 출발한 편의점 트렌드가 버터떡, 우베, 마늘종, 찹쌀떡, 머랭롤로 빠르게 바뀐 한 해...",
-      "matched": [],
-      "analysis": {
-        "summary": "편의점 인기 상품이 몇 달 만에 바뀌는 초단기 유행이 됐다는 정리.",
-        "impact": "시장 영향은 제한적.",
-        "affected": "편의점(BGF리테일·GS리테일)"
-      }
-    },
-    {
-      "id": "39b736eb93",
-      "title": "[신년인터뷰] ⑬ 이원택 전북지사 \"압축성장 기회 잡도록 전심전력 뛰겠다\"",
-      "url": "https://www.yna.co.kr/view/AKR20261224033600055",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/27 07:10",
-      "published_iso": "2026-12-27T07:10:34+09:00",
-      "sort_key": 1798323034.0,
-      "excerpt": "(전주=연합뉴스) 정경재 기자 = 이원택 전북특별자치도지사는 27일 &quot;내년 도정 목표는 압축성장을 통해 도민이 체감하는 변화를 만드는 것&quot;이라며...",
-      "matched": [],
-      "analysis": {
-        "summary": "전북지사 신년 인터뷰 — 압축성장 목표.",
-        "impact": "시장 영향은 제한적.",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "42fcf2d5c4",
-      "title": "[신년인터뷰] ⑩ 우상호 강원지사 \"강원을 AI 데이터센터 특구로 육성\"",
-      "url": "https://www.yna.co.kr/view/AKR20261224157500062",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/27 07:10",
-      "published_iso": "2026-12-27T07:10:29+09:00",
-      "sort_key": 1798323029.0,
-      "excerpt": "(춘천=연합뉴스) 이재현 기자 = 우상호 강원특별자치도지사는 27일 &quot;역대 도지사들이 염원했던 대기업 유치가 실제 착공으로 이어지면서 강원 대전...",
-      "matched": [],
-      "analysis": {
-        "summary": "강원지사 신년 인터뷰 — 강원을 AI 데이터센터 특구로 키우겠다는 계획.",
-        "impact": "데이터센터 유치가 구체화되면 전력·건설 수요가 생기지만 지금은 시장 영향은 제한적.",
-        "affected": "데이터센터·전력 인프라"
-      }
-    },
-    {
-      "id": "2936d02b5c",
-      "title": "[신년인터뷰] ⑧ 조상호 세종시장 \"행정수도 완성 큰 진전…특별법 아쉬워\"",
-      "url": "https://www.yna.co.kr/view/AKR20261224111400063",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/27 07:10",
-      "published_iso": "2026-12-27T07:10:24+09:00",
-      "sort_key": 1798323024.0,
-      "excerpt": "(세종=연합뉴스) 양영석 기자 = 조상호 세종시장은 29일 &quot;국가 중추 시설의 세종시 이전이 발표되면서 행정수도 완성에 큰 진전을 보였다&quot;고 말...",
-      "matched": [],
-      "analysis": {
-        "summary": "세종시장 신년 인터뷰 — 국가 시설 이전으로 행정수도 완성에 진전.",
-        "impact": "시장 영향은 제한적.",
-        "affected": "세종 지역 부동산"
-      }
-    },
-    {
-      "id": "1f2dd8d5ee",
-      "title": "[신년인터뷰] ⑤ 박찬대 인천시장 \"인천 '제값 찾기' 본격 추진\"",
-      "url": "https://www.yna.co.kr/view/AKR20261216025100065",
-      "source": "연합뉴스 경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/27 07:10",
-      "published_iso": "2026-12-27T07:10:19+09:00",
-      "sort_key": 1798323019.0,
-      "excerpt": "(인천=연합뉴스) 신민재 기자 = 박찬대 인천시장은 27일 &quot;새해에는 민생·안정·도약에 중점을 두고 시민들이 체감할 수 있는 변화를 만들겠다&quot;고...",
-      "matched": [],
-      "analysis": {
-        "summary": "인천시장 신년 인터뷰 — 민생·안정·도약 중심 시정.",
-        "impact": "시장 영향은 제한적.",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "e08783241c",
-      "title": "헬스장 대신 병원으로…'마운자로 돌풍'에 흔들리는 다이어트 산업 [권용훈의 트렌드워치]",
-      "url": "https://www.hankyung.com/article/202612249815i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/27 06:00",
-      "published_iso": "2026-12-27T06:00:03+09:00",
-      "sort_key": 1798318803.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "비만약 마운자로가 인기를 끌며 헬스장 등 기존 다이어트 산업이 흔들린다는 기사.",
-        "impact": "비만약 수요 확대는 일라이릴리 같은 제약사에 우호적, 다이어트 식품·헬스장엔 부담.",
-        "affected": "제약(일라이릴리·노보노디스크), 다이어트 산업"
-      }
-    },
-    {
-      "id": "0c258764dd",
-      "title": "Boxing Day sales footfall down 11% year on year",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/27 03:08",
-      "published_iso": "2026-12-27T03:08:04+09:00",
-      "sort_key": 1798308484.0,
-      "excerpt": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-      "matched": [],
-      "analysis": {
-        "summary": "영국 박싱데이 쇼핑객 방문이 지난해보다 11% 줄었다는 집계.",
-        "impact": "영국 소비 심리 둔화 신호. 영국 유통주에 부담, 국내 영향은 제한적.",
-        "affected": "영국 유통업"
-      }
-    },
-    {
-      "id": "4bbc154aab",
-      "title": "밤 9시면 캐리어 끄는 한국인들이…中 동네 마트서 진풍경",
-      "url": "https://www.hankyung.com/article/202612251904i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 22:00",
-      "published_iso": "2026-12-26T22:00:01+09:00",
-      "sort_key": 1798290001.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "밤 9시면 한국인 여행객이 중국 동네 마트에 몰린다는 현지 풍경 기사.",
-        "impact": "중국 여행 수요 증가 정도로 시장 영향은 제한적.",
-        "affected": "여행·항공"
-      }
-    },
-    {
-      "id": "1a66303dc1",
-      "title": "명품 들여오던 백화점의 반전…이젠 K패션 들고 해외로 [류은혁의 유통기한]",
-      "url": "https://www.hankyung.com/article/202612241656i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 20:00",
-      "published_iso": "2026-12-26T20:00:02+09:00",
-      "sort_key": 1798282802.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "명품을 들여오던 백화점이 이제 K패션 브랜드를 들고 해외로 나간다는 기사.",
-        "impact": "시장 영향은 제한적.",
-        "affected": "백화점·패션"
-      }
-    },
-    {
-      "id": "19e42b3a6c",
-      "title": "Do We Really Need All Those Pickleball Courts?",
-      "url": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/26 19:01",
-      "published_iso": "2026-12-26T19:01:08+09:00",
-      "sort_key": 1798279268.0,
-      "excerpt": "A major franchiser of pickleball facilities has filed for bankruptcy. Clubs have closed and consolidated across the country. The shakeout comes after a breathless expansion that left some places flooded with courts.",
-      "matched": [],
-      "analysis": {
-        "summary": "미국 피클볼 시설 대형 가맹사업자가 파산하며 업계 정리가 시작됐다는 기사.",
-        "impact": "급성장한 유행 산업의 거품이 꺼지는 사례. 시장 영향은 제한적.",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "53810ddbff",
-      "title": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
-      "url": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/26 19:00",
-      "published_iso": "2026-12-26T19:00:09+09:00",
-      "sort_key": 1798279209.0,
-      "excerpt": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
-      "matched": [],
-      "analysis": {
-        "summary": "수동변속기 차를 고집하는 미국 아버지와 아들의 이야기.",
-        "impact": "시장 영향은 제한적.",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "c177107cb5",
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/26 18:50",
-      "published_iso": "2026-12-26T18:50:53+09:00",
-      "sort_key": 1798278653.0,
-      "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "matched": [],
-      "analysis": {
-        "summary": "원치 않는 크리스마스 선물을 되팔아 돈을 버는 요령.",
-        "impact": "시장 영향은 제한적.",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "ab39ea3cbd",
-      "title": "\"1인당 3만원, 룸은 필수\"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고사①]",
-      "url": "https://www.hankyung.com/article/202612236634g",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 18:49",
-      "published_iso": "2026-12-26T18:49:35+09:00",
-      "sort_key": 1798278575.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "AI 비서에게 회식 준비를 통째로 맡겨본 체험 기사.",
-        "impact": "시장 영향은 제한적.",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "881f002b2b",
-      "title": "술 가져오는 손님 '대환영'…진짜 노리는 건 따로 있었다 [권용훈의 트렌드워치]",
-      "url": "https://www.hankyung.com/article/202612262914i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 18:00",
-      "published_iso": "2026-12-26T18:00:03+09:00",
-      "sort_key": 1798275603.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "술을 가져오는 손님을 반기는 식당이 늘어난 이유를 다룬 트렌드 기사.",
-        "impact": "시장 영향은 제한적.",
-        "affected": "해당 없음"
-      }
-    },
-    {
-      "id": "4e2b72490a",
-      "title": "\"새벽시장 이제 안 가요\"…전국 식당 사장님들 몰렸다",
-      "url": "https://www.hankyung.com/article/202612241208i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 18:00",
-      "published_iso": "2026-12-26T18:00:03+09:00",
-      "sort_key": 1798275603.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "식당 사장님들이 새벽시장 대신 식자재 온라인 주문으로 몰린다는 기사.",
-        "impact": "식자재 유통 온라인화 흐름. 시장 영향은 제한적.",
-        "affected": "식자재 유통"
-      }
-    },
-    {
-      "id": "6797edacf0",
-      "title": "눈 뜨자마자 커튼만 걷으면 끝…예약 폭주한 '해돋이 명당'",
-      "url": "https://www.hankyung.com/article/202612240704g",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 16:00",
-      "published_iso": "2026-12-26T16:00:02+09:00",
-      "sort_key": 1798268402.0,
-      "excerpt": "",
-      "matched": [],
-      "analysis": {
-        "summary": "커튼만 걷으면 해돋이가 보이는 숙소 예약이 몰린다는 기사.",
-        "impact": "시장 영향은 제한적.",
-        "affected": "숙박·여행"
-      }
-    },
-    {
-      "id": "25da9cc9b8",
-      "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
-      "url": "https://www.hankyung.com/article/202612262983i",
-      "source": "한국경제",
-      "group": "국내 경제언론",
-      "lang": "ko",
-      "published_kst": "12/26 14:38",
-      "published_iso": "2026-12-26T14:38:01+09:00",
-      "sort_key": 1798263481.0,
-      "excerpt": "",
-      "matched": [
-        "NVDA"
-      ],
-      "analysis": {
-        "summary": "영화 '빅쇼트'의 실제 인물이 엔비디아 독주가 끝나고 다른 승자가 나올 것이라고 봤다는 기사.",
-        "impact": "유명 투자자의 견해일 뿐 새 사실은 아님. AI주 심리에 약간 영향 가능.",
-        "affected": "엔비디아 등 AI 반도체"
-      }
-    },
-    {
-      "id": "e1f2bdef4a",
-      "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
-      "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
-      "source": "NYT Business",
-      "group": "해외 경제언론",
-      "lang": "en",
-      "published_kst": "12/26 14:01",
-      "published_iso": "2026-12-26T14:01:09+09:00",
-      "sort_key": 1798261269.0,
-      "excerpt": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
-      "matched": [],
-      "analysis": {
-        "summary": "프랑스 시골 마을 술집이 20년간 2만 곳 가까이 문 닫았고, 한 마을이 다시 열려 한다는 기사.",
-        "impact": "시장 영향은 제한적.",
-        "affected": "해당 없음"
-      }
+   },
+   {
+    "id": "cf30492780",
+    "title": "밥은 110g, 고기는 120g…'한 끼만큼' 줄이는 식품업계",
+    "url": "https://www.hankyung.com/article/2026122734697",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 07:15",
+    "published_iso": "2026-12-27T07:15:40+09:00",
+    "sort_key": 1798323340.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "4070a5fe31",
+    "title": "킴 카다시안의 '스킴스' 온다…패션계, 새해 해외 브랜드 승부수",
+    "url": "https://www.yna.co.kr/view/AKR20261225062500030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 07:15",
+    "published_iso": "2026-12-27T07:15:00+09:00",
+    "sort_key": 1798323300.0,
+    "excerpt": "(서울=연합뉴스) 박예나 기자 = 킴 카다시안의 브랜드 &apos;스킴스&apos;가 국내에 정식 진출하고 폴란드·호주 등 다양한 국가의 브랜드 발굴이 추진되는 ...",
+    "matched": [],
+    "analysis": {
+     "summary": "킴 카다시안의 속옷 브랜드 '스킴스' 등 해외 브랜드가 내년 국내에 들어온다는 소식.",
+     "impact": "패션 유통사 간 브랜드 확보 경쟁. 시장 영향은 제한적.",
+     "affected": "패션·백화점"
     }
-  ],
-  "news_groups": {
-    "국내 경제언론": [
-      {
-        "id": "7f28a5ce5b",
-        "title": "인천경제청 올해 외국인투자 목표 달성 불발…\"산업용지 부족\"",
-        "url": "https://www.yna.co.kr/view/AKR20261224045100065",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/27 07:17",
-        "published_iso": "2026-12-27T07:17:00+09:00",
-        "sort_key": 1798323420.0,
-        "excerpt": "(인천=연합뉴스) 홍현기 기자 = 올해 인천경제자유구역의 외국인직접투자(FDI) 실적이 급감해 연간 목표치를 달성하지 못했다.",
-        "matched": []
-      },
-      {
-        "id": "4070a5fe31",
-        "title": "킴 카다시안의 '스킴스' 온다…패션계, 새해 해외 브랜드 승부수",
-        "url": "https://www.yna.co.kr/view/AKR20261225062500030",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/27 07:15",
-        "published_iso": "2026-12-27T07:15:00+09:00",
-        "sort_key": 1798323300.0,
-        "excerpt": "(서울=연합뉴스) 박예나 기자 = 킴 카다시안의 브랜드 &apos;스킴스&apos;가 국내에 정식 진출하고 폴란드·호주 등 다양한 국가의 브랜드 발굴이 추진되는 ...",
-        "matched": []
-      },
-      {
-        "id": "80c963bafb",
-        "title": "한은, 지방이전 대응 TF 가동…부총재 중심 입법 대응 총력",
-        "url": "https://www.yna.co.kr/view/AKR20261226044300002",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/27 07:13",
-        "published_iso": "2026-12-27T07:13:00+09:00",
-        "sort_key": 1798323180.0,
-        "excerpt": "(서울=연합뉴스) 채새롬 이도흔 기자 = 한국은행이 정부의 본점 지방 이전 추진에 대응하기 위해 부총재를 단장으로 하는 태스크포스(TF)를 구성...",
-        "matched": []
-      },
-      {
-        "id": "19b8511b32",
-        "title": "초단기로 바뀌는 편의점 트렌드…'메가히트' 아니면 '조기퇴장'",
-        "url": "https://www.yna.co.kr/view/AKR20261225024800030",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/27 07:11",
-        "published_iso": "2026-12-27T07:11:10+09:00",
-        "sort_key": 1798323070.0,
-        "excerpt": "(서울=연합뉴스) 정수연 기자 = 두바이쫀득쿠키(두쫀쿠)로 출발한 편의점 트렌드가 버터떡, 우베, 마늘종, 찹쌀떡, 머랭롤로 빠르게 바뀐 한 해...",
-        "matched": []
-      },
-      {
-        "id": "39b736eb93",
-        "title": "[신년인터뷰] ⑬ 이원택 전북지사 \"압축성장 기회 잡도록 전심전력 뛰겠다\"",
-        "url": "https://www.yna.co.kr/view/AKR20261224033600055",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/27 07:10",
-        "published_iso": "2026-12-27T07:10:34+09:00",
-        "sort_key": 1798323034.0,
-        "excerpt": "(전주=연합뉴스) 정경재 기자 = 이원택 전북특별자치도지사는 27일 &quot;내년 도정 목표는 압축성장을 통해 도민이 체감하는 변화를 만드는 것&quot;이라며...",
-        "matched": []
-      },
-      {
-        "id": "42fcf2d5c4",
-        "title": "[신년인터뷰] ⑩ 우상호 강원지사 \"강원을 AI 데이터센터 특구로 육성\"",
-        "url": "https://www.yna.co.kr/view/AKR20261224157500062",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/27 07:10",
-        "published_iso": "2026-12-27T07:10:29+09:00",
-        "sort_key": 1798323029.0,
-        "excerpt": "(춘천=연합뉴스) 이재현 기자 = 우상호 강원특별자치도지사는 27일 &quot;역대 도지사들이 염원했던 대기업 유치가 실제 착공으로 이어지면서 강원 대전...",
-        "matched": []
-      },
-      {
-        "id": "2936d02b5c",
-        "title": "[신년인터뷰] ⑧ 조상호 세종시장 \"행정수도 완성 큰 진전…특별법 아쉬워\"",
-        "url": "https://www.yna.co.kr/view/AKR20261224111400063",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/27 07:10",
-        "published_iso": "2026-12-27T07:10:24+09:00",
-        "sort_key": 1798323024.0,
-        "excerpt": "(세종=연합뉴스) 양영석 기자 = 조상호 세종시장은 29일 &quot;국가 중추 시설의 세종시 이전이 발표되면서 행정수도 완성에 큰 진전을 보였다&quot;고 말...",
-        "matched": []
-      },
-      {
-        "id": "1f2dd8d5ee",
-        "title": "[신년인터뷰] ⑤ 박찬대 인천시장 \"인천 '제값 찾기' 본격 추진\"",
-        "url": "https://www.yna.co.kr/view/AKR20261216025100065",
-        "source": "연합뉴스 경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/27 07:10",
-        "published_iso": "2026-12-27T07:10:19+09:00",
-        "sort_key": 1798323019.0,
-        "excerpt": "(인천=연합뉴스) 신민재 기자 = 박찬대 인천시장은 27일 &quot;새해에는 민생·안정·도약에 중점을 두고 시민들이 체감할 수 있는 변화를 만들겠다&quot;고...",
-        "matched": []
-      },
-      {
-        "id": "e08783241c",
-        "title": "헬스장 대신 병원으로…'마운자로 돌풍'에 흔들리는 다이어트 산업 [권용훈의 트렌드워치]",
-        "url": "https://www.hankyung.com/article/202612249815i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/27 06:00",
-        "published_iso": "2026-12-27T06:00:03+09:00",
-        "sort_key": 1798318803.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "4bbc154aab",
-        "title": "밤 9시면 캐리어 끄는 한국인들이…中 동네 마트서 진풍경",
-        "url": "https://www.hankyung.com/article/202612251904i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 22:00",
-        "published_iso": "2026-12-26T22:00:01+09:00",
-        "sort_key": 1798290001.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "1a66303dc1",
-        "title": "명품 들여오던 백화점의 반전…이젠 K패션 들고 해외로 [류은혁의 유통기한]",
-        "url": "https://www.hankyung.com/article/202612241656i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 20:00",
-        "published_iso": "2026-12-26T20:00:02+09:00",
-        "sort_key": 1798282802.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "ab39ea3cbd",
-        "title": "\"1인당 3만원, 룸은 필수\"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고사①]",
-        "url": "https://www.hankyung.com/article/202612236634g",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 18:49",
-        "published_iso": "2026-12-26T18:49:35+09:00",
-        "sort_key": 1798278575.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "881f002b2b",
-        "title": "술 가져오는 손님 '대환영'…진짜 노리는 건 따로 있었다 [권용훈의 트렌드워치]",
-        "url": "https://www.hankyung.com/article/202612262914i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 18:00",
-        "published_iso": "2026-12-26T18:00:03+09:00",
-        "sort_key": 1798275603.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "4e2b72490a",
-        "title": "\"새벽시장 이제 안 가요\"…전국 식당 사장님들 몰렸다",
-        "url": "https://www.hankyung.com/article/202612241208i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 18:00",
-        "published_iso": "2026-12-26T18:00:03+09:00",
-        "sort_key": 1798275603.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "6797edacf0",
-        "title": "눈 뜨자마자 커튼만 걷으면 끝…예약 폭주한 '해돋이 명당'",
-        "url": "https://www.hankyung.com/article/202612240704g",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 16:00",
-        "published_iso": "2026-12-26T16:00:02+09:00",
-        "sort_key": 1798268402.0,
-        "excerpt": "",
-        "matched": []
-      },
-      {
-        "id": "25da9cc9b8",
-        "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
-        "url": "https://www.hankyung.com/article/202612262983i",
-        "source": "한국경제",
-        "group": "국내 경제언론",
-        "lang": "ko",
-        "published_kst": "12/26 14:38",
-        "published_iso": "2026-12-26T14:38:01+09:00",
-        "sort_key": 1798263481.0,
-        "excerpt": "",
-        "matched": [
-          "NVDA"
-        ]
-      }
+   },
+   {
+    "id": "80c963bafb",
+    "title": "한은, 지방이전 대응 TF 가동…부총재 중심 입법 대응 총력",
+    "url": "https://www.yna.co.kr/view/AKR20261226044300002",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 07:13",
+    "published_iso": "2026-12-27T07:13:00+09:00",
+    "sort_key": 1798323180.0,
+    "excerpt": "(서울=연합뉴스) 채새롬 이도흔 기자 = 한국은행이 정부의 본점 지방 이전 추진에 대응하기 위해 부총재를 단장으로 하는 태스크포스(TF)를 구성...",
+    "matched": [],
+    "analysis": {
+     "summary": "한국은행이 정부의 본점 지방 이전 추진에 맞서 부총재 중심 대응팀을 꾸렸다는 소식.",
+     "impact": "통화정책 자체와는 무관해 시장 영향은 제한적.",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "19b8511b32",
+    "title": "초단기로 바뀌는 편의점 트렌드…'메가히트' 아니면 '조기퇴장'",
+    "url": "https://www.yna.co.kr/view/AKR20261225024800030",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 07:11",
+    "published_iso": "2026-12-27T07:11:10+09:00",
+    "sort_key": 1798323070.0,
+    "excerpt": "(서울=연합뉴스) 정수연 기자 = 두바이쫀득쿠키(두쫀쿠)로 출발한 편의점 트렌드가 버터떡, 우베, 마늘종, 찹쌀떡, 머랭롤로 빠르게 바뀐 한 해...",
+    "matched": [],
+    "analysis": {
+     "summary": "편의점 인기 상품이 몇 달 만에 바뀌는 초단기 유행이 됐다는 정리.",
+     "impact": "시장 영향은 제한적.",
+     "affected": "편의점(BGF리테일·GS리테일)"
+    }
+   },
+   {
+    "id": "39b736eb93",
+    "title": "[신년인터뷰] ⑬ 이원택 전북지사 \"압축성장 기회 잡도록 전심전력 뛰겠다\"",
+    "url": "https://www.yna.co.kr/view/AKR20261224033600055",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 07:10",
+    "published_iso": "2026-12-27T07:10:34+09:00",
+    "sort_key": 1798323034.0,
+    "excerpt": "(전주=연합뉴스) 정경재 기자 = 이원택 전북특별자치도지사는 27일 &quot;내년 도정 목표는 압축성장을 통해 도민이 체감하는 변화를 만드는 것&quot;이라며...",
+    "matched": [],
+    "analysis": {
+     "summary": "전북지사 신년 인터뷰 — 압축성장 목표.",
+     "impact": "시장 영향은 제한적.",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "42fcf2d5c4",
+    "title": "[신년인터뷰] ⑩ 우상호 강원지사 \"강원을 AI 데이터센터 특구로 육성\"",
+    "url": "https://www.yna.co.kr/view/AKR20261224157500062",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 07:10",
+    "published_iso": "2026-12-27T07:10:29+09:00",
+    "sort_key": 1798323029.0,
+    "excerpt": "(춘천=연합뉴스) 이재현 기자 = 우상호 강원특별자치도지사는 27일 &quot;역대 도지사들이 염원했던 대기업 유치가 실제 착공으로 이어지면서 강원 대전...",
+    "matched": [],
+    "analysis": {
+     "summary": "강원지사 신년 인터뷰 — 강원을 AI 데이터센터 특구로 키우겠다는 계획.",
+     "impact": "데이터센터 유치가 구체화되면 전력·건설 수요가 생기지만 지금은 시장 영향은 제한적.",
+     "affected": "데이터센터·전력 인프라"
+    }
+   },
+   {
+    "id": "2936d02b5c",
+    "title": "[신년인터뷰] ⑧ 조상호 세종시장 \"행정수도 완성 큰 진전…특별법 아쉬워\"",
+    "url": "https://www.yna.co.kr/view/AKR20261224111400063",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 07:10",
+    "published_iso": "2026-12-27T07:10:24+09:00",
+    "sort_key": 1798323024.0,
+    "excerpt": "(세종=연합뉴스) 양영석 기자 = 조상호 세종시장은 29일 &quot;국가 중추 시설의 세종시 이전이 발표되면서 행정수도 완성에 큰 진전을 보였다&quot;고 말...",
+    "matched": [],
+    "analysis": {
+     "summary": "세종시장 신년 인터뷰 — 국가 시설 이전으로 행정수도 완성에 진전.",
+     "impact": "시장 영향은 제한적.",
+     "affected": "세종 지역 부동산"
+    }
+   },
+   {
+    "id": "1f2dd8d5ee",
+    "title": "[신년인터뷰] ⑤ 박찬대 인천시장 \"인천 '제값 찾기' 본격 추진\"",
+    "url": "https://www.yna.co.kr/view/AKR20261216025100065",
+    "source": "연합뉴스 경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 07:10",
+    "published_iso": "2026-12-27T07:10:19+09:00",
+    "sort_key": 1798323019.0,
+    "excerpt": "(인천=연합뉴스) 신민재 기자 = 박찬대 인천시장은 27일 &quot;새해에는 민생·안정·도약에 중점을 두고 시민들이 체감할 수 있는 변화를 만들겠다&quot;고...",
+    "matched": [],
+    "analysis": {
+     "summary": "인천시장 신년 인터뷰 — 민생·안정·도약 중심 시정.",
+     "impact": "시장 영향은 제한적.",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "43fccec3bc",
+    "title": "직원 3명 무단결근에 문 닫은 사장님…\"5000만원 물어내\" [사장님 고충백서]",
+    "url": "https://www.hankyung.com/article/202612238402i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 07:00",
+    "published_iso": "2026-12-27T07:00:03+09:00",
+    "sort_key": 1798322403.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "0f7d7a4e2c",
+    "title": "똑같이 5000만원 넣었는데…만기일에 퇴직금 계좌 보고 '깜짝' [김연지의 연금빌드업]",
+    "url": "https://www.hankyung.com/article/2026122411176",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 07:00",
+    "published_iso": "2026-12-27T07:00:02+09:00",
+    "sort_key": 1798322402.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "b810254a39",
+    "title": "데이트통장 같이 썼는데 공제 혜택은 한 쪽만?…금액 크면 공동 명의가 해법",
+    "url": "https://www.hankyung.com/article/202612241456i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 07:00",
+    "published_iso": "2026-12-27T07:00:01+09:00",
+    "sort_key": 1798322401.0,
+    "excerpt": "",
+    "matched": []
+   },
+   {
+    "id": "e08783241c",
+    "title": "헬스장 대신 병원으로…'마운자로 돌풍'에 흔들리는 다이어트 산업 [권용훈의 트렌드워치]",
+    "url": "https://www.hankyung.com/article/202612249815i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/27 06:00",
+    "published_iso": "2026-12-27T06:00:03+09:00",
+    "sort_key": 1798318803.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "비만약 마운자로가 인기를 끌며 헬스장 등 기존 다이어트 산업이 흔들린다는 기사.",
+     "impact": "비만약 수요 확대는 일라이릴리 같은 제약사에 우호적, 다이어트 식품·헬스장엔 부담.",
+     "affected": "제약(일라이릴리·노보노디스크), 다이어트 산업"
+    }
+   },
+   {
+    "id": "4bbc154aab",
+    "title": "밤 9시면 캐리어 끄는 한국인들이…中 동네 마트서 진풍경",
+    "url": "https://www.hankyung.com/article/202612251904i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 22:00",
+    "published_iso": "2026-12-26T22:00:01+09:00",
+    "sort_key": 1798290001.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "밤 9시면 한국인 여행객이 중국 동네 마트에 몰린다는 현지 풍경 기사.",
+     "impact": "중국 여행 수요 증가 정도로 시장 영향은 제한적.",
+     "affected": "여행·항공"
+    }
+   },
+   {
+    "id": "1a66303dc1",
+    "title": "명품 들여오던 백화점의 반전…이젠 K패션 들고 해외로 [류은혁의 유통기한]",
+    "url": "https://www.hankyung.com/article/202612241656i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 20:00",
+    "published_iso": "2026-12-26T20:00:02+09:00",
+    "sort_key": 1798282802.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "명품을 들여오던 백화점이 이제 K패션 브랜드를 들고 해외로 나간다는 기사.",
+     "impact": "시장 영향은 제한적.",
+     "affected": "백화점·패션"
+    }
+   },
+   {
+    "id": "ab39ea3cbd",
+    "title": "\"1인당 3만원, 룸은 필수\"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고사①]",
+    "url": "https://www.hankyung.com/article/202612236634g",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 18:49",
+    "published_iso": "2026-12-26T18:49:35+09:00",
+    "sort_key": 1798278575.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "AI 비서에게 회식 준비를 통째로 맡겨본 체험 기사.",
+     "impact": "시장 영향은 제한적.",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "881f002b2b",
+    "title": "술 가져오는 손님 '대환영'…진짜 노리는 건 따로 있었다 [권용훈의 트렌드워치]",
+    "url": "https://www.hankyung.com/article/202612262914i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 18:00",
+    "published_iso": "2026-12-26T18:00:03+09:00",
+    "sort_key": 1798275603.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "술을 가져오는 손님을 반기는 식당이 늘어난 이유를 다룬 트렌드 기사.",
+     "impact": "시장 영향은 제한적.",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "4e2b72490a",
+    "title": "\"새벽시장 이제 안 가요\"…전국 식당 사장님들 몰렸다",
+    "url": "https://www.hankyung.com/article/202612241208i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 18:00",
+    "published_iso": "2026-12-26T18:00:03+09:00",
+    "sort_key": 1798275603.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "식당 사장님들이 새벽시장 대신 식자재 온라인 주문으로 몰린다는 기사.",
+     "impact": "식자재 유통 온라인화 흐름. 시장 영향은 제한적.",
+     "affected": "식자재 유통"
+    }
+   },
+   {
+    "id": "6797edacf0",
+    "title": "눈 뜨자마자 커튼만 걷으면 끝…예약 폭주한 '해돋이 명당'",
+    "url": "https://www.hankyung.com/article/202612240704g",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 16:00",
+    "published_iso": "2026-12-26T16:00:02+09:00",
+    "sort_key": 1798268402.0,
+    "excerpt": "",
+    "matched": [],
+    "analysis": {
+     "summary": "커튼만 걷으면 해돋이가 보이는 숙소 예약이 몰린다는 기사.",
+     "impact": "시장 영향은 제한적.",
+     "affected": "숙박·여행"
+    }
+   },
+   {
+    "id": "25da9cc9b8",
+    "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
+    "url": "https://www.hankyung.com/article/202612262983i",
+    "source": "한국경제",
+    "group": "국내 경제언론",
+    "lang": "ko",
+    "published_kst": "12/26 14:38",
+    "published_iso": "2026-12-26T14:38:01+09:00",
+    "sort_key": 1798263481.0,
+    "excerpt": "",
+    "matched": [
+     "NVDA"
     ],
-    "해외 경제언론": [
-      {
-        "id": "0c258764dd",
-        "title": "Boxing Day sales footfall down 11% year on year",
-        "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/27 03:08",
-        "published_iso": "2026-12-27T03:08:04+09:00",
-        "sort_key": 1798308484.0,
-        "excerpt": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-        "matched": []
-      },
-      {
-        "id": "19e42b3a6c",
-        "title": "Do We Really Need All Those Pickleball Courts?",
-        "url": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/26 19:01",
-        "published_iso": "2026-12-26T19:01:08+09:00",
-        "sort_key": 1798279268.0,
-        "excerpt": "A major franchiser of pickleball facilities has filed for bankruptcy. Clubs have closed and consolidated across the country. The shakeout comes after a breathless expansion that left some places flooded with courts.",
-        "matched": []
-      },
-      {
-        "id": "53810ddbff",
-        "title": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
-        "url": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/26 19:00",
-        "published_iso": "2026-12-26T19:00:09+09:00",
-        "sort_key": 1798279209.0,
-        "excerpt": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
-        "matched": []
-      },
-      {
-        "id": "c177107cb5",
-        "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-        "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/26 18:50",
-        "published_iso": "2026-12-26T18:50:53+09:00",
-        "sort_key": 1798278653.0,
-        "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-        "matched": []
-      },
-      {
-        "id": "e1f2bdef4a",
-        "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
-        "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
-        "source": "NYT Business",
-        "group": "해외 경제언론",
-        "lang": "en",
-        "published_kst": "12/26 14:01",
-        "published_iso": "2026-12-26T14:01:09+09:00",
-        "sort_key": 1798261269.0,
-        "excerpt": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
-        "matched": []
-      }
-    ]
-  },
-  "counts": {
-    "indices_ok": 8,
-    "indices_total": 8,
-    "stocks_ok": 9,
-    "stocks_total": 9,
-    "news": 21,
-    "news_new": 21
-  },
-  "errors": [
-    {
-      "stage": "news",
-      "target": "금융위원회 보도자료",
-      "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+    "analysis": {
+     "summary": "영화 '빅쇼트'의 실제 인물이 엔비디아 독주가 끝나고 다른 승자가 나올 것이라고 봤다는 기사.",
+     "impact": "유명 투자자의 견해일 뿐 새 사실은 아님. AI주 심리에 약간 영향 가능.",
+     "affected": "엔비디아 등 AI 반도체"
     }
+   }
+  ],
+  "해외 경제언론": [
+   {
+    "id": "36dde66eed",
+    "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+    "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/27 09:43",
+    "published_iso": "2026-12-27T09:43:01+09:00",
+    "sort_key": 1798332181.0,
+    "excerpt": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
+    "matched": []
+   },
+   {
+    "id": "0c258764dd",
+    "title": "Boxing Day sales footfall down 11% year on year",
+    "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/27 03:08",
+    "published_iso": "2026-12-27T03:08:04+09:00",
+    "sort_key": 1798308484.0,
+    "excerpt": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+    "matched": [],
+    "analysis": {
+     "summary": "영국 박싱데이 쇼핑객 방문이 지난해보다 11% 줄었다는 집계.",
+     "impact": "영국 소비 심리 둔화 신호. 영국 유통주에 부담, 국내 영향은 제한적.",
+     "affected": "영국 유통업"
+    }
+   },
+   {
+    "id": "19e42b3a6c",
+    "title": "Do We Really Need All Those Pickleball Courts?",
+    "url": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/26 19:01",
+    "published_iso": "2026-12-26T19:01:08+09:00",
+    "sort_key": 1798279268.0,
+    "excerpt": "A major franchiser of pickleball facilities has filed for bankruptcy. Clubs have closed and consolidated across the country. The shakeout comes after a breathless expansion that left some places flooded with courts.",
+    "matched": [],
+    "analysis": {
+     "summary": "미국 피클볼 시설 대형 가맹사업자가 파산하며 업계 정리가 시작됐다는 기사.",
+     "impact": "급성장한 유행 산업의 거품이 꺼지는 사례. 시장 영향은 제한적.",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "53810ddbff",
+    "title": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
+    "url": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/26 19:00",
+    "published_iso": "2026-12-26T19:00:09+09:00",
+    "sort_key": 1798279209.0,
+    "excerpt": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
+    "matched": [],
+    "analysis": {
+     "summary": "수동변속기 차를 고집하는 미국 아버지와 아들의 이야기.",
+     "impact": "시장 영향은 제한적.",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "c177107cb5",
+    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/26 18:50",
+    "published_iso": "2026-12-26T18:50:53+09:00",
+    "sort_key": 1798278653.0,
+    "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+    "matched": [],
+    "analysis": {
+     "summary": "원치 않는 크리스마스 선물을 되팔아 돈을 버는 요령.",
+     "impact": "시장 영향은 제한적.",
+     "affected": "해당 없음"
+    }
+   },
+   {
+    "id": "e1f2bdef4a",
+    "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
+    "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
+    "source": "NYT Business",
+    "group": "해외 경제언론",
+    "lang": "en",
+    "published_kst": "12/26 14:01",
+    "published_iso": "2026-12-26T14:01:09+09:00",
+    "sort_key": 1798261269.0,
+    "excerpt": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
+    "matched": [],
+    "analysis": {
+     "summary": "프랑스 시골 마을 술집이 20년간 2만 곳 가까이 문 닫았고, 한 마을이 다시 열려 한다는 기사.",
+     "impact": "시장 영향은 제한적.",
+     "affected": "해당 없음"
+    }
+   }
   ]
+ },
+ "counts": {
+  "indices_ok": 8,
+  "indices_total": 8,
+  "stocks_ok": 9,
+  "stocks_total": 9,
+  "news": 36,
+  "news_new": 15
+ },
+ "errors": [
+  {
+   "stage": "news",
+   "target": "금융위원회 보도자료",
+   "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+  }
+ ]
 }
