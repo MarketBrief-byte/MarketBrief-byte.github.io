@@ -1,1574 +1,1803 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31 07:25",
- "weekday": "목",
- "site": {
-  "title": "오늘의 경제 한 장",
-  "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
-  "author": "asqwkl3215",
-  "timezone_label": "KST",
-  "base_url": "https://marketbrief-byte.github.io"
- },
- "indices": [
-  {
-   "name": "코스피",
-   "symbol": "^KS11",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 5177.8,
-   "prev_close": 5173.41,
-   "change": 4.39,
-   "change_pct": 0.08,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1798628740,
-   "asof_date": null
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31 07:25",
+  "weekday": "목",
+  "site": {
+    "title": "오늘의 경제 한 장",
+    "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
+    "author": "asqwkl3215",
+    "timezone_label": "KST",
+    "base_url": "https://marketbrief-byte.github.io"
   },
-  {
-   "name": "코스닥",
-   "symbol": "^KQ11",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 779.11,
-   "prev_close": 744.27,
-   "change": 34.84,
-   "change_pct": 4.68,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1798628740,
-   "asof_date": null
-  },
-  {
-   "name": "S&P 500",
-   "symbol": "^GSPC",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 7331.44,
-   "prev_close": 7318.07,
-   "change": 13.37,
-   "change_pct": 0.18,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798666317,
-   "asof_date": null
-  },
-  {
-   "name": "나스닥",
-   "symbol": "^IXIC",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 24729.818,
-   "prev_close": 24745.98,
-   "change": -16.162,
-   "change_pct": -0.07,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798668959,
-   "asof_date": null
-  },
-  {
-   "name": "원/달러",
-   "symbol": "KRW=X",
-   "unit": "원",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 1335.1,
-   "prev_close": 1336.25,
-   "change": -1.15,
-   "change_pct": -0.09,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1798669541,
-   "asof_date": null
-  },
-  {
-   "name": "미 10년 국채",
-   "symbol": "^TNX",
-   "unit": "%",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 5.056,
-   "prev_close": 5.028,
-   "change": 0.028,
-   "change_pct": 0.56,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798660794,
-   "asof_date": null
-  },
-  {
-   "name": "WTI 유가",
-   "symbol": "CL=F",
-   "unit": "$",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 77.43,
-   "prev_close": 81.29,
-   "change": -3.86,
-   "change_pct": -4.75,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798667998,
-   "asof_date": null
-  },
-  {
-   "name": "금",
-   "symbol": "GC=F",
-   "unit": "$",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 3537.0,
-   "prev_close": 3618.6,
-   "change": -81.6,
-   "change_pct": -2.26,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798667999,
-   "asof_date": null
-  }
- ],
- "watchlist": [
-  {
-   "name": "삼성전자",
-   "symbol": "005930.KS",
-   "unit": "",
-   "keywords": [
-    "삼성전자",
-    "Samsung Electronics",
-    "삼성 반도체"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 176100.0,
-   "prev_close": 178900.0,
-   "change": -2800.0,
-   "change_pct": -1.57,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1798612215,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "SK하이닉스",
-   "symbol": "000660.KS",
-   "unit": "",
-   "keywords": [
-    "SK하이닉스",
-    "SK Hynix",
-    "하이닉스",
-    "HBM"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 1124000.0,
-   "prev_close": 1182000.0,
-   "change": -58000.0,
-   "change_pct": -4.91,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1798612211,
-   "asof_date": null,
-   "news": [
+  "indices": [
     {
-     "id": "f55e285dda",
-     "title": "SK하이닉스, ASML서 9.3조 DUV 장비 산다",
-     "url": "https://www.hankyung.com/article/2026123021061",
-     "source": "한국경제",
-     "published_kst": "12/30 19:26"
-    }
-   ]
-  },
-  {
-   "name": "현대차",
-   "symbol": "005380.KS",
-   "unit": "",
-   "keywords": [
-    "현대차",
-    "현대자동차",
-    "Hyundai Motor"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 317500.0,
-   "prev_close": 316000.0,
-   "change": 1500.0,
-   "change_pct": 0.47,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1798612227,
-   "asof_date": null,
-   "news": [
-    {
-     "id": "269dc97dab",
-     "title": "[신년인터뷰] 김재준 군산시장 \"현대차 투자, 시민 체감 성과로 연결\"",
-     "url": "https://www.yna.co.kr/view/AKR20261228043300055",
-     "source": "연합뉴스 경제",
-     "published_kst": "12/31 07:10"
-    }
-   ]
-  },
-  {
-   "name": "LG에너지솔루션",
-   "symbol": "373220.KS",
-   "unit": "",
-   "keywords": [
-    "LG에너지솔루션",
-    "LG Energy Solution",
-    "이차전지",
-    "배터리"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 367000.0,
-   "prev_close": 350500.0,
-   "change": 16500.0,
-   "change_pct": 4.71,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1798612219,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "NAVER",
-   "symbol": "035420.KS",
-   "unit": "",
-   "keywords": [
-    "네이버",
-    "NAVER"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 155100.0,
-   "prev_close": 155800.0,
-   "change": -700.0,
-   "change_pct": -0.45,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1798612220,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "엔비디아",
-   "symbol": "NVDA",
-   "unit": "",
-   "keywords": [
-    "엔비디아",
-    "Nvidia",
-    "NVDA"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 136.67,
-   "prev_close": 134.93,
-   "change": 1.74,
-   "change_pct": 1.29,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798664400,
-   "asof_date": null,
-   "news": [
-    {
-     "id": "41a969a262",
-     "title": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만]",
-     "url": "https://www.hankyung.com/article/202612312332i",
-     "source": "한국경제",
-     "published_kst": "12/31 00:37"
+      "name": "코스피",
+      "symbol": "^KS11",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 5177.8,
+      "prev_close": 5173.41,
+      "change": 4.39,
+      "change_pct": 0.08,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1798628740,
+      "asof_date": null
     },
     {
-     "id": "db6db17a20",
-     "title": "엔비디아 최대 고객이 최대 적으로…구글 내년 AI칩 생산량 엔비디아 맞먹어",
-     "url": "https://www.hankyung.com/article/202612302195i",
-     "source": "한국경제",
-     "published_kst": "12/30 22:30"
+      "name": "코스닥",
+      "symbol": "^KQ11",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 779.11,
+      "prev_close": 744.27,
+      "change": 34.84,
+      "change_pct": 4.68,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1798628740,
+      "asof_date": null
     },
     {
-     "id": "61fc140fe3",
-     "title": "엔비디아 잡으려 칩값까지 빌려준다…브로드컴의 21조원 승부",
-     "url": "https://www.hankyung.com/article/202612302147i",
-     "source": "한국경제",
-     "published_kst": "12/30 20:21"
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 7331.44,
+      "prev_close": 7318.07,
+      "change": 13.37,
+      "change_pct": 0.18,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798666317,
+      "asof_date": null
     },
     {
-     "id": "77d0ec7832",
-     "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-     "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-     "source": "NYT Business",
-     "published_kst": "12/30 19:18"
+      "name": "나스닥",
+      "symbol": "^IXIC",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 24729.818,
+      "prev_close": 24745.98,
+      "change": -16.162,
+      "change_pct": -0.07,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798668959,
+      "asof_date": null
+    },
+    {
+      "name": "원/달러",
+      "symbol": "KRW=X",
+      "unit": "원",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 1335.1,
+      "prev_close": 1336.25,
+      "change": -1.15,
+      "change_pct": -0.09,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1798669541,
+      "asof_date": null
+    },
+    {
+      "name": "미 10년 국채",
+      "symbol": "^TNX",
+      "unit": "%",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 5.056,
+      "prev_close": 5.028,
+      "change": 0.028,
+      "change_pct": 0.56,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798660794,
+      "asof_date": null
+    },
+    {
+      "name": "WTI 유가",
+      "symbol": "CL=F",
+      "unit": "$",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 77.43,
+      "prev_close": 81.29,
+      "change": -3.86,
+      "change_pct": -4.75,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798667998,
+      "asof_date": null
+    },
+    {
+      "name": "금",
+      "symbol": "GC=F",
+      "unit": "$",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 3537.0,
+      "prev_close": 3618.6,
+      "change": -81.6,
+      "change_pct": -2.26,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798667999,
+      "asof_date": null
     }
-   ]
-  },
-  {
-   "name": "애플",
-   "symbol": "AAPL",
-   "unit": "",
-   "keywords": [
-    "애플",
-    "Apple",
-    "AAPL"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 339.98,
-   "prev_close": 341.54,
-   "change": -1.56,
-   "change_pct": -0.46,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798664401,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "테슬라",
-   "symbol": "TSLA",
-   "unit": "",
-   "keywords": [
-    "테슬라",
-    "Tesla",
-    "TSLA"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 387.54,
-   "prev_close": 392.16,
-   "change": -4.62,
-   "change_pct": -1.18,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798664400,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "마이크로소프트",
-   "symbol": "MSFT",
-   "unit": "",
-   "keywords": [
-    "마이크로소프트",
-    "Microsoft",
-    "MSFT"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 462.17,
-   "prev_close": 458.91,
-   "change": 3.26,
-   "change_pct": 0.71,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798664401,
-   "asof_date": null,
-   "news": []
-  }
- ],
- "news": [
-  {
-   "id": "09db670744",
-   "title": "[신년인터뷰] 이순걸 울산 울주군수 \"민생경제 회복·인구감소 대응\"",
-   "url": "https://www.yna.co.kr/view/AKR20261230117600057",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/31 07:10",
-   "published_iso": "2026-12-31T07:10:14+09:00",
-   "sort_key": 1798668614.0,
-   "excerpt": "(울산=연합뉴스) 장영은 기자 = &quot;2027년은 민선 8기부터 다져온 기반 위에서 군민께 드린 약속을 하나씩 실현해, 일상에서 울주 변화를 직접...",
-   "matched": []
-  },
-  {
-   "id": "de3b9b0bb7",
-   "title": "[신년인터뷰] 이학수 정읍시장 \"민생지원금 지급·천원주택 검토\"",
-   "url": "https://www.yna.co.kr/view/AKR20261228024300055",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/31 07:10",
-   "published_iso": "2026-12-31T07:10:12+09:00",
-   "sort_key": 1798668612.0,
-   "excerpt": "(정읍=연합뉴스) 김동철 기자 = 이학수 전북 정읍시장은 &quot;민생경제 회복을 최우선에 두고 민선 8기부터 다져온 성장 기반이 시민 소득과 일자리로...",
-   "matched": []
-  },
-  {
-   "id": "269dc97dab",
-   "title": "[신년인터뷰] 김재준 군산시장 \"현대차 투자, 시민 체감 성과로 연결\"",
-   "url": "https://www.yna.co.kr/view/AKR20261228043300055",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/31 07:10",
-   "published_iso": "2026-12-31T07:10:04+09:00",
-   "sort_key": 1798668604.0,
-   "excerpt": "(군산=연합뉴스) 김진방 기자 = 김재준 전북 군산시장은 2027년에 현대차그룹의 새만금 투자를 시민이 체감하는 성과로 연결하고 새만금항 신항 ...",
-   "matched": [
-    "005380.KS"
-   ]
-  },
-  {
-   "id": "4e6d55545e",
-   "title": "[신년인터뷰] 조지훈 전주시장 \"기업성장·일자리·청년정착 새 모델 만들 것\"",
-   "url": "https://www.yna.co.kr/view/AKR20261228023700055",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/31 07:10",
-   "published_iso": "2026-12-31T07:10:02+09:00",
-   "sort_key": 1798668602.0,
-   "excerpt": "(전주=연합뉴스) 김동철 기자 = 조지훈 전북 전주시장은 31일 &quot;시정의 기본을 바로 세우고 미래 성장의 토대를 마련한 만큼 이제는 시민이 체감...",
-   "matched": []
-  },
-  {
-   "id": "1c4c1cf616",
-   "title": "[2027 증시 전망] ④ 토큰증권 시행·코스닥 체질개선…뭐가 바뀌나(끝)",
-   "url": "https://www.yna.co.kr/view/AKR20261229182500008",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/31 07:02",
-   "published_iso": "2026-12-31T07:02:08+09:00",
-   "sort_key": 1798668128.0,
-   "excerpt": "(서울=연합뉴스) 김유아 기자 = 내년 국내 자본시장은 새로운 시장 개척과 기존 시장 전반의 구조 개편이 본격화하는 전환점을 맞을 전망이다.",
-   "matched": []
-  },
-  {
-   "id": "6ef62aa540",
-   "title": "[2027 증시 전망] ③ 삼전닉스 합산 영업익 1천조 기대…주가 전망은 극과극",
-   "url": "https://www.yna.co.kr/view/AKR20261230032800008",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/31 07:02",
-   "published_iso": "2026-12-31T07:02:07+09:00",
-   "sort_key": 1798668127.0,
-   "excerpt": "(서울=연합뉴스) 곽윤아 기자 = 삼성전자[005930]와 SK하이닉스[000660]는 내년에도 역대급 실적을 거두며 합산 영업이익이 사상 처음...",
-   "matched": []
-  },
-  {
-   "id": "a035b38f3d",
-   "title": "[2027 증시 전망] ② \"내년 AI성장 유효…수익성·금리·외인 수급이 관건\"",
-   "url": "https://www.yna.co.kr/view/AKR20261229154500008",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/31 07:02",
-   "published_iso": "2026-12-31T07:02:04+09:00",
-   "sort_key": 1798668124.0,
-   "excerpt": "(서울=연합뉴스) 고은지 이지헌 조현영 기자 = 올 한해 유례없는 상승과 급락을 동시에 겪은 국내 증시가 내년에 다시 오를 수 있을지에 관심이 ...",
-   "matched": []
-  },
-  {
-   "id": "05769589ba",
-   "title": "[우분투칼럼] 아프리카 알고보면(22) K팝 듣던 튀니지 소녀, 아이돌이 되다",
-   "url": "https://www.yna.co.kr/view/AKR20261229046800898",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/31 07:00",
-   "published_iso": "2026-12-31T07:00:05+09:00",
-   "sort_key": 1798668005.0,
-   "excerpt": "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 &apos;우분투 칼럼&apos;을 게재합니다. 우분투 칼럼에는 인류...",
-   "matched": []
-  },
-  {
-   "id": "3c9d7fa685",
-   "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
-   "url": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/31 06:59",
-   "published_iso": "2026-12-31T06:59:11+09:00",
-   "sort_key": 1798667951.0,
-   "excerpt": "A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.",
-   "matched": []
-  },
-  {
-   "id": "995c819334",
-   "title": "[단독] 홈플러스, 법정관리 직후 '입점업체 보증금' 받아…업주 \"정상영업 방침 믿었는데\" 피눈물",
-   "url": "https://www.hankyung.com/article/202612301596g",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/31 06:30",
-   "published_iso": "2026-12-31T06:30:02+09:00",
-   "sort_key": 1798666202.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "29c47f6db2",
-   "title": "소상공인 등에 대한 국유재산·공유재산 임대료 부담 완화 기간 1년 연장",
-   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080423",
-   "source": "재정경제부 보도자료",
-   "group": "국내 정책당국",
-   "lang": "ko",
-   "published_kst": "12/31 06:12",
-   "published_iso": "2026-12-31T06:12:45+09:00",
-   "sort_key": 1798665165.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "b379695001",
-   "title": "[단독] \"옷 입어도 안돼\"…21년 된 규제에 막힌 '사우나 열풍'",
-   "url": "https://www.hankyung.com/article/202612302081i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/31 06:00",
-   "published_iso": "2026-12-31T06:00:02+09:00",
-   "sort_key": 1798664402.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "e4397794fa",
-   "title": "노인만 3억2000만명인데…하루 5곳씩 문 닫는 中 요양원 [차이나 워치]",
-   "url": "https://www.hankyung.com/article/202612301540i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/31 05:08",
-   "published_iso": "2026-12-31T05:08:01+09:00",
-   "sort_key": 1798661281.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "7ee1b0e5ac",
-   "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
-   "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/31 04:49",
-   "published_iso": "2026-12-31T04:49:34+09:00",
-   "sort_key": 1798660174.0,
-   "excerpt": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.",
-   "matched": []
-  },
-  {
-   "id": "ba768e69fb",
-   "title": "Prediction market traders are split on rate outlook for 2027",
-   "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-   "source": "CNBC Finance",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/31 04:47",
-   "published_iso": "2026-12-31T04:47:49+09:00",
-   "sort_key": 1798660069.0,
-   "excerpt": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
-   "matched": []
-  },
-  {
-   "id": "31e5409405",
-   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "source": "CNBC Finance",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/31 04:43",
-   "published_iso": "2026-12-31T04:43:41+09:00",
-   "sort_key": 1798659821.0,
-   "excerpt": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-   "matched": []
-  },
-  {
-   "id": "8655541140",
-   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-   "source": "연준(Fed) 보도자료",
-   "group": "중앙은행·국제기구",
-   "lang": "en",
-   "published_kst": "12/31 04:00",
-   "published_iso": "2026-12-31T04:00:00+09:00",
-   "sort_key": 1798657200.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "e8489d1ec8",
-   "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/31 03:35",
-   "published_iso": "2026-12-31T03:35:08+09:00",
-   "sort_key": 1798655708.0,
-   "excerpt": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
-   "matched": []
-  },
-  {
-   "id": "41a969a262",
-   "title": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만]",
-   "url": "https://www.hankyung.com/article/202612312332i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/31 00:37",
-   "published_iso": "2026-12-31T00:37:19+09:00",
-   "sort_key": 1798645039.0,
-   "excerpt": "",
-   "matched": [
-    "NVDA"
-   ]
-  },
-  {
-   "id": "b994a2d4b3",
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/31 00:32",
-   "published_iso": "2026-12-31T00:32:19+09:00",
-   "sort_key": 1798644739.0,
-   "excerpt": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-   "matched": []
-  },
-  {
-   "id": "7637db57bb",
-   "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
-   "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/30 23:56",
-   "published_iso": "2026-12-30T23:56:48+09:00",
-   "sort_key": 1798642608.0,
-   "excerpt": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
-   "matched": []
-  },
-  {
-   "id": "d05e1ab8c1",
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/30 23:53",
-   "published_iso": "2026-12-30T23:53:49+09:00",
-   "sort_key": 1798642429.0,
-   "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "matched": []
-  },
-  {
-   "id": "3d9f007129",
-   "title": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
-   "url": "https://www.hankyung.com/article/202612302293i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 23:52",
-   "published_iso": "2026-12-30T23:52:07+09:00",
-   "sort_key": 1798642327.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "db6db17a20",
-   "title": "엔비디아 최대 고객이 최대 적으로…구글 내년 AI칩 생산량 엔비디아 맞먹어",
-   "url": "https://www.hankyung.com/article/202612302195i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 22:30",
-   "published_iso": "2026-12-30T22:30:10+09:00",
-   "sort_key": 1798637410.0,
-   "excerpt": "",
-   "matched": [
-    "NVDA"
-   ]
-  },
-  {
-   "id": "e7ca3ac0d8",
-   "title": "맥쿼리인프라, 잠실 스포츠·MICE 사업에 8천억원 투자 약정",
-   "url": "https://www.yna.co.kr/view/AKR20261230180200008",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 22:26",
-   "published_iso": "2026-12-30T22:26:21+09:00",
-   "sort_key": 1798637181.0,
-   "excerpt": "(서울=연합뉴스) 강수지 기자 = 맥쿼리한국인프라투융자회사(맥쿼리인프라)가 잠실 스포츠·MICE 복합공간 조성 민간투자사업에 총 8천억원을 투자...",
-   "matched": []
-  },
-  {
-   "id": "b302498994",
-   "title": "The Fed, A.I. and Other Big Questions for 2027",
-   "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/30 21:16",
-   "published_iso": "2026-12-30T21:16:46+09:00",
-   "sort_key": 1798633006.0,
-   "excerpt": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.",
-   "matched": []
-  },
-  {
-   "id": "e50753bd68",
-   "title": "구글 AI코드도 털렸다…보안업계가 더 두려워하는 것은?",
-   "url": "https://www.hankyung.com/article/202612302184i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 20:54",
-   "published_iso": "2026-12-30T20:54:46+09:00",
-   "sort_key": 1798631686.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "61fc140fe3",
-   "title": "엔비디아 잡으려 칩값까지 빌려준다…브로드컴의 21조원 승부",
-   "url": "https://www.hankyung.com/article/202612302147i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 20:21",
-   "published_iso": "2026-12-30T20:21:56+09:00",
-   "sort_key": 1798629716.0,
-   "excerpt": "",
-   "matched": [
-    "NVDA"
-   ]
-  },
-  {
-   "id": "a2c2ba8113",
-   "title": "초광역특구 사회적 대화 결국 해 넘겨…주 52시간 특례 평행선",
-   "url": "https://www.yna.co.kr/view/AKR20261230175600530",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 20:14",
-   "published_iso": "2026-12-30T20:14:02+09:00",
-   "sort_key": 1798629242.0,
-   "excerpt": "(서울=연합뉴스) 옥성구 기자 = 초광역특구 내 노동 규제 특례를 둘러싼 노사정 대화가 결국 해를 넘겨 이어지게 됐다.",
-   "matched": []
-  },
-  {
-   "id": "1cbe0d3ae6",
-   "title": "한국서 먹던 거랑 다르네?…'메로나'의 비밀 알고 보니 [권용훈의 트렌드워치]",
-   "url": "https://www.hankyung.com/article/202612299525i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 20:00",
-   "published_iso": "2026-12-30T20:00:04+09:00",
-   "sort_key": 1798628404.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "24e5a3a77f",
-   "title": "패딩 하나 장만할까 고민했는데…새해 '반가운 소식' [트렌드+]",
-   "url": "https://www.hankyung.com/article/202612301074g",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 20:00",
-   "published_iso": "2026-12-30T20:00:04+09:00",
-   "sort_key": 1798628404.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "570da2fc12",
-   "title": "쿠쿠홈시스·쿠쿠전자, 내년부터 각자대표 체제 전환",
-   "url": "https://www.yna.co.kr/view/AKR20261230175100030",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 19:57",
-   "published_iso": "2026-12-30T19:57:34+09:00",
-   "sort_key": 1798628254.0,
-   "excerpt": "(서울=연합뉴스) 이상서 기자 = 쿠쿠홈시스[284740]와 쿠쿠전자는 30일 각각 이사회를 열고 허재영 전무를 대표이사로 선임했다고 밝혔다.",
-   "matched": []
-  },
-  {
-   "id": "4abcf93a0a",
-   "title": "중앙대, 정시 2천112명 선발…대기업 채용조건 특별전형도 도입",
-   "url": "https://www.yna.co.kr/view/AKR20261230173100004",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 19:41",
-   "published_iso": "2026-12-30T19:41:07+09:00",
-   "sort_key": 1798627267.0,
-   "excerpt": "(서울=연합뉴스) 이민영 기자 = 중앙대학교는 2027학년도 정시모집에서 전체 모집인원의 42.5%인 2천112명을 선발한다고 30일 밝혔다.",
-   "matched": []
-  },
-  {
-   "id": "bf340fe925",
-   "title": "방미통위, 유진 'YTN 최대주주' 자격 직권 취소",
-   "url": "https://www.hankyung.com/article/2026123021191",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 19:35",
-   "published_iso": "2026-12-30T19:35:49+09:00",
-   "sort_key": 1798626949.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "98b104b484",
-   "title": "\"남친이랑 2만원이면 충분해요\"…요즘 2030 꽂힌 데이트 [박수빈의 요즘것들]",
-   "url": "https://www.hankyung.com/article/202612301427H",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 19:30",
-   "published_iso": "2026-12-30T19:30:03+09:00",
-   "sort_key": 1798626603.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "f55e285dda",
-   "title": "SK하이닉스, ASML서 9.3조 DUV 장비 산다",
-   "url": "https://www.hankyung.com/article/2026123021061",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 19:26",
-   "published_iso": "2026-12-30T19:26:25+09:00",
-   "sort_key": 1798626385.0,
-   "excerpt": "",
-   "matched": [
-    "000660.KS"
-   ]
-  },
-  {
-   "id": "77d0ec7832",
-   "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/30 19:18",
-   "published_iso": "2026-12-30T19:18:27+09:00",
-   "sort_key": 1798625907.0,
-   "excerpt": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
-   "matched": [
-    "NVDA"
-   ]
-  },
-  {
-   "id": "e24a821e44",
-   "title": "America Is Making Drugs Again. Thank GLP-1s.",
-   "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/30 19:01",
-   "published_iso": "2026-12-30T19:01:33+09:00",
-   "sort_key": 1798624893.0,
-   "excerpt": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
-   "matched": []
-  },
-  {
-   "id": "c7cef47c98",
-   "title": "Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026",
-   "url": "https://www.nytimes.com/2026/12/30/obituaries/celebrity-notable-deaths.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "12/30 19:00",
-   "published_iso": "2026-12-30T19:00:23+09:00",
-   "sort_key": 1798624823.0,
-   "excerpt": "A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and whose stories you should know.",
-   "matched": []
-  },
-  {
-   "id": "d6f1620cc6",
-   "title": "국토장관 \"최단기 착공모델 적극 활용해 3기 신도시 적기 입주\"",
-   "url": "https://www.yna.co.kr/view/AKR20261230170400003",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 18:52",
-   "published_iso": "2026-12-30T18:52:45+09:00",
-   "sort_key": 1798624365.0,
-   "excerpt": "(세종=연합뉴스) 오진송 기자 = 홍지선 국토교통부 장관은 30일 &quot;3기 신도시 조성사업이 준공과 입주까지 적기에 완료되도록 최단기 착공모델을 ...",
-   "matched": []
-  },
-  {
-   "id": "84f83c7dba",
-   "title": "[인사] 농림축산식품부",
-   "url": "https://www.yna.co.kr/view/AKR20261230168400030",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 18:43",
-   "published_iso": "2026-12-30T18:43:22+09:00",
-   "sort_key": 1798623802.0,
-   "excerpt": "◇ 과장급 전보",
-   "matched": []
-  },
-  {
-   "id": "1dc013d74c",
-   "title": "하나은행 인니지점서 14억 비정상이체…해킹 가능성",
-   "url": "https://www.yna.co.kr/view/AKR20261230166300002",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 18:08",
-   "published_iso": "2026-12-30T18:08:00+09:00",
-   "sort_key": 1798621680.0,
-   "excerpt": "(서울=연합뉴스) 채새롬 기자 = 하나은행은 인도네시아 현지법인에서 뱅킹시스템 관련 14억원의 비정상 자금이체가 발생했다고 30일 공시했다.",
-   "matched": []
-  },
-  {
-   "id": "2e5c644104",
-   "title": "반도체 노동특례 시장 발언 놓고 전남광주시·혁신당 설전",
-   "url": "https://www.yna.co.kr/view/AKR20261230165800054",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "12/30 18:07",
-   "published_iso": "2026-12-30T18:07:45+09:00",
-   "sort_key": 1798621665.0,
-   "excerpt": "(전남광주=연합뉴스) 박철홍 기자 = 반도체 산업의 주 52시간 노동특례 도입에 대한 민형배 전남광주통합특별시장의 입장을 놓고 통합시와 조국혁신...",
-   "matched": []
-  },
-  {
-   "id": "2bc0f9ec01",
-   "title": "[보도참고] 금번 소득세 과세표준 구간 상향과 2년 주기 조정은 근로자·자영업자 등을 위한 소득세 체계의 합리적 개편입니다.",
-   "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080424",
-   "source": "재정경제부 보도자료",
-   "group": "국내 정책당국",
-   "lang": "ko",
-   "published_kst": "12/30 09:00",
-   "published_iso": "2026-12-30T09:00:00+09:00",
-   "sort_key": 1798588800.0,
-   "excerpt": "",
-   "matched": []
-  }
- ],
- "news_groups": {
-  "국내 경제언론": [
-   {
-    "id": "09db670744",
-    "title": "[신년인터뷰] 이순걸 울산 울주군수 \"민생경제 회복·인구감소 대응\"",
-    "url": "https://www.yna.co.kr/view/AKR20261230117600057",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/31 07:10",
-    "published_iso": "2026-12-31T07:10:14+09:00",
-    "sort_key": 1798668614.0,
-    "excerpt": "(울산=연합뉴스) 장영은 기자 = &quot;2027년은 민선 8기부터 다져온 기반 위에서 군민께 드린 약속을 하나씩 실현해, 일상에서 울주 변화를 직접...",
-    "matched": []
-   },
-   {
-    "id": "de3b9b0bb7",
-    "title": "[신년인터뷰] 이학수 정읍시장 \"민생지원금 지급·천원주택 검토\"",
-    "url": "https://www.yna.co.kr/view/AKR20261228024300055",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/31 07:10",
-    "published_iso": "2026-12-31T07:10:12+09:00",
-    "sort_key": 1798668612.0,
-    "excerpt": "(정읍=연합뉴스) 김동철 기자 = 이학수 전북 정읍시장은 &quot;민생경제 회복을 최우선에 두고 민선 8기부터 다져온 성장 기반이 시민 소득과 일자리로...",
-    "matched": []
-   },
-   {
-    "id": "269dc97dab",
-    "title": "[신년인터뷰] 김재준 군산시장 \"현대차 투자, 시민 체감 성과로 연결\"",
-    "url": "https://www.yna.co.kr/view/AKR20261228043300055",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/31 07:10",
-    "published_iso": "2026-12-31T07:10:04+09:00",
-    "sort_key": 1798668604.0,
-    "excerpt": "(군산=연합뉴스) 김진방 기자 = 김재준 전북 군산시장은 2027년에 현대차그룹의 새만금 투자를 시민이 체감하는 성과로 연결하고 새만금항 신항 ...",
-    "matched": [
-     "005380.KS"
-    ]
-   },
-   {
-    "id": "4e6d55545e",
-    "title": "[신년인터뷰] 조지훈 전주시장 \"기업성장·일자리·청년정착 새 모델 만들 것\"",
-    "url": "https://www.yna.co.kr/view/AKR20261228023700055",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/31 07:10",
-    "published_iso": "2026-12-31T07:10:02+09:00",
-    "sort_key": 1798668602.0,
-    "excerpt": "(전주=연합뉴스) 김동철 기자 = 조지훈 전북 전주시장은 31일 &quot;시정의 기본을 바로 세우고 미래 성장의 토대를 마련한 만큼 이제는 시민이 체감...",
-    "matched": []
-   },
-   {
-    "id": "1c4c1cf616",
-    "title": "[2027 증시 전망] ④ 토큰증권 시행·코스닥 체질개선…뭐가 바뀌나(끝)",
-    "url": "https://www.yna.co.kr/view/AKR20261229182500008",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/31 07:02",
-    "published_iso": "2026-12-31T07:02:08+09:00",
-    "sort_key": 1798668128.0,
-    "excerpt": "(서울=연합뉴스) 김유아 기자 = 내년 국내 자본시장은 새로운 시장 개척과 기존 시장 전반의 구조 개편이 본격화하는 전환점을 맞을 전망이다.",
-    "matched": []
-   },
-   {
-    "id": "6ef62aa540",
-    "title": "[2027 증시 전망] ③ 삼전닉스 합산 영업익 1천조 기대…주가 전망은 극과극",
-    "url": "https://www.yna.co.kr/view/AKR20261230032800008",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/31 07:02",
-    "published_iso": "2026-12-31T07:02:07+09:00",
-    "sort_key": 1798668127.0,
-    "excerpt": "(서울=연합뉴스) 곽윤아 기자 = 삼성전자[005930]와 SK하이닉스[000660]는 내년에도 역대급 실적을 거두며 합산 영업이익이 사상 처음...",
-    "matched": []
-   },
-   {
-    "id": "a035b38f3d",
-    "title": "[2027 증시 전망] ② \"내년 AI성장 유효…수익성·금리·외인 수급이 관건\"",
-    "url": "https://www.yna.co.kr/view/AKR20261229154500008",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/31 07:02",
-    "published_iso": "2026-12-31T07:02:04+09:00",
-    "sort_key": 1798668124.0,
-    "excerpt": "(서울=연합뉴스) 고은지 이지헌 조현영 기자 = 올 한해 유례없는 상승과 급락을 동시에 겪은 국내 증시가 내년에 다시 오를 수 있을지에 관심이 ...",
-    "matched": []
-   },
-   {
-    "id": "05769589ba",
-    "title": "[우분투칼럼] 아프리카 알고보면(22) K팝 듣던 튀니지 소녀, 아이돌이 되다",
-    "url": "https://www.yna.co.kr/view/AKR20261229046800898",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/31 07:00",
-    "published_iso": "2026-12-31T07:00:05+09:00",
-    "sort_key": 1798668005.0,
-    "excerpt": "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 &apos;우분투 칼럼&apos;을 게재합니다. 우분투 칼럼에는 인류...",
-    "matched": []
-   },
-   {
-    "id": "995c819334",
-    "title": "[단독] 홈플러스, 법정관리 직후 '입점업체 보증금' 받아…업주 \"정상영업 방침 믿었는데\" 피눈물",
-    "url": "https://www.hankyung.com/article/202612301596g",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/31 06:30",
-    "published_iso": "2026-12-31T06:30:02+09:00",
-    "sort_key": 1798666202.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "b379695001",
-    "title": "[단독] \"옷 입어도 안돼\"…21년 된 규제에 막힌 '사우나 열풍'",
-    "url": "https://www.hankyung.com/article/202612302081i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/31 06:00",
-    "published_iso": "2026-12-31T06:00:02+09:00",
-    "sort_key": 1798664402.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "e4397794fa",
-    "title": "노인만 3억2000만명인데…하루 5곳씩 문 닫는 中 요양원 [차이나 워치]",
-    "url": "https://www.hankyung.com/article/202612301540i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/31 05:08",
-    "published_iso": "2026-12-31T05:08:01+09:00",
-    "sort_key": 1798661281.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "41a969a262",
-    "title": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만]",
-    "url": "https://www.hankyung.com/article/202612312332i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/31 00:37",
-    "published_iso": "2026-12-31T00:37:19+09:00",
-    "sort_key": 1798645039.0,
-    "excerpt": "",
-    "matched": [
-     "NVDA"
-    ]
-   },
-   {
-    "id": "3d9f007129",
-    "title": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
-    "url": "https://www.hankyung.com/article/202612302293i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 23:52",
-    "published_iso": "2026-12-30T23:52:07+09:00",
-    "sort_key": 1798642327.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "db6db17a20",
-    "title": "엔비디아 최대 고객이 최대 적으로…구글 내년 AI칩 생산량 엔비디아 맞먹어",
-    "url": "https://www.hankyung.com/article/202612302195i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 22:30",
-    "published_iso": "2026-12-30T22:30:10+09:00",
-    "sort_key": 1798637410.0,
-    "excerpt": "",
-    "matched": [
-     "NVDA"
-    ]
-   },
-   {
-    "id": "e7ca3ac0d8",
-    "title": "맥쿼리인프라, 잠실 스포츠·MICE 사업에 8천억원 투자 약정",
-    "url": "https://www.yna.co.kr/view/AKR20261230180200008",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 22:26",
-    "published_iso": "2026-12-30T22:26:21+09:00",
-    "sort_key": 1798637181.0,
-    "excerpt": "(서울=연합뉴스) 강수지 기자 = 맥쿼리한국인프라투융자회사(맥쿼리인프라)가 잠실 스포츠·MICE 복합공간 조성 민간투자사업에 총 8천억원을 투자...",
-    "matched": []
-   },
-   {
-    "id": "e50753bd68",
-    "title": "구글 AI코드도 털렸다…보안업계가 더 두려워하는 것은?",
-    "url": "https://www.hankyung.com/article/202612302184i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 20:54",
-    "published_iso": "2026-12-30T20:54:46+09:00",
-    "sort_key": 1798631686.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "61fc140fe3",
-    "title": "엔비디아 잡으려 칩값까지 빌려준다…브로드컴의 21조원 승부",
-    "url": "https://www.hankyung.com/article/202612302147i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 20:21",
-    "published_iso": "2026-12-30T20:21:56+09:00",
-    "sort_key": 1798629716.0,
-    "excerpt": "",
-    "matched": [
-     "NVDA"
-    ]
-   },
-   {
-    "id": "a2c2ba8113",
-    "title": "초광역특구 사회적 대화 결국 해 넘겨…주 52시간 특례 평행선",
-    "url": "https://www.yna.co.kr/view/AKR20261230175600530",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 20:14",
-    "published_iso": "2026-12-30T20:14:02+09:00",
-    "sort_key": 1798629242.0,
-    "excerpt": "(서울=연합뉴스) 옥성구 기자 = 초광역특구 내 노동 규제 특례를 둘러싼 노사정 대화가 결국 해를 넘겨 이어지게 됐다.",
-    "matched": []
-   },
-   {
-    "id": "1cbe0d3ae6",
-    "title": "한국서 먹던 거랑 다르네?…'메로나'의 비밀 알고 보니 [권용훈의 트렌드워치]",
-    "url": "https://www.hankyung.com/article/202612299525i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 20:00",
-    "published_iso": "2026-12-30T20:00:04+09:00",
-    "sort_key": 1798628404.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "24e5a3a77f",
-    "title": "패딩 하나 장만할까 고민했는데…새해 '반가운 소식' [트렌드+]",
-    "url": "https://www.hankyung.com/article/202612301074g",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 20:00",
-    "published_iso": "2026-12-30T20:00:04+09:00",
-    "sort_key": 1798628404.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "570da2fc12",
-    "title": "쿠쿠홈시스·쿠쿠전자, 내년부터 각자대표 체제 전환",
-    "url": "https://www.yna.co.kr/view/AKR20261230175100030",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 19:57",
-    "published_iso": "2026-12-30T19:57:34+09:00",
-    "sort_key": 1798628254.0,
-    "excerpt": "(서울=연합뉴스) 이상서 기자 = 쿠쿠홈시스[284740]와 쿠쿠전자는 30일 각각 이사회를 열고 허재영 전무를 대표이사로 선임했다고 밝혔다.",
-    "matched": []
-   },
-   {
-    "id": "4abcf93a0a",
-    "title": "중앙대, 정시 2천112명 선발…대기업 채용조건 특별전형도 도입",
-    "url": "https://www.yna.co.kr/view/AKR20261230173100004",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 19:41",
-    "published_iso": "2026-12-30T19:41:07+09:00",
-    "sort_key": 1798627267.0,
-    "excerpt": "(서울=연합뉴스) 이민영 기자 = 중앙대학교는 2027학년도 정시모집에서 전체 모집인원의 42.5%인 2천112명을 선발한다고 30일 밝혔다.",
-    "matched": []
-   },
-   {
-    "id": "bf340fe925",
-    "title": "방미통위, 유진 'YTN 최대주주' 자격 직권 취소",
-    "url": "https://www.hankyung.com/article/2026123021191",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 19:35",
-    "published_iso": "2026-12-30T19:35:49+09:00",
-    "sort_key": 1798626949.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "98b104b484",
-    "title": "\"남친이랑 2만원이면 충분해요\"…요즘 2030 꽂힌 데이트 [박수빈의 요즘것들]",
-    "url": "https://www.hankyung.com/article/202612301427H",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 19:30",
-    "published_iso": "2026-12-30T19:30:03+09:00",
-    "sort_key": 1798626603.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "f55e285dda",
-    "title": "SK하이닉스, ASML서 9.3조 DUV 장비 산다",
-    "url": "https://www.hankyung.com/article/2026123021061",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 19:26",
-    "published_iso": "2026-12-30T19:26:25+09:00",
-    "sort_key": 1798626385.0,
-    "excerpt": "",
-    "matched": [
-     "000660.KS"
-    ]
-   },
-   {
-    "id": "d6f1620cc6",
-    "title": "국토장관 \"최단기 착공모델 적극 활용해 3기 신도시 적기 입주\"",
-    "url": "https://www.yna.co.kr/view/AKR20261230170400003",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 18:52",
-    "published_iso": "2026-12-30T18:52:45+09:00",
-    "sort_key": 1798624365.0,
-    "excerpt": "(세종=연합뉴스) 오진송 기자 = 홍지선 국토교통부 장관은 30일 &quot;3기 신도시 조성사업이 준공과 입주까지 적기에 완료되도록 최단기 착공모델을 ...",
-    "matched": []
-   },
-   {
-    "id": "84f83c7dba",
-    "title": "[인사] 농림축산식품부",
-    "url": "https://www.yna.co.kr/view/AKR20261230168400030",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 18:43",
-    "published_iso": "2026-12-30T18:43:22+09:00",
-    "sort_key": 1798623802.0,
-    "excerpt": "◇ 과장급 전보",
-    "matched": []
-   },
-   {
-    "id": "1dc013d74c",
-    "title": "하나은행 인니지점서 14억 비정상이체…해킹 가능성",
-    "url": "https://www.yna.co.kr/view/AKR20261230166300002",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 18:08",
-    "published_iso": "2026-12-30T18:08:00+09:00",
-    "sort_key": 1798621680.0,
-    "excerpt": "(서울=연합뉴스) 채새롬 기자 = 하나은행은 인도네시아 현지법인에서 뱅킹시스템 관련 14억원의 비정상 자금이체가 발생했다고 30일 공시했다.",
-    "matched": []
-   },
-   {
-    "id": "2e5c644104",
-    "title": "반도체 노동특례 시장 발언 놓고 전남광주시·혁신당 설전",
-    "url": "https://www.yna.co.kr/view/AKR20261230165800054",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "12/30 18:07",
-    "published_iso": "2026-12-30T18:07:45+09:00",
-    "sort_key": 1798621665.0,
-    "excerpt": "(전남광주=연합뉴스) 박철홍 기자 = 반도체 산업의 주 52시간 노동특례 도입에 대한 민형배 전남광주통합특별시장의 입장을 놓고 통합시와 조국혁신...",
-    "matched": []
-   }
   ],
-  "해외 경제언론": [
-   {
-    "id": "3c9d7fa685",
-    "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
-    "url": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/31 06:59",
-    "published_iso": "2026-12-31T06:59:11+09:00",
-    "sort_key": 1798667951.0,
-    "excerpt": "A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.",
-    "matched": []
-   },
-   {
-    "id": "7ee1b0e5ac",
-    "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
-    "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/31 04:49",
-    "published_iso": "2026-12-31T04:49:34+09:00",
-    "sort_key": 1798660174.0,
-    "excerpt": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.",
-    "matched": []
-   },
-   {
-    "id": "ba768e69fb",
-    "title": "Prediction market traders are split on rate outlook for 2027",
-    "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-    "source": "CNBC Finance",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/31 04:47",
-    "published_iso": "2026-12-31T04:47:49+09:00",
-    "sort_key": 1798660069.0,
-    "excerpt": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
-    "matched": []
-   },
-   {
-    "id": "31e5409405",
-    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-    "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-    "source": "CNBC Finance",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/31 04:43",
-    "published_iso": "2026-12-31T04:43:41+09:00",
-    "sort_key": 1798659821.0,
-    "excerpt": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-    "matched": []
-   },
-   {
-    "id": "e8489d1ec8",
-    "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/31 03:35",
-    "published_iso": "2026-12-31T03:35:08+09:00",
-    "sort_key": 1798655708.0,
-    "excerpt": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
-    "matched": []
-   },
-   {
-    "id": "b994a2d4b3",
-    "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-    "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/31 00:32",
-    "published_iso": "2026-12-31T00:32:19+09:00",
-    "sort_key": 1798644739.0,
-    "excerpt": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-    "matched": []
-   },
-   {
-    "id": "7637db57bb",
-    "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
-    "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/30 23:56",
-    "published_iso": "2026-12-30T23:56:48+09:00",
-    "sort_key": 1798642608.0,
-    "excerpt": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
-    "matched": []
-   },
-   {
-    "id": "d05e1ab8c1",
-    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-    "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/30 23:53",
-    "published_iso": "2026-12-30T23:53:49+09:00",
-    "sort_key": 1798642429.0,
-    "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-    "matched": []
-   },
-   {
-    "id": "b302498994",
-    "title": "The Fed, A.I. and Other Big Questions for 2027",
-    "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/30 21:16",
-    "published_iso": "2026-12-30T21:16:46+09:00",
-    "sort_key": 1798633006.0,
-    "excerpt": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.",
-    "matched": []
-   },
-   {
-    "id": "77d0ec7832",
-    "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-    "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/30 19:18",
-    "published_iso": "2026-12-30T19:18:27+09:00",
-    "sort_key": 1798625907.0,
-    "excerpt": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
-    "matched": [
-     "NVDA"
+  "watchlist": [
+    {
+      "name": "삼성전자",
+      "symbol": "005930.KS",
+      "unit": "",
+      "keywords": [
+        "삼성전자",
+        "Samsung Electronics",
+        "삼성 반도체"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 176100.0,
+      "prev_close": 178900.0,
+      "change": -2800.0,
+      "change_pct": -1.57,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1798612215,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "SK하이닉스",
+      "symbol": "000660.KS",
+      "unit": "",
+      "keywords": [
+        "SK하이닉스",
+        "SK Hynix",
+        "하이닉스",
+        "HBM"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 1124000.0,
+      "prev_close": 1182000.0,
+      "change": -58000.0,
+      "change_pct": -4.91,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1798612211,
+      "asof_date": null,
+      "news": [
+        {
+          "id": "f55e285dda",
+          "title": "SK하이닉스, ASML서 9.3조 DUV 장비 산다",
+          "url": "https://www.hankyung.com/article/2026123021061",
+          "source": "한국경제",
+          "published_kst": "12/30 19:26"
+        }
+      ]
+    },
+    {
+      "name": "현대차",
+      "symbol": "005380.KS",
+      "unit": "",
+      "keywords": [
+        "현대차",
+        "현대자동차",
+        "Hyundai Motor"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 317500.0,
+      "prev_close": 316000.0,
+      "change": 1500.0,
+      "change_pct": 0.47,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1798612227,
+      "asof_date": null,
+      "news": [
+        {
+          "id": "269dc97dab",
+          "title": "[신년인터뷰] 김재준 군산시장 \"현대차 투자, 시민 체감 성과로 연결\"",
+          "url": "https://www.yna.co.kr/view/AKR20261228043300055",
+          "source": "연합뉴스 경제",
+          "published_kst": "12/31 07:10"
+        }
+      ]
+    },
+    {
+      "name": "LG에너지솔루션",
+      "symbol": "373220.KS",
+      "unit": "",
+      "keywords": [
+        "LG에너지솔루션",
+        "LG Energy Solution",
+        "이차전지",
+        "배터리"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 367000.0,
+      "prev_close": 350500.0,
+      "change": 16500.0,
+      "change_pct": 4.71,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1798612219,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "NAVER",
+      "symbol": "035420.KS",
+      "unit": "",
+      "keywords": [
+        "네이버",
+        "NAVER"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 155100.0,
+      "prev_close": 155800.0,
+      "change": -700.0,
+      "change_pct": -0.45,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1798612220,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "엔비디아",
+      "symbol": "NVDA",
+      "unit": "",
+      "keywords": [
+        "엔비디아",
+        "Nvidia",
+        "NVDA"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 136.67,
+      "prev_close": 134.93,
+      "change": 1.74,
+      "change_pct": 1.29,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798664400,
+      "asof_date": null,
+      "news": [
+        {
+          "id": "41a969a262",
+          "title": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만]",
+          "url": "https://www.hankyung.com/article/202612312332i",
+          "source": "한국경제",
+          "published_kst": "12/31 00:37"
+        },
+        {
+          "id": "db6db17a20",
+          "title": "엔비디아 최대 고객이 최대 적으로…구글 내년 AI칩 생산량 엔비디아 맞먹어",
+          "url": "https://www.hankyung.com/article/202612302195i",
+          "source": "한국경제",
+          "published_kst": "12/30 22:30"
+        },
+        {
+          "id": "61fc140fe3",
+          "title": "엔비디아 잡으려 칩값까지 빌려준다…브로드컴의 21조원 승부",
+          "url": "https://www.hankyung.com/article/202612302147i",
+          "source": "한국경제",
+          "published_kst": "12/30 20:21"
+        },
+        {
+          "id": "77d0ec7832",
+          "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+          "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+          "source": "NYT Business",
+          "published_kst": "12/30 19:18"
+        }
+      ]
+    },
+    {
+      "name": "애플",
+      "symbol": "AAPL",
+      "unit": "",
+      "keywords": [
+        "애플",
+        "Apple",
+        "AAPL"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 339.98,
+      "prev_close": 341.54,
+      "change": -1.56,
+      "change_pct": -0.46,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798664401,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "테슬라",
+      "symbol": "TSLA",
+      "unit": "",
+      "keywords": [
+        "테슬라",
+        "Tesla",
+        "TSLA"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 387.54,
+      "prev_close": 392.16,
+      "change": -4.62,
+      "change_pct": -1.18,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798664400,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "마이크로소프트",
+      "symbol": "MSFT",
+      "unit": "",
+      "keywords": [
+        "마이크로소프트",
+        "Microsoft",
+        "MSFT"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 462.17,
+      "prev_close": 458.91,
+      "change": 3.26,
+      "change_pct": 0.71,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798664401,
+      "asof_date": null,
+      "news": []
+    }
+  ],
+  "news": [
+    {
+      "id": "09db670744",
+      "title": "[신년인터뷰] 이순걸 울산 울주군수 \"민생경제 회복·인구감소 대응\"",
+      "url": "https://www.yna.co.kr/view/AKR20261230117600057",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/31 07:10",
+      "published_iso": "2026-12-31T07:10:14+09:00",
+      "sort_key": 1798668614.0,
+      "excerpt": "(울산=연합뉴스) 장영은 기자 = &quot;2027년은 민선 8기부터 다져온 기반 위에서 군민께 드린 약속을 하나씩 실현해, 일상에서 울주 변화를 직접...",
+      "matched": [],
+      "analysis": {
+        "summary": "울주군수 신년 인터뷰 — 민생경제 회복과 인구감소 대응.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "de3b9b0bb7",
+      "title": "[신년인터뷰] 이학수 정읍시장 \"민생지원금 지급·천원주택 검토\"",
+      "url": "https://www.yna.co.kr/view/AKR20261228024300055",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/31 07:10",
+      "published_iso": "2026-12-31T07:10:12+09:00",
+      "sort_key": 1798668612.0,
+      "excerpt": "(정읍=연합뉴스) 김동철 기자 = 이학수 전북 정읍시장은 &quot;민생경제 회복을 최우선에 두고 민선 8기부터 다져온 성장 기반이 시민 소득과 일자리로...",
+      "matched": [],
+      "analysis": {
+        "summary": "정읍시장 신년 인터뷰 — 민생지원금, 천원주택 검토.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "269dc97dab",
+      "title": "[신년인터뷰] 김재준 군산시장 \"현대차 투자, 시민 체감 성과로 연결\"",
+      "url": "https://www.yna.co.kr/view/AKR20261228043300055",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/31 07:10",
+      "published_iso": "2026-12-31T07:10:04+09:00",
+      "sort_key": 1798668604.0,
+      "excerpt": "(군산=연합뉴스) 김진방 기자 = 김재준 전북 군산시장은 2027년에 현대차그룹의 새만금 투자를 시민이 체감하는 성과로 연결하고 새만금항 신항 ...",
+      "matched": [
+        "005380.KS"
+      ],
+      "analysis": {
+        "summary": "군산시장 신년 인터뷰 — 현대차 새만금 투자를 시민 체감 성과로.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "현대차그룹"
+      }
+    },
+    {
+      "id": "4e6d55545e",
+      "title": "[신년인터뷰] 조지훈 전주시장 \"기업성장·일자리·청년정착 새 모델 만들 것\"",
+      "url": "https://www.yna.co.kr/view/AKR20261228023700055",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/31 07:10",
+      "published_iso": "2026-12-31T07:10:02+09:00",
+      "sort_key": 1798668602.0,
+      "excerpt": "(전주=연합뉴스) 김동철 기자 = 조지훈 전북 전주시장은 31일 &quot;시정의 기본을 바로 세우고 미래 성장의 토대를 마련한 만큼 이제는 시민이 체감...",
+      "matched": [],
+      "analysis": {
+        "summary": "전주시장 신년 인터뷰 — 기업 성장·일자리·청년 정착.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "1c4c1cf616",
+      "title": "[2027 증시 전망] ④ 토큰증권 시행·코스닥 체질개선…뭐가 바뀌나(끝)",
+      "url": "https://www.yna.co.kr/view/AKR20261229182500008",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/31 07:02",
+      "published_iso": "2026-12-31T07:02:08+09:00",
+      "sort_key": 1798668128.0,
+      "excerpt": "(서울=연합뉴스) 김유아 기자 = 내년 국내 자본시장은 새로운 시장 개척과 기존 시장 전반의 구조 개편이 본격화하는 전환점을 맞을 전망이다.",
+      "matched": [],
+      "analysis": {
+        "summary": "2027년 증시 전망 ④ — 토큰증권 시행과 코스닥 체질 개선 등 제도 변화.",
+        "impact": "토큰증권 시행은 증권사 새 수익원. 코스닥 퇴출 강화는 부실 종목 정리 효과.",
+        "affected": "증권사, 코스닥"
+      }
+    },
+    {
+      "id": "6ef62aa540",
+      "title": "[2027 증시 전망] ③ 삼전닉스 합산 영업익 1천조 기대…주가 전망은 극과극",
+      "url": "https://www.yna.co.kr/view/AKR20261230032800008",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/31 07:02",
+      "published_iso": "2026-12-31T07:02:07+09:00",
+      "sort_key": 1798668127.0,
+      "excerpt": "(서울=연합뉴스) 곽윤아 기자 = 삼성전자[005930]와 SK하이닉스[000660]는 내년에도 역대급 실적을 거두며 합산 영업이익이 사상 처음...",
+      "matched": [],
+      "analysis": {
+        "summary": "2027년 증시 전망 ③ — 삼성전자·SK하이닉스 합산 영업이익 1,000조 원 기대, 주가 전망은 극과 극.",
+        "impact": "실적 기대는 크지만 주가는 이미 고점 대비 크게 빠져 전망이 갈림.",
+        "affected": "삼성전자·SK하이닉스"
+      }
+    },
+    {
+      "id": "a035b38f3d",
+      "title": "[2027 증시 전망] ② \"내년 AI성장 유효…수익성·금리·외인 수급이 관건\"",
+      "url": "https://www.yna.co.kr/view/AKR20261229154500008",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/31 07:02",
+      "published_iso": "2026-12-31T07:02:04+09:00",
+      "sort_key": 1798668124.0,
+      "excerpt": "(서울=연합뉴스) 고은지 이지헌 조현영 기자 = 올 한해 유례없는 상승과 급락을 동시에 겪은 국내 증시가 내년에 다시 오를 수 있을지에 관심이 ...",
+      "matched": [],
+      "analysis": {
+        "summary": "2027년 증시 전망 ② — AI 성장은 유효하지만 수익성·금리·외국인 수급이 관건.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "국내 증시"
+      }
+    },
+    {
+      "id": "05769589ba",
+      "title": "[우분투칼럼] 아프리카 알고보면(22) K팝 듣던 튀니지 소녀, 아이돌이 되다",
+      "url": "https://www.yna.co.kr/view/AKR20261229046800898",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/31 07:00",
+      "published_iso": "2026-12-31T07:00:05+09:00",
+      "sort_key": 1798668005.0,
+      "excerpt": "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 &apos;우분투 칼럼&apos;을 게재합니다. 우분투 칼럼에는 인류...",
+      "matched": [],
+      "analysis": {
+        "summary": "K팝을 듣던 튀니지 소녀가 아이돌이 된 사연(칼럼).",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "3c9d7fa685",
+      "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
+      "url": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/31 06:59",
+      "published_iso": "2026-12-31T06:59:11+09:00",
+      "sort_key": 1798667951.0,
+      "excerpt": "A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.",
+      "matched": [],
+      "analysis": {
+        "summary": "현대차·기아가 화재 위험 엔진 결함을 알고도 리콜을 늦춘 혐의로 미국 50개 주에 8,000만 달러를 내기로 합의.",
+        "impact": "합의금 규모는 회사 이익에 비해 작아 시장 영향은 제한적.",
+        "affected": "현대차·기아"
+      }
+    },
+    {
+      "id": "995c819334",
+      "title": "[단독] 홈플러스, 법정관리 직후 '입점업체 보증금' 받아…업주 \"정상영업 방침 믿었는데\" 피눈물",
+      "url": "https://www.hankyung.com/article/202612301596g",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/31 06:30",
+      "published_iso": "2026-12-31T06:30:02+09:00",
+      "sort_key": 1798666202.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "홈플러스가 법정관리 직후에도 입점업체 보증금을 받았다는 단독 기사.",
+        "impact": "홈플러스 회생 과정의 채권자 피해 문제. 시장 영향은 제한적.",
+        "affected": "홈플러스, MBK"
+      }
+    },
+    {
+      "id": "29c47f6db2",
+      "title": "소상공인 등에 대한 국유재산·공유재산 임대료 부담 완화 기간 1년 연장",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080423",
+      "source": "재정경제부 보도자료",
+      "group": "국내 정책당국",
+      "lang": "ko",
+      "published_kst": "12/31 06:12",
+      "published_iso": "2026-12-31T06:12:45+09:00",
+      "sort_key": 1798665165.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "소상공인 등의 국유·공유재산 임대료 감면 기간이 1년 연장.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "b379695001",
+      "title": "[단독] \"옷 입어도 안돼\"…21년 된 규제에 막힌 '사우나 열풍'",
+      "url": "https://www.hankyung.com/article/202612302081i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/31 06:00",
+      "published_iso": "2026-12-31T06:00:02+09:00",
+      "sort_key": 1798664402.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "21년 된 규제 때문에 옷을 입고 하는 사우나 영업이 막혀 있다는 기사.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "e4397794fa",
+      "title": "노인만 3억2000만명인데…하루 5곳씩 문 닫는 中 요양원 [차이나 워치]",
+      "url": "https://www.hankyung.com/article/202612301540i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/31 05:08",
+      "published_iso": "2026-12-31T05:08:01+09:00",
+      "sort_key": 1798661281.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "노인이 3억 2천만 명인 중국에서 요양원이 하루 5곳씩 문을 닫는다는 기사.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "7ee1b0e5ac",
+      "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+      "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/31 04:49",
+      "published_iso": "2026-12-31T04:49:34+09:00",
+      "sort_key": 1798660174.0,
+      "excerpt": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.",
+      "matched": [],
+      "analysis": {
+        "summary": "연준 12월 회의록에서 물가 안정 진전이 '멈췄다'는 평가와 일부 위원의 0.5%p 인상 지지가 확인됨.",
+        "impact": "아래 기사와 같은 회의록 내용.",
+        "affected": "미국 국채, 달러"
+      }
+    },
+    {
+      "id": "ba768e69fb",
+      "title": "Prediction market traders are split on rate outlook for 2027",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "source": "CNBC Finance",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/31 04:47",
+      "published_iso": "2026-12-31T04:47:49+09:00",
+      "sort_key": 1798660069.0,
+      "excerpt": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+      "matched": [],
+      "analysis": {
+        "summary": "예측시장 참가자들이 내년 연준이 0.25·0.5·0.75%p 올릴 확률을 비슷하게 보고 있다는 기사.",
+        "impact": "금리 경로 불확실성이 크다는 뜻.",
+        "affected": "미국 금리"
+      }
+    },
+    {
+      "id": "31e5409405",
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "source": "CNBC Finance",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/31 04:43",
+      "published_iso": "2026-12-31T04:43:41+09:00",
+      "sort_key": 1798659821.0,
+      "excerpt": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+      "matched": [],
+      "analysis": {
+        "summary": "연준 위원들이 추가 인상을 예상하고 일부는 더 큰 폭 인상에도 열려 있다는 12월 회의록 발표.",
+        "impact": "추가 금리 인상 가능성이 커지면 미국 국채금리와 달러가 오르고 성장주·중소형주에 부담. 원/달러 환율 상승 압력.",
+        "affected": "미국 국채, 달러, 성장주·중소형주, 원/달러 환율",
+        "important": true,
+        "important_tag": "거시경제",
+        "why_important": "연준 회의록에서 추가 인상·0.5%p 인상론 확인 — 미국 금리·달러 상승 압력, 중소형주에 부담"
+      }
+    },
+    {
+      "id": "8655541140",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "source": "연준(Fed) 보도자료",
+      "group": "중앙은행·국제기구",
+      "lang": "en",
+      "published_kst": "12/31 04:00",
+      "published_iso": "2026-12-31T04:00:00+09:00",
+      "sort_key": 1798657200.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "연준 12월 8~9일 회의록 원문.",
+        "impact": "위 기사와 같은 내용.",
+        "affected": "미국 금리"
+      }
+    },
+    {
+      "id": "e8489d1ec8",
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/31 03:35",
+      "published_iso": "2026-12-31T03:35:08+09:00",
+      "sort_key": 1798655708.0,
+      "excerpt": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
+      "matched": [],
+      "analysis": {
+        "summary": "일론 머스크의 스페이스X 엔지니어들이 앤트로픽 AI를 몰래 써서 그록을 학습시키다 적발됐다는 기사.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "AI 업계"
+      }
+    },
+    {
+      "id": "41a969a262",
+      "title": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만]",
+      "url": "https://www.hankyung.com/article/202612312332i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/31 00:37",
+      "published_iso": "2026-12-31T00:37:19+09:00",
+      "sort_key": 1798645039.0,
+      "excerpt": "",
+      "matched": [
+        "NVDA"
+      ],
+      "analysis": {
+        "summary": "달러가 빠르게 오르고 엔비디아를 겨냥한 삼각 동맹이 생겼다는 개장 전 브리핑.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "달러, 엔비디아"
+      }
+    },
+    {
+      "id": "b994a2d4b3",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/31 00:32",
+      "published_iso": "2026-12-31T00:32:19+09:00",
+      "sort_key": 1798644739.0,
+      "excerpt": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "matched": [],
+      "analysis": {
+        "summary": "메타 AI 책임자가 유출된 녹음 속 비하 발언에 사과.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "메타"
+      }
+    },
+    {
+      "id": "7637db57bb",
+      "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+      "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/30 23:56",
+      "published_iso": "2026-12-30T23:56:48+09:00",
+      "sort_key": 1798642608.0,
+      "excerpt": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
+      "matched": [],
+      "analysis": {
+        "summary": "스냅이 청소년 중독 소송으로 3억 5천만 달러를 내고 청소년 사용 시간 제한을 도입.",
+        "impact": "소셜미디어 규제 위험이 비용으로 현실화된 사례. 메타 등 동종 업체에도 소송 부담 신호.",
+        "affected": "스냅, 메타"
+      }
+    },
+    {
+      "id": "d05e1ab8c1",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/30 23:53",
+      "published_iso": "2026-12-30T23:53:49+09:00",
+      "sort_key": 1798642429.0,
+      "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "matched": [],
+      "analysis": {
+        "summary": "구찌 모회사 케어링 대표가 큰손 고객을 '젖소처럼 짠다'고 말해 사과.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "케어링"
+      }
+    },
+    {
+      "id": "3d9f007129",
+      "title": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
+      "url": "https://www.hankyung.com/article/202612302293i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 23:52",
+      "published_iso": "2026-12-30T23:52:07+09:00",
+      "sort_key": 1798642327.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "카드·인터넷이 먹통이 되는 상황에 대비해 월가가 주목한 종목들.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "db6db17a20",
+      "title": "엔비디아 최대 고객이 최대 적으로…구글 내년 AI칩 생산량 엔비디아 맞먹어",
+      "url": "https://www.hankyung.com/article/202612302195i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 22:30",
+      "published_iso": "2026-12-30T22:30:10+09:00",
+      "sort_key": 1798637410.0,
+      "excerpt": "",
+      "matched": [
+        "NVDA"
+      ],
+      "analysis": {
+        "summary": "엔비디아의 최대 고객 구글이 내년 자체 AI 칩 생산량을 엔비디아 수준으로 늘린다는 기사.",
+        "impact": "대형 고객이 자체 칩으로 돌아서면 엔비디아의 성장과 가격 결정력에 부담. 구글 칩을 만드는 업체엔 기회.",
+        "affected": "엔비디아, 구글, 브로드컴",
+        "important": true,
+        "important_tag": "산업·실적",
+        "why_important": "구글 자체 AI 칩 생산이 엔비디아 수준으로 — AI 칩 시장 판도 변화"
+      }
+    },
+    {
+      "id": "e7ca3ac0d8",
+      "title": "맥쿼리인프라, 잠실 스포츠·MICE 사업에 8천억원 투자 약정",
+      "url": "https://www.yna.co.kr/view/AKR20261230180200008",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 22:26",
+      "published_iso": "2026-12-30T22:26:21+09:00",
+      "sort_key": 1798637181.0,
+      "excerpt": "(서울=연합뉴스) 강수지 기자 = 맥쿼리한국인프라투융자회사(맥쿼리인프라)가 잠실 스포츠·MICE 복합공간 조성 민간투자사업에 총 8천억원을 투자...",
+      "matched": [],
+      "analysis": {
+        "summary": "맥쿼리인프라가 잠실 스포츠·MICE 사업에 8,000억 원 투자를 약정.",
+        "impact": "맥쿼리인프라의 새 투자처 확보. 시장 영향은 제한적.",
+        "affected": "맥쿼리인프라"
+      }
+    },
+    {
+      "id": "b302498994",
+      "title": "The Fed, A.I. and Other Big Questions for 2027",
+      "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/30 21:16",
+      "published_iso": "2026-12-30T21:16:46+09:00",
+      "sort_key": 1798633006.0,
+      "excerpt": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.",
+      "matched": [],
+      "analysis": {
+        "summary": "2027년 금리·AI·일자리·보안 등 주요 질문을 정리한 기사.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "e50753bd68",
+      "title": "구글 AI코드도 털렸다…보안업계가 더 두려워하는 것은?",
+      "url": "https://www.hankyung.com/article/202612302184i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 20:54",
+      "published_iso": "2026-12-30T20:54:46+09:00",
+      "sort_key": 1798631686.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "구글 AI 코드 유출 사건 뒤 보안업계가 더 우려하는 것.",
+        "impact": "보안 지출 확대 요인. 시장 영향은 제한적.",
+        "affected": "사이버보안"
+      }
+    },
+    {
+      "id": "61fc140fe3",
+      "title": "엔비디아 잡으려 칩값까지 빌려준다…브로드컴의 21조원 승부",
+      "url": "https://www.hankyung.com/article/202612302147i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 20:21",
+      "published_iso": "2026-12-30T20:21:56+09:00",
+      "sort_key": 1798629716.0,
+      "excerpt": "",
+      "matched": [
+        "NVDA"
+      ],
+      "analysis": {
+        "summary": "브로드컴이 엔비디아를 따라잡으려 고객에게 칩값까지 빌려주는 21조 원 승부를 건다는 기사.",
+        "impact": "AI 칩 경쟁 심화. 판매 금융은 브로드컴의 재무 위험을 키울 수 있음.",
+        "affected": "브로드컴, 엔비디아"
+      }
+    },
+    {
+      "id": "a2c2ba8113",
+      "title": "초광역특구 사회적 대화 결국 해 넘겨…주 52시간 특례 평행선",
+      "url": "https://www.yna.co.kr/view/AKR20261230175600530",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 20:14",
+      "published_iso": "2026-12-30T20:14:02+09:00",
+      "sort_key": 1798629242.0,
+      "excerpt": "(서울=연합뉴스) 옥성구 기자 = 초광역특구 내 노동 규제 특례를 둘러싼 노사정 대화가 결국 해를 넘겨 이어지게 됐다.",
+      "matched": [],
+      "analysis": {
+        "summary": "초광역특구 노동 규제 특례를 둘러싼 노사정 대화가 해를 넘김.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "1cbe0d3ae6",
+      "title": "한국서 먹던 거랑 다르네?…'메로나'의 비밀 알고 보니 [권용훈의 트렌드워치]",
+      "url": "https://www.hankyung.com/article/202612299525i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 20:00",
+      "published_iso": "2026-12-30T20:00:04+09:00",
+      "sort_key": 1798628404.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "해외에서 파는 메로나가 국내 제품과 다른 이유.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "빙그레"
+      }
+    },
+    {
+      "id": "24e5a3a77f",
+      "title": "패딩 하나 장만할까 고민했는데…새해 '반가운 소식' [트렌드+]",
+      "url": "https://www.hankyung.com/article/202612301074g",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 20:00",
+      "published_iso": "2026-12-30T20:00:04+09:00",
+      "sort_key": 1798628404.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "새해 패딩 가격 관련 반가운 소식.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "의류"
+      }
+    },
+    {
+      "id": "570da2fc12",
+      "title": "쿠쿠홈시스·쿠쿠전자, 내년부터 각자대표 체제 전환",
+      "url": "https://www.yna.co.kr/view/AKR20261230175100030",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 19:57",
+      "published_iso": "2026-12-30T19:57:34+09:00",
+      "sort_key": 1798628254.0,
+      "excerpt": "(서울=연합뉴스) 이상서 기자 = 쿠쿠홈시스[284740]와 쿠쿠전자는 30일 각각 이사회를 열고 허재영 전무를 대표이사로 선임했다고 밝혔다.",
+      "matched": [],
+      "analysis": {
+        "summary": "쿠쿠홈시스·쿠쿠전자가 내년부터 각자대표 체제로 전환.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "쿠쿠"
+      }
+    },
+    {
+      "id": "4abcf93a0a",
+      "title": "중앙대, 정시 2천112명 선발…대기업 채용조건 특별전형도 도입",
+      "url": "https://www.yna.co.kr/view/AKR20261230173100004",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 19:41",
+      "published_iso": "2026-12-30T19:41:07+09:00",
+      "sort_key": 1798627267.0,
+      "excerpt": "(서울=연합뉴스) 이민영 기자 = 중앙대학교는 2027학년도 정시모집에서 전체 모집인원의 42.5%인 2천112명을 선발한다고 30일 밝혔다.",
+      "matched": [],
+      "analysis": {
+        "summary": "중앙대가 2027학년도 정시로 2,112명을 선발.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "bf340fe925",
+      "title": "방미통위, 유진 'YTN 최대주주' 자격 직권 취소",
+      "url": "https://www.hankyung.com/article/2026123021191",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 19:35",
+      "published_iso": "2026-12-30T19:35:49+09:00",
+      "sort_key": 1798626949.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "방송미디어통신위원회가 유진그룹의 YTN 최대주주 자격을 직권 취소.",
+        "impact": "유진기업의 YTN 지분 처리 문제가 생김. 시장 영향은 제한적.",
+        "affected": "유진기업, YTN"
+      }
+    },
+    {
+      "id": "98b104b484",
+      "title": "\"남친이랑 2만원이면 충분해요\"…요즘 2030 꽂힌 데이트 [박수빈의 요즘것들]",
+      "url": "https://www.hankyung.com/article/202612301427H",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 19:30",
+      "published_iso": "2026-12-30T19:30:03+09:00",
+      "sort_key": 1798626603.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "2030세대가 2만 원으로 즐기는 데이트 트렌드.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "f55e285dda",
+      "title": "SK하이닉스, ASML서 9.3조 DUV 장비 산다",
+      "url": "https://www.hankyung.com/article/2026123021061",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 19:26",
+      "published_iso": "2026-12-30T19:26:25+09:00",
+      "sort_key": 1798626385.0,
+      "excerpt": "",
+      "matched": [
+        "000660.KS"
+      ],
+      "analysis": {
+        "summary": "SK하이닉스가 ASML에서 9.3조 원어치 DUV 노광장비를 산다는 소식.",
+        "impact": "대규모 설비 투자는 메모리 증설 의지를 보여 줌. ASML·장비 업체에 우호적, 공급 과잉 우려와는 엇갈림.",
+        "affected": "SK하이닉스, ASML, 반도체 장비",
+        "important": true,
+        "important_tag": "산업·실적",
+        "why_important": "SK하이닉스 ASML 장비 9.3조 원 구매 — 메모리 증설 의지와 장비 수요 확인"
+      }
+    },
+    {
+      "id": "77d0ec7832",
+      "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+      "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/30 19:18",
+      "published_iso": "2026-12-30T19:18:27+09:00",
+      "sort_key": 1798625907.0,
+      "excerpt": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
+      "matched": [
+        "NVDA"
+      ],
+      "analysis": {
+        "summary": "엔비디아 CEO 젠슨 황의 불륜 상대였던 메가스피드 임원 수사와 그 파장을 다룬 기사.",
+        "impact": "경영진 리스크가 커지면 엔비디아 주가 변동성 요인.",
+        "affected": "엔비디아"
+      }
+    },
+    {
+      "id": "e24a821e44",
+      "title": "America Is Making Drugs Again. Thank GLP-1s.",
+      "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/30 19:01",
+      "published_iso": "2026-12-30T19:01:33+09:00",
+      "sort_key": 1798624893.0,
+      "excerpt": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
+      "matched": [],
+      "analysis": {
+        "summary": "GLP-1 비만약 덕에 미국 제약 공장 투자가 늘고 있다는 기사.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "일라이릴리·노보노디스크"
+      }
+    },
+    {
+      "id": "c7cef47c98",
+      "title": "Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026",
+      "url": "https://www.nytimes.com/2026/12/30/obituaries/celebrity-notable-deaths.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "12/30 19:00",
+      "published_iso": "2026-12-30T19:00:23+09:00",
+      "sort_key": 1798624823.0,
+      "excerpt": "A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and whose stories you should know.",
+      "matched": [],
+      "analysis": {
+        "summary": "2026년에 세상을 떠난 주요 인물들.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "d6f1620cc6",
+      "title": "국토장관 \"최단기 착공모델 적극 활용해 3기 신도시 적기 입주\"",
+      "url": "https://www.yna.co.kr/view/AKR20261230170400003",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 18:52",
+      "published_iso": "2026-12-30T18:52:45+09:00",
+      "sort_key": 1798624365.0,
+      "excerpt": "(세종=연합뉴스) 오진송 기자 = 홍지선 국토교통부 장관은 30일 &quot;3기 신도시 조성사업이 준공과 입주까지 적기에 완료되도록 최단기 착공모델을 ...",
+      "matched": [],
+      "analysis": {
+        "summary": "국토장관이 최단기 착공 모델로 3기 신도시 입주를 제때 마치겠다고 밝힘.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "건설"
+      }
+    },
+    {
+      "id": "84f83c7dba",
+      "title": "[인사] 농림축산식품부",
+      "url": "https://www.yna.co.kr/view/AKR20261230168400030",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 18:43",
+      "published_iso": "2026-12-30T18:43:22+09:00",
+      "sort_key": 1798623802.0,
+      "excerpt": "◇ 과장급 전보",
+      "matched": [],
+      "analysis": {
+        "summary": "농림축산식품부 인사.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "1dc013d74c",
+      "title": "하나은행 인니지점서 14억 비정상이체…해킹 가능성",
+      "url": "https://www.yna.co.kr/view/AKR20261230166300002",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 18:08",
+      "published_iso": "2026-12-30T18:08:00+09:00",
+      "sort_key": 1798621680.0,
+      "excerpt": "(서울=연합뉴스) 채새롬 기자 = 하나은행은 인도네시아 현지법인에서 뱅킹시스템 관련 14억원의 비정상 자금이체가 발생했다고 30일 공시했다.",
+      "matched": [],
+      "analysis": {
+        "summary": "하나은행 인도네시아 법인에서 14억 원 비정상 이체가 발생, 해킹 가능성.",
+        "impact": "금액이 작아 시장 영향은 제한적.",
+        "affected": "하나금융지주"
+      }
+    },
+    {
+      "id": "2e5c644104",
+      "title": "반도체 노동특례 시장 발언 놓고 전남광주시·혁신당 설전",
+      "url": "https://www.yna.co.kr/view/AKR20261230165800054",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "12/30 18:07",
+      "published_iso": "2026-12-30T18:07:45+09:00",
+      "sort_key": 1798621665.0,
+      "excerpt": "(전남광주=연합뉴스) 박철홍 기자 = 반도체 산업의 주 52시간 노동특례 도입에 대한 민형배 전남광주통합특별시장의 입장을 놓고 통합시와 조국혁신...",
+      "matched": [],
+      "analysis": {
+        "summary": "반도체 업종 주 52시간 특례를 둘러싼 전남광주시와 혁신당의 설전.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "2bc0f9ec01",
+      "title": "[보도참고] 금번 소득세 과세표준 구간 상향과 2년 주기 조정은 근로자·자영업자 등을 위한 소득세 체계의 합리적 개편입니다.",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080424",
+      "source": "재정경제부 보도자료",
+      "group": "국내 정책당국",
+      "lang": "ko",
+      "published_kst": "12/30 09:00",
+      "published_iso": "2026-12-30T09:00:00+09:00",
+      "sort_key": 1798588800.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "소득세 과세표준 구간 상향과 2년 주기 조정이 합리적 개편이라는 정부 보도참고자료.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    }
+  ],
+  "news_groups": {
+    "국내 경제언론": [
+      {
+        "id": "09db670744",
+        "title": "[신년인터뷰] 이순걸 울산 울주군수 \"민생경제 회복·인구감소 대응\"",
+        "url": "https://www.yna.co.kr/view/AKR20261230117600057",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/31 07:10",
+        "published_iso": "2026-12-31T07:10:14+09:00",
+        "sort_key": 1798668614.0,
+        "excerpt": "(울산=연합뉴스) 장영은 기자 = &quot;2027년은 민선 8기부터 다져온 기반 위에서 군민께 드린 약속을 하나씩 실현해, 일상에서 울주 변화를 직접...",
+        "matched": []
+      },
+      {
+        "id": "de3b9b0bb7",
+        "title": "[신년인터뷰] 이학수 정읍시장 \"민생지원금 지급·천원주택 검토\"",
+        "url": "https://www.yna.co.kr/view/AKR20261228024300055",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/31 07:10",
+        "published_iso": "2026-12-31T07:10:12+09:00",
+        "sort_key": 1798668612.0,
+        "excerpt": "(정읍=연합뉴스) 김동철 기자 = 이학수 전북 정읍시장은 &quot;민생경제 회복을 최우선에 두고 민선 8기부터 다져온 성장 기반이 시민 소득과 일자리로...",
+        "matched": []
+      },
+      {
+        "id": "269dc97dab",
+        "title": "[신년인터뷰] 김재준 군산시장 \"현대차 투자, 시민 체감 성과로 연결\"",
+        "url": "https://www.yna.co.kr/view/AKR20261228043300055",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/31 07:10",
+        "published_iso": "2026-12-31T07:10:04+09:00",
+        "sort_key": 1798668604.0,
+        "excerpt": "(군산=연합뉴스) 김진방 기자 = 김재준 전북 군산시장은 2027년에 현대차그룹의 새만금 투자를 시민이 체감하는 성과로 연결하고 새만금항 신항 ...",
+        "matched": [
+          "005380.KS"
+        ]
+      },
+      {
+        "id": "4e6d55545e",
+        "title": "[신년인터뷰] 조지훈 전주시장 \"기업성장·일자리·청년정착 새 모델 만들 것\"",
+        "url": "https://www.yna.co.kr/view/AKR20261228023700055",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/31 07:10",
+        "published_iso": "2026-12-31T07:10:02+09:00",
+        "sort_key": 1798668602.0,
+        "excerpt": "(전주=연합뉴스) 김동철 기자 = 조지훈 전북 전주시장은 31일 &quot;시정의 기본을 바로 세우고 미래 성장의 토대를 마련한 만큼 이제는 시민이 체감...",
+        "matched": []
+      },
+      {
+        "id": "1c4c1cf616",
+        "title": "[2027 증시 전망] ④ 토큰증권 시행·코스닥 체질개선…뭐가 바뀌나(끝)",
+        "url": "https://www.yna.co.kr/view/AKR20261229182500008",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/31 07:02",
+        "published_iso": "2026-12-31T07:02:08+09:00",
+        "sort_key": 1798668128.0,
+        "excerpt": "(서울=연합뉴스) 김유아 기자 = 내년 국내 자본시장은 새로운 시장 개척과 기존 시장 전반의 구조 개편이 본격화하는 전환점을 맞을 전망이다.",
+        "matched": []
+      },
+      {
+        "id": "6ef62aa540",
+        "title": "[2027 증시 전망] ③ 삼전닉스 합산 영업익 1천조 기대…주가 전망은 극과극",
+        "url": "https://www.yna.co.kr/view/AKR20261230032800008",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/31 07:02",
+        "published_iso": "2026-12-31T07:02:07+09:00",
+        "sort_key": 1798668127.0,
+        "excerpt": "(서울=연합뉴스) 곽윤아 기자 = 삼성전자[005930]와 SK하이닉스[000660]는 내년에도 역대급 실적을 거두며 합산 영업이익이 사상 처음...",
+        "matched": []
+      },
+      {
+        "id": "a035b38f3d",
+        "title": "[2027 증시 전망] ② \"내년 AI성장 유효…수익성·금리·외인 수급이 관건\"",
+        "url": "https://www.yna.co.kr/view/AKR20261229154500008",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/31 07:02",
+        "published_iso": "2026-12-31T07:02:04+09:00",
+        "sort_key": 1798668124.0,
+        "excerpt": "(서울=연합뉴스) 고은지 이지헌 조현영 기자 = 올 한해 유례없는 상승과 급락을 동시에 겪은 국내 증시가 내년에 다시 오를 수 있을지에 관심이 ...",
+        "matched": []
+      },
+      {
+        "id": "05769589ba",
+        "title": "[우분투칼럼] 아프리카 알고보면(22) K팝 듣던 튀니지 소녀, 아이돌이 되다",
+        "url": "https://www.yna.co.kr/view/AKR20261229046800898",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/31 07:00",
+        "published_iso": "2026-12-31T07:00:05+09:00",
+        "sort_key": 1798668005.0,
+        "excerpt": "[※ 편집자 주 = 연합뉴스 글로벌문화교류단이 국내 주요 대학 아프리카 연구기관 등과 손잡고 &apos;우분투 칼럼&apos;을 게재합니다. 우분투 칼럼에는 인류...",
+        "matched": []
+      },
+      {
+        "id": "995c819334",
+        "title": "[단독] 홈플러스, 법정관리 직후 '입점업체 보증금' 받아…업주 \"정상영업 방침 믿었는데\" 피눈물",
+        "url": "https://www.hankyung.com/article/202612301596g",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/31 06:30",
+        "published_iso": "2026-12-31T06:30:02+09:00",
+        "sort_key": 1798666202.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "b379695001",
+        "title": "[단독] \"옷 입어도 안돼\"…21년 된 규제에 막힌 '사우나 열풍'",
+        "url": "https://www.hankyung.com/article/202612302081i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/31 06:00",
+        "published_iso": "2026-12-31T06:00:02+09:00",
+        "sort_key": 1798664402.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "e4397794fa",
+        "title": "노인만 3억2000만명인데…하루 5곳씩 문 닫는 中 요양원 [차이나 워치]",
+        "url": "https://www.hankyung.com/article/202612301540i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/31 05:08",
+        "published_iso": "2026-12-31T05:08:01+09:00",
+        "sort_key": 1798661281.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "41a969a262",
+        "title": "심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요것만]",
+        "url": "https://www.hankyung.com/article/202612312332i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/31 00:37",
+        "published_iso": "2026-12-31T00:37:19+09:00",
+        "sort_key": 1798645039.0,
+        "excerpt": "",
+        "matched": [
+          "NVDA"
+        ]
+      },
+      {
+        "id": "3d9f007129",
+        "title": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
+        "url": "https://www.hankyung.com/article/202612302293i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 23:52",
+        "published_iso": "2026-12-30T23:52:07+09:00",
+        "sort_key": 1798642327.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "db6db17a20",
+        "title": "엔비디아 최대 고객이 최대 적으로…구글 내년 AI칩 생산량 엔비디아 맞먹어",
+        "url": "https://www.hankyung.com/article/202612302195i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 22:30",
+        "published_iso": "2026-12-30T22:30:10+09:00",
+        "sort_key": 1798637410.0,
+        "excerpt": "",
+        "matched": [
+          "NVDA"
+        ]
+      },
+      {
+        "id": "e7ca3ac0d8",
+        "title": "맥쿼리인프라, 잠실 스포츠·MICE 사업에 8천억원 투자 약정",
+        "url": "https://www.yna.co.kr/view/AKR20261230180200008",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 22:26",
+        "published_iso": "2026-12-30T22:26:21+09:00",
+        "sort_key": 1798637181.0,
+        "excerpt": "(서울=연합뉴스) 강수지 기자 = 맥쿼리한국인프라투융자회사(맥쿼리인프라)가 잠실 스포츠·MICE 복합공간 조성 민간투자사업에 총 8천억원을 투자...",
+        "matched": []
+      },
+      {
+        "id": "e50753bd68",
+        "title": "구글 AI코드도 털렸다…보안업계가 더 두려워하는 것은?",
+        "url": "https://www.hankyung.com/article/202612302184i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 20:54",
+        "published_iso": "2026-12-30T20:54:46+09:00",
+        "sort_key": 1798631686.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "61fc140fe3",
+        "title": "엔비디아 잡으려 칩값까지 빌려준다…브로드컴의 21조원 승부",
+        "url": "https://www.hankyung.com/article/202612302147i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 20:21",
+        "published_iso": "2026-12-30T20:21:56+09:00",
+        "sort_key": 1798629716.0,
+        "excerpt": "",
+        "matched": [
+          "NVDA"
+        ]
+      },
+      {
+        "id": "a2c2ba8113",
+        "title": "초광역특구 사회적 대화 결국 해 넘겨…주 52시간 특례 평행선",
+        "url": "https://www.yna.co.kr/view/AKR20261230175600530",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 20:14",
+        "published_iso": "2026-12-30T20:14:02+09:00",
+        "sort_key": 1798629242.0,
+        "excerpt": "(서울=연합뉴스) 옥성구 기자 = 초광역특구 내 노동 규제 특례를 둘러싼 노사정 대화가 결국 해를 넘겨 이어지게 됐다.",
+        "matched": []
+      },
+      {
+        "id": "1cbe0d3ae6",
+        "title": "한국서 먹던 거랑 다르네?…'메로나'의 비밀 알고 보니 [권용훈의 트렌드워치]",
+        "url": "https://www.hankyung.com/article/202612299525i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 20:00",
+        "published_iso": "2026-12-30T20:00:04+09:00",
+        "sort_key": 1798628404.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "24e5a3a77f",
+        "title": "패딩 하나 장만할까 고민했는데…새해 '반가운 소식' [트렌드+]",
+        "url": "https://www.hankyung.com/article/202612301074g",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 20:00",
+        "published_iso": "2026-12-30T20:00:04+09:00",
+        "sort_key": 1798628404.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "570da2fc12",
+        "title": "쿠쿠홈시스·쿠쿠전자, 내년부터 각자대표 체제 전환",
+        "url": "https://www.yna.co.kr/view/AKR20261230175100030",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 19:57",
+        "published_iso": "2026-12-30T19:57:34+09:00",
+        "sort_key": 1798628254.0,
+        "excerpt": "(서울=연합뉴스) 이상서 기자 = 쿠쿠홈시스[284740]와 쿠쿠전자는 30일 각각 이사회를 열고 허재영 전무를 대표이사로 선임했다고 밝혔다.",
+        "matched": []
+      },
+      {
+        "id": "4abcf93a0a",
+        "title": "중앙대, 정시 2천112명 선발…대기업 채용조건 특별전형도 도입",
+        "url": "https://www.yna.co.kr/view/AKR20261230173100004",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 19:41",
+        "published_iso": "2026-12-30T19:41:07+09:00",
+        "sort_key": 1798627267.0,
+        "excerpt": "(서울=연합뉴스) 이민영 기자 = 중앙대학교는 2027학년도 정시모집에서 전체 모집인원의 42.5%인 2천112명을 선발한다고 30일 밝혔다.",
+        "matched": []
+      },
+      {
+        "id": "bf340fe925",
+        "title": "방미통위, 유진 'YTN 최대주주' 자격 직권 취소",
+        "url": "https://www.hankyung.com/article/2026123021191",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 19:35",
+        "published_iso": "2026-12-30T19:35:49+09:00",
+        "sort_key": 1798626949.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "98b104b484",
+        "title": "\"남친이랑 2만원이면 충분해요\"…요즘 2030 꽂힌 데이트 [박수빈의 요즘것들]",
+        "url": "https://www.hankyung.com/article/202612301427H",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 19:30",
+        "published_iso": "2026-12-30T19:30:03+09:00",
+        "sort_key": 1798626603.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "f55e285dda",
+        "title": "SK하이닉스, ASML서 9.3조 DUV 장비 산다",
+        "url": "https://www.hankyung.com/article/2026123021061",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 19:26",
+        "published_iso": "2026-12-30T19:26:25+09:00",
+        "sort_key": 1798626385.0,
+        "excerpt": "",
+        "matched": [
+          "000660.KS"
+        ]
+      },
+      {
+        "id": "d6f1620cc6",
+        "title": "국토장관 \"최단기 착공모델 적극 활용해 3기 신도시 적기 입주\"",
+        "url": "https://www.yna.co.kr/view/AKR20261230170400003",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 18:52",
+        "published_iso": "2026-12-30T18:52:45+09:00",
+        "sort_key": 1798624365.0,
+        "excerpt": "(세종=연합뉴스) 오진송 기자 = 홍지선 국토교통부 장관은 30일 &quot;3기 신도시 조성사업이 준공과 입주까지 적기에 완료되도록 최단기 착공모델을 ...",
+        "matched": []
+      },
+      {
+        "id": "84f83c7dba",
+        "title": "[인사] 농림축산식품부",
+        "url": "https://www.yna.co.kr/view/AKR20261230168400030",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 18:43",
+        "published_iso": "2026-12-30T18:43:22+09:00",
+        "sort_key": 1798623802.0,
+        "excerpt": "◇ 과장급 전보",
+        "matched": []
+      },
+      {
+        "id": "1dc013d74c",
+        "title": "하나은행 인니지점서 14억 비정상이체…해킹 가능성",
+        "url": "https://www.yna.co.kr/view/AKR20261230166300002",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 18:08",
+        "published_iso": "2026-12-30T18:08:00+09:00",
+        "sort_key": 1798621680.0,
+        "excerpt": "(서울=연합뉴스) 채새롬 기자 = 하나은행은 인도네시아 현지법인에서 뱅킹시스템 관련 14억원의 비정상 자금이체가 발생했다고 30일 공시했다.",
+        "matched": []
+      },
+      {
+        "id": "2e5c644104",
+        "title": "반도체 노동특례 시장 발언 놓고 전남광주시·혁신당 설전",
+        "url": "https://www.yna.co.kr/view/AKR20261230165800054",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "12/30 18:07",
+        "published_iso": "2026-12-30T18:07:45+09:00",
+        "sort_key": 1798621665.0,
+        "excerpt": "(전남광주=연합뉴스) 박철홍 기자 = 반도체 산업의 주 52시간 노동특례 도입에 대한 민형배 전남광주통합특별시장의 입장을 놓고 통합시와 조국혁신...",
+        "matched": []
+      }
+    ],
+    "해외 경제언론": [
+      {
+        "id": "3c9d7fa685",
+        "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
+        "url": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/31 06:59",
+        "published_iso": "2026-12-31T06:59:11+09:00",
+        "sort_key": 1798667951.0,
+        "excerpt": "A 50-state investigation found that the companies knew of defects, but that they waited for several years before recalling 2.5 million vehicles.",
+        "matched": []
+      },
+      {
+        "id": "7ee1b0e5ac",
+        "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+        "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/31 04:49",
+        "published_iso": "2026-12-31T04:49:34+09:00",
+        "sort_key": 1798660174.0,
+        "excerpt": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.",
+        "matched": []
+      },
+      {
+        "id": "ba768e69fb",
+        "title": "Prediction market traders are split on rate outlook for 2027",
+        "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+        "source": "CNBC Finance",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/31 04:47",
+        "published_iso": "2026-12-31T04:47:49+09:00",
+        "sort_key": 1798660069.0,
+        "excerpt": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+        "matched": []
+      },
+      {
+        "id": "31e5409405",
+        "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+        "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+        "source": "CNBC Finance",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/31 04:43",
+        "published_iso": "2026-12-31T04:43:41+09:00",
+        "sort_key": 1798659821.0,
+        "excerpt": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+        "matched": []
+      },
+      {
+        "id": "e8489d1ec8",
+        "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/31 03:35",
+        "published_iso": "2026-12-31T03:35:08+09:00",
+        "sort_key": 1798655708.0,
+        "excerpt": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
+        "matched": []
+      },
+      {
+        "id": "b994a2d4b3",
+        "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+        "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/31 00:32",
+        "published_iso": "2026-12-31T00:32:19+09:00",
+        "sort_key": 1798644739.0,
+        "excerpt": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+        "matched": []
+      },
+      {
+        "id": "7637db57bb",
+        "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+        "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/30 23:56",
+        "published_iso": "2026-12-30T23:56:48+09:00",
+        "sort_key": 1798642608.0,
+        "excerpt": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
+        "matched": []
+      },
+      {
+        "id": "d05e1ab8c1",
+        "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+        "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/30 23:53",
+        "published_iso": "2026-12-30T23:53:49+09:00",
+        "sort_key": 1798642429.0,
+        "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+        "matched": []
+      },
+      {
+        "id": "b302498994",
+        "title": "The Fed, A.I. and Other Big Questions for 2027",
+        "url": "https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/30 21:16",
+        "published_iso": "2026-12-30T21:16:46+09:00",
+        "sort_key": 1798633006.0,
+        "excerpt": "How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.",
+        "matched": []
+      },
+      {
+        "id": "77d0ec7832",
+        "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+        "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/30 19:18",
+        "published_iso": "2026-12-30T19:18:27+09:00",
+        "sort_key": 1798625907.0,
+        "excerpt": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
+        "matched": [
+          "NVDA"
+        ]
+      },
+      {
+        "id": "e24a821e44",
+        "title": "America Is Making Drugs Again. Thank GLP-1s.",
+        "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/30 19:01",
+        "published_iso": "2026-12-30T19:01:33+09:00",
+        "sort_key": 1798624893.0,
+        "excerpt": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
+        "matched": []
+      },
+      {
+        "id": "c7cef47c98",
+        "title": "Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026",
+        "url": "https://www.nytimes.com/2026/12/30/obituaries/celebrity-notable-deaths.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "12/30 19:00",
+        "published_iso": "2026-12-30T19:00:23+09:00",
+        "sort_key": 1798624823.0,
+        "excerpt": "A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and whose stories you should know.",
+        "matched": []
+      }
+    ],
+    "국내 정책당국": [
+      {
+        "id": "29c47f6db2",
+        "title": "소상공인 등에 대한 국유재산·공유재산 임대료 부담 완화 기간 1년 연장",
+        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080423",
+        "source": "재정경제부 보도자료",
+        "group": "국내 정책당국",
+        "lang": "ko",
+        "published_kst": "12/31 06:12",
+        "published_iso": "2026-12-31T06:12:45+09:00",
+        "sort_key": 1798665165.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "2bc0f9ec01",
+        "title": "[보도참고] 금번 소득세 과세표준 구간 상향과 2년 주기 조정은 근로자·자영업자 등을 위한 소득세 체계의 합리적 개편입니다.",
+        "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080424",
+        "source": "재정경제부 보도자료",
+        "group": "국내 정책당국",
+        "lang": "ko",
+        "published_kst": "12/30 09:00",
+        "published_iso": "2026-12-30T09:00:00+09:00",
+        "sort_key": 1798588800.0,
+        "excerpt": "",
+        "matched": []
+      }
+    ],
+    "중앙은행·국제기구": [
+      {
+        "id": "8655541140",
+        "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+        "source": "연준(Fed) 보도자료",
+        "group": "중앙은행·국제기구",
+        "lang": "en",
+        "published_kst": "12/31 04:00",
+        "published_iso": "2026-12-31T04:00:00+09:00",
+        "sort_key": 1798657200.0,
+        "excerpt": "",
+        "matched": []
+      }
     ]
-   },
-   {
-    "id": "e24a821e44",
-    "title": "America Is Making Drugs Again. Thank GLP-1s.",
-    "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/30 19:01",
-    "published_iso": "2026-12-30T19:01:33+09:00",
-    "sort_key": 1798624893.0,
-    "excerpt": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
-    "matched": []
-   },
-   {
-    "id": "c7cef47c98",
-    "title": "Oliver Tree, Michelle DuBarry and Other Key Figures Who Died in 2026",
-    "url": "https://www.nytimes.com/2026/12/30/obituaries/celebrity-notable-deaths.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "12/30 19:00",
-    "published_iso": "2026-12-30T19:00:23+09:00",
-    "sort_key": 1798624823.0,
-    "excerpt": "A video game visionary, a fierce champion of Indigenous storytelling, a musician who reveled in the absurd — here are eight people who died this year and whose stories you should know.",
-    "matched": []
-   }
-  ],
-  "국내 정책당국": [
-   {
-    "id": "29c47f6db2",
-    "title": "소상공인 등에 대한 국유재산·공유재산 임대료 부담 완화 기간 1년 연장",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080423",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/31 06:12",
-    "published_iso": "2026-12-31T06:12:45+09:00",
-    "sort_key": 1798665165.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "2bc0f9ec01",
-    "title": "[보도참고] 금번 소득세 과세표준 구간 상향과 2년 주기 조정은 근로자·자영업자 등을 위한 소득세 체계의 합리적 개편입니다.",
-    "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080424",
-    "source": "재정경제부 보도자료",
-    "group": "국내 정책당국",
-    "lang": "ko",
-    "published_kst": "12/30 09:00",
-    "published_iso": "2026-12-30T09:00:00+09:00",
-    "sort_key": 1798588800.0,
-    "excerpt": "",
-    "matched": []
-   }
-  ],
-  "중앙은행·국제기구": [
-   {
-    "id": "8655541140",
-    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-    "source": "연준(Fed) 보도자료",
-    "group": "중앙은행·국제기구",
-    "lang": "en",
-    "published_kst": "12/31 04:00",
-    "published_iso": "2026-12-31T04:00:00+09:00",
-    "sort_key": 1798657200.0,
-    "excerpt": "",
-    "matched": []
-   }
+  },
+  "counts": {
+    "indices_ok": 8,
+    "indices_total": 8,
+    "stocks_ok": 9,
+    "stocks_total": 9,
+    "news": 44,
+    "news_new": 20
+  },
+  "errors": [
+    {
+      "stage": "news",
+      "target": "금융위원회 보도자료",
+      "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+    }
   ]
- },
- "counts": {
-  "indices_ok": 8,
-  "indices_total": 8,
-  "stocks_ok": 9,
-  "stocks_total": 9,
-  "news": 44,
-  "news_new": 20
- },
- "errors": [
-  {
-   "stage": "news",
-   "target": "금융위원회 보도자료",
-   "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
-  }
- ]
 }
