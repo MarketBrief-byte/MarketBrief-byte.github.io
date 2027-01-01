@@ -1,1028 +1,1151 @@
 {
- "date": "2027-01-02",
- "generated_at": "2027-01-02 07:26",
- "weekday": "토",
- "site": {
-  "title": "오늘의 경제 한 장",
-  "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
-  "author": "asqwkl3215",
-  "timezone_label": "KST",
-  "base_url": "https://marketbrief-byte.github.io"
- },
- "indices": [
-  {
-   "name": "코스피",
-   "symbol": "^KS11",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 5177.8,
-   "prev_close": 5173.41,
-   "change": 4.39,
-   "change_pct": 0.08,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1798628740,
-   "asof_date": null
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02 07:26",
+  "weekday": "토",
+  "site": {
+    "title": "오늘의 경제 한 장",
+    "subtitle": "지수 · 관심종목 · 공신력 있는 경제 뉴스",
+    "author": "asqwkl3215",
+    "timezone_label": "KST",
+    "base_url": "https://marketbrief-byte.github.io"
   },
-  {
-   "name": "코스닥",
-   "symbol": "^KQ11",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 779.11,
-   "prev_close": 744.27,
-   "change": 34.84,
-   "change_pct": 4.68,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1798628740,
-   "asof_date": null
-  },
-  {
-   "name": "S&P 500",
-   "symbol": "^GSPC",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 7265.61,
-   "prev_close": 7378.44,
-   "change": -112.83,
-   "change_pct": -1.53,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798752626,
-   "asof_date": null
-  },
-  {
-   "name": "나스닥",
-   "symbol": "^IXIC",
-   "unit": "pt",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 24493.168,
-   "prev_close": 25028.96,
-   "change": -535.792,
-   "change_pct": -2.14,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798755359,
-   "asof_date": null
-  },
-  {
-   "name": "원/달러",
-   "symbol": "KRW=X",
-   "unit": "원",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 1326.8,
-   "prev_close": 1333.25,
-   "change": -6.45,
-   "change_pct": -0.48,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1798799420,
-   "asof_date": null
-  },
-  {
-   "name": "미 10년 국채",
-   "symbol": "^TNX",
-   "unit": "%",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 5.2,
-   "prev_close": 5.028,
-   "change": 0.172,
-   "change_pct": 3.42,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798747194,
-   "asof_date": null
-  },
-  {
-   "name": "WTI 유가",
-   "symbol": "CL=F",
-   "unit": "$",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 80.64,
-   "prev_close": 79.89,
-   "change": 0.75,
-   "change_pct": 0.94,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798754398,
-   "asof_date": null
-  },
-  {
-   "name": "금",
-   "symbol": "GC=F",
-   "unit": "$",
-   "keywords": [],
-   "ok": true,
-   "attempts": [],
-   "price": 3588.9,
-   "prev_close": 3603.1,
-   "change": -14.2,
-   "change_pct": -0.39,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798754395,
-   "asof_date": null
-  }
- ],
- "watchlist": [
-  {
-   "name": "삼성전자",
-   "symbol": "005930.KS",
-   "unit": "",
-   "keywords": [
-    "삼성전자",
-    "Samsung Electronics",
-    "삼성 반도체"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 176100.0,
-   "prev_close": 178900.0,
-   "change": -2800.0,
-   "change_pct": -1.57,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1798612215,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "SK하이닉스",
-   "symbol": "000660.KS",
-   "unit": "",
-   "keywords": [
-    "SK하이닉스",
-    "SK Hynix",
-    "하이닉스",
-    "HBM"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 1124000.0,
-   "prev_close": 1182000.0,
-   "change": -58000.0,
-   "change_pct": -4.91,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1798612211,
-   "asof_date": null,
-   "news": [
+  "indices": [
     {
-     "id": "053085f36b",
-     "title": "SK하이닉스, 그룹 본사에 전략·영업 모은다…강남엔 신사옥",
-     "url": "https://www.yna.co.kr/view/AKR20261231151700003",
-     "source": "연합뉴스 경제",
-     "published_kst": "01/02 07:05"
-    }
-   ]
-  },
-  {
-   "name": "현대차",
-   "symbol": "005380.KS",
-   "unit": "",
-   "keywords": [
-    "현대차",
-    "현대자동차",
-    "Hyundai Motor"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 317500.0,
-   "prev_close": 316000.0,
-   "change": 1500.0,
-   "change_pct": 0.47,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1798612227,
-   "asof_date": null,
-   "news": [
-    {
-     "id": "8a30eded50",
-     "title": "공중제비 도는 로봇에 열광했는데…삼성·현대차 '파격 실험'",
-     "url": "https://www.hankyung.com/article/2027010152761",
-     "source": "한국경제",
-     "published_kst": "01/01 17:59"
-    }
-   ]
-  },
-  {
-   "name": "LG에너지솔루션",
-   "symbol": "373220.KS",
-   "unit": "",
-   "keywords": [
-    "LG에너지솔루션",
-    "LG Energy Solution",
-    "이차전지",
-    "배터리"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 367000.0,
-   "prev_close": 350500.0,
-   "change": 16500.0,
-   "change_pct": 4.71,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1798612219,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "NAVER",
-   "symbol": "035420.KS",
-   "unit": "",
-   "keywords": [
-    "네이버",
-    "NAVER"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 155100.0,
-   "prev_close": 155800.0,
-   "change": -700.0,
-   "change_pct": -0.45,
-   "currency": "KRW",
-   "source": "yahoo",
-   "asof_epoch": 1798612220,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "엔비디아",
-   "symbol": "NVDA",
-   "unit": "",
-   "keywords": [
-    "엔비디아",
-    "Nvidia",
-    "NVDA"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 134.85,
-   "prev_close": 140.81,
-   "change": -5.96,
-   "change_pct": -4.23,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798750800,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "애플",
-   "symbol": "AAPL",
-   "unit": "",
-   "keywords": [
-    "애플",
-    "Apple",
-    "AAPL"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 337.33,
-   "prev_close": 342.43,
-   "change": -5.1,
-   "change_pct": -1.49,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798750801,
-   "asof_date": null,
-   "news": []
-  },
-  {
-   "name": "테슬라",
-   "symbol": "TSLA",
-   "unit": "",
-   "keywords": [
-    "테슬라",
-    "Tesla",
-    "TSLA"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 389.99,
-   "prev_close": 394.02,
-   "change": -4.03,
-   "change_pct": -1.02,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798750801,
-   "asof_date": null,
-   "news": [
-    {
-     "id": "74a5d477f7",
-     "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
-     "url": "https://www.yna.co.kr/view/AKR20270101065500003",
-     "source": "연합뉴스 경제",
-     "published_kst": "01/01 19:48"
+      "name": "코스피",
+      "symbol": "^KS11",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 5177.8,
+      "prev_close": 5173.41,
+      "change": 4.39,
+      "change_pct": 0.08,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1798628740,
+      "asof_date": null
     },
     {
-     "id": "0bab502487",
-     "title": "테슬라, 모델3·Y 최대 170만원 인상…기본형은 동결",
-     "url": "https://www.hankyung.com/article/2027010153167",
-     "source": "한국경제",
-     "published_kst": "01/01 18:26"
+      "name": "코스닥",
+      "symbol": "^KQ11",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 779.11,
+      "prev_close": 744.27,
+      "change": 34.84,
+      "change_pct": 4.68,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1798628740,
+      "asof_date": null
+    },
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 7265.61,
+      "prev_close": 7378.44,
+      "change": -112.83,
+      "change_pct": -1.53,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798752626,
+      "asof_date": null
+    },
+    {
+      "name": "나스닥",
+      "symbol": "^IXIC",
+      "unit": "pt",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 24493.168,
+      "prev_close": 25028.96,
+      "change": -535.792,
+      "change_pct": -2.14,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798755359,
+      "asof_date": null
+    },
+    {
+      "name": "원/달러",
+      "symbol": "KRW=X",
+      "unit": "원",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 1326.8,
+      "prev_close": 1333.25,
+      "change": -6.45,
+      "change_pct": -0.48,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1798799420,
+      "asof_date": null
+    },
+    {
+      "name": "미 10년 국채",
+      "symbol": "^TNX",
+      "unit": "%",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 5.2,
+      "prev_close": 5.028,
+      "change": 0.172,
+      "change_pct": 3.42,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798747194,
+      "asof_date": null
+    },
+    {
+      "name": "WTI 유가",
+      "symbol": "CL=F",
+      "unit": "$",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 80.64,
+      "prev_close": 79.89,
+      "change": 0.75,
+      "change_pct": 0.94,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798754398,
+      "asof_date": null
+    },
+    {
+      "name": "금",
+      "symbol": "GC=F",
+      "unit": "$",
+      "keywords": [],
+      "ok": true,
+      "attempts": [],
+      "price": 3588.9,
+      "prev_close": 3603.1,
+      "change": -14.2,
+      "change_pct": -0.39,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798754395,
+      "asof_date": null
     }
-   ]
-  },
-  {
-   "name": "마이크로소프트",
-   "symbol": "MSFT",
-   "unit": "",
-   "keywords": [
-    "마이크로소프트",
-    "Microsoft",
-    "MSFT"
-   ],
-   "ok": true,
-   "attempts": [],
-   "price": 457.31,
-   "prev_close": 460.21,
-   "change": -2.9,
-   "change_pct": -0.63,
-   "currency": "USD",
-   "source": "yahoo",
-   "asof_epoch": 1798750801,
-   "asof_date": null,
-   "news": []
-  }
- ],
- "news": [
-  {
-   "id": "33a76ae08a",
-   "title": "새해에도 인천 연안여객선 유류할증료 최고 단계…9개월 연속",
-   "url": "https://www.yna.co.kr/view/AKR20261231108600065",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/02 07:17",
-   "published_iso": "2027-01-02T07:17:00+09:00",
-   "sort_key": 1798841820.0,
-   "excerpt": "(인천=연합뉴스) 황정환 기자 = 인천 연안여객선 유류할증료가 새해에도 최고 수준이 적용됐다.",
-   "matched": []
-  },
-  {
-   "id": "053085f36b",
-   "title": "SK하이닉스, 그룹 본사에 전략·영업 모은다…강남엔 신사옥",
-   "url": "https://www.yna.co.kr/view/AKR20261231151700003",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/02 07:05",
-   "published_iso": "2027-01-02T07:05:00+09:00",
-   "sort_key": 1798841100.0,
-   "excerpt": "(서울=연합뉴스) 박초롱 기자 = SK하이닉스가 전략·재무·영업 등 주요 부서를 SK그룹 본사가 있는 서울 종로구 SK서린빌딩으로 옮긴다.",
-   "matched": [
-    "000660.KS"
-   ]
-  },
-  {
-   "id": "f6296b0122",
-   "title": "[바이오2027] ①국산 에페 가세로 3파전 된 비만약 시장…경쟁 본격화할까",
-   "url": "https://www.yna.co.kr/view/AKR20261225028300017",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/02 07:01",
-   "published_iso": "2027-01-02T07:01:01+09:00",
-   "sort_key": 1798840861.0,
-   "excerpt": "(서울=연합뉴스) 김승욱 기자 = 새해 국내 비만 치료제 시장은 글로벌 제약사 두 곳이 주도해 온 양강 구도에 국산 신약이 가세한 3파전으로 재...",
-   "matched": []
-  },
-  {
-   "id": "b33b1878dd",
-   "title": "새해 첫주 크레딧 493억 발행…CJ제일제당 등 수요예측도 줄줄이",
-   "url": "https://www.yna.co.kr/view/AKR20261231122700008",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/02 07:01",
-   "published_iso": "2027-01-02T07:01:00+09:00",
-   "sort_key": 1798840860.0,
-   "excerpt": "(서울=연합뉴스) 강수지 기자 = 새해 첫 주(4∼8일) 회사채 등 신용채권(크레딧물)은 500억원 가까이 발행될 예정이다.",
-   "matched": []
-  },
-  {
-   "id": "cbbb0a4b68",
-   "title": "[신상잇슈] 스타벅스 '라이스 크림 라테'·파리바게뜨 '복떡이 케이크'",
-   "url": "https://www.yna.co.kr/view/AKR20261231120900030",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/02 07:00",
-   "published_iso": "2027-01-02T07:00:02+09:00",
-   "sort_key": 1798840802.0,
-   "excerpt": "▲ 스타벅스 코리아는 국산 쌀로 만든 누룽지 소스를 활용한 &apos;뉴이어 라이스 크림 라테&apos;와 새해 첫 일출을 형상화한 &apos;선라이즈 유스베리 티&apos; 등 ...",
-   "matched": []
-  },
-  {
-   "id": "8bebde7cea",
-   "title": "[금주핫템] 코웨이 '비렉스 세렌토 프레임'·형지엘리트 '워크웨어'",
-   "url": "https://www.yna.co.kr/view/AKR20261230174800030",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/02 07:00",
-   "published_iso": "2027-01-02T07:00:02+09:00",
-   "sort_key": 1798840802.0,
-   "excerpt": "▲ 코웨이[021240]는 침대에서도 소파처럼 편안한 휴식을 즐길 수 있는 &apos;코웨이 비렉스 세렌토 프레임&apos;을 출시했다. 제품은 상황에 따라 접고...",
-   "matched": []
-  },
-  {
-   "id": "d8f1493675",
-   "title": "작년 국내기업 반덤핑 조사신청 15건 역대 최다…4년새 3배로",
-   "url": "https://www.yna.co.kr/view/AKR20261231163700003",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/02 06:31",
-   "published_iso": "2027-01-02T06:31:00+09:00",
-   "sort_key": 1798839060.0,
-   "excerpt": "(서울=연합뉴스) 장보인 기자 = 지난해 수입 제품에 대한 한국 기업들의 반덤핑 조사 신청 건수가 역대 가장 많았던 것으로 나타났다.",
-   "matched": []
-  },
-  {
-   "id": "3547c7facd",
-   "title": "대구 서구, 취약계층 일자리 사업 추진…4일부터 모집",
-   "url": "https://www.yna.co.kr/view/AKR20261231073700053",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/02 06:30",
-   "published_iso": "2027-01-02T06:30:01+09:00",
-   "sort_key": 1798839001.0,
-   "excerpt": "(대구=연합뉴스) 박세진 기자 = 대구 서구는 취약계층에 일자리를 제공하고 쾌적한 도시환경 조성을 위해 &apos;더 깨끗한 서구 만들기 일자리 사업&apos;을...",
-   "matched": []
-  },
-  {
-   "id": "9ba2d06ab3",
-   "title": "\"옷 사러 편의점, 어묵탕 먹으러 카페\"…무너진 업종의 경계 [2026 트렌드워치 ⑤]",
-   "url": "https://www.hankyung.com/article/202612302295i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/02 06:00",
-   "published_iso": "2027-01-02T06:00:01+09:00",
-   "sort_key": 1798837201.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "4a9d88715a",
-   "title": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.",
-   "url": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "01/01 23:00",
-   "published_iso": "2027-01-01T23:00:05+09:00",
-   "sort_key": 1798812005.0,
-   "excerpt": "The groups are to distribute money to families to help pay for expenses like tuition and tutoring. But a lawsuit claims that private schools will benefit at the expense of public schools.",
-   "matched": []
-  },
-  {
-   "id": "fd964f4b62",
-   "title": "\"등골이 서늘할 지경\"…돈 잘 벌던 강남 병원마저 '줄폐업' [이슈+]",
-   "url": "https://www.hankyung.com/article/202612301539H",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/01 21:00",
-   "published_iso": "2027-01-01T21:00:02+09:00",
-   "sort_key": 1798804802.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "74a5d477f7",
-   "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
-   "url": "https://www.yna.co.kr/view/AKR20270101065500003",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/01 19:48",
-   "published_iso": "2027-01-01T19:48:43+09:00",
-   "sort_key": 1798800523.0,
-   "excerpt": "(서울=연합뉴스) 김윤구 기자 = 테슬라가 새해 첫날 국내에서 판매하는 전기차 모델Y와 모델3의 가격을 최대 170만원 인상했다.",
-   "matched": [
-    "TSLA"
-   ]
-  },
-  {
-   "id": "ade397af5f",
-   "title": "Energy bills rise for millions as price cap jumps by 26%",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "01/01 19:43",
-   "published_iso": "2027-01-01T19:43:50+09:00",
-   "sort_key": 1798800230.0,
-   "excerpt": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
-   "matched": []
-  },
-  {
-   "id": "3f51217d71",
-   "title": "볼보코리아 딜러관리시스템 해킹…고객정보 유출 가능성",
-   "url": "https://www.hankyung.com/article/2027010153657",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/01 19:42",
-   "published_iso": "2027-01-01T19:42:01+09:00",
-   "sort_key": 1798800121.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "e9882c59fb",
-   "title": "새마을금고, 출자 1년 안 된 회원에 다시 주담대 내준다",
-   "url": "https://www.hankyung.com/article/202701015332i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/01 19:12",
-   "published_iso": "2027-01-01T19:12:05+09:00",
-   "sort_key": 1798798325.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "51ff0d7ea3",
-   "title": "Trump’s Ban on Payments to Somalia May Backfire",
-   "url": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "01/01 19:02",
-   "published_iso": "2027-01-01T19:02:01+09:00",
-   "sort_key": 1798797721.0,
-   "excerpt": "Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.",
-   "matched": []
-  },
-  {
-   "id": "0b2626ee2b",
-   "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
-   "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "01/01 19:01",
-   "published_iso": "2027-01-01T19:01:46+09:00",
-   "sort_key": 1798797706.0,
-   "excerpt": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
-   "matched": []
-  },
-  {
-   "id": "d73c0842a7",
-   "title": "The Coming Collision Between Congress’s Wish List and Social Security",
-   "url": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
-   "source": "NYT Business",
-   "group": "해외 경제언론",
-   "lang": "en",
-   "published_kst": "01/01 19:00",
-   "published_iso": "2027-01-01T19:00:45+09:00",
-   "sort_key": 1798797645.0,
-   "excerpt": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
-   "matched": []
-  },
-  {
-   "id": "cce4b88a10",
-   "title": "[부고] 정남희(기획예산처 자산운용준비단장)씨 모친상",
-   "url": "https://www.yna.co.kr/view/AKR20270101062200002",
-   "source": "연합뉴스 경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/01 18:48",
-   "published_iso": "2027-01-01T18:48:47+09:00",
-   "sort_key": 1798796927.0,
-   "excerpt": "▲ 김효례(향년 93세)씨 별세, 정남희(기획예산처 자산운용준비단장)·정준기·정선태·정용기씨 모친상, 장선희·이은신·한효나씨 시모상, 정희대씨 ...",
-   "matched": []
-  },
-  {
-   "id": "0bab502487",
-   "title": "테슬라, 모델3·Y 최대 170만원 인상…기본형은 동결",
-   "url": "https://www.hankyung.com/article/2027010153167",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/01 18:26",
-   "published_iso": "2027-01-01T18:26:39+09:00",
-   "sort_key": 1798795599.0,
-   "excerpt": "",
-   "matched": [
-    "TSLA"
-   ]
-  },
-  {
-   "id": "9d44688344",
-   "title": "경제 공부도 습관처럼…새해 '더 루틴'이 찾아옵니다",
-   "url": "https://www.hankyung.com/article/202612314130i",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/01 18:12",
-   "published_iso": "2027-01-01T18:12:09+09:00",
-   "sort_key": 1798794729.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "4fec6311e6",
-   "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
-   "url": "https://www.hankyung.com/article/2027010152391",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/01 18:02",
-   "published_iso": "2027-01-01T18:02:16+09:00",
-   "sort_key": 1798794136.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "78e47b21cb",
-   "title": "현금 없으면 기름도 못 넣는다…은행도 관공서도 '올스톱'",
-   "url": "https://www.hankyung.com/article/2027010152371",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/01 18:00",
-   "published_iso": "2027-01-01T18:00:50+09:00",
-   "sort_key": 1798794050.0,
-   "excerpt": "",
-   "matched": []
-  },
-  {
-   "id": "8a30eded50",
-   "title": "공중제비 도는 로봇에 열광했는데…삼성·현대차 '파격 실험'",
-   "url": "https://www.hankyung.com/article/2027010152761",
-   "source": "한국경제",
-   "group": "국내 경제언론",
-   "lang": "ko",
-   "published_kst": "01/01 17:59",
-   "published_iso": "2027-01-01T17:59:56+09:00",
-   "sort_key": 1798793996.0,
-   "excerpt": "",
-   "matched": [
-    "005380.KS"
-   ]
-  }
- ],
- "news_groups": {
-  "국내 경제언론": [
-   {
-    "id": "33a76ae08a",
-    "title": "새해에도 인천 연안여객선 유류할증료 최고 단계…9개월 연속",
-    "url": "https://www.yna.co.kr/view/AKR20261231108600065",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/02 07:17",
-    "published_iso": "2027-01-02T07:17:00+09:00",
-    "sort_key": 1798841820.0,
-    "excerpt": "(인천=연합뉴스) 황정환 기자 = 인천 연안여객선 유류할증료가 새해에도 최고 수준이 적용됐다.",
-    "matched": []
-   },
-   {
-    "id": "053085f36b",
-    "title": "SK하이닉스, 그룹 본사에 전략·영업 모은다…강남엔 신사옥",
-    "url": "https://www.yna.co.kr/view/AKR20261231151700003",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/02 07:05",
-    "published_iso": "2027-01-02T07:05:00+09:00",
-    "sort_key": 1798841100.0,
-    "excerpt": "(서울=연합뉴스) 박초롱 기자 = SK하이닉스가 전략·재무·영업 등 주요 부서를 SK그룹 본사가 있는 서울 종로구 SK서린빌딩으로 옮긴다.",
-    "matched": [
-     "000660.KS"
-    ]
-   },
-   {
-    "id": "f6296b0122",
-    "title": "[바이오2027] ①국산 에페 가세로 3파전 된 비만약 시장…경쟁 본격화할까",
-    "url": "https://www.yna.co.kr/view/AKR20261225028300017",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/02 07:01",
-    "published_iso": "2027-01-02T07:01:01+09:00",
-    "sort_key": 1798840861.0,
-    "excerpt": "(서울=연합뉴스) 김승욱 기자 = 새해 국내 비만 치료제 시장은 글로벌 제약사 두 곳이 주도해 온 양강 구도에 국산 신약이 가세한 3파전으로 재...",
-    "matched": []
-   },
-   {
-    "id": "b33b1878dd",
-    "title": "새해 첫주 크레딧 493억 발행…CJ제일제당 등 수요예측도 줄줄이",
-    "url": "https://www.yna.co.kr/view/AKR20261231122700008",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/02 07:01",
-    "published_iso": "2027-01-02T07:01:00+09:00",
-    "sort_key": 1798840860.0,
-    "excerpt": "(서울=연합뉴스) 강수지 기자 = 새해 첫 주(4∼8일) 회사채 등 신용채권(크레딧물)은 500억원 가까이 발행될 예정이다.",
-    "matched": []
-   },
-   {
-    "id": "cbbb0a4b68",
-    "title": "[신상잇슈] 스타벅스 '라이스 크림 라테'·파리바게뜨 '복떡이 케이크'",
-    "url": "https://www.yna.co.kr/view/AKR20261231120900030",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/02 07:00",
-    "published_iso": "2027-01-02T07:00:02+09:00",
-    "sort_key": 1798840802.0,
-    "excerpt": "▲ 스타벅스 코리아는 국산 쌀로 만든 누룽지 소스를 활용한 &apos;뉴이어 라이스 크림 라테&apos;와 새해 첫 일출을 형상화한 &apos;선라이즈 유스베리 티&apos; 등 ...",
-    "matched": []
-   },
-   {
-    "id": "8bebde7cea",
-    "title": "[금주핫템] 코웨이 '비렉스 세렌토 프레임'·형지엘리트 '워크웨어'",
-    "url": "https://www.yna.co.kr/view/AKR20261230174800030",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/02 07:00",
-    "published_iso": "2027-01-02T07:00:02+09:00",
-    "sort_key": 1798840802.0,
-    "excerpt": "▲ 코웨이[021240]는 침대에서도 소파처럼 편안한 휴식을 즐길 수 있는 &apos;코웨이 비렉스 세렌토 프레임&apos;을 출시했다. 제품은 상황에 따라 접고...",
-    "matched": []
-   },
-   {
-    "id": "d8f1493675",
-    "title": "작년 국내기업 반덤핑 조사신청 15건 역대 최다…4년새 3배로",
-    "url": "https://www.yna.co.kr/view/AKR20261231163700003",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/02 06:31",
-    "published_iso": "2027-01-02T06:31:00+09:00",
-    "sort_key": 1798839060.0,
-    "excerpt": "(서울=연합뉴스) 장보인 기자 = 지난해 수입 제품에 대한 한국 기업들의 반덤핑 조사 신청 건수가 역대 가장 많았던 것으로 나타났다.",
-    "matched": []
-   },
-   {
-    "id": "3547c7facd",
-    "title": "대구 서구, 취약계층 일자리 사업 추진…4일부터 모집",
-    "url": "https://www.yna.co.kr/view/AKR20261231073700053",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/02 06:30",
-    "published_iso": "2027-01-02T06:30:01+09:00",
-    "sort_key": 1798839001.0,
-    "excerpt": "(대구=연합뉴스) 박세진 기자 = 대구 서구는 취약계층에 일자리를 제공하고 쾌적한 도시환경 조성을 위해 &apos;더 깨끗한 서구 만들기 일자리 사업&apos;을...",
-    "matched": []
-   },
-   {
-    "id": "9ba2d06ab3",
-    "title": "\"옷 사러 편의점, 어묵탕 먹으러 카페\"…무너진 업종의 경계 [2026 트렌드워치 ⑤]",
-    "url": "https://www.hankyung.com/article/202612302295i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/02 06:00",
-    "published_iso": "2027-01-02T06:00:01+09:00",
-    "sort_key": 1798837201.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "fd964f4b62",
-    "title": "\"등골이 서늘할 지경\"…돈 잘 벌던 강남 병원마저 '줄폐업' [이슈+]",
-    "url": "https://www.hankyung.com/article/202612301539H",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/01 21:00",
-    "published_iso": "2027-01-01T21:00:02+09:00",
-    "sort_key": 1798804802.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "74a5d477f7",
-    "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
-    "url": "https://www.yna.co.kr/view/AKR20270101065500003",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/01 19:48",
-    "published_iso": "2027-01-01T19:48:43+09:00",
-    "sort_key": 1798800523.0,
-    "excerpt": "(서울=연합뉴스) 김윤구 기자 = 테슬라가 새해 첫날 국내에서 판매하는 전기차 모델Y와 모델3의 가격을 최대 170만원 인상했다.",
-    "matched": [
-     "TSLA"
-    ]
-   },
-   {
-    "id": "3f51217d71",
-    "title": "볼보코리아 딜러관리시스템 해킹…고객정보 유출 가능성",
-    "url": "https://www.hankyung.com/article/2027010153657",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/01 19:42",
-    "published_iso": "2027-01-01T19:42:01+09:00",
-    "sort_key": 1798800121.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "e9882c59fb",
-    "title": "새마을금고, 출자 1년 안 된 회원에 다시 주담대 내준다",
-    "url": "https://www.hankyung.com/article/202701015332i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/01 19:12",
-    "published_iso": "2027-01-01T19:12:05+09:00",
-    "sort_key": 1798798325.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "cce4b88a10",
-    "title": "[부고] 정남희(기획예산처 자산운용준비단장)씨 모친상",
-    "url": "https://www.yna.co.kr/view/AKR20270101062200002",
-    "source": "연합뉴스 경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/01 18:48",
-    "published_iso": "2027-01-01T18:48:47+09:00",
-    "sort_key": 1798796927.0,
-    "excerpt": "▲ 김효례(향년 93세)씨 별세, 정남희(기획예산처 자산운용준비단장)·정준기·정선태·정용기씨 모친상, 장선희·이은신·한효나씨 시모상, 정희대씨 ...",
-    "matched": []
-   },
-   {
-    "id": "0bab502487",
-    "title": "테슬라, 모델3·Y 최대 170만원 인상…기본형은 동결",
-    "url": "https://www.hankyung.com/article/2027010153167",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/01 18:26",
-    "published_iso": "2027-01-01T18:26:39+09:00",
-    "sort_key": 1798795599.0,
-    "excerpt": "",
-    "matched": [
-     "TSLA"
-    ]
-   },
-   {
-    "id": "9d44688344",
-    "title": "경제 공부도 습관처럼…새해 '더 루틴'이 찾아옵니다",
-    "url": "https://www.hankyung.com/article/202612314130i",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/01 18:12",
-    "published_iso": "2027-01-01T18:12:09+09:00",
-    "sort_key": 1798794729.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "4fec6311e6",
-    "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
-    "url": "https://www.hankyung.com/article/2027010152391",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/01 18:02",
-    "published_iso": "2027-01-01T18:02:16+09:00",
-    "sort_key": 1798794136.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "78e47b21cb",
-    "title": "현금 없으면 기름도 못 넣는다…은행도 관공서도 '올스톱'",
-    "url": "https://www.hankyung.com/article/2027010152371",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/01 18:00",
-    "published_iso": "2027-01-01T18:00:50+09:00",
-    "sort_key": 1798794050.0,
-    "excerpt": "",
-    "matched": []
-   },
-   {
-    "id": "8a30eded50",
-    "title": "공중제비 도는 로봇에 열광했는데…삼성·현대차 '파격 실험'",
-    "url": "https://www.hankyung.com/article/2027010152761",
-    "source": "한국경제",
-    "group": "국내 경제언론",
-    "lang": "ko",
-    "published_kst": "01/01 17:59",
-    "published_iso": "2027-01-01T17:59:56+09:00",
-    "sort_key": 1798793996.0,
-    "excerpt": "",
-    "matched": [
-     "005380.KS"
-    ]
-   }
   ],
-  "해외 경제언론": [
-   {
-    "id": "4a9d88715a",
-    "title": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.",
-    "url": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "01/01 23:00",
-    "published_iso": "2027-01-01T23:00:05+09:00",
-    "sort_key": 1798812005.0,
-    "excerpt": "The groups are to distribute money to families to help pay for expenses like tuition and tutoring. But a lawsuit claims that private schools will benefit at the expense of public schools.",
-    "matched": []
-   },
-   {
-    "id": "ade397af5f",
-    "title": "Energy bills rise for millions as price cap jumps by 26%",
-    "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "01/01 19:43",
-    "published_iso": "2027-01-01T19:43:50+09:00",
-    "sort_key": 1798800230.0,
-    "excerpt": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
-    "matched": []
-   },
-   {
-    "id": "51ff0d7ea3",
-    "title": "Trump’s Ban on Payments to Somalia May Backfire",
-    "url": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "01/01 19:02",
-    "published_iso": "2027-01-01T19:02:01+09:00",
-    "sort_key": 1798797721.0,
-    "excerpt": "Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.",
-    "matched": []
-   },
-   {
-    "id": "0b2626ee2b",
-    "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
-    "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "01/01 19:01",
-    "published_iso": "2027-01-01T19:01:46+09:00",
-    "sort_key": 1798797706.0,
-    "excerpt": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
-    "matched": []
-   },
-   {
-    "id": "d73c0842a7",
-    "title": "The Coming Collision Between Congress’s Wish List and Social Security",
-    "url": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
-    "source": "NYT Business",
-    "group": "해외 경제언론",
-    "lang": "en",
-    "published_kst": "01/01 19:00",
-    "published_iso": "2027-01-01T19:00:45+09:00",
-    "sort_key": 1798797645.0,
-    "excerpt": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
-    "matched": []
-   }
+  "watchlist": [
+    {
+      "name": "삼성전자",
+      "symbol": "005930.KS",
+      "unit": "",
+      "keywords": [
+        "삼성전자",
+        "Samsung Electronics",
+        "삼성 반도체"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 176100.0,
+      "prev_close": 178900.0,
+      "change": -2800.0,
+      "change_pct": -1.57,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1798612215,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "SK하이닉스",
+      "symbol": "000660.KS",
+      "unit": "",
+      "keywords": [
+        "SK하이닉스",
+        "SK Hynix",
+        "하이닉스",
+        "HBM"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 1124000.0,
+      "prev_close": 1182000.0,
+      "change": -58000.0,
+      "change_pct": -4.91,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1798612211,
+      "asof_date": null,
+      "news": [
+        {
+          "id": "053085f36b",
+          "title": "SK하이닉스, 그룹 본사에 전략·영업 모은다…강남엔 신사옥",
+          "url": "https://www.yna.co.kr/view/AKR20261231151700003",
+          "source": "연합뉴스 경제",
+          "published_kst": "01/02 07:05"
+        }
+      ]
+    },
+    {
+      "name": "현대차",
+      "symbol": "005380.KS",
+      "unit": "",
+      "keywords": [
+        "현대차",
+        "현대자동차",
+        "Hyundai Motor"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 317500.0,
+      "prev_close": 316000.0,
+      "change": 1500.0,
+      "change_pct": 0.47,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1798612227,
+      "asof_date": null,
+      "news": [
+        {
+          "id": "8a30eded50",
+          "title": "공중제비 도는 로봇에 열광했는데…삼성·현대차 '파격 실험'",
+          "url": "https://www.hankyung.com/article/2027010152761",
+          "source": "한국경제",
+          "published_kst": "01/01 17:59"
+        }
+      ]
+    },
+    {
+      "name": "LG에너지솔루션",
+      "symbol": "373220.KS",
+      "unit": "",
+      "keywords": [
+        "LG에너지솔루션",
+        "LG Energy Solution",
+        "이차전지",
+        "배터리"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 367000.0,
+      "prev_close": 350500.0,
+      "change": 16500.0,
+      "change_pct": 4.71,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1798612219,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "NAVER",
+      "symbol": "035420.KS",
+      "unit": "",
+      "keywords": [
+        "네이버",
+        "NAVER"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 155100.0,
+      "prev_close": 155800.0,
+      "change": -700.0,
+      "change_pct": -0.45,
+      "currency": "KRW",
+      "source": "yahoo",
+      "asof_epoch": 1798612220,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "엔비디아",
+      "symbol": "NVDA",
+      "unit": "",
+      "keywords": [
+        "엔비디아",
+        "Nvidia",
+        "NVDA"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 134.85,
+      "prev_close": 140.81,
+      "change": -5.96,
+      "change_pct": -4.23,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798750800,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "애플",
+      "symbol": "AAPL",
+      "unit": "",
+      "keywords": [
+        "애플",
+        "Apple",
+        "AAPL"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 337.33,
+      "prev_close": 342.43,
+      "change": -5.1,
+      "change_pct": -1.49,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798750801,
+      "asof_date": null,
+      "news": []
+    },
+    {
+      "name": "테슬라",
+      "symbol": "TSLA",
+      "unit": "",
+      "keywords": [
+        "테슬라",
+        "Tesla",
+        "TSLA"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 389.99,
+      "prev_close": 394.02,
+      "change": -4.03,
+      "change_pct": -1.02,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798750801,
+      "asof_date": null,
+      "news": [
+        {
+          "id": "74a5d477f7",
+          "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+          "url": "https://www.yna.co.kr/view/AKR20270101065500003",
+          "source": "연합뉴스 경제",
+          "published_kst": "01/01 19:48"
+        },
+        {
+          "id": "0bab502487",
+          "title": "테슬라, 모델3·Y 최대 170만원 인상…기본형은 동결",
+          "url": "https://www.hankyung.com/article/2027010153167",
+          "source": "한국경제",
+          "published_kst": "01/01 18:26"
+        }
+      ]
+    },
+    {
+      "name": "마이크로소프트",
+      "symbol": "MSFT",
+      "unit": "",
+      "keywords": [
+        "마이크로소프트",
+        "Microsoft",
+        "MSFT"
+      ],
+      "ok": true,
+      "attempts": [],
+      "price": 457.31,
+      "prev_close": 460.21,
+      "change": -2.9,
+      "change_pct": -0.63,
+      "currency": "USD",
+      "source": "yahoo",
+      "asof_epoch": 1798750801,
+      "asof_date": null,
+      "news": []
+    }
+  ],
+  "news": [
+    {
+      "id": "33a76ae08a",
+      "title": "새해에도 인천 연안여객선 유류할증료 최고 단계…9개월 연속",
+      "url": "https://www.yna.co.kr/view/AKR20261231108600065",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/02 07:17",
+      "published_iso": "2027-01-02T07:17:00+09:00",
+      "sort_key": 1798841820.0,
+      "excerpt": "(인천=연합뉴스) 황정환 기자 = 인천 연안여객선 유류할증료가 새해에도 최고 수준이 적용됐다.",
+      "matched": [],
+      "analysis": {
+        "summary": "인천 연안여객선 유류할증료가 새해에도 최고 단계로 9개월째 적용.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "053085f36b",
+      "title": "SK하이닉스, 그룹 본사에 전략·영업 모은다…강남엔 신사옥",
+      "url": "https://www.yna.co.kr/view/AKR20261231151700003",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/02 07:05",
+      "published_iso": "2027-01-02T07:05:00+09:00",
+      "sort_key": 1798841100.0,
+      "excerpt": "(서울=연합뉴스) 박초롱 기자 = SK하이닉스가 전략·재무·영업 등 주요 부서를 SK그룹 본사가 있는 서울 종로구 SK서린빌딩으로 옮긴다.",
+      "matched": [
+        "000660.KS"
+      ],
+      "analysis": {
+        "summary": "SK하이닉스가 전략·재무·영업 부서를 SK그룹 본사(서린빌딩)로 옮기고 강남에 신사옥을 마련.",
+        "impact": "조직 이전으로 시장 영향은 제한적.",
+        "affected": "SK하이닉스"
+      }
+    },
+    {
+      "id": "f6296b0122",
+      "title": "[바이오2027] ①국산 에페 가세로 3파전 된 비만약 시장…경쟁 본격화할까",
+      "url": "https://www.yna.co.kr/view/AKR20261225028300017",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/02 07:01",
+      "published_iso": "2027-01-02T07:01:01+09:00",
+      "sort_key": 1798840861.0,
+      "excerpt": "(서울=연합뉴스) 김승욱 기자 = 새해 국내 비만 치료제 시장은 글로벌 제약사 두 곳이 주도해 온 양강 구도에 국산 신약이 가세한 3파전으로 재...",
+      "matched": [],
+      "analysis": {
+        "summary": "국산 신약이 가세해 국내 비만약 시장이 3파전이 된다는 새해 바이오 전망.",
+        "impact": "국산 비만약 출시는 해당 제약사에 기회. 시장 영향은 제한적.",
+        "affected": "국내 제약·바이오, 일라이릴리·노보노디스크"
+      }
+    },
+    {
+      "id": "b33b1878dd",
+      "title": "새해 첫주 크레딧 493억 발행…CJ제일제당 등 수요예측도 줄줄이",
+      "url": "https://www.yna.co.kr/view/AKR20261231122700008",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/02 07:01",
+      "published_iso": "2027-01-02T07:01:00+09:00",
+      "sort_key": 1798840860.0,
+      "excerpt": "(서울=연합뉴스) 강수지 기자 = 새해 첫 주(4∼8일) 회사채 등 신용채권(크레딧물)은 500억원 가까이 발행될 예정이다.",
+      "matched": [],
+      "analysis": {
+        "summary": "새해 첫 주 신용채권 493억 원 발행 예정, CJ제일제당 등 수요예측도 이어짐.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "회사채"
+      }
+    },
+    {
+      "id": "cbbb0a4b68",
+      "title": "[신상잇슈] 스타벅스 '라이스 크림 라테'·파리바게뜨 '복떡이 케이크'",
+      "url": "https://www.yna.co.kr/view/AKR20261231120900030",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/02 07:00",
+      "published_iso": "2027-01-02T07:00:02+09:00",
+      "sort_key": 1798840802.0,
+      "excerpt": "▲ 스타벅스 코리아는 국산 쌀로 만든 누룽지 소스를 활용한 &apos;뉴이어 라이스 크림 라테&apos;와 새해 첫 일출을 형상화한 &apos;선라이즈 유스베리 티&apos; 등 ...",
+      "matched": [],
+      "analysis": {
+        "summary": "스타벅스·파리바게뜨 새해 신제품 소개.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "8bebde7cea",
+      "title": "[금주핫템] 코웨이 '비렉스 세렌토 프레임'·형지엘리트 '워크웨어'",
+      "url": "https://www.yna.co.kr/view/AKR20261230174800030",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/02 07:00",
+      "published_iso": "2027-01-02T07:00:02+09:00",
+      "sort_key": 1798840802.0,
+      "excerpt": "▲ 코웨이[021240]는 침대에서도 소파처럼 편안한 휴식을 즐길 수 있는 &apos;코웨이 비렉스 세렌토 프레임&apos;을 출시했다. 제품은 상황에 따라 접고...",
+      "matched": [],
+      "analysis": {
+        "summary": "코웨이·형지엘리트 이번 주 인기 상품 소개.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "d8f1493675",
+      "title": "작년 국내기업 반덤핑 조사신청 15건 역대 최다…4년새 3배로",
+      "url": "https://www.yna.co.kr/view/AKR20261231163700003",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/02 06:31",
+      "published_iso": "2027-01-02T06:31:00+09:00",
+      "sort_key": 1798839060.0,
+      "excerpt": "(서울=연합뉴스) 장보인 기자 = 지난해 수입 제품에 대한 한국 기업들의 반덤핑 조사 신청 건수가 역대 가장 많았던 것으로 나타났다.",
+      "matched": [],
+      "analysis": {
+        "summary": "지난해 국내 기업의 반덤핑 조사 신청이 15건으로 역대 최다, 4년 새 3배.",
+        "impact": "중국산 저가 수입품 압박이 커졌다는 신호. 철강·화학 업계 보호 조치 가능성.",
+        "affected": "철강·화학"
+      }
+    },
+    {
+      "id": "3547c7facd",
+      "title": "대구 서구, 취약계층 일자리 사업 추진…4일부터 모집",
+      "url": "https://www.yna.co.kr/view/AKR20261231073700053",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/02 06:30",
+      "published_iso": "2027-01-02T06:30:01+09:00",
+      "sort_key": 1798839001.0,
+      "excerpt": "(대구=연합뉴스) 박세진 기자 = 대구 서구는 취약계층에 일자리를 제공하고 쾌적한 도시환경 조성을 위해 &apos;더 깨끗한 서구 만들기 일자리 사업&apos;을...",
+      "matched": [],
+      "analysis": {
+        "summary": "대구 서구가 취약계층 일자리 사업 참가자를 모집.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "9ba2d06ab3",
+      "title": "\"옷 사러 편의점, 어묵탕 먹으러 카페\"…무너진 업종의 경계 [2026 트렌드워치 ⑤]",
+      "url": "https://www.hankyung.com/article/202612302295i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/02 06:00",
+      "published_iso": "2027-01-02T06:00:01+09:00",
+      "sort_key": 1798837201.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "편의점에서 옷을 사고 카페에서 어묵탕을 먹는 등 업종 경계가 무너졌다는 트렌드 기사.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "유통"
+      }
+    },
+    {
+      "id": "4a9d88715a",
+      "title": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.",
+      "url": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "01/01 23:00",
+      "published_iso": "2027-01-01T23:00:05+09:00",
+      "sort_key": 1798812005.0,
+      "excerpt": "The groups are to distribute money to families to help pay for expenses like tuition and tutoring. But a lawsuit claims that private schools will benefit at the expense of public schools.",
+      "matched": [],
+      "analysis": {
+        "summary": "미국 새 연방 세액공제 장학 단체 기부 제도를 둘러싼 논란.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "fd964f4b62",
+      "title": "\"등골이 서늘할 지경\"…돈 잘 벌던 강남 병원마저 '줄폐업' [이슈+]",
+      "url": "https://www.hankyung.com/article/202612301539H",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/01 21:00",
+      "published_iso": "2027-01-01T21:00:02+09:00",
+      "sort_key": 1798804802.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "잘되던 강남 병원마저 줄폐업한다는 기사.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "74a5d477f7",
+      "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+      "url": "https://www.yna.co.kr/view/AKR20270101065500003",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/01 19:48",
+      "published_iso": "2027-01-01T19:48:43+09:00",
+      "sort_key": 1798800523.0,
+      "excerpt": "(서울=연합뉴스) 김윤구 기자 = 테슬라가 새해 첫날 국내에서 판매하는 전기차 모델Y와 모델3의 가격을 최대 170만원 인상했다.",
+      "matched": [
+        "TSLA"
+      ],
+      "analysis": {
+        "summary": "테슬라가 새해 첫날 국내 모델Y·모델3 가격을 최대 170만 원 기습 인상.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "테슬라"
+      }
+    },
+    {
+      "id": "ade397af5f",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "01/01 19:43",
+      "published_iso": "2027-01-01T19:43:50+09:00",
+      "sort_key": 1798800230.0,
+      "excerpt": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "matched": [],
+      "analysis": {
+        "summary": "영국 에너지 가격 상한이 26% 올라 수백만 가구 요금이 인상.",
+        "impact": "영국 물가 상승 요인. 국내 영향은 제한적.",
+        "affected": "영국 유틸리티"
+      }
+    },
+    {
+      "id": "3f51217d71",
+      "title": "볼보코리아 딜러관리시스템 해킹…고객정보 유출 가능성",
+      "url": "https://www.hankyung.com/article/2027010153657",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/01 19:42",
+      "published_iso": "2027-01-01T19:42:01+09:00",
+      "sort_key": 1798800121.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "볼보코리아 딜러관리시스템 해킹으로 고객정보 유출 가능성.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "e9882c59fb",
+      "title": "새마을금고, 출자 1년 안 된 회원에 다시 주담대 내준다",
+      "url": "https://www.hankyung.com/article/202701015332i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/01 19:12",
+      "published_iso": "2027-01-01T19:12:05+09:00",
+      "sort_key": 1798798325.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "새마을금고가 출자 1년 미만 회원에게도 다시 주택담보대출을 내줌.",
+        "impact": "대출 규제 일부 완화. 시장 영향은 제한적.",
+        "affected": "새마을금고"
+      }
+    },
+    {
+      "id": "51ff0d7ea3",
+      "title": "Trump’s Ban on Payments to Somalia May Backfire",
+      "url": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "01/01 19:02",
+      "published_iso": "2027-01-01T19:02:01+09:00",
+      "sort_key": 1798797721.0,
+      "excerpt": "Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.",
+      "matched": [],
+      "analysis": {
+        "summary": "트럼프의 소말리아 송금 금지가 오히려 역효과를 낼 수 있다는 기사.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "0b2626ee2b",
+      "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+      "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "01/01 19:01",
+      "published_iso": "2027-01-01T19:01:46+09:00",
+      "sort_key": 1798797706.0,
+      "excerpt": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
+      "matched": [],
+      "analysis": {
+        "summary": "지난해 북미 극장 매출이 20% 늘어 106억 달러로 7년 만에 최고, 다만 오래가지 못할 수 있다는 분석.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "극장·영화"
+      }
+    },
+    {
+      "id": "d73c0842a7",
+      "title": "The Coming Collision Between Congress’s Wish List and Social Security",
+      "url": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
+      "source": "NYT Business",
+      "group": "해외 경제언론",
+      "lang": "en",
+      "published_kst": "01/01 19:00",
+      "published_iso": "2027-01-01T19:00:45+09:00",
+      "sort_key": 1798797645.0,
+      "excerpt": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
+      "matched": [],
+      "analysis": {
+        "summary": "미국 민주당의 의료 확대 구상이 사회보장 재원과 충돌할 수 있다는 기사.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "cce4b88a10",
+      "title": "[부고] 정남희(기획예산처 자산운용준비단장)씨 모친상",
+      "url": "https://www.yna.co.kr/view/AKR20270101062200002",
+      "source": "연합뉴스 경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/01 18:48",
+      "published_iso": "2027-01-01T18:48:47+09:00",
+      "sort_key": 1798796927.0,
+      "excerpt": "▲ 김효례(향년 93세)씨 별세, 정남희(기획예산처 자산운용준비단장)·정준기·정선태·정용기씨 모친상, 장선희·이은신·한효나씨 시모상, 정희대씨 ...",
+      "matched": [],
+      "analysis": {
+        "summary": "부고.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "0bab502487",
+      "title": "테슬라, 모델3·Y 최대 170만원 인상…기본형은 동결",
+      "url": "https://www.hankyung.com/article/2027010153167",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/01 18:26",
+      "published_iso": "2027-01-01T18:26:39+09:00",
+      "sort_key": 1798795599.0,
+      "excerpt": "",
+      "matched": [
+        "TSLA"
+      ],
+      "analysis": {
+        "summary": "테슬라 모델3·Y 최대 170만 원 인상, 기본형은 동결(같은 소식).",
+        "impact": "시장 영향은 제한적.",
+        "affected": "테슬라"
+      }
+    },
+    {
+      "id": "9d44688344",
+      "title": "경제 공부도 습관처럼…새해 '더 루틴'이 찾아옵니다",
+      "url": "https://www.hankyung.com/article/202612314130i",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/01 18:12",
+      "published_iso": "2027-01-01T18:12:09+09:00",
+      "sort_key": 1798794729.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "경제 공부 습관 서비스 '더 루틴' 소개.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "4fec6311e6",
+      "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
+      "url": "https://www.hankyung.com/article/2027010152391",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/01 18:02",
+      "published_iso": "2027-01-01T18:02:16+09:00",
+      "sort_key": 1798794136.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "새해 들어 유가·구리값·금리가 함께 급등하며 트럼프발 인플레이션 공포가 커짐.",
+        "impact": "유가(이란)·구리(관세)·금리(연준 인상론)가 동시에 오르면 기업 원가와 할인율이 함께 높아져 주식 전반, 특히 성장주·중소형주에 부담.",
+        "affected": "주식 전반, 채권 금리, 원자재",
+        "important": true,
+        "important_tag": "거시경제",
+        "why_important": "유가·구리·금리 동시 급등으로 인플레 공포 확산 — 새해 첫 주 주식·채권 방향의 핵심 변수"
+      }
+    },
+    {
+      "id": "78e47b21cb",
+      "title": "현금 없으면 기름도 못 넣는다…은행도 관공서도 '올스톱'",
+      "url": "https://www.hankyung.com/article/2027010152371",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/01 18:00",
+      "published_iso": "2027-01-01T18:00:50+09:00",
+      "sort_key": 1798794050.0,
+      "excerpt": "",
+      "matched": [],
+      "analysis": {
+        "summary": "현금이 없으면 기름도 못 넣고 은행·관공서도 멈춘 상황을 다룬 기사.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "해당 없음"
+      }
+    },
+    {
+      "id": "8a30eded50",
+      "title": "공중제비 도는 로봇에 열광했는데…삼성·현대차 '파격 실험'",
+      "url": "https://www.hankyung.com/article/2027010152761",
+      "source": "한국경제",
+      "group": "국내 경제언론",
+      "lang": "ko",
+      "published_kst": "01/01 17:59",
+      "published_iso": "2027-01-01T17:59:56+09:00",
+      "sort_key": 1798793996.0,
+      "excerpt": "",
+      "matched": [
+        "005380.KS"
+      ],
+      "analysis": {
+        "summary": "공중제비 도는 로봇 이후 삼성·현대차가 벌이는 로봇 실험.",
+        "impact": "시장 영향은 제한적.",
+        "affected": "삼성전자·현대차, 로봇"
+      }
+    }
+  ],
+  "news_groups": {
+    "국내 경제언론": [
+      {
+        "id": "33a76ae08a",
+        "title": "새해에도 인천 연안여객선 유류할증료 최고 단계…9개월 연속",
+        "url": "https://www.yna.co.kr/view/AKR20261231108600065",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/02 07:17",
+        "published_iso": "2027-01-02T07:17:00+09:00",
+        "sort_key": 1798841820.0,
+        "excerpt": "(인천=연합뉴스) 황정환 기자 = 인천 연안여객선 유류할증료가 새해에도 최고 수준이 적용됐다.",
+        "matched": []
+      },
+      {
+        "id": "053085f36b",
+        "title": "SK하이닉스, 그룹 본사에 전략·영업 모은다…강남엔 신사옥",
+        "url": "https://www.yna.co.kr/view/AKR20261231151700003",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/02 07:05",
+        "published_iso": "2027-01-02T07:05:00+09:00",
+        "sort_key": 1798841100.0,
+        "excerpt": "(서울=연합뉴스) 박초롱 기자 = SK하이닉스가 전략·재무·영업 등 주요 부서를 SK그룹 본사가 있는 서울 종로구 SK서린빌딩으로 옮긴다.",
+        "matched": [
+          "000660.KS"
+        ]
+      },
+      {
+        "id": "f6296b0122",
+        "title": "[바이오2027] ①국산 에페 가세로 3파전 된 비만약 시장…경쟁 본격화할까",
+        "url": "https://www.yna.co.kr/view/AKR20261225028300017",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/02 07:01",
+        "published_iso": "2027-01-02T07:01:01+09:00",
+        "sort_key": 1798840861.0,
+        "excerpt": "(서울=연합뉴스) 김승욱 기자 = 새해 국내 비만 치료제 시장은 글로벌 제약사 두 곳이 주도해 온 양강 구도에 국산 신약이 가세한 3파전으로 재...",
+        "matched": []
+      },
+      {
+        "id": "b33b1878dd",
+        "title": "새해 첫주 크레딧 493억 발행…CJ제일제당 등 수요예측도 줄줄이",
+        "url": "https://www.yna.co.kr/view/AKR20261231122700008",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/02 07:01",
+        "published_iso": "2027-01-02T07:01:00+09:00",
+        "sort_key": 1798840860.0,
+        "excerpt": "(서울=연합뉴스) 강수지 기자 = 새해 첫 주(4∼8일) 회사채 등 신용채권(크레딧물)은 500억원 가까이 발행될 예정이다.",
+        "matched": []
+      },
+      {
+        "id": "cbbb0a4b68",
+        "title": "[신상잇슈] 스타벅스 '라이스 크림 라테'·파리바게뜨 '복떡이 케이크'",
+        "url": "https://www.yna.co.kr/view/AKR20261231120900030",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/02 07:00",
+        "published_iso": "2027-01-02T07:00:02+09:00",
+        "sort_key": 1798840802.0,
+        "excerpt": "▲ 스타벅스 코리아는 국산 쌀로 만든 누룽지 소스를 활용한 &apos;뉴이어 라이스 크림 라테&apos;와 새해 첫 일출을 형상화한 &apos;선라이즈 유스베리 티&apos; 등 ...",
+        "matched": []
+      },
+      {
+        "id": "8bebde7cea",
+        "title": "[금주핫템] 코웨이 '비렉스 세렌토 프레임'·형지엘리트 '워크웨어'",
+        "url": "https://www.yna.co.kr/view/AKR20261230174800030",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/02 07:00",
+        "published_iso": "2027-01-02T07:00:02+09:00",
+        "sort_key": 1798840802.0,
+        "excerpt": "▲ 코웨이[021240]는 침대에서도 소파처럼 편안한 휴식을 즐길 수 있는 &apos;코웨이 비렉스 세렌토 프레임&apos;을 출시했다. 제품은 상황에 따라 접고...",
+        "matched": []
+      },
+      {
+        "id": "d8f1493675",
+        "title": "작년 국내기업 반덤핑 조사신청 15건 역대 최다…4년새 3배로",
+        "url": "https://www.yna.co.kr/view/AKR20261231163700003",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/02 06:31",
+        "published_iso": "2027-01-02T06:31:00+09:00",
+        "sort_key": 1798839060.0,
+        "excerpt": "(서울=연합뉴스) 장보인 기자 = 지난해 수입 제품에 대한 한국 기업들의 반덤핑 조사 신청 건수가 역대 가장 많았던 것으로 나타났다.",
+        "matched": []
+      },
+      {
+        "id": "3547c7facd",
+        "title": "대구 서구, 취약계층 일자리 사업 추진…4일부터 모집",
+        "url": "https://www.yna.co.kr/view/AKR20261231073700053",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/02 06:30",
+        "published_iso": "2027-01-02T06:30:01+09:00",
+        "sort_key": 1798839001.0,
+        "excerpt": "(대구=연합뉴스) 박세진 기자 = 대구 서구는 취약계층에 일자리를 제공하고 쾌적한 도시환경 조성을 위해 &apos;더 깨끗한 서구 만들기 일자리 사업&apos;을...",
+        "matched": []
+      },
+      {
+        "id": "9ba2d06ab3",
+        "title": "\"옷 사러 편의점, 어묵탕 먹으러 카페\"…무너진 업종의 경계 [2026 트렌드워치 ⑤]",
+        "url": "https://www.hankyung.com/article/202612302295i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/02 06:00",
+        "published_iso": "2027-01-02T06:00:01+09:00",
+        "sort_key": 1798837201.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "fd964f4b62",
+        "title": "\"등골이 서늘할 지경\"…돈 잘 벌던 강남 병원마저 '줄폐업' [이슈+]",
+        "url": "https://www.hankyung.com/article/202612301539H",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/01 21:00",
+        "published_iso": "2027-01-01T21:00:02+09:00",
+        "sort_key": 1798804802.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "74a5d477f7",
+        "title": "테슬라, 모델Y·모델3 가격 최대 170만원 기습 인상",
+        "url": "https://www.yna.co.kr/view/AKR20270101065500003",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/01 19:48",
+        "published_iso": "2027-01-01T19:48:43+09:00",
+        "sort_key": 1798800523.0,
+        "excerpt": "(서울=연합뉴스) 김윤구 기자 = 테슬라가 새해 첫날 국내에서 판매하는 전기차 모델Y와 모델3의 가격을 최대 170만원 인상했다.",
+        "matched": [
+          "TSLA"
+        ]
+      },
+      {
+        "id": "3f51217d71",
+        "title": "볼보코리아 딜러관리시스템 해킹…고객정보 유출 가능성",
+        "url": "https://www.hankyung.com/article/2027010153657",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/01 19:42",
+        "published_iso": "2027-01-01T19:42:01+09:00",
+        "sort_key": 1798800121.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "e9882c59fb",
+        "title": "새마을금고, 출자 1년 안 된 회원에 다시 주담대 내준다",
+        "url": "https://www.hankyung.com/article/202701015332i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/01 19:12",
+        "published_iso": "2027-01-01T19:12:05+09:00",
+        "sort_key": 1798798325.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "cce4b88a10",
+        "title": "[부고] 정남희(기획예산처 자산운용준비단장)씨 모친상",
+        "url": "https://www.yna.co.kr/view/AKR20270101062200002",
+        "source": "연합뉴스 경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/01 18:48",
+        "published_iso": "2027-01-01T18:48:47+09:00",
+        "sort_key": 1798796927.0,
+        "excerpt": "▲ 김효례(향년 93세)씨 별세, 정남희(기획예산처 자산운용준비단장)·정준기·정선태·정용기씨 모친상, 장선희·이은신·한효나씨 시모상, 정희대씨 ...",
+        "matched": []
+      },
+      {
+        "id": "0bab502487",
+        "title": "테슬라, 모델3·Y 최대 170만원 인상…기본형은 동결",
+        "url": "https://www.hankyung.com/article/2027010153167",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/01 18:26",
+        "published_iso": "2027-01-01T18:26:39+09:00",
+        "sort_key": 1798795599.0,
+        "excerpt": "",
+        "matched": [
+          "TSLA"
+        ]
+      },
+      {
+        "id": "9d44688344",
+        "title": "경제 공부도 습관처럼…새해 '더 루틴'이 찾아옵니다",
+        "url": "https://www.hankyung.com/article/202612314130i",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/01 18:12",
+        "published_iso": "2027-01-01T18:12:09+09:00",
+        "sort_key": 1798794729.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "4fec6311e6",
+        "title": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
+        "url": "https://www.hankyung.com/article/2027010152391",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/01 18:02",
+        "published_iso": "2027-01-01T18:02:16+09:00",
+        "sort_key": 1798794136.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "78e47b21cb",
+        "title": "현금 없으면 기름도 못 넣는다…은행도 관공서도 '올스톱'",
+        "url": "https://www.hankyung.com/article/2027010152371",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/01 18:00",
+        "published_iso": "2027-01-01T18:00:50+09:00",
+        "sort_key": 1798794050.0,
+        "excerpt": "",
+        "matched": []
+      },
+      {
+        "id": "8a30eded50",
+        "title": "공중제비 도는 로봇에 열광했는데…삼성·현대차 '파격 실험'",
+        "url": "https://www.hankyung.com/article/2027010152761",
+        "source": "한국경제",
+        "group": "국내 경제언론",
+        "lang": "ko",
+        "published_kst": "01/01 17:59",
+        "published_iso": "2027-01-01T17:59:56+09:00",
+        "sort_key": 1798793996.0,
+        "excerpt": "",
+        "matched": [
+          "005380.KS"
+        ]
+      }
+    ],
+    "해외 경제언론": [
+      {
+        "id": "4a9d88715a",
+        "title": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.",
+        "url": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "01/01 23:00",
+        "published_iso": "2027-01-01T23:00:05+09:00",
+        "sort_key": 1798812005.0,
+        "excerpt": "The groups are to distribute money to families to help pay for expenses like tuition and tutoring. But a lawsuit claims that private schools will benefit at the expense of public schools.",
+        "matched": []
+      },
+      {
+        "id": "ade397af5f",
+        "title": "Energy bills rise for millions as price cap jumps by 26%",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "01/01 19:43",
+        "published_iso": "2027-01-01T19:43:50+09:00",
+        "sort_key": 1798800230.0,
+        "excerpt": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+        "matched": []
+      },
+      {
+        "id": "51ff0d7ea3",
+        "title": "Trump’s Ban on Payments to Somalia May Backfire",
+        "url": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "01/01 19:02",
+        "published_iso": "2027-01-01T19:02:01+09:00",
+        "sort_key": 1798797721.0,
+        "excerpt": "Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.",
+        "matched": []
+      },
+      {
+        "id": "0b2626ee2b",
+        "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+        "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "01/01 19:01",
+        "published_iso": "2027-01-01T19:01:46+09:00",
+        "sort_key": 1798797706.0,
+        "excerpt": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
+        "matched": []
+      },
+      {
+        "id": "d73c0842a7",
+        "title": "The Coming Collision Between Congress’s Wish List and Social Security",
+        "url": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
+        "source": "NYT Business",
+        "group": "해외 경제언론",
+        "lang": "en",
+        "published_kst": "01/01 19:00",
+        "published_iso": "2027-01-01T19:00:45+09:00",
+        "sort_key": 1798797645.0,
+        "excerpt": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
+        "matched": []
+      }
+    ]
+  },
+  "counts": {
+    "indices_ok": 8,
+    "indices_total": 8,
+    "stocks_ok": 9,
+    "stocks_total": 9,
+    "news": 24,
+    "news_new": 9
+  },
+  "errors": [
+    {
+      "stage": "news",
+      "target": "금융위원회 보도자료",
+      "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
+    }
   ]
- },
- "counts": {
-  "indices_ok": 8,
-  "indices_total": 8,
-  "stocks_ok": 9,
-  "stocks_total": 9,
-  "news": 24,
-  "news_new": 9
- },
- "errors": [
-  {
-   "stage": "news",
-   "target": "금융위원회 보도자료",
-   "message": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.fsc.go.kr/about/fsc_bbs_rss/?fid=0111"
-  }
- ]
 }
